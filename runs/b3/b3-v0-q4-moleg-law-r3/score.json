@@ -25,7 +25,8 @@
    "verdict": "hint_left",
    "value": "* 제목:",
    "changed": false,
-   "chars": 5
+   "chars": 5,
+   "after_reading": "right"
   },
   {
    "cell": "0,3,1",
@@ -115,10 +116,11 @@
    "verdict": "spacer_overwritten",
    "value": "생활물품 대여소 신고를 한 장으로 줄이기",
    "changed": true,
-   "chars": 22
+   "chars": 22,
+   "after_reading": "accepted"
   }
  ],
- "right_after_reading": 9,
+ "right_after_reading": 10,
  "literal_line_breaks": 0,
  "same_grid": true
 }

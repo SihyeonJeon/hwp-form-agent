@@ -39,6 +39,20 @@ v0 is the first working setup, kept unchanged as the baseline.
 
 The whole setup is in `agent/versions/v0.json`.
 
+## v0 results
+
+Five runs of each model on each of the five development forms, 25 runs a model. A run that saved no file counts as zero right cells.
+
+| Model | Where it ran | Green in Sentry | Required cells right | Fully right runs | No file | Median time of a run |
+|---|---|---|---|---|---|---|
+| Qwen4 35B A3B (UD-Q3_K_XL) | llama.cpp, 16 vCPU | 25 of 25 | 320 of 410 (78%) | 2 | 2 | 383 s |
+| Gemma 4 E4B (Q4_0) | llama.cpp, 8 vCPU | 25 of 25 | 6 of 410 (1.5%) | 0 | 5 | 70 s |
+| Claude Haiku 5.5 | Anthropic API | 25 of 25 | 328 of 410 (80%) | 1 | 2 | 27 s |
+
+Fully right means every required cell is right and no other cell was written wrongly. The three `farm-story` cells v0 has no tool for are part of the 410, 15 of them for each model.
+
+The signal tables are in `results/`: for each thing a trace shows, how many wrong runs and wrong writes it finds and how many it misses. Every cell that isn't right is listed there with what was written and what the key asks for. Five more Qwen4 runs on 8 vCPU are kept apart, and `runs/excluded.json` lists the runs left out, with the reason for each.
+
 ## Forms
 
 Nine published forms, five for development and four held out. The split, the briefs and the keys were committed with their hashes in `keys/SEAL.txt` before any run in this repository. `seoul-park` and `smartcity-idea` had been used in an earlier trial. Their applicants are invented, and nothing was submitted to any office.
@@ -80,6 +94,7 @@ The verdict is computed in the tracing extension. It goes to Sentry and never to
 | `bench/` | runner, scorer, self-test, signal table |
 | `sentry/` | reads spans and conversations back from Sentry |
 | `runs/` | saved runs: event log, filled form, every write with its verdict, score |
+| `results/` | signal tables and wrong cells, by model |
 
 ## Built on
 

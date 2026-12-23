@@ -1,5 +1,5 @@
 {
- "note": "Runs that have spans in the Sentry project and are not in the tables. Counted runs are the batches b2 (Gemma 4 E4B, and the finished Qwen4 runs on 8 vCPU), b3 (Qwen4 on 16 vCPU) and c1 with c2 (Claude Haiku 5.5).",
+ "note": "Runs left out of the tables, with the reason. Counted runs are b2 (Gemma 4 E4B), b2-8vcpu (Qwen4 on 8 vCPU, its own row), b3 (Qwen4 on 16 vCPU) and c1 with c2 (Claude Haiku 5.5).",
  "runs": [
   {
    "batch": "m1",

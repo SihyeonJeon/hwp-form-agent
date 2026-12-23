@@ -259,7 +259,8 @@
    "verdict": "label_overwritten",
    "value": "기관·단체명(대표자)",
    "changed": true,
-   "chars": 11
+   "chars": 11,
+   "after_reading": "accepted"
   }
  ],
  "right_after_reading": 25,
