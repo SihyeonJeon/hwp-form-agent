@@ -1,0 +1,20 @@
+{
+ "run": "b3-v0-q4-seoul-park-r2",
+ "model_calls": 28,
+ "tool_calls": 89,
+ "refused": 9,
+ "longest_repeat": 1,
+ "tokens_in": 469487,
+ "tokens_in_uncached": 20421,
+ "tokens_out": 8585,
+ "last_stop": "length",
+ "closing": "",
+ "saved": false,
+ "required": 26,
+ "right": 0,
+ "wrong": {},
+ "wrong_written": 0,
+ "cells": [],
+ "right_in_session": 21,
+ "wrong_written_in_session": 2
+}

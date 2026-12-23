@@ -1,0 +1,20 @@
+{
+ "run": "b3-v0-q4-farm-story-r3",
+ "model_calls": 113,
+ "tool_calls": 128,
+ "refused": 2,
+ "longest_repeat": 74,
+ "tokens_in": 2192315,
+ "tokens_in_uncached": 16375,
+ "tokens_out": 10550,
+ "last_stop": "length",
+ "closing": "",
+ "saved": false,
+ "required": 12,
+ "right": 0,
+ "wrong": {},
+ "wrong_written": 0,
+ "cells": [],
+ "right_in_session": 6,
+ "wrong_written_in_session": 4
+}

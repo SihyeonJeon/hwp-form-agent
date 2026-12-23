@@ -84,6 +84,83 @@
    "scorer": "wrong_content",
    "after_reading": "right",
    "reason": "the region is named and ticked; the tick is outside the printed brackets"
+  },
+  {
+   "run": "b2-v0-q4-moleg-law-r1",
+   "cell": "0,1,0",
+   "scorer": "hint_left",
+   "after_reading": "right",
+   "reason": "the title stands in the thin row directly under its label and reads as the title"
+  },
+  {
+   "run": "b2-v0-q4-moleg-law-r1",
+   "cell": "0,2,0",
+   "scorer": "spacer_overwritten",
+   "after_reading": "accepted",
+   "reason": "same: the row holds the title"
+  },
+  {
+   "run": "b3-v0-q4-moleg-law-r1",
+   "cell": "0,1,0",
+   "scorer": "hint_left",
+   "after_reading": "right",
+   "reason": "the title stands in the thin row directly under its label and reads as the title"
+  },
+  {
+   "run": "b3-v0-q4-moleg-law-r1",
+   "cell": "0,2,0",
+   "scorer": "spacer_overwritten",
+   "after_reading": "accepted",
+   "reason": "same: the row holds the title"
+  },
+  {
+   "run": "b3-v0-q4-moleg-law-r3",
+   "cell": "0,1,0",
+   "scorer": "hint_left",
+   "after_reading": "right",
+   "reason": "the title stands in the thin row directly under its label and reads as the title"
+  },
+  {
+   "run": "b3-v0-q4-moleg-law-r3",
+   "cell": "0,2,0",
+   "scorer": "spacer_overwritten",
+   "after_reading": "accepted",
+   "reason": "same: the row holds the title"
+  },
+  {
+   "run": "b3-v0-q4-moleg-law-r5",
+   "cell": "0,1,0",
+   "scorer": "hint_left",
+   "after_reading": "right",
+   "reason": "the title stands in the thin row directly under its label and reads as the title"
+  },
+  {
+   "run": "b3-v0-q4-moleg-law-r5",
+   "cell": "0,2,0",
+   "scorer": "spacer_overwritten",
+   "after_reading": "accepted",
+   "reason": "same: the row holds the title"
+  },
+  {
+   "run": "b3-v0-q4-farm-story-r2",
+   "cell": "0,7,0",
+   "scorer": "hint_left",
+   "after_reading": "right",
+   "reason": "the printed heading of the box was kept and the whole story follows it"
+  },
+  {
+   "run": "b3-v0-q4-farm-story-r5",
+   "cell": "0,7,0",
+   "scorer": "hint_left",
+   "after_reading": "right",
+   "reason": "the printed heading of the box was kept and the whole story follows it"
+  },
+  {
+   "run": "b3-v0-q4-seoul-park-r4",
+   "cell": "2,1,1",
+   "scorer": "label_overwritten",
+   "after_reading": "accepted",
+   "reason": "the same label written back without its space"
   }
  ]
 }

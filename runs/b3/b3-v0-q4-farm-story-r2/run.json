@@ -1,0 +1,30 @@
+{
+ "id": "b3-v0-q4-farm-story-r2",
+ "batch": "b3",
+ "version": "v0",
+ "model": "qwen4-35b-a3b",
+ "form": "farm-story",
+ "split": "dev",
+ "repeat": 2,
+ "ext": "hwpx",
+ "serving": "llama.cpp-cpu",
+ "model_settings": [
+  "--reasoning",
+  "off",
+  "--temp",
+  "1.0",
+  "--top-p",
+  "0.95",
+  "--top-k",
+  "64"
+ ],
+ "key_sha256": "be5bc688c270017b2b0ff98d1048cfffd6308689acdf234e8a434c2b94410453",
+ "brief_sha256": "61cef7f36c77da12d6122ac1efc3f4592024b9ad3f71062edefc518f4550fc05",
+ "commit": "04571dd",
+ "started": "2026-12-23T14:25:44.254Z",
+ "task": "form.hwpx는 신청 양식입니다. 첨부한 brief.md의 내용으로 이 양식을 빠짐없이 작성해서 filled.hwpx로 저장해 주세요.",
+ "conversation": "b3-v0-q4-farm-story-r2",
+ "seconds": 287.327,
+ "exit": 0,
+ "time_limit": 900
+}

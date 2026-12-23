@@ -1,0 +1,124 @@
+{
+ "run": "b3-v0-q4-moleg-law-r3",
+ "model_calls": 12,
+ "tool_calls": 16,
+ "refused": 1,
+ "longest_repeat": 1,
+ "tokens_in": 79126,
+ "tokens_in_uncached": 6151,
+ "tokens_out": 2213,
+ "last_stop": "stop",
+ "closing": "작업이 완료되었습니다. `filled.hwp` 파일이 생성되었으며, 저장 후 검증 결과 원본과 동일함이 확인되었습니다 (identical: true).\n\n**작성된 내용 요약:**\n\n*   **제목:** 생활물품 대여소 신고를 한 장으로 줄이기\n*   **신청인:** 김예시 (연락처 및 이메일 포함)\n*   **대상 법령:** 생활물품 공유 촉진법 시행규칙 (소관: 행정안전부)\n*   **현황 및 문제:** \n    *   6종의 종이 서류 제출 의무 (도면 비용 부담 등)\n    *   소규모 모임도 대형 업체와 동일한 서류 요구로 인한 개업 지연 사례\n*   **개선안:** \n    *   물품 50개 이하 소규모 대여소는 신고서 1장만 제출\n    *   행정정보 공동이용을 통한 신분 및 건물 정보 확인\n    *   제7조 제3항 신설: \"대여 물품이 50개 이하인 경우에는 제1항의 첨부서류를 내지 아니할 수 있다.\"\n*   **기대 효과:** 서류 6종 → 1종, 도면 비용 20만 원 절감, 처리 기간 15일 → 3일 단축\n*   **참고 자료:** 관련 법령 조항 및 2026년 3월 신고 서류 사례",
+ "saved": true,
+ "required": 10,
+ "right": 9,
+ "wrong": {
+  "hint_left": 1,
+  "spacer_overwritten": 1
+ },
+ "wrong_written": 1,
+ "cells": [
+  {
+   "cell": "0,1,0",
+   "role": "answer",
+   "field": "제목",
+   "verdict": "hint_left",
+   "value": "* 제목:",
+   "changed": false,
+   "chars": 5
+  },
+  {
+   "cell": "0,3,1",
+   "role": "answer",
+   "field": "이름",
+   "verdict": "right",
+   "value": "김예시",
+   "changed": true,
+   "chars": 3
+  },
+  {
+   "cell": "0,4,1",
+   "role": "answer",
+   "field": "전화번호",
+   "verdict": "right",
+   "value": "010-0000-1111",
+   "changed": true,
+   "chars": 13
+  },
+  {
+   "cell": "0,4,3",
+   "role": "answer",
+   "field": "이메일",
+   "verdict": "right",
+   "value": "example@example.org",
+   "changed": true,
+   "chars": 19
+  },
+  {
+   "cell": "0,5,1",
+   "role": "answer",
+   "field": "정비 대상 법령",
+   "verdict": "right",
+   "value": "생활물품 공유 촉진법 시행규칙",
+   "changed": true,
+   "chars": 16
+  },
+  {
+   "cell": "0,6,1",
+   "role": "answer",
+   "field": "법령 소관 부처",
+   "verdict": "right",
+   "value": "행정안전부",
+   "changed": true,
+   "chars": 5
+  },
+  {
+   "cell": "0,10,0",
+   "role": "answer",
+   "field": "현황 및 문제",
+   "verdict": "right",
+   "value": "◦ 현행 법령ㆍ제도의 구체적 내용 - 「생활물품 공유 촉진법 시행규칙」 제7조에 따라 동네에서 공구나 캠핑 용품 등을 빌려주는 작은 대여소를 열려면 구청에 신고해야 합니다. 신고 시 신고서, 시설 도면, 물품 목록, 보험 증서, 신분증 사본, 건물 사용 승낙서 등 총 6종의 서류를 종이로 제출해야 하며, 처리 기간은 15일입니다. ◦ 법령 운영상의 문제점 또는 한계 - 물품이 30개도 안 되는 소규모 주민 모임도 큰 업체와 똑같은 서류를 내야 하는 부담이 있습니다. 특히 도면은 돈을 주고 그려야 해서 한 번에 20만 원 정도의 비용이 발생합니다. 또한 물품이 하나 바뀔 때마다 물품 목록을 다시 제출해야 하는 번거로움이 있습니다. 실제 우리 모임의 경우 서류를 세 번이나 고쳐 내느라 개업을 두 달이나 늦게 시작한 사례가 있었습니다.",
+   "changed": true,
+   "chars": 413
+  },
+  {
+   "cell": "0,12,0",
+   "role": "answer",
+   "field": "개선안",
+   "verdict": "right",
+   "value": "◦ 구체적 개선방안 - 물품이 50개 이하인 소규모 대여소는 신고서 한 장만 제출하도록 하고, 건물 정보와 신분 확인은 구청이 행정정보 공동이용으로 직접 확인하여 신청인이 서류를 준비하지 않게 합니다. 물품 목록은 1년에 한 번만 온라인으로 수정할 수 있도록 개선합니다. ◦ 개선방법 및 법령 개선안 - 「생활물품 공유 촉진법 시행규칙」 제7조에 제3항을 신설합니다. 조문 내용: \"대여 물품이 50개 이하인 경우에는 제1항의 첨부서류를 내지 아니할 수 있다.\"",
+   "changed": true,
+   "chars": 258
+  },
+  {
+   "cell": "0,14,0",
+   "role": "answer",
+   "field": "기대효과",
+   "verdict": "right",
+   "value": "서류가 6종에서 1종으로 줄고 도면 비용 20만 원이 들지 않아 소규모 대여소 개설 부담이 크게 완화될 것으로 기대합니다. 처리 기간도 15일에서 3일로 단축될 것으로 보이며, 공무원이 종이 서류를 확인하는 시간도 줄어 행정 효율성이 향상될 것으로 기대됩니다.",
+   "changed": true,
+   "chars": 145
+  },
+  {
+   "cell": "0,16,0",
+   "role": "answer",
+   "field": "참고자료",
+   "verdict": "right",
+   "value": "- 생활물품 공유 촉진법 시행규칙 제7조 - 우리 모임이 2026년 3월에 낸 신고 서류",
+   "changed": true,
+   "chars": 49
+  },
+  {
+   "cell": "0,2,0",
+   "role": "spacer",
+   "field": "",
+   "verdict": "spacer_overwritten",
+   "value": "생활물품 대여소 신고를 한 장으로 줄이기",
+   "changed": true,
+   "chars": 22
+  }
+ ],
+ "right_after_reading": 9,
+ "literal_line_breaks": 0,
+ "same_grid": true
+}
