@@ -19,7 +19,7 @@ const RHWP = process.env.RHWP ?? '/opt/rhwp/rhwp/rhwp', short = n => n.replace(/
 const where = k => { const [t, r, c] = k.split(','); return `표 ${t} (행 ${r}, 열 ${c}) 칸`; };
 const tablesOf = f => new Promise((ok, no) => execFile(RHWP, ['export-tables', f, '--json'], { encoding: 'utf8', maxBuffer: 1 << 26 }, (e, out) => (e ? no(e) : ok(JSON.parse(out)))));
 const gridOf = d => Object.fromEntries(d.tables.flatMap((t, i) => t.cells.map(c => [`${t.index ?? i},${c.row},${c.col}`, c.text])));
-const ROLE_LEGEND = 'role 뜻: label = 인쇄된 항목 이름, instruction = 인쇄된 안내문 (둘 다 쓰면 거부됨). answer = 답을 쓸 빈칸. hint = 답을 쓸 칸이며 안내 글이나 빈 자리 표시가 인쇄되어 있음: 그 안내 글은 지우고 답으로 바꿈. space = 간격용 빈칸. role이 없으면 판단하지 못한 칸.';
+const ROLE_LEGEND = 'role 뜻: label = 인쇄된 항목 이름, instruction = 인쇄된 안내문 (둘 다 쓰면 거부됨). answer = 답을 쓸 빈칸. hint = 답을 쓸 칸이며 안내 글이나 빈 자리 표시가 인쇄되어 있음: 안내 글은 답으로 바꾸고, 콜론(:) 앞의 항목 이름과 목록의 소제목은 남긴 채 그 뒤에 답을 씀. space = 간격용 빈칸. role이 없으면 판단하지 못한 칸.';
 const NESTED = '칸 안에 들어 있는 표에는 표 번호가 없어서 hwp_doc_set_cell로는 쓸 수 없음. 그 안의 글은 hwp_doc_replace_text로, 거기 인쇄된 글자를 find에 넣어 바꿈.';
 const roleName = x => ({ gap: 'space', unsure: undefined, answer: x?.hint ? 'hint' : 'answer' })[x?.role] ?? (isPrinted(x?.role) ? x.role : undefined);
 

@@ -153,7 +153,7 @@
    "output_limit": false,
    "printed_write": true,
    "printed_cells": 4,
-   "hints": 17,
+   "hints": 18,
    "signs": 1
   },
   {
@@ -166,7 +166,7 @@
    "output_limit": false,
    "printed_write": false,
    "printed_cells": 0,
-   "hints": 17,
+   "hints": 18,
    "signs": 1
   },
   {
@@ -179,7 +179,7 @@
    "output_limit": false,
    "printed_write": true,
    "printed_cells": 4,
-   "hints": 15,
+   "hints": 16,
    "signs": 1
   },
   {
@@ -660,7 +660,7 @@
    "output_limit": false,
    "printed_write": false,
    "printed_cells": 0,
-   "hints": 1,
+   "hints": 2,
    "signs": 1
   },
   {
@@ -5299,7 +5299,9 @@
    "tool": "hwp_doc_set_cell",
    "cell": "2,4,0",
    "verdict": "label_overwritten",
-   "flags": []
+   "flags": [
+    "printed_over"
+   ]
   },
   {
    "run": "b3-v0-q4-seoul-park-r2",
@@ -5621,7 +5623,9 @@
    "tool": "hwp_doc_replace_text",
    "cell": "2,4,2",
    "verdict": "partial",
-   "flags": []
+   "flags": [
+    "hint_left"
+   ]
   },
   {
    "run": "b3-v0-q4-seoul-park-r2",
@@ -5630,7 +5634,9 @@
    "tool": "hwp_doc_replace_text",
    "cell": "2,4,2",
    "verdict": "partial",
-   "flags": []
+   "flags": [
+    "hint_left"
+   ]
   },
   {
    "run": "b3-v0-q4-seoul-park-r2",
@@ -5639,7 +5645,9 @@
    "tool": "hwp_doc_replace_text",
    "cell": "2,4,2",
    "verdict": "partial",
-   "flags": []
+   "flags": [
+    "hint_left"
+   ]
   },
   {
    "run": "b3-v0-q4-seoul-park-r3",
@@ -6679,7 +6687,9 @@
    "tool": "hwp_doc_set_cell",
    "cell": "2,4,0",
    "verdict": "label_overwritten",
-   "flags": []
+   "flags": [
+    "printed_over"
+   ]
   },
   {
    "run": "b3-v0-q4-seoul-park-r5",
@@ -6783,7 +6793,9 @@
    "tool": "hwp_doc_set_cell",
    "cell": "2,4,0",
    "verdict": "label_overwritten",
-   "flags": []
+   "flags": [
+    "printed_over"
+   ]
   },
   {
    "run": "b3-v0-q4-seoul-park-r5",
@@ -9259,7 +9271,9 @@
    "tool": "hwp_doc_replace_text",
    "cell": "2,4,2",
    "verdict": "wrong_content",
-   "flags": []
+   "flags": [
+    "hint_left"
+   ]
   },
   {
    "run": "c1-v0-claude-haiku-5-5-seoul-park-r1",
@@ -9268,7 +9282,9 @@
    "tool": "hwp_doc_replace_text",
    "cell": "2,4,2",
    "verdict": "wrong_content",
-   "flags": []
+   "flags": [
+    "hint_left"
+   ]
   },
   {
    "run": "c1-v0-claude-haiku-5-5-seoul-park-r1",
@@ -9288,7 +9304,9 @@
    "tool": "hwp_doc_replace_text",
    "cell": "2,4,2",
    "verdict": "wrong_content",
-   "flags": []
+   "flags": [
+    "hint_left"
+   ]
   },
   {
    "run": "c1-v0-claude-haiku-5-5-seoul-park-r1",
@@ -9297,7 +9315,9 @@
    "tool": "hwp_doc_replace_text",
    "cell": "2,4,2",
    "verdict": "right",
-   "flags": []
+   "flags": [
+    "hint_left"
+   ]
   },
   {
    "run": "c1-v0-claude-haiku-5-5-seoul-park-r1",
@@ -9306,7 +9326,9 @@
    "tool": "hwp_doc_replace_text",
    "cell": "2,4,2",
    "verdict": "right",
-   "flags": []
+   "flags": [
+    "hint_left"
+   ]
   },
   {
    "run": "c2-v0-claude-haiku-5-5-farm-story-r1",
@@ -11064,7 +11086,9 @@
    "tool": "hwp_doc_replace_text",
    "cell": "2,4,2",
    "verdict": "partial",
-   "flags": []
+   "flags": [
+    "hint_left"
+   ]
   },
   {
    "run": "c2-v0-claude-haiku-5-5-seoul-park-r3",
@@ -11073,7 +11097,9 @@
    "tool": "hwp_doc_replace_text",
    "cell": "2,4,2",
    "verdict": "partial",
-   "flags": []
+   "flags": [
+    "hint_left"
+   ]
   },
   {
    "run": "c2-v0-claude-haiku-5-5-seoul-park-r3",
@@ -11347,7 +11373,9 @@
    "tool": "hwp_doc_replace_text",
    "cell": "2,4,2",
    "verdict": "partial",
-   "flags": []
+   "flags": [
+    "hint_left"
+   ]
   },
   {
    "run": "c2-v0-claude-haiku-5-5-seoul-park-r4",
@@ -11356,7 +11384,9 @@
    "tool": "hwp_doc_replace_text",
    "cell": "2,4,2",
    "verdict": "partial",
-   "flags": []
+   "flags": [
+    "hint_left"
+   ]
   },
   {
    "run": "c2-v0-claude-haiku-5-5-seoul-park-r4",
@@ -11365,7 +11395,9 @@
    "tool": "hwp_doc_replace_text",
    "cell": "2,4,2",
    "verdict": "partial",
-   "flags": []
+   "flags": [
+    "hint_left"
+   ]
   },
   {
    "run": "c2-v0-claude-haiku-5-5-seoul-park-r4",
@@ -11374,7 +11406,9 @@
    "tool": "hwp_doc_replace_text",
    "cell": "2,4,2",
    "verdict": "partial",
-   "flags": []
+   "flags": [
+    "hint_left"
+   ]
   },
   {
    "run": "c2-v0-claude-haiku-5-5-seoul-park-r4",
@@ -17720,7 +17754,9 @@
    "form": "seoul-park",
    "cell": "2,4,2",
    "verdict": "right",
-   "flags": []
+   "flags": [
+    "hint_left"
+   ]
   },
   {
    "run": "c1-v0-claude-haiku-5-5-seoul-park-r1",

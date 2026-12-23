@@ -1,6 +1,6 @@
 // What each table cell of a blank form is, read from the blank form alone. No key, no form name and no label text
 // is used here: only the grid (spans, neighbours, position) and the marks Korean forms print where something has to
-// be written: boxes, blank brackets, blank dates, a colon at the end of a line, signature marks, character limits, and
+// be written: boxes, blank brackets, blank dates, list marks with nothing after them, a colon at the end of a line, signature marks, character limits, and
 // requests such as "write" or "enter".
 //
 //   answer       to be filled in; `hint` says that something is printed there which the answer replaces or completes
@@ -15,7 +15,7 @@ export const EXAMPLE = /^\s*[([]?\s*(?:예\s*[):.]|예시\s*[):.]|ex\s*[).:])/i;
 export const REQUEST = /(?:기재|작성|기술|입력|선택|표기|표시|제시|서술|적어|적으|써)\s*(?:(?:하|해|할|한|란|바랍|요망|주|시)|\(|[).,]*\s*$)/m;
 const NOTICE = /^\s*[※*•]/;
 export const SIGN = /\(\s*(?:서명|인|직인|날인|서명\s*또는\s*(?:인|날인))\s*[^)]*\)|(?:서명|직인|날인)\s*(?:또는|날인|\))/;
-export const BLANK = [/[□☐]/, /\(\s{1,}[-:.]?\s*\)/, /[:：]\s*\)/, /(?:^|[^\d\s])\s*년\s{1,}월\s{1,}일|년\s{2,}월\s{2,}일/m, /[○◯〇]\s?[○◯〇]\s?[○◯〇]/, SIGN];
+export const BLANK = [/[□☐]/, /\(\s{1,}[-:.]?\s*\)/, /[:：]\s*\)/, /(?:^|[^\d\s])\s*년\s{1,}월\s{1,}일|년\s{2,}월\s{2,}일/m, /[○◯〇]\s?[○◯〇]\s?[○◯〇]/, /^\s*[-·ㆍ∙]\s*$/m, SIGN];
 const COLON_END = /[:：]\s*$/m;
 const blank = t => BLANK.some(r => r.test(t));
 export const limitOf = t => { const m = LIMIT.exec(t ?? ''); return m ? +m[1].replaceAll(',', '') : undefined; };

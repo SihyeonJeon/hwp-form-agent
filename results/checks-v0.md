@@ -10,21 +10,21 @@ Runs: runs/b2,runs/b3,runs/c1,runs/c2. Replayed from the logs with bench/checks.
 
 | Key-free check | Wrong, flagged | Wrong, missed | Right, flagged | Right, all | N | Left out, flagged (of 290) |
 |---|---|---|---|---|---|---|
-| Wrote over a printed label or instruction | 126 | 173 | 0 | 772 | 1071 | 0 |
+| Wrote over a printed label or instruction | 129 | 170 | 0 | 772 | 1071 | 0 |
 | Replacement matched nothing | 0 | 299 | 1 | 772 | 1071 | 71 |
 | Call changed no cell | 22 | 277 | 5 | 772 | 1071 | 185 |
-| A printed hint is still in the cell | 10 | 289 | 0 | 772 | 1071 | 9 |
+| A printed hint is still in the cell | 13 | 286 | 2 | 772 | 1071 | 18 |
 | Longer than the limit printed in the cell | 5 | 294 | 0 | 772 | 1071 | 0 |
 | Typed text into a cell whose answer is a check-box control | 39 | 260 | 0 | 772 | 1071 | 0 |
-| Any of these | 202 | 97 | 6 | 772 | 1071 | 194 |
+| Any of these | 208 | 91 | 8 | 772 | 1071 | 203 |
 
 Wrong calls by kind, and how many of each a key-free check marks:
 
 | Kind (from the key) | Wrong calls | Marked without a key | Only the key shows it |
 |---|---|---|---|
-| label overwritten | 81 | 76 | 5 |
+| label overwritten | 81 | 79 | 2 |
 | instruction overwritten | 63 | 59 | 4 |
-| wrong content | 44 | 3 | 41 |
+| wrong content | 44 | 6 | 38 |
 | text beside checkbox | 39 | 39 | 0 |
 | unchanged | 33 | 7 | 26 |
 | hint left | 12 | 8 | 4 |
@@ -44,10 +44,10 @@ Cells changed in the saved files. A call that changed nothing leaves no cell, so
 | Wrote over a printed label or instruction | 85 | 77 | 0 | 654 | 816 |
 | Replacement matched nothing | 0 | 162 | 0 | 654 | 816 |
 | Call changed no cell | 0 | 162 | 0 | 654 | 816 |
-| A printed hint is still in the cell | 7 | 155 | 0 | 654 | 816 |
+| A printed hint is still in the cell | 7 | 155 | 1 | 654 | 816 |
 | Longer than the limit printed in the cell | 2 | 160 | 0 | 654 | 816 |
 | Typed text into a cell whose answer is a check-box control | 24 | 138 | 0 | 654 | 816 |
-| Any of these | 118 | 44 | 0 | 654 | 816 |
+| Any of these | 118 | 44 | 1 | 654 | 816 |
 
 ### By run
 
@@ -75,17 +75,17 @@ Right means every required cell is right and nothing else was written.
 | Wrote over a printed label or instruction | 30 | 59 | 0 | 371 | 460 | 0 |
 | Replacement matched nothing | 0 | 89 | 0 | 371 | 460 | 9 |
 | Call changed no cell | 3 | 86 | 2 | 371 | 460 | 27 |
-| A printed hint is still in the cell | 6 | 83 | 0 | 371 | 460 | 2 |
+| A printed hint is still in the cell | 9 | 80 | 2 | 371 | 460 | 8 |
 | Longer than the limit printed in the cell | 3 | 86 | 0 | 371 | 460 | 0 |
 | Typed text into a cell whose answer is a check-box control | 14 | 75 | 0 | 371 | 460 | 0 |
-| Any of these | 56 | 33 | 2 | 371 | 460 | 29 |
+| Any of these | 59 | 30 | 4 | 371 | 460 | 35 |
 
 Wrong calls by kind, and how many of each a key-free check marks:
 
 | Kind (from the key) | Wrong calls | Marked without a key | Only the key shows it |
 |---|---|---|---|
 | instruction overwritten | 32 | 28 | 4 |
-| wrong content | 17 | 1 | 16 |
+| wrong content | 17 | 4 | 13 |
 | text beside checkbox | 14 | 14 | 0 |
 | unchanged | 8 | 3 | 5 |
 | spacer overwritten | 5 | 0 | 5 |
@@ -104,10 +104,10 @@ Cells changed in the saved files. A call that changed nothing leaves no cell, so
 | Wrote over a printed label or instruction | 20 | 36 | 0 | 328 | 384 |
 | Replacement matched nothing | 0 | 56 | 0 | 328 | 384 |
 | Call changed no cell | 0 | 56 | 0 | 328 | 384 |
-| A printed hint is still in the cell | 4 | 52 | 0 | 328 | 384 |
+| A printed hint is still in the cell | 4 | 52 | 1 | 328 | 384 |
 | Longer than the limit printed in the cell | 1 | 55 | 0 | 328 | 384 |
 | Typed text into a cell whose answer is a check-box control | 12 | 44 | 0 | 328 | 384 |
-| Any of these | 37 | 19 | 0 | 328 | 384 |
+| Any of these | 37 | 19 | 1 | 328 | 384 |
 
 ### By run
 
@@ -185,19 +185,19 @@ Right means every required cell is right and nothing else was written.
 
 | Key-free check | Wrong, flagged | Wrong, missed | Right, flagged | Right, all | N | Left out, flagged (of 190) |
 |---|---|---|---|---|---|---|
-| Wrote over a printed label or instruction | 66 | 103 | 0 | 395 | 564 | 0 |
+| Wrote over a printed label or instruction | 69 | 100 | 0 | 395 | 564 | 0 |
 | Replacement matched nothing | 0 | 169 | 1 | 395 | 564 | 41 |
 | Call changed no cell | 17 | 152 | 3 | 395 | 564 | 137 |
-| A printed hint is still in the cell | 4 | 165 | 0 | 395 | 564 | 7 |
+| A printed hint is still in the cell | 4 | 165 | 0 | 395 | 564 | 10 |
 | Longer than the limit printed in the cell | 2 | 167 | 0 | 395 | 564 | 0 |
 | Typed text into a cell whose answer is a check-box control | 25 | 144 | 0 | 395 | 564 | 0 |
-| Any of these | 114 | 55 | 4 | 395 | 564 | 144 |
+| Any of these | 117 | 52 | 4 | 395 | 564 | 147 |
 
 Wrong calls by kind, and how many of each a key-free check marks:
 
 | Kind (from the key) | Wrong calls | Marked without a key | Only the key shows it |
 |---|---|---|---|
-| label overwritten | 46 | 43 | 3 |
+| label overwritten | 46 | 46 | 0 |
 | instruction overwritten | 30 | 30 | 0 |
 | text beside checkbox | 25 | 25 | 0 |
 | unchanged | 25 | 4 | 21 |
