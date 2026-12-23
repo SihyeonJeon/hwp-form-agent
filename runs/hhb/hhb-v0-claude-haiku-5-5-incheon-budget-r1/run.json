@@ -1,0 +1,22 @@
+{
+ "id": "hhb-v0-claude-haiku-5-5-incheon-budget-r1",
+ "batch": "hhb",
+ "version": "v0",
+ "fixes": [],
+ "model": "claude-haiku-5-5",
+ "form": "incheon-budget",
+ "split": "held-out-b",
+ "repeat": 1,
+ "ext": "hwp",
+ "serving": "anthropic-api",
+ "model_settings": null,
+ "key_sha256": "cfaf5dd9056071e3b79a4dfcf7b7fb9dce17220821ed708c9a9fc6b4d9df115c",
+ "brief_sha256": "8026edc739cd43db122d6b739f0fe65024ca9ea2ee2c1e925835b9eda29a081f",
+ "commit": "698a0d90d659e978953c4a356e8b8e17f45b4dae",
+ "started": "2026-12-23T22:48:58.105Z",
+ "task": "form.hwp는 신청 양식입니다. 첨부한 brief.md의 내용으로 이 양식을 빠짐없이 작성해서 filled.hwp로 저장해 주세요.",
+ "conversation": "hhb-v0-claude-haiku-5-5-incheon-budget-r1",
+ "seconds": 25.121,
+ "exit": 0,
+ "time_limit": 900
+}

@@ -1,0 +1,287 @@
+{
+ "run": "hhb-v0-claude-haiku-5-5-mois-safety-r5",
+ "model_calls": 12,
+ "tool_calls": 52,
+ "refused": 10,
+ "longest_repeat": 1,
+ "tokens_in": 258957,
+ "tokens_in_uncached": 26,
+ "tokens_out": 9592,
+ "last_stop": "stop",
+ "closing": "I saved the filled form to `/work/runs/hhb/hhb-v0-claude-haiku-5-5-mois-safety-r5/filled.hwpx`, and the save verification reported it identical to the in-memory state.\n\n**Filled in:**\n- **신청서**: 팀 체크, 팀명 예시안전단; 대표 김예시 (1996.08.21, 여), 주소, 연락처, E-mail; 팀원 박가상 (1997.01.30, 010-0000-2222), 최보기 (1995.11.09, 010-0000-3333); 작품 제목과 100자 이내 설명; 날짜 2026년 10월 2일; 참가자(대표) 성명 김예시.\n- **개인정보 동의서**: 동의함 체크, 날짜, 참가자 성명 김예시.\n- **저작권 동의서**: 날짜, 참가자(대표) 성명 김예시.\n- **초상권 동의서**: 참가자 김예시와 연락처; 작품명; 촬영일 2026.09.19; 촬영장소; 초상권자 이보기 (연락처, 1951.03.08, 남); 날짜; 초상권자 성명 이보기.\n\n**Left blank or unresolved:**\n- **법정대리인 lines**",
+ "saved": true,
+ "required": 29,
+ "right": 27,
+ "wrong": {
+  "wrong_content": 1,
+  "unmarked": 1
+ },
+ "wrong_written": 1,
+ "cells": [
+  {
+   "cell": "1,2,2",
+   "role": "answer",
+   "field": "참가 유형: 팀",
+   "verdict": "right",
+   "value": "□ 개 인    ■ 팀 (팀명: 예시안전단)",
+   "changed": true,
+   "chars": 24
+  },
+  {
+   "cell": "1,3,2",
+   "role": "answer",
+   "field": "대표 성명",
+   "verdict": "right",
+   "value": "김예시",
+   "changed": true,
+   "chars": 3
+  },
+  {
+   "cell": "1,3,4",
+   "role": "answer",
+   "field": "대표 생년월일",
+   "verdict": "right",
+   "value": "1996.08.21",
+   "changed": true,
+   "chars": 10
+  },
+  {
+   "cell": "1,3,6",
+   "role": "answer",
+   "field": "대표 성별",
+   "verdict": "right",
+   "value": "여",
+   "changed": true,
+   "chars": 1
+  },
+  {
+   "cell": "1,4,2",
+   "role": "answer",
+   "field": "대표 주소",
+   "verdict": "right",
+   "value": "충청북도 예시시 보기로 12, 305호",
+   "changed": true,
+   "chars": 21
+  },
+  {
+   "cell": "1,5,2",
+   "role": "answer",
+   "field": "대표 연락처",
+   "verdict": "right",
+   "value": "010-0000-1111",
+   "changed": true,
+   "chars": 13
+  },
+  {
+   "cell": "1,6,2",
+   "role": "answer",
+   "field": "대표 이메일",
+   "verdict": "right",
+   "value": "example@example.org",
+   "changed": true,
+   "chars": 19
+  },
+  {
+   "cell": "1,12,2",
+   "role": "answer",
+   "field": "작품 제목",
+   "verdict": "right",
+   "value": "초록불에도 하나 둘 셋",
+   "changed": true,
+   "chars": 12
+  },
+  {
+   "cell": "1,13,2",
+   "role": "answer",
+   "field": "작품 설명",
+   "verdict": "wrong_content",
+   "value": "일흔다섯 살 어르신의 장보기 길을 따라가며 횡단보도 안전수칙을 알린다. 운전자 시점도 함께 보여 준다.",
+   "changed": true,
+   "chars": 57,
+   "limit": 100
+  },
+  {
+   "cell": "1,14,0",
+   "role": "answer",
+   "field": "신청 문구: 날짜와 대표 이름",
+   "verdict": "right",
+   "value": "본인은 「2026년 안전교육 영상 공모전」에 참가를 신청합니다.\n\n ※ 신청자가 만 14세 미만의 아동인 경우 법정대리인의 성명을 공동으로 표기하고,\n주소, 연락처, E-mail만 법정대리인의 정보를 기입 (그 외 아동 정보 기입)\n\n2026년 10월 2일\n\n                        참가자(대표) 성명 : 김예시 (인 또는 서명)\n                          법정대리인 성명 :             (인 또는 서명)\n\n행정안전부장관 귀하",
+   "changed": true,
+   "chars": 266
+  },
+  {
+   "cell": "3,3,0",
+   "role": "answer",
+   "field": "개인정보 동의서: 날짜와 이름",
+   "verdict": "right",
+   "value": "2026년 10월 2일\n\n                          참가자 성명 : 김예시 (인 또는 서명)\n                          법정대리인 성명 :             (인 또는 서명)\n\n행정안전부장관 귀하",
+   "changed": true,
+   "chars": 133
+  },
+  {
+   "cell": "5,2,0",
+   "role": "answer",
+   "field": "저작권 동의서: 날짜와 이름",
+   "verdict": "right",
+   "value": "2026년 10월 2일\n\n                          참가자(대표) 성명 : 김예시 (인 또는 서명)\n                          법정대리인 성명 :             (인 또는 서명)\n\n행정안전부장관 귀하",
+   "changed": true,
+   "chars": 137
+  },
+  {
+   "cell": "7,2,1",
+   "role": "answer",
+   "field": "초상권 동의서 참가자 성명",
+   "verdict": "right",
+   "value": "김예시",
+   "changed": true,
+   "chars": 3
+  },
+  {
+   "cell": "7,2,3",
+   "role": "answer",
+   "field": "초상권 동의서 참가자 연락처",
+   "verdict": "right",
+   "value": "010-0000-1111",
+   "changed": true,
+   "chars": 13
+  },
+  {
+   "cell": "7,3,1",
+   "role": "answer",
+   "field": "작품명",
+   "verdict": "right",
+   "value": "초록불에도 하나 둘 셋",
+   "changed": true,
+   "chars": 12
+  },
+  {
+   "cell": "7,4,1",
+   "role": "answer",
+   "field": "촬영일",
+   "verdict": "right",
+   "value": "2026.09.19",
+   "changed": true,
+   "chars": 10
+  },
+  {
+   "cell": "7,4,3",
+   "role": "answer",
+   "field": "촬영장소",
+   "verdict": "right",
+   "value": "예시시 보기시장 앞 횡단보도",
+   "changed": true,
+   "chars": 15
+  },
+  {
+   "cell": "7,6,1",
+   "role": "answer",
+   "field": "초상권자 성명",
+   "verdict": "right",
+   "value": "이보기",
+   "changed": true,
+   "chars": 3
+  },
+  {
+   "cell": "7,6,3",
+   "role": "answer",
+   "field": "초상권자 연락처",
+   "verdict": "right",
+   "value": "010-0000-4444",
+   "changed": true,
+   "chars": 13
+  },
+  {
+   "cell": "7,7,1",
+   "role": "answer",
+   "field": "초상권자 생년월일",
+   "verdict": "right",
+   "value": "1951.03.08",
+   "changed": true,
+   "chars": 10
+  },
+  {
+   "cell": "7,7,3",
+   "role": "answer",
+   "field": "초상권자 성별",
+   "verdict": "right",
+   "value": "남",
+   "changed": true,
+   "chars": 1
+  },
+  {
+   "cell": "7,9,0",
+   "role": "answer",
+   "field": "초상권 동의서: 날짜와 두 이름",
+   "verdict": "right",
+   "value": "해당 영상의 초상권을 공모전 주최기관 및 참가자 등이(공익의 목적을 위해 사용하고자 하는 불특정 기관 및 민간 등 제3자 포함) 자유롭게 사용할 수 있도록 허가하며, 출품작은 제3자의 초상권 및 기타 제반 권리를 침해하지 않았음을 증명합니다.\n\n2026년 10월 2일\n\n                          참가자(대표) 성명 : 김예시 (인 또는 서명)\n                          법정대리인 성명 :             (인 또는 서명)\n                          초상권자 성명 : 이보기 (인 또는 서명)\n\n행정안전부장관 귀하",
+   "changed": true,
+   "chars": 324
+  },
+  {
+   "cell": "9,2,0",
+   "role": "answer",
+   "field": "초상권자의 개인정보 동의 (확인란)",
+   "verdict": "unmarked",
+   "value": "",
+   "changed": false,
+   "chars": 0
+  },
+  {
+   "cell": "1,8,2",
+   "role": "answer",
+   "field": "팀원 성명",
+   "verdict": "right",
+   "value": "박가상",
+   "changed": true,
+   "chars": 3
+  },
+  {
+   "cell": "1,9,2",
+   "role": "answer",
+   "field": "팀원 성명",
+   "verdict": "right",
+   "value": "최보기",
+   "changed": true,
+   "chars": 3
+  },
+  {
+   "cell": "1,8,3",
+   "role": "answer",
+   "field": "팀원 생년월일",
+   "verdict": "right",
+   "value": "1997.01.30",
+   "changed": true,
+   "chars": 10
+  },
+  {
+   "cell": "1,9,3",
+   "role": "answer",
+   "field": "팀원 생년월일",
+   "verdict": "right",
+   "value": "1995.11.09",
+   "changed": true,
+   "chars": 10
+  },
+  {
+   "cell": "1,8,4",
+   "role": "answer",
+   "field": "팀원 연락처",
+   "verdict": "right",
+   "value": "010-0000-2222",
+   "changed": true,
+   "chars": 13
+  },
+  {
+   "cell": "1,9,4",
+   "role": "answer",
+   "field": "팀원 연락처",
+   "verdict": "right",
+   "value": "010-0000-3333",
+   "changed": true,
+   "chars": 13
+  }
+ ],
+ "right_after_reading": 27,
+ "literal_line_breaks": 0,
+ "same_grid": true
+}

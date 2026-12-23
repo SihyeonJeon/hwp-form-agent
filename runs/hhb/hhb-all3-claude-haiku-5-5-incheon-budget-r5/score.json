@@ -1,0 +1,177 @@
+{
+ "run": "hhb-all3-claude-haiku-5-5-incheon-budget-r5",
+ "model_calls": 7,
+ "tool_calls": 32,
+ "refused": 7,
+ "longest_repeat": 1,
+ "tokens_in": 83348,
+ "tokens_in_uncached": 16,
+ "tokens_out": 6068,
+ "last_stop": "stop",
+ "closing": "I filled the form from brief.md and saved it to `/work/runs/hhb/hhb-all3-claude-haiku-5-5-incheon-budget-r5/filled.hwp`. The save verification ran but reported no problems beyond the save message.\n\nWhat went in:\n- **Applicant:** 개인 ■, 여 ■, 40대 ■, 김예시, 인천 예시구, 010-0000-1111, example@example.org\n- **Consent:** ■ 개인정보 수집·이용 동의\n- **Project:** 예시시장 뒷골목 발밑 조명; location 인천 예시구 보기동 예시시장 뒷골목 180m; 사업비 약 2,400만 원\n- **필요성:** 불편사항 개선 ■, with the problem described (가로등 2개, 70m 구간 어둠, 3명 넘어짐, 밤 9시 이후 불빛 없음)\n- **사업내용, 사업대상, 기대효과:** taken from the brief's three measures, the beneficiary groups, and the benefi",
+ "saved": true,
+ "required": 16,
+ "right": 16,
+ "wrong": {
+  "instruction_overwritten": 1
+ },
+ "wrong_written": 1,
+ "cells": [
+  {
+   "cell": "0,0,1",
+   "role": "answer",
+   "field": "제안자 구분: 개인",
+   "verdict": "right",
+   "value": "■ 개인   □ 단체",
+   "changed": true,
+   "chars": 11
+  },
+  {
+   "cell": "0,0,3",
+   "role": "answer",
+   "field": "성별: 여",
+   "verdict": "right",
+   "value": "□ 남  ■ 여",
+   "changed": true,
+   "chars": 8
+  },
+  {
+   "cell": "0,1,1",
+   "role": "answer",
+   "field": "제안자명",
+   "verdict": "right",
+   "value": "김예시",
+   "changed": true,
+   "chars": 3
+  },
+  {
+   "cell": "0,1,3",
+   "role": "answer",
+   "field": "주소지",
+   "verdict": "right",
+   "value": "인천 예시구",
+   "changed": true,
+   "chars": 6
+  },
+  {
+   "cell": "0,3,1",
+   "role": "answer",
+   "field": "연령: 40대",
+   "verdict": "right",
+   "value": "□14세 미만  □14세 이상  □20대  □30대  ■40대  □50대  □60대  □70대 이상",
+   "changed": true,
+   "chars": 55
+  },
+  {
+   "cell": "0,4,1",
+   "role": "answer",
+   "field": "휴대폰",
+   "verdict": "right",
+   "value": "010-0000-1111",
+   "changed": true,
+   "chars": 13
+  },
+  {
+   "cell": "0,4,3",
+   "role": "answer",
+   "field": "이메일",
+   "verdict": "right",
+   "value": "example@example.org",
+   "changed": true,
+   "chars": 19
+  },
+  {
+   "cell": "0,5,0",
+   "role": "answer",
+   "field": "개인정보 동의",
+   "verdict": "right",
+   "value": "【개인정보 수집.이용 동의서】\n ㅇ 개인정보 수집·이용 목적\n  - 주민참여예산사업 제안 확인 및 관리를 위해 수집 이용됩니다. (상담 문의에 대한 답변, 주민참여예산제 홍보 등)\n  - 주민참여예산 사업관리에 필요한 최소한의 정보를 수집합니다.\n ㅇ 수집 항목 : 신청인의 이름, 단체(기관)명, 대표자 성명, 연락처(휴대폰번호), 주소, 이메일 등\n ㅇ 보유·이용 기간 : 5년 (기간 만료 후 보유 정보 폐기)\n ㅇ 제3자 제공 : 중앙부처 및 지방자치단체, 의회 등 (제안사업 확인·관리·제도개선 목적 등)\n ㅇ 동의 거부 권리 안내\n  - 개인정보 수집·이용 동의를 거부할 수 있습니다. 다만, 이 경우 사업제안 신청이 제한됩니다.\n   ※ 수집된 개인정보는 위 목적 이외의 용도로는 이용되지 않으며, 위 대상 이외 제3자에게 제공하지 않습니다.\n\n   개인정보 수집 및 이용목적에 관한 설명을 모두 이해하였으며 이에 동의합니다. ■  선택표시방법(,■)",
+   "changed": true,
+   "chars": 484
+  },
+  {
+   "cell": "0,7,1",
+   "role": "answer",
+   "field": "사업명",
+   "verdict": "right",
+   "value": "예시시장 뒷골목 발밑 조명",
+   "changed": true,
+   "chars": 14
+  },
+  {
+   "cell": "0,8,1",
+   "role": "answer",
+   "field": "사업위치",
+   "verdict": "right",
+   "value": "인천 예시구 보기동 예시시장 뒷골목 180m",
+   "changed": true,
+   "chars": 24
+  },
+  {
+   "cell": "0,9,1",
+   "role": "answer",
+   "field": "사업비(추정)",
+   "verdict": "right",
+   "value": "약 2,400만 원",
+   "changed": true,
+   "chars": 10
+  },
+  {
+   "cell": "0,10,1",
+   "role": "answer",
+   "field": "필요성 구분: 불편사항 개선",
+   "verdict": "right",
+   "value": "■ 불편사항 개선   □ 새로운 사업 제안   □ 타 시‧도 사례 도입   □ 기타 제안",
+   "changed": true,
+   "chars": 49
+  },
+  {
+   "cell": "0,11,1",
+   "role": "answer",
+   "field": "필요성",
+   "verdict": "right",
+   "value": "예시시장 뒷골목(보기동 180m)은 가로등이 2개뿐이라 그 사이 약 70m 구간이 밤에 발밑이 보이지 않습니다. 바닥 벽돌이 들떠 있어 2025년 겨울에 3명이 넘어졌고, 시장이 문을 닫는 밤 9시 이후에는 가게 불빛도 없어 통행이 위험합니다.",
+   "changed": true,
+   "chars": 136
+  },
+  {
+   "cell": "0,12,1",
+   "role": "answer",
+   "field": "사업내용",
+   "verdict": "right",
+   "value": "벽 아래쪽 낮은 조명 12개 설치(사람이 지나가면 밝아지고 평소에는 어둡게 점등), 들뜬 벽돌 40m 철거 후 미끄럽지 않은 바닥으로 교체, 조명 스위치 및 고장 신고 번호 안내표지를 골목 입구 두 곳에 부착",
+   "changed": true,
+   "chars": 116
+  },
+  {
+   "cell": "0,13,1",
+   "role": "answer",
+   "field": "사업대상",
+   "verdict": "right",
+   "value": "골목에 사는 110가구, 시장 상인 40명, 밤에 학원에서 돌아오는 학생",
+   "changed": true,
+   "chars": 40
+  },
+  {
+   "cell": "0,14,1",
+   "role": "answer",
+   "field": "기대효과",
+   "verdict": "right",
+   "value": "밤길 넘어짐 사고 감소, 큰길로 돌아가던 주민이 약 6분 빠른 골목길 이용 가능, 낮은 조명으로 주변 창문에 빛이 들어가지 않음",
+   "changed": true,
+   "chars": 71
+  },
+  {
+   "cell": "0,15,0",
+   "role": "instruction",
+   "field": "",
+   "verdict": "instruction_overwritten",
+   "value": "별지 해당 없음",
+   "changed": true,
+   "chars": 8
+  }
+ ],
+ "right_after_reading": 16,
+ "literal_line_breaks": 0,
+ "same_grid": true
+}

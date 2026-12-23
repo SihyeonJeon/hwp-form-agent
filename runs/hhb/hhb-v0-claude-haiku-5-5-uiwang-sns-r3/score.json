@@ -1,0 +1,220 @@
+{
+ "run": "hhb-v0-claude-haiku-5-5-uiwang-sns-r3",
+ "model_calls": 6,
+ "tool_calls": 38,
+ "refused": 7,
+ "longest_repeat": 1,
+ "tokens_in": 82537,
+ "tokens_in_uncached": 14,
+ "tokens_out": 7439,
+ "last_stop": "stop",
+ "closing": "The filled form is saved to `/work/runs/hhb/hhb-v0-claude-haiku-5-5-uiwang-sns-r3/filled.hwp`, and the verification round-trip shows no differences.\n\nSome gaps remain that I couldn't fill from the brief:\n\n- **유튜브 / 기타 SNS 행**: left blank, since the brief says there are no other channels. You may want to mark them \"해당 없음.\"\n- **기타 장비 칸**: I wrote \"짐벌\" inside the parentheses, since the brief lists a gimbal.\n- **드론**: marked 불가능 because the brief says you don't know how to fly one.\n- **본인 제작 콘텐츠 URL**: both URLs are in one cell, separated by \"/\", since the cell is small.\n- **서명**: I typed \"김예시 (인/",
+ "saved": true,
+ "required": 22,
+ "right": 22,
+ "wrong": {},
+ "wrong_written": 0,
+ "cells": [
+  {
+   "cell": "0,0,1",
+   "role": "answer",
+   "field": "이름",
+   "verdict": "right",
+   "value": "김예시",
+   "changed": true,
+   "chars": 3
+  },
+  {
+   "cell": "0,0,3",
+   "role": "answer",
+   "field": "생년월일",
+   "verdict": "right",
+   "value": "1994.06.17",
+   "changed": true,
+   "chars": 10
+  },
+  {
+   "cell": "0,1,1",
+   "role": "answer",
+   "field": "주소",
+   "verdict": "right",
+   "value": "경기도 의왕시 예시로 1, 202호",
+   "changed": true,
+   "chars": 19
+  },
+  {
+   "cell": "0,2,1",
+   "role": "answer",
+   "field": "연락처",
+   "verdict": "right",
+   "value": "010-0000-1111",
+   "changed": true,
+   "chars": 13
+  },
+  {
+   "cell": "0,2,3",
+   "role": "answer",
+   "field": "이메일",
+   "verdict": "right",
+   "value": "example@example.org",
+   "changed": true,
+   "chars": 19
+  },
+  {
+   "cell": "0,3,1",
+   "role": "answer",
+   "field": "직업",
+   "verdict": "right",
+   "value": "직장인(예시디자인 편집부, 책 표지 제작)",
+   "changed": true,
+   "chars": 23
+  },
+  {
+   "cell": "1,0,1",
+   "role": "answer",
+   "field": "지원분야: 포토",
+   "verdict": "right",
+   "value": "□ 기획취재 서포터즈  ■ 포토 서포터즈  □ 카드뉴스(카드툰) 서포터즈  □ 영상 서포터즈",
+   "changed": true,
+   "chars": 51
+  },
+  {
+   "cell": "1,1,2",
+   "role": "answer",
+   "field": "블로그 주소",
+   "verdict": "right",
+   "value": "https://blog.example.org/yesi",
+   "changed": true,
+   "chars": 29
+  },
+  {
+   "cell": "1,1,3",
+   "role": "answer",
+   "field": "블로그 이웃수",
+   "verdict": "right",
+   "value": "이웃수: 1,240명",
+   "changed": true,
+   "chars": 11
+  },
+  {
+   "cell": "1,2,2",
+   "role": "answer",
+   "field": "인스타그램 계정",
+   "verdict": "right",
+   "value": "@yesi_photo",
+   "changed": true,
+   "chars": 11
+  },
+  {
+   "cell": "1,2,3",
+   "role": "answer",
+   "field": "인스타그램 팔로워수",
+   "verdict": "right",
+   "value": "팔로워수: 830명",
+   "changed": true,
+   "chars": 10
+  },
+  {
+   "cell": "1,5,1",
+   "role": "answer",
+   "field": "디지털 기기: DSLR과 짐벌",
+   "verdict": "right",
+   "value": "■ DSLR 카메라 보유 ■ 기타 장비(짐벌) 보유 □ 미보유",
+   "changed": true,
+   "chars": 34
+  },
+  {
+   "cell": "1,6,1",
+   "role": "answer",
+   "field": "드론: 불가능",
+   "verdict": "right",
+   "value": "□ 가능   ■ 불가능",
+   "changed": true,
+   "chars": 12
+  },
+  {
+   "cell": "1,7,1",
+   "role": "answer",
+   "field": "본인 제작 콘텐츠 URL",
+   "verdict": "right",
+   "value": "https://blog.example.org/yesi/101 (시장 골목의 아침) / https://photo.example.org/p/202 (비 오는 날의 버스 정류장)",
+   "changed": true,
+   "chars": 96
+  },
+  {
+   "cell": "3,1,0",
+   "role": "answer",
+   "field": "자기소개와 제작 계획",
+   "verdict": "right",
+   "value": "의왕에서 6년째 살며 출근 전 새벽에 동네를 찍습니다. 같은 자리를 여러 번 찾아가면 처음에는 보이지 않던 것이 보인다는 것을 알게 되었습니다. 2026년에는 동네 12곳을 골라 봄·여름·가을·겨울에 한 번씩 같은 자리에서 찍고, 네 장을 나란히 놓아 올리며, 사진마다 그곳에서 만난 주민의 말을 한 줄씩 붙이겠습니다. 한 달에 사진 글 2편을 꾸준히 올릴 계획입니다.",
+   "changed": true,
+   "chars": 206
+  },
+  {
+   "cell": "6,0,0",
+   "role": "answer",
+   "field": "개인정보 동의",
+   "verdict": "right",
+   "value": "개인정보의 수집 및 이용목적에 동의하십니까?       ■ 동의함  □동의하지 않음\n ※「개인정보 보호법」제15조(개인정보의 수집․이용)",
+   "changed": true,
+   "chars": 76
+  },
+  {
+   "cell": "2,1,1",
+   "role": "answer",
+   "field": "경력 기관(단체)명",
+   "verdict": "right",
+   "value": "예시마을신문 주민기자",
+   "changed": true,
+   "chars": 11
+  },
+  {
+   "cell": "2,2,1",
+   "role": "answer",
+   "field": "경력 기관(단체)명",
+   "verdict": "right",
+   "value": "보기도서관 서포터즈",
+   "changed": true,
+   "chars": 10
+  },
+  {
+   "cell": "2,1,3",
+   "role": "answer",
+   "field": "경력 기간",
+   "verdict": "right",
+   "value": "2023.03 ~ 2023.12",
+   "changed": true,
+   "chars": 17
+  },
+  {
+   "cell": "2,2,3",
+   "role": "answer",
+   "field": "경력 기간",
+   "verdict": "right",
+   "value": "2024.04 ~ 2024.11",
+   "changed": true,
+   "chars": 17
+  },
+  {
+   "cell": "2,1,4",
+   "role": "answer",
+   "field": "경력 활동내역",
+   "verdict": "right",
+   "value": "사진 기사 14건 작성",
+   "changed": true,
+   "chars": 12
+  },
+  {
+   "cell": "2,2,4",
+   "role": "answer",
+   "field": "경력 활동내역",
+   "verdict": "right",
+   "value": "행사 사진 9회 촬영",
+   "changed": true,
+   "chars": 11
+  }
+ ],
+ "right_after_reading": 22,
+ "literal_line_breaks": 0,
+ "same_grid": true
+}

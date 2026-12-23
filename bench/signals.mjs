@@ -1,4 +1,4 @@
-// node bench/signals.mjs --runs runs/b2[,runs/OTHER] --sentry sentry/exports/b2.json --out results/signals
+// node bench/signals.mjs --runs runs/b2[,runs/OTHER] --sentry sentry/exports/b2.json --out results/signals [--version all3]
 // Applies docs/signals.md: truth from the scorer, signals from Sentry's own figures and the tool's notes in the event log.
 import { existsSync, mkdirSync, readdirSync, writeFileSync } from 'node:fs';
 import { parseArgs } from 'node:util';
@@ -7,14 +7,16 @@ import { json } from './files.mjs';
 import { LEFT_OUT, writesOf } from './writes.mjs';
 import { timetableFilled } from './timetable.mjs';
 
-const { values: a } = parseArgs({ options: { runs: { type: 'string' }, sentry: { type: 'string' }, out: { type: 'string' } } });
+const { values: a } = parseArgs({ options: { runs: { type: 'string' }, sentry: { type: 'string' }, out: { type: 'string' }, version: { type: 'string' } } });
 const read = Object.fromEntries((existsSync('results/closing-messages.json') ? json('results/closing-messages.json') : []).map(r => [r.run, r.reading]));
 const sentry = json(a.sentry), by = (list, k) => Object.groupBy(list, s => s[k]), sum = (l, f) => l.reduce((n, x) => n + (f(x) ?? 0), 0);
 const agents = by(sentry.spans.invoke_agent, 'form.run'), chats = by(sentry.spans.chat, 'form.run'), tools = by(sentry.spans.execute_tool, 'form.run'), convs = Object.fromEntries(sentry.conversations.map(c => [c.conversationId, c]));
 
 const problems = [], moved = [], runs = [], calls = [], cells = [];
 for (const dir of a.runs.split(',').flatMap(b => readdirSync(b).map(r => `${b}/${r}`)).filter(d => existsSync(`${d}/score.json`))) {
-  const meta = json(`${dir}/run.json`), s = json(`${dir}/score.json`), id = meta.id, conv = convs[id], agent = agents[id]?.[0], chat = chats[id] ?? [], tool = tools[id] ?? [];
+  const meta = json(`${dir}/run.json`), s = json(`${dir}/score.json`), id = meta.id; if (a.version && meta.version !== a.version) continue; const agent = agents[id]?.[0], mineOnly = l => (l ?? []).filter(x => x.trace === agent?.trace), chat = mineOnly(chats[id]), tool = mineOnly(tools[id]);
+  // A run lost with its sandbox left spans under the same conversation id, in a trace of its own without an agent span. Its repeat is read from its own trace.
+  const conv = convs[id]?.traceIds?.length > 1 ? { ...convs[id], errors: [...tool, ...chat].filter(t => t['span.status'] === 'error').length, toolCalls: tool.length, llmCalls: chat.length } : convs[id];
   if (!conv || !agent) { problems.push(`${id}: missing in Sentry`); continue; }
   const local = { llmCalls: s.model_calls, toolCalls: s.tool_calls, toolErrors: s.refused, tokensIn: s.tokens_in, tokensOut: s.tokens_out }, theirs = { llmCalls: chat.length, toolCalls: tool.length, toolErrors: tool.filter(t => t['span.status'] === 'error').length, tokensIn: sum(chat, c => c['gen_ai.usage.input_tokens']), tokensOut: sum(chat, c => c['gen_ai.usage.output_tokens']) };
   for (const k in local) if (local[k] !== theirs[k]) problems.push(`${id}: ${k} log ${local[k]} Sentry ${theirs[k]}`);
@@ -58,7 +60,7 @@ function section(title, rs, ws, cs) {
   return out.join('\n');
 }
 
-const models = [...new Set(runs.map(r => r.model))].sort(), md = [`# Signal table`, '', `Rules: [docs/signals.md](../docs/signals.md). Sentry figures read ${sentry.read_at}.`, ''];
+const models = [...new Set(runs.map(r => r.model))].sort(), md = [`# Signal table`, '', `Rules: [docs/signals.md](../docs/signals.md). Sentry figures read ${sentry.read_at}.${a.version ? ` Version ${a.version} only.` : ''}`, ''];
 if (runs.length && !runs.some(r => r.fully_right)) md.push('No run is fully right, so the run tables only say how often a signal fires. Compare signals on the write tables.', '');
 if (models.length > 1) md.push(section('All models', runs, calls, cells)); for (const m of models) md.push(section(m, runs.filter(r => r.model === m), calls.filter(c => c.model === m), cells.filter(c => c.model === m)));
 md.push('## Runs', '', 'For a run that saved no file, the open document is rebuilt from its accepted writes (`calls.jsonl`, in order, on the blank form) and judged by the same rules. Its scored result stays 0.', '', table(['Run', 'Right', 'After reading', 'Wrong cells written', 'File', 'Open document at the end: right / wrong written', 'Green', 'Stopped', 'Closing', 'Errors', 'Seconds', 'Tokens in', 'Tokens out', 'Tool calls', 'Cost'], runs.map(r => [r.run, `${r.right}/${r.required}`, r.right_after_reading, r.wrong_written, r.saved ? 'yes' : 'no', r.saved ? 'saved' : `${r.stop_right} / ${r.stop_wrong}`, r.green ? 'yes' : 'no', r.stopped ? 'yes' : 'no', r.closing, r.errors, r.duration_s, r.tokens_in, r.tokens_out, r.tool_calls, r.cost_usd == null ? 'none' : `$${r.cost_usd.toFixed(4)}`])), '');

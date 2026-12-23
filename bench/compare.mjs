@@ -4,6 +4,7 @@ import { existsSync, readFileSync, readdirSync, writeFileSync } from 'node:fs';
 import { parseArgs } from 'node:util';
 import { json } from './files.mjs';
 import { timetableFilled } from './timetable.mjs';
+import { chance } from './shuffle.mjs';
 const { values: a } = parseArgs({ options: { runs: { type: 'string' }, out: { type: 'string' }, order: { type: 'string', default: 'v0,f1,f2,f3,f4,f4b,f5,f7,all,all2,all3' } } });
 const lines = p => (existsSync(p) ? readFileSync(p, 'utf8').split('\n').filter(Boolean).map(l => JSON.parse(l)) : []), sum = (l, f) => l.reduce((n, x) => n + (f(x) || 0), 0), n = (l, f) => l.filter(f).length;
 const median = l => { const s = l.toSorted((x, y) => x - y), m = s.length >> 1; return s.length % 2 ? s[m] : (s[m - 1] + s[m]) / 2; };
@@ -11,13 +12,6 @@ const runs = a.runs.split(',').flatMap(b => readdirSync(b).map(r => `${b}/${r}`)
   const m = json(`${d}/run.json`), s = json(`${d}/score.json`), c = lines(`${d}/calls.jsonl`), over = v => ['label_overwritten', 'instruction_overwritten'].includes(v);
   return { model: m.model, version: m.version, form: m.form, repeat: m.repeat, bad: s.saved ? s.cells.filter(x => x.verdict !== 'right').map(x => [x.cell, x.field ?? '', x.verdict]) : [], right: s.right, required: s.required, saved: s.saved, full: s.saved && s.right === s.required && !s.wrong_written, timetable: m.form === 'seoul-park' && timetableFilled(d), wrong: s.wrong_written, printed: n(s.cells, x => over(x.verdict)), printed_calls: n(c, x => !x.error && over(x['form.write.verdict'])), rhwp: n(c, x => x.error && x['form.call.refused_by'] !== 'agent_check'), own: n(c, x => x.error && x['form.call.refused_by'] === 'agent_check'), seconds: m.seconds, tokens_in: s.tokens_in, tokens_out: s.tokens_out, stop: s.last_stop, compactions: s.compactions };
 });
-// How often a difference at least this large comes from shuffling the version labels within each form: 10,000 shuffles from a fixed seed.
-const chance = (x, y) => {
-  let s = 1; const random = () => ((s = (s * 48271) % 2147483647) / 2147483647), forms = [...new Set([...x, ...y].map(r => r.form))].map(f => [x.filter(r => r.form === f).map(r => r.right), y.filter(r => r.form === f).map(r => r.right)]).filter(([p, q]) => p.length && q.length);
-  const mean = l => sum(l, v => v) / l.length, gap = l => Math.abs(sum(l, ([p, q]) => mean(q) - mean(p))), seen = gap(forms); let hit = 0;
-  for (let i = 0; i < 10000; i++) if (gap(forms.map(([p, q]) => { const l = [...p, ...q]; for (let j = l.length - 1; j > 0; j--) { const k = Math.floor(random() * (j + 1)); [l[j], l[k]] = [l[k], l[j]]; } return [l.slice(0, p.length), l.slice(p.length)]; })) >= seen - 1e-9) hit++;
-  return hit / 10000;
-};
 const table = (h, r) => [`| ${h.join(' | ')} |`, `|${h.map(() => '---').join('|')}|`, ...r.map(x => `| ${x.join(' | ')} |`)].join('\n'), order = a.order.split(','), out = ['# Versions side by side', '', `Runs: ${a.runs}. A run without a file counts as zero right cells. Fully right: every required cell right and no other cell written wrongly. The key for seoul-park leaves out the timetable inside a cell of its plan page (bench/timetable.mjs), so the next column says how many of those runs have it filled. Chance by shuffling: how often a gap this large appears when the version labels are shuffled within each form (10,000 shuffles).`, ''];
 for (const model of [...new Set(runs.map(r => r.model))]) {
   const R = runs.filter(r => r.model === model), V = order.filter(v => R.some(r => r.version === v)), of = v => R.filter(r => r.version === v), forms = [...new Set(R.map(r => r.form))];

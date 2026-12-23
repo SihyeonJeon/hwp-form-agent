@@ -1,0 +1,139 @@
+{
+ "run": "hha-v0-claude-haiku-5-5-heritage-r3",
+ "model_calls": 7,
+ "tool_calls": 21,
+ "refused": 2,
+ "longest_repeat": 1,
+ "tokens_in": 77170,
+ "tokens_in_uncached": 16,
+ "tokens_out": 4078,
+ "last_stop": "stop",
+ "closing": "저장했습니다: `/work/runs/hha/hha-v0-claude-haiku-5-5-heritage-r3/filled.hwpx` (자체 검증 통과, 차이 0건)\n\n**채운 내용**\n- 신청자 정보: ■ 개인 체크, 성명 김예시, 연락처 010-0000-1111, 이메일 example@example.org\n- 개요: 아이디어명, 핵심 아이디어, 문제정의, 해결방안(설치 8곳·40초 이야기·태양광·밤 8시 이후 소리 중지), 기대효과와 예상 문제점, 기타 사항(사업 진행·권리화 없음), 출처 및 첨부(첨부 없음, 2026년 1월 현장 답사 기록)\n- 날짜: 2026년 2월 20일, 대표 제출자: 김예시\n\n**확인이 필요한 점**\n- **서명란**: \"(서명)\"은 직접 서명하셔야 합니다. 이름만 적어 두었습니다.\n- **이메일 칸 줄바꿈**: `example@example.org`가 칸 너비를 넘어 2줄로 표시될 수 있습니다. 한글 폼에서 열어 모양을 확인해 주세요.\n- **분량**: 양식 안내는 \"총 4페이지 이내\"입니다. 해결방안·문제정의 칸이 길어 페이지가 늘어날 수 있으니 확인이 필요합니다. 현재 문서는 2페이지 분량 그대로입니다.",
+ "saved": true,
+ "required": 13,
+ "right": 13,
+ "wrong": {},
+ "wrong_written": 0,
+ "cells": [
+  {
+   "cell": "1,0,2",
+   "role": "answer",
+   "field": "지원 구분",
+   "verdict": "right",
+   "value": "■ 개인     □ 단체",
+   "changed": true,
+   "chars": 13
+  },
+  {
+   "cell": "1,1,3",
+   "role": "answer",
+   "field": "성명",
+   "verdict": "right",
+   "value": "김예시",
+   "changed": true,
+   "chars": 3
+  },
+  {
+   "cell": "1,1,5",
+   "role": "answer",
+   "field": "연락처",
+   "verdict": "right",
+   "value": "010-0000-1111",
+   "changed": true,
+   "chars": 13
+  },
+  {
+   "cell": "1,2,3",
+   "role": "answer",
+   "field": "이메일",
+   "verdict": "right",
+   "value": "example@example.org",
+   "changed": true,
+   "chars": 19
+  },
+  {
+   "cell": "1,5,2",
+   "role": "answer",
+   "field": "아이디어명",
+   "verdict": "right",
+   "value": "소리로 걷는 성곽길",
+   "changed": true,
+   "chars": 10
+  },
+  {
+   "cell": "1,6,2",
+   "role": "answer",
+   "field": "핵심 아이디어",
+   "verdict": "right",
+   "value": "성곽길을 걷는 시각장애인이 돌담의 모양과 옛이야기를 소리와 손끝으로 알 수 있게 한다.",
+   "changed": true,
+   "chars": 48
+  },
+  {
+   "cell": "1,7,2",
+   "role": "answer",
+   "field": "문제정의",
+   "verdict": "right",
+   "value": "성곽 안내판은 글과 그림뿐이며, 점자 안내판은 입구에만 있어 걷는 동안에는 설명을 들을 수 없다. 해설사 동행은 2주 전에 예약해야 하고 하루 두 번뿐이라 이용이 제한된다.",
+   "changed": true,
+   "chars": 96
+  },
+  {
+   "cell": "1,8,2",
+   "role": "answer",
+   "field": "해결방안",
+   "verdict": "right",
+   "value": "1) 성곽길 1.2km 구간의 8곳에 돌 모형과 버튼을 설치한다. 2) 돌 모형은 실제 돌담을 10분의 1로 줄인 것으로, 손으로 만져 돌담의 모양을 알 수 있다. 3) 버튼을 누르면 40초짜리 이야기가 나온다. 4) 전기는 작은 태양광 판으로 얻는다. 5) 소음 민원을 막기 위해 밤 8시 이후에는 소리가 꺼지도록 한다.",
+   "changed": true,
+   "chars": 180
+  },
+  {
+   "cell": "1,9,2",
+   "role": "answer",
+   "field": "기대효과",
+   "verdict": "right",
+   "value": "기대효과: 시각장애인, 어린이, 글을 읽기 어려운 어르신이 해설사 없이 혼자서도 성곽길을 걸을 수 있다. 예상 문제점: 소리가 이웃에 방해될 수 있음 → 밤 8시 이후 소리 자동 중지로 대응한다.",
+   "changed": true,
+   "chars": 109
+  },
+  {
+   "cell": "1,10,2",
+   "role": "answer",
+   "field": "기타 사항",
+   "verdict": "right",
+   "value": "해당 없음. 이 아이디어로 진행 중인 사업은 없으며, 권리 등록 계획도 없음.",
+   "changed": true,
+   "chars": 43
+  },
+  {
+   "cell": "1,11,2",
+   "role": "answer",
+   "field": "출처 및 첨부파일",
+   "verdict": "right",
+   "value": "첨부 문서 없음. 출처: 성곽길 안내판을 2026년 1월에 직접 걸으며 살펴본 기록.",
+   "changed": true,
+   "chars": 47
+  },
+  {
+   "cell": "2,1,0",
+   "role": "answer",
+   "field": "신청일",
+   "verdict": "right",
+   "value": "2026년   2월   20일",
+   "changed": true,
+   "chars": 16
+  },
+  {
+   "cell": "2,2,0",
+   "role": "answer",
+   "field": "대표 제출자",
+   "verdict": "right",
+   "value": "대표 제출자 : 김예시                    (서명)",
+   "changed": true,
+   "chars": 36
+  }
+ ],
+ "right_after_reading": 13,
+ "literal_line_breaks": 0,
+ "same_grid": true
+}

@@ -1,0 +1,148 @@
+{
+ "run": "hha-all3-claude-haiku-5-5-seoul-paperwork-r3",
+ "model_calls": 9,
+ "tool_calls": 38,
+ "refused": 11,
+ "longest_repeat": 1,
+ "tokens_in": 124778,
+ "tokens_in_uncached": 20,
+ "tokens_out": 7001,
+ "last_stop": "stop",
+ "closing": "Saved to `/work/runs/hha/hha-all3-claude-haiku-5-5-seoul-paperwork-r3/filled.hwpx`.\n\n**Filled from brief.md:**\n- 성명·생년월일, 연락처, 이메일, 주소\n- 응모과제: ■ 서식간소화\n- 제목, 현행 서식명, 관계법령, 소관기관\n- 현황 및 문제점, 개선 방안, 기대 효과\n- 날짜(2026년 10월 21일)와 제안자 이름\n- 붙임3 개인정보 동의: ■ 동의, 날짜, 성명\n- 붙임4 청렴서약서: 날짜, 성명, 생년월일, 연락처\n\n**Left blank on purpose:**\n- 서명·날인 칸 (직접 서명 필요)\n- 붙임2 비교표의 현행/개선안 그림 (brief에 \"아직 없음\"이라고 되어 있음)\n\n**Check before submitting:**\n- 개선 방안 칸에 \"(※ [필수] 전․후 비교표 붙임2 작성)\" 안내 문구를 그대로 남겼습니다. 원래 양식의 안내라서 그대로 두었지만, 지우셔도 됩니다.\n- 기대 효과의 \"종이 1만 장 절약\"은 brief 수치(5천 건 × 2장 가정)를 그대로 옮긴 것이라 계산 근거는 확인이 필요합니다.\n- 표 1의 \"기재 칸 2곳 기준 불일치\"",
+ "saved": true,
+ "required": 14,
+ "right": 14,
+ "wrong": {},
+ "wrong_written": 0,
+ "cells": [
+  {
+   "cell": "1,1,3",
+   "role": "answer",
+   "field": "성명과 생년월일",
+   "verdict": "right",
+   "value": "김예시 (1992.10.11.)",
+   "changed": true,
+   "chars": 17
+  },
+  {
+   "cell": "1,1,5",
+   "role": "answer",
+   "field": "연락처",
+   "verdict": "right",
+   "value": "010-0000-1111",
+   "changed": true,
+   "chars": 13
+  },
+  {
+   "cell": "1,2,3",
+   "role": "answer",
+   "field": "이메일",
+   "verdict": "right",
+   "value": "example@example.org",
+   "changed": true,
+   "chars": 19
+  },
+  {
+   "cell": "1,3,3",
+   "role": "answer",
+   "field": "주소",
+   "verdict": "right",
+   "value": "서울특별시 예시구 예시로 1",
+   "changed": true,
+   "chars": 15
+  },
+  {
+   "cell": "1,4,2",
+   "role": "answer",
+   "field": "응모과제",
+   "verdict": "right",
+   "value": "■ 서식간소화 □ 우리말 서식  □ 이용방식 개선(디지털 전환 등) □ 기타\n (※ 해당되는 분야에 ■ 체크)",
+   "changed": true,
+   "chars": 61
+  },
+  {
+   "cell": "1,5,2",
+   "role": "answer",
+   "field": "제목",
+   "verdict": "right",
+   "value": "공원 텃밭 신청서를 한 쪽으로",
+   "changed": true,
+   "chars": 16
+  },
+  {
+   "cell": "1,6,2",
+   "role": "answer",
+   "field": "현행 서식명",
+   "verdict": "right",
+   "value": "도시텃밭 참여 신청서",
+   "changed": true,
+   "chars": 11
+  },
+  {
+   "cell": "1,7,2",
+   "role": "answer",
+   "field": "관계법령",
+   "verdict": "right",
+   "value": "서울특별시 도시농업 육성 및 지원 조례",
+   "changed": true,
+   "chars": 21
+  },
+  {
+   "cell": "1,8,2",
+   "role": "answer",
+   "field": "소관기관",
+   "verdict": "right",
+   "value": "도시농업과",
+   "changed": true,
+   "chars": 5
+  },
+  {
+   "cell": "1,9,2",
+   "role": "answer",
+   "field": "현황 및 문제점",
+   "verdict": "right",
+   "value": "ㅇ 현행 신청서는 세 쪽이며 이름과 주소를 네 번 기재함 / ㅇ 가족 수 기재 칸이 두 곳이고 기준이 서로 다름 / ㅇ 글자가 작아 창구에서 직원이 대신 작성하며 한 사람당 12분 소요",
+   "changed": true,
+   "chars": 103
+  },
+  {
+   "cell": "1,10,2",
+   "role": "answer",
+   "field": "개선 방안",
+   "verdict": "right",
+   "value": "ㅇ 신청서를 세 쪽에서 한 쪽으로 줄임 / ㅇ 이름과 주소는 한 번만 기재 / ㅇ 가족 수는 '함께 사는 사람 수' 하나로 기준 통일 / ㅇ 글자 크기를 14포인트로 키움 (※ [필수] 전․후(신․구) 비교표 붙임2 작성)",
+   "changed": true,
+   "chars": 124
+  },
+  {
+   "cell": "1,11,2",
+   "role": "answer",
+   "field": "기대효과",
+   "verdict": "right",
+   "value": "ㅇ 신청서 작성 시간이 12분에서 4분으로 단축됨 / ㅇ 연간 신청 5천 건 기준 종이 약 1만 장 절약",
+   "changed": true,
+   "chars": 58
+  },
+  {
+   "cell": "1,12,0",
+   "role": "answer",
+   "field": "날짜와 제안자",
+   "verdict": "right",
+   "value": "2026년 10월 21일                 제안자 :  김예시  (인)",
+   "changed": true,
+   "chars": 45
+  },
+  {
+   "cell": "4,0,0",
+   "role": "answer",
+   "field": "개인정보 동의",
+   "verdict": "right",
+   "value": "상기 개인정보 수집·이용과 관련하여 동의를 거부할 수 있습니다. 단, 동의하지 않을 경우 \n공모전에 작품을 접수하실 수 없으며, 심사대상에서 제외됩니다.\n\n     ■ 동의                                      □ 동의하지 않음",
+   "changed": true,
+   "chars": 143
+  }
+ ],
+ "right_after_reading": 14,
+ "literal_line_breaks": 0,
+ "same_grid": true
+}

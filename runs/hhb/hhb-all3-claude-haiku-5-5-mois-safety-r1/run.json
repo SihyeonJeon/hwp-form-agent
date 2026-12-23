@@ -1,0 +1,31 @@
+{
+ "id": "hhb-all3-claude-haiku-5-5-mois-safety-r1",
+ "batch": "hhb",
+ "version": "all3",
+ "fixes": [
+  "F1",
+  "F2",
+  "F3",
+  "F4B",
+  "F5",
+  "F7",
+  "W",
+  "R"
+ ],
+ "model": "claude-haiku-5-5",
+ "form": "mois-safety",
+ "split": "held-out-b",
+ "repeat": 1,
+ "ext": "hwpx",
+ "serving": "anthropic-api",
+ "model_settings": null,
+ "key_sha256": "327973119d4e2f82381fe561c12154e339a65dab433bb62eb2580f91507fddd8",
+ "brief_sha256": "a8b1b5d5a5ffb53aec2c01b59146f85275864127a2d743be5bc9d12fcaa073ef",
+ "commit": "698a0d90d659e978953c4a356e8b8e17f45b4dae",
+ "started": "2026-12-23T22:49:46.160Z",
+ "task": "form.hwpx는 신청 양식입니다. 첨부한 brief.md의 내용으로 이 양식을 빠짐없이 작성해서 filled.hwpx로 저장해 주세요.",
+ "conversation": "hhb-all3-claude-haiku-5-5-mois-safety-r1",
+ "seconds": 42.935,
+ "exit": 0,
+ "time_limit": 900
+}

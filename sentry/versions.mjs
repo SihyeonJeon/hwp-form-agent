@@ -10,13 +10,19 @@ const widget = (title, description, conditions, columns, orderby, [x, y, w, h], 
 const sum = (n, t) => [`sum(${num(n)})`, t], V = ['release', 'version'], N = ['count()', 'runs'];
 const score = [V, N, sum('form.score.right', 'right cells'), sum('form.required', 'required cells'), sum('form.score.wrong_written', 'wrong cells'), ['p50(span.duration)', 'median time']];
 const free = [V, ['form.model', 'model'], N, sum('form.check.printed_over_writes', 'writes over a printed cell'), sum('form.check.flagged_writes', 'flagged writes'), sum('form.check.hints_left', 'hints left'), sum('form.check.signs_empty', 'signatures empty')];
+// The held-out forms, on the frozen version. Set A and set B are never added up.
+const HELD = [['hqb', 'Set B, Qwen4 35B A3B'], ['hqa', 'Set A, Qwen4 35B A3B'], ['hhb', 'Set B, Claude Haiku 5.5'], ['hha', 'Set A, Claude Haiku 5.5']], ANY = 'form.batch:[hqb,hqa,hhb,hha]';
 const widgets = [
-  widget('Qwen4 35B A3B: right cells by version', 'Needs the key. Runs without a file count as zero', `${QWEN} ${RUN}`, score, 'release', [0, 0, 3, 3]),
-  widget('Claude Haiku 5.5: right cells by version', 'Needs the key. Runs without a file count as zero', `${HAIKU} ${RUN}`, score, 'release', [3, 0, 3, 3]),
-  widget('Key-free checks by version', 'Read from the blank form, the calls and the saved file', `${FIRST} ${RUN}`, free, 'release', [0, 3, 6, 3]),
-  widget('Runs that need a look', 'What the monitor watches: a printed cell overwritten, nothing saved, a blank file, the output limit, the time limit', `${FIRST} ${RUN} form.check.alert:yes`, [V, ['form.model', 'model'], ['form.check.alert_reason', 'reason'], N], '-count()', [0, 6, 3, 3]),
-  widget('Result of the runs', 'Needs the key', `${FIRST} ${RUN}`, [V, ['form.model', 'model'], ['form.outcome', 'outcome'], N], 'release', [3, 6, 3, 3]),
-  widget('Writes: key-free flags beside the verdict', 'How often a flag and the key agree', `${FIRST} has:form.check.flags`, [['form.check.flags', 'key-free checks'], ['form.write.verdict', 'key says'], ['count()', 'writes']], '-count()', [0, 9, 3, 4]),
-  widget('Refused calls by version', 'By rhwp, or by one of the agent\'s own checks', `${FIRST} form.call.outcome:refused`, [V, ['form.call.refused_by', 'refused by'], ['form.call.refusal', 'reason'], ['count()', 'calls']], '-count()', [3, 9, 3, 4]),
+  ...HELD.map(([b, t], i) => widget(`Held-out forms: ${t}`, 'Needs the key. Runs without a file count as zero', `form.batch:${b} ${RUN}`, score, 'release', [i % 2 ? 3 : 0, i < 2 ? 0 : 3, 3, 3])),
+  widget('Held-out forms: key-free checks', 'Read from the blank form, the calls and the saved file', `${ANY} ${RUN}`, [V, ['form.split', 'set'], ...free.slice(1)], 'release', [0, 6, 6, 3]),
+  widget('Held-out forms: writes with span status ok', 'Key-free flags beside what the key says', `${ANY} has:form.check.flags span.status:ok`, [['form.check.flags', 'key-free checks'], ['form.write.verdict', 'key says'], ['count()', 'writes']], '-count()', [0, 9, 3, 4]),
+  widget('Held-out forms: runs that need a look', 'What the monitor watches', `${ANY} ${RUN} form.check.alert:yes`, [V, ['form.split', 'set'], ['form.model', 'model'], ['form.check.alert_reason', 'reason'], N], '-count()', [3, 9, 3, 4]),
+  widget('Development forms: Qwen4 35B A3B, right cells by version', 'Needs the key. Runs without a file count as zero', `${QWEN} ${RUN}`, score, 'release', [0, 13, 3, 3]),
+  widget('Development forms: Claude Haiku 5.5, right cells by version', 'Needs the key. Runs without a file count as zero', `${HAIKU} ${RUN}`, score, 'release', [3, 13, 3, 3]),
+  widget('Development forms: key-free checks by version', 'Read from the blank form, the calls and the saved file', `${FIRST} ${RUN}`, free, 'release', [0, 16, 6, 3]),
+  widget('Development forms: runs that need a look', 'What the monitor watches: a printed cell overwritten, nothing saved, a blank file, the output limit, the time limit', `${FIRST} ${RUN} form.check.alert:yes`, [V, ['form.model', 'model'], ['form.check.alert_reason', 'reason'], N], '-count()', [0, 19, 3, 3]),
+  widget('Development forms: result of the runs', 'Needs the key', `${FIRST} ${RUN}`, [V, ['form.model', 'model'], ['form.outcome', 'outcome'], N], 'release', [3, 19, 3, 3]),
+  widget('Development forms: writes: key-free flags beside the verdict', 'How often a flag and the key agree', `${FIRST} has:form.check.flags`, [['form.check.flags', 'key-free checks'], ['form.write.verdict', 'key says'], ['count()', 'writes']], '-count()', [0, 22, 3, 4]),
+  widget('Development forms: refused calls by version', 'By rhwp, or by one of the agent\'s own checks', `${FIRST} form.call.outcome:refused`, [V, ['form.call.refused_by', 'refused by'], ['form.call.refusal', 'reason'], ['count()', 'calls']], '-count()', [3, 22, 3, 4]),
 ];
 console.log(JSON.stringify({ title, widgets, projects: [], environment: [], period: '14d', filters: {} }));

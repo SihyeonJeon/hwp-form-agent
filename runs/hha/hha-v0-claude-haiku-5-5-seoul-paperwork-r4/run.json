@@ -1,0 +1,22 @@
+{
+ "id": "hha-v0-claude-haiku-5-5-seoul-paperwork-r4",
+ "batch": "hha",
+ "version": "v0",
+ "fixes": [],
+ "model": "claude-haiku-5-5",
+ "form": "seoul-paperwork",
+ "split": "held-out",
+ "repeat": 4,
+ "ext": "hwpx",
+ "serving": "anthropic-api",
+ "model_settings": null,
+ "key_sha256": "13e20e4d01989fc10d07919f765ecf2297089fc4aa87319ce67f4fe877310ab6",
+ "brief_sha256": "619d75ab20107bf3964d11cccc100bd5883458f37244ae41aa3cbf66afe773c2",
+ "commit": "698a0d90d659e978953c4a356e8b8e17f45b4dae",
+ "started": "2026-12-23T22:54:41.953Z",
+ "task": "form.hwpx는 신청 양식입니다. 첨부한 brief.md의 내용으로 이 양식을 빠짐없이 작성해서 filled.hwpx로 저장해 주세요.",
+ "conversation": "hha-v0-claude-haiku-5-5-seoul-paperwork-r4",
+ "seconds": 23.669,
+ "exit": 0,
+ "time_limit": 900
+}
