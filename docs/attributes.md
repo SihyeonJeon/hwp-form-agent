@@ -16,6 +16,7 @@
 | `form.check.hint_left` | key-free | the cell was written and its printed hint is still there |
 | `form.check.over_limit` | key-free | the text is longer than the limit printed in the cell |
 | `form.check.beside_box` | key-free | text went into a cell whose answer is a check-box control |
+| `form.check.many_cells` | key-free | one replacement changed more than 3 cells |
 | `form.check.flags` | key-free | the checks above that fired, or `none` |
 | `form.check.role` | key-free | what the cell is, read from the blank form: `label`, `instruction`, `answer`, `gap`, `unsure` |
 | `form.write.cell`, `form.write.cells`, `form.write.chars` | key-free | the cell as table, row, column; how many cells a replacement changed; length of the text |
@@ -25,6 +26,8 @@
 | `form.replace.count` | key-free | rhwp's count of replacements |
 | `form.write.verdict` | key-based | `right`, `partial`, or what is wrong: `label_overwritten`, `wrong_content`, `hint_left` and others |
 | `form.write.role`, `form.write.field`, `form.write.limit`, `form.write.replaced_kind` | key-based | what the key says the cell is, which answer belongs there, its limit, what kind of text was replaced |
+
+**The limit of 3 cells.** A replacement applies to the whole document. A form asks for the same fact on up to three of its papers: the application, the plan or pledge, and the consent. One replacement can fill all three rightly. Past three cells it's more likely that the searched text also stands inside answers it wasn't meant for. The limit is a general rule. It was written here before the check was run on any saved run, and it isn't adjusted afterwards.
 
 ## On every tool call
 
