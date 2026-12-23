@@ -16,7 +16,9 @@
 //       R2  F3 looks for the file under the name the task gives (FORM_OUTPUT), and names a file saved under another
 //       R3  F3 reports changes made after the last save
 //       R4  F7 stops a run at the sixth identical call even with no file saved. The document as it then stands is saved first,
-//           by repeating the model's own accepted calls in a second rhwp process (a document it closed is saved as well). After F3 has asked, the count starts again
+//           by repeating the model's own accepted calls in a second rhwp process (a document it closed is saved as well). When the form
+//           was opened more than once, the copy with the last accepted change is saved. A run that never opened a form ends there
+//           too, without a file. After F3 has asked, the count starts again if a form is open
 // (F4, showing rhwp's own hwp_set_checkbox, is a line in the version file's tool list.)
 import { execFile } from 'node:child_process';
 import { existsSync } from 'node:fs';
@@ -70,15 +72,18 @@ export default function fixes(pi) {
     if (has('R')) {
       cwd0 = ctx?.cwd ?? cwd0; started.set(e.toolCallId, ++seq);
       if (name === 'hwp_open' && !blank) try { await learn(e.args?.path, cwd0); } catch {}
-      if (has('F7') && streak >= 6 && !hasFile() && (await saveForModel())) return void note.refused.set(e.toolCallId, { kind: 'repeated_call', reason: `거부: 똑같은 호출이 ${streak}번 이어져 여기서 멈춥니다. ${named(target)} 파일이 없어서 지금까지 쓴 내용을 그 이름으로 저장해 두었습니다.`, terminate: true });
+      if (has('F7') && streak >= 6 && !hasFile()) {
+        const kept = await saveForModel(), opened = accepted.length > 0;
+        return void note.refused.set(e.toolCallId, { kind: 'repeated_call', reason: `거부: 똑같은 호출이 ${streak}번 이어져 여기서 멈춥니다. ${kept ? `${named(target)} 파일이 없어서 지금까지 쓴 내용을 그 이름으로 저장해 두었습니다.` : opened ? '파일은 저장하지 못했습니다.' : '열린 양식이 없어서 저장한 파일도 없습니다.'}`, terminate: true });
+      }
     }
     const r = refusal(name, e.args ?? {}); if (r) note.refused.set(e.toolCallId, r);
   });
   async function saveForModel() {
-    if (!goal() || !accepted.some(c => c.tool === 'hwp_open')) return false; const p = rhwpProcess(RHWP, cwd0, 'form-save'); let docId;
+    if (!goal() || !accepted.some(c => c.tool === 'hwp_open')) return false; const p = rhwpProcess(RHWP, cwd0, 'form-save'); let docId, edited;
     try {
-      for (const c of accepted.toSorted((a, b) => a.seq - b.seq)) { const r = await p.call(c.tool, c.args); if (!r || r.error) return false; if (c.tool === 'hwp_open') docId = JSON.parse(r.text).docId; else docId = c.args.docId; }
-      const r = await p.call('hwp_doc_save', { docId, output: target }); if (!r || r.error || !existsSync(target)) return false;
+      for (const c of accepted.toSorted((a, b) => a.seq - b.seq)) { const r = await p.call(c.tool, c.args); if (!r || r.error) return false; if (c.tool === 'hwp_open') docId = JSON.parse(r.text).docId; else edited = c.args.docId; }
+      const r = await p.call('hwp_doc_save', { docId: edited ?? docId, output: target }); if (!r || r.error || !existsSync(target)) return false;
     } catch { return false; } finally { p.stop(); }
     saved = target; lastSave = seq; note.savedFor = true; await inTurn(() => applyTicks(target)); return true;
   }
@@ -148,7 +153,7 @@ export default function fixes(pi) {
 
   if (has('F3')) pi.on('agent_before_settle', async e => {
     if (checked) return; checked = true; const list = []; if (has('R') && goal() && existsSync(target)) saved = target;
-    if (has('R')) { streak = 0; last = undefined; }
+    if (has('R') && accepted.length) { streak = 0; last = undefined; }
     if (has('R') && goal() && !existsSync(target)) list.push(exists(saved) ? `${named(saved)}(으)로 저장되어 있습니다. 작업에서 정한 파일 이름은 ${named(target)}입니다. hwp_doc_save로 그 이름으로 저장해야 합니다.` : `저장된 파일이 없습니다. hwp_doc_save로 ${named(target)}에 저장해야 합니다.`);
     else if (!exists(saved)) list.push('저장된 파일이 없습니다. hwp_doc_save로 저장해야 합니다.');
     else if (blank) try {

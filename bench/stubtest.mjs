@@ -1,9 +1,13 @@
-// node bench/stubtest.mjs [VERSION] : four ways a run can go wrong, played through pi itself with a stand-in model server.
-// No model runs. The scripts are those of the independent check of commit dfafefa; the form is a development form.
+// node bench/stubtest.mjs [VERSION] : ways a run can go wrong, played through pi itself with a stand-in model server.
+// No model runs. The scripts are those of the independent checks of commits dfafefa and f8057e0; the form is a development form.
 //   together   opens the form and writes over a printed label in one message
 //   wrongname  saves the form under another name than the task gives
 //   stale      writes again after the last save
 //   repeat     repeats one failing call eight times and never saves
+//   never opened           asks thirty times for a file that isn't there
+//   opened again           writes, then opens the form again and again
+//   opened again, stuck    writes, opens the form a second time, then repeats one failing call
+//   two copies             writes in the first copy, then in the second, then repeats one failing call
 // Each stand-in stops when its script is over, also when the agent asks for something. Writes runs/stubtest-* and removes them.
 import { spawn } from 'node:child_process';
 import { createServer } from 'node:http';
@@ -18,6 +22,10 @@ const SCRIPTS = {
   stale: [[open], [set(3, 1, '김예시')], [save('filled.hwp')], [set(4, 1, '나중에 쓴 답')]],
   repeat: [[open], [set(3, 1, '김예시')], ...Array(8).fill([miss])],
   'repeat, nothing written': [[open], ...Array(8).fill([miss])],
+  'never opened': Array(30).fill([T('hwp_open', { path: 'missing.hwp' })]),
+  'opened again': [[open], [set(3, 1, '김예시')], ...Array(8).fill([open])],
+  'opened again, stuck': [[open], [set(3, 1, '김예시')], [open], ...Array(8).fill([miss])],
+  'two copies': [[open], [set(3, 1, '김예시')], [open], [T('hwp_doc_set_cell', { docId: 'doc-2', table: 0, row: 4, col: 1, text: '둘째' })], ...Array(8).fill([miss])],
 };
 async function play(name) {
   let n = 0; const seen = [], script = SCRIPTS[name];
@@ -41,5 +49,8 @@ check('together: the write over the label is refused', r.together.calls.some(c =
 check('wrongname: the agent is told the name it saved and the name the task gives', /result\.hwp/.test(r.wrongname.note) && /filled\.hwp/.test(r.wrongname.note), r.wrongname.note);
 check('stale: the agent is told that its last change is not in the file', /마지막으로 저장한 뒤/.test(r.stale.note), r.stale.note); check('stale: the file it saved is still there', r.stale.file);
 const w = r.repeat, e = r['repeat, nothing written']; check('repeat: the run ends with a file', w.file); check('repeat: the file holds what was written before', w.grid?.['0,3,1'] === '김예시', w.grid?.['0,3,1']); check('repeat: the sixth call ends the run once', w.calls.filter(c => c.args.find === '없는말').length === 8 && /여기서 멈춥니다/.test(w.said), w.calls.length); check('repeat, nothing written: the run ends with a file too', e.file);
+const never = r['never opened']; check('never opened: the run ends by the seventh request, without a file', never.requests <= 7 && !never.file, `${never.requests} requests`);
+for (const n of ['opened again', 'opened again, stuck']) check(`${n}: the file holds what was written`, r[n].grid?.['0,3,1'] === '김예시', JSON.stringify(r[n].grid?.['0,3,1']));
+check('two copies: the file is the copy with the last change', r['two copies'].grid?.['0,4,1'] === '둘째', JSON.stringify(r['two copies'].grid?.['0,4,1']));
 for (const [n, x] of Object.entries(r)) { check(`${n}: the tracing's copy of the document agrees`, !x.mirror && !x.error); if (process.argv.includes('--show')) console.log(`--- ${n}: ${x.requests} requests, ${x.calls.map(c => `${c.tool}${c.error ? ' refused' : ''}`).join(', ')}\n    ${x.note}`); }
 console.log(bad ? `${bad} failed` : 'all passed'); process.exit(bad ? 1 : 0);

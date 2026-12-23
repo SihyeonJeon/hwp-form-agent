@@ -1,7 +1,7 @@
 // What each table cell of a blank form is, read from the blank form alone. No key, no form name and no label text
 // is used here: only the grid (spans, neighbours, position) and the marks Korean forms print where something has to
 // be written: boxes, blank brackets, blank dates, list marks with nothing after them, a colon at the end of a line, signature marks, character limits, and
-// requests such as "write" or "enter". A unit or a pair of marks beside a field name is a place to write as well.
+// requests such as "write" or "enter". The rule is stated in words in docs/roles.md.
 //
 //   answer       to be filled in; `hint` says that something is printed there which the answer replaces or completes
 //   label        a printed heading or field name
@@ -21,10 +21,12 @@ const blank = t => BLANK.some(r => r.test(t));
 export const limitOf = t => { const m = LIMIT.exec(t ?? ''); return m ? +m[1].replaceAll(',', '') : undefined; };
 // A cell that prints only what goes around a value: a unit or a count to complete ("명", "남   명, 여   명"), or marks with
 // room between them ("-     -", "@", "~", "20  .   .   ."). A finished number or date, or a row number, is none of these.
-const UNIT = /^(?:명|인|원|천원|만원|백만원|억원|개|건|회|부|권|매|장|대|세|살|년|월|일|시|분|초|시간|개월|주|주일|층|호|동|평|번|번지|차|점|팀|쪽|면|곳|종|학년|반|톤|리터|%|％|㎡|m2|m²|㎥|m|㎝|cm|㎞|km|㎏|kg|g|[￦₩$€])$/i, COUNT = /^(?:남|여|남자|여자|남성|여성|성인|총|계|합계|약|금|일금|만|제|각|외|월|연|주|일)$/;
+const UNIT = /^(?:명|인|원|천원|만원|백만원|억원|개|건|회|부|권|매|장|대|세|살|년|월|일|시|분|초|시간|개월|주|주일|층|호|동|구|군|도|읍|리|평|번|번지|차|점|팀|쪽|면|곳|종|학년|반|톤|리터|%|％|㎡|m2|m²|㎥|m|㎝|cm|㎞|km|㎏|kg|g|[￦₩$€])$/i, COUNT = /^(?:남|여|남자|여자|남성|여성|성인|총|계|합계|약|금|일금|만|제|각|외|월|연|주|일)$/;
 const room = t => /^\s{2,}\S|\S\s{2,}\S/.test(t);
 export const marksOnly = t => /^[\s\d.,:/()[\]_@~∼〜～–—-]+$/.test(t) && /[^\s\d]/.test(t) && (!/\d/.test(t) || room(t));
 export const unitOnly = t => { const w = norm(t).split(/[\s,./()·:~-]+/).filter(Boolean); return w.some(x => UNIT.test(x)) && w.every(x => UNIT.test(x) || COUNT.test(x)); };
+// A row number or a year is no name. The words are those a table uses over its first column, whatever it lists.
+const NUMBER = /^\(?(?:\d+|[①-⑳])\s*[.)]?\s*(?:년|월|차|회|호)?$/, LIST = /^(?:구\s*분|항\s*목|번\s*호|순\s*번|연\s*번|일련\s*번호|비\s*목|세\s*목|요\s*일|(?:.*\s)?항\s*목|no\.?)$/i, UNITNAME = /단\s*위/;
 // A cell that prints only its limit, one bracketed remark, or one example.
 const hintOnly = t => (/^\s*\([^()]*\)\s*$/.test(t) || EXAMPLE.test(t) || (LIMIT.test(t) && norm(t).length <= 60));
 
@@ -42,19 +44,40 @@ export function cellRoles(doc) {
       if (NOTICE.test(s) || (box && !/[□☐]/.test(s)) || (REQUEST.test(s) && !blank(s))) return put(t, c, 'instruction', box ? 'guidance above an answer box' : 'guidance in a box of its own');
       return put(t, c, blank(s) || COLON_END.test(s) ? 'answer' : 'unsure', 'text in a box of its own');
     }
-    if (t.rows === 1 && !cells.some(c => blank(c.text)) && !empty(cells.at(-1)) && !hintOnly(cells.at(-1).text) && !REQUEST.test(cells.at(-1).text)) return cells.forEach(c => put(t, c, empty(c) ? 'gap' : 'label', 'one-row heading'));
-    // A row of short plain texts with something to fill in under every one of them.
     const plain = c => !empty(c) && !blank(c.text) && !EXAMPLE.test(c.text), open = c => c && (empty(c) || EXAMPLE.test(c.text) || EXAMPLE.test(first(c)?.text ?? ''));
-    const heading = c => { const row = cells.filter(x => x.row === c.row); return row.length > 1 && row.every(x => plain(x) && norm(x.text).length <= 40 && open(below(x))); };
-    // Such a cell takes the value when printed text names it on its left and nothing on its right does the taking.
-    const left = c => at[`${c.row},${c.col - 1}`], frame = c => !empty(c) && (marksOnly(c.text) || unitOnly(c.text));
-    const framed = c => { const l = left(c), r = right(c); return c.col > 0 && l && frame(c) && !empty(l) && !blank(l.text) && !marksOnly(l.text) && !framed(l) && !(r && (empty(r) || blank(r.text) || frame(r))) && !heads(c); };
-    // A row of heads: two or more plain texts after the first cell, each with a cell of its own to fill in under it.
-    const heads = c => { const row = cells.filter(x => x.row === c.row), under = row.filter(x => x.col > 0).map(below); return row.every(plain) && under.length > 1 && new Set(under).size === under.length && under.every(x => x && answers(x)); };
+    const left = c => at[`${c.row},${c.col - 1}`], frame = c => !empty(c) && (marksOnly(c.text) || unitOnly(c.text)), named = c => plain(c) && !frame(c) && !NUMBER.test(norm(c.text));
+    // A row in which each unit or pair of marks has a name of its own on its left.
+    const bare = c => !/\s/.test(c.text.trim()) && !marksOnly(c.text), pairs = row => row.length % 2 === 0 && row.every((c, i) => (i % 2 ? frame(c) : named(c) && !UNITNAME.test(c.text)));
+    if (t.rows === 1 && !cells.some(c => blank(c.text)) && !pairs(cells) && !cells.some(c => frame(c) && !bare(c) && named(left(c) ?? c)) && !empty(cells.at(-1)) && !hintOnly(cells.at(-1).text) && !REQUEST.test(cells.at(-1).text)) return cells.forEach(c => put(t, c, empty(c) ? 'gap' : 'label', 'one-row heading'));
+    // A row of short plain texts with something to fill in under every one of them.
+    const rowOf = c => cells.filter(x => x.row === c.row), heading = c => { const row = rowOf(c); return row.length > 1 && row.every(x => plain(x) && !frame(x) && norm(x.text).length <= 40 && open(below(x))); };
+    // A row of heads: each text names the column under it. `own` are the cells of that column, as wide as the head.
+    const own = c => cells.filter(x => x.row > c.row && x.col === c.col && x.colSpan === c.colSpan), takes = c => empty(c) || blank(c.text) || frame(c), isHeads = {};
+    const heads = c => (isHeads[c.row] ??= [headRow(rowOf(c))])[0];
+    const headRow = row => {
+      if (row.length < 2 || !row.every((x, i) => (i === 0 && x.col === 0 && empty(x)) || (plain(x) && (!frame(x) || bare(x)) && norm(x.text).length <= 40))) return false;
+      const lead = row.find(x => x.col === 0), rest = row.filter(x => x !== lead), under = lead ? own(lead) : [], list = lead && under.length && LIST.test(norm(lead.text)), units = row.some(frame), direct = x => own(x).find(y => y.row === x.row + x.rowSpan);
+      if (units && row[0].row > 0 && row.some(x => frame(x) && headed(x))) return false;
+      const ok = x => x && (units && !list ? empty(x) : takes(x)), every = x => own(x).length > 0 && own(x).every(ok);
+      if (list && (rest.length > 1 ? rest.some(every) : rest.every(every))) return true;
+      if (lead && under.length && under.every(x => NUMBER.test(norm(x.text))) && rest.some(x => own(x).some(ok))) return true;
+      return !pairs(row) && ((!empty(row[0]) && row.every(x => ok(direct(x)))) || (rest.filter(x => ok(direct(x))).length > 1 && rest.every(x => own(x).some(ok))));
+    };
+    // The head over a cell: up its column over cells that are filled in themselves, to a text in a row of heads.
+    const headed = c => { let u = above(c); while (u && takes(u) && !(plain(u) && u.row === 0)) u = above(u); return u && u.col === c.col && u.colSpan === c.colSpan && plain(u) && heads(u) ? u : undefined; };
+    // A mark between two cells that are filled in, such as the ~ of a range.
+    const between = c => { const l = left(c), r = right(c); return /^[~∼〜～:/@–—-]$/.test(norm(c.text)) && l && r && takes(l) && takes(r); };
+    const framed = c => {
+      if (!frame(c) || heads(c) || between(c)) return false; const h = headed(c), l = left(c), r = right(c), u = above(c); if (h) return !UNITNAME.test(h.text);
+      if (r && empty(r)) return false; if (!l) return Boolean(u) && named(u) && !UNITNAME.test(u.text);
+      return !UNITNAME.test(l.text) && (named(l) || (!empty(l) && (blank(l.text) || framed(l))));
+    };
+    // A unit or mark that is printed: the cell beside it takes the value, or the word "unit" names it.
+    const fixed = c => frame(c) && (empty(left(c)) || empty(right(c)) || between(c) || UNITNAME.test(left(c)?.text ?? '') || UNITNAME.test(headed(c)?.text ?? ''));
     const answers = c => {
       if (empty(c)) return true;
       const s = c.text;
-      if (heading(c)) return false;
+      if (heading(c) || heads(c) || between(c)) return false;
       if (framed(c)) return true;
       if (/[□☐]/.test(s) || EXAMPLE.test(first(c).text)) return true;
       if (!wide(c) && c.col === 0) return blank(s) && !right(c);
@@ -72,17 +95,20 @@ export function cellRoles(doc) {
       }
       if (answers(c)) { put(t, c, 'answer', 'prints a blank, a limit, an example or a request'); continue; }
       const r = right(c), b = below(c);
-      // Text above an answer cell names it when it stands in a row of heads, or when the answer has no name on its own left.
+      // Text above an answer cell names it when the answer has no name on its own left.
       // Otherwise it can be a printed value ("국적 | 대한민국" over "성명 | "), and is left undecided.
-      const names = b && answers(b) && (heads(c) || b.col === 0 || !left(b) || answers(left(b)));
+      const names = b && answers(b) && (b.col === 0 || !left(b) || answers(left(b)) || !named(left(b)));
       if (NOTICE.test(c.text) && (wide(c) || !r) && (REQUEST.test(c.text) || norm(c.text).length > 40 || !b)) put(t, c, 'instruction', 'marked as a note');
-      else if (heading(c) || wide(c) || (r && answers(r)) || names || (c.col === 0 && cells.some(x => x.row >= c.row && x.row < c.row + c.rowSpan && answers(x)))) put(t, c, 'label', 'names what stands beside or under it');
+      else if (heading(c) || heads(c) || fixed(c) || (b && heads(b)) || wide(c) || (r && answers(r)) || names || (c.col === 0 && cells.some(x => x.row >= c.row && x.row < c.row + c.rowSpan && answers(x)))) put(t, c, 'label', 'names what stands beside or under it');
       else put(t, c, 'unsure', 'printed text with nothing to fill in beside or under it');
     }
+    // A name in the first column whose neighbour is undecided, in a table where another first-column name has its answer beside it.
+    const id = c => c && `${t.index},${c.row},${c.col}`, role = c => out[id(c)]?.role, column = cells.filter(c => c.col === 0 && !wide(c));
+    for (const c of column) if (role(c) === 'unsure' && named(c) && role(right(c)) === 'unsure' && column.some(x => x !== c && role(x) === 'label' && role(right(x)) === 'answer')) { put(t, c, 'label', 'names the undecided cell beside it'); out[id(c)].answer = id(right(c)); }
   });
   // For a printed cell, where its answer goes: the first answer cell to the right, then below, then in the next table.
   const list = Object.values(out);
-  for (const x of list) if (x.role === 'label' || x.role === 'instruction') {
+  for (const x of list) if ((x.role === 'label' || x.role === 'instruction') && !x.answer) {
     const [t, r, c] = x.cell.split(',').map(Number), of = f => list.find(y => { const [a, b, d] = y.cell.split(',').map(Number); return y.role === 'answer' && f(a, b, d); });
     x.answer = (of((a, b, d) => a === t && b === r && d > c) ?? of((a, b, d) => a === t && b > r && d === c) ?? of((a, b) => a === t && b > r) ?? of(a => a === t + 1))?.cell;
   }

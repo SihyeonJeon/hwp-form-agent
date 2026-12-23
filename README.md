@@ -78,10 +78,10 @@ F4 and F4b change the tool set, so each has its own row. "All" is F1, F2, F3, F4
 
 "All 3" is All 2 with repairs for faults that an independent check of the switches found with invented tables and a stand-in model:
 
-1. F1 reads a printed unit or placeholder beside a field name (`명`, `- -`, `@`, `~`) as a place to write. A printed text that can be a default value is left undecided, and a write there goes through.
+1. F1 reads a printed unit or placeholder that a field name or a column head names (`명`, `- -`, `@`, `~`) as a place to write (rule in `docs/roles.md`). A printed text that can be a default value is left undecided, and a write there goes through.
 2. F1 knows the form before it judges a write, also when the model opens and writes in one message.
 3. F3 looks for the file under the name the task gives, and reports changes made after the last save.
-4. F7 ends a run at the sixth identical call with a file. If none was saved, the agent saves the document as the model's own calls left it, and the trace says so in `form.check.saved_by_agent`.
+4. F7 ends a run at the sixth identical call with a file. If none was saved, the agent saves the document as the model's own calls left it, and the trace says so in `form.check.saved_by_agent`. When the form was opened more than once, the copy with the last change is saved. A run that never opened a form ends there too, without a file.
 
 ## What the switches changed
 
@@ -130,7 +130,7 @@ A real applicant's form has no answer key. The `form.check.*` attributes are com
 | All switches, Haiku | 468 | 47 | 8 | 39 | 4 of 421 |
 | All switches, Qwen4 | 460 | 54 | 9 | 45 | 9 of 406 |
 
-The Sentry monitor watches `form.check.alert`: a write over a label or instruction, no file, a file equal to the blank form, or a run that ended on the output limit or the time limit. `sentry/monitor.json` is its definition. Its window is one hour, because Sentry places a span at its start time and a run may take 15 minutes. `docs/attributes.md` lists every attribute and says which ones need a key.
+The Sentry monitor watches `form.check.alert`: a write over a label or instruction, no file, a file equal to the blank form, or a run that ended on the output limit or the time limit. `sentry/monitor.json` is its definition. Its window is one hour, because Sentry places a span at its start time and a run may take 15 minutes. `docs/attributes.md` lists every attribute and says which ones need a key. `docs/roles.md` states the rule that decides which cells are printed and which are to be filled in.
 
 ## Forms
 
