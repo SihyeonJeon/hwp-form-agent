@@ -1,0 +1,31 @@
+{
+ "id": "d6-all3-claude-haiku-5-5-farm-story-r4",
+ "batch": "d6",
+ "version": "all3",
+ "fixes": [
+  "F1",
+  "F2",
+  "F3",
+  "F4B",
+  "F5",
+  "F7",
+  "W",
+  "R"
+ ],
+ "model": "claude-haiku-5-5",
+ "form": "farm-story",
+ "split": "dev",
+ "repeat": 4,
+ "ext": "hwpx",
+ "serving": "anthropic-api",
+ "model_settings": null,
+ "key_sha256": "be5bc688c270017b2b0ff98d1048cfffd6308689acdf234e8a434c2b94410453",
+ "brief_sha256": "61cef7f36c77da12d6122ac1efc3f4592024b9ad3f71062edefc518f4550fc05",
+ "commit": "f8057e0de4d746af6c4716af51452e72bb930680",
+ "started": "2026-12-23T20:02:42.289Z",
+ "task": "form.hwpx는 신청 양식입니다. 첨부한 brief.md의 내용으로 이 양식을 빠짐없이 작성해서 filled.hwpx로 저장해 주세요.",
+ "conversation": "d6-all3-claude-haiku-5-5-farm-story-r4",
+ "seconds": 25.081,
+ "exit": 0,
+ "time_limit": 900
+}

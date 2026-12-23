@@ -406,9 +406,10 @@
       "batch": "e3",
       "environment": "m2-qwen4",
       "runs": [
-        "all3 moleg-law r1 (first attempt)"
+        "all3 moleg-law r1 (first attempt)",
+        "all3 smartcity-idea r2 (first attempt)"
       ],
-      "reason": "cut off when the provider stopped the sandbox: it has model and tool spans and no agent span. The counted run of the same name was made on a new sandbox. A sandbox before that was stopped before any run had finished, and one for round 5 before its first run"
+      "reason": "cut off when the provider stopped their sandboxes: they have model and tool spans and no agent span. The counted runs of the same names were made on new sandboxes. Two more sandboxes of this batch were stopped before a run had finished"
     },
     {
       "batch": "repro",

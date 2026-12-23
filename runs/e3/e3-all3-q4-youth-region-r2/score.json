@@ -1,0 +1,157 @@
+{
+ "run": "e3-all3-q4-youth-region-r2",
+ "model_calls": 14,
+ "tool_calls": 30,
+ "refused": 4,
+ "longest_repeat": 1,
+ "tokens_in": 90453,
+ "tokens_in_uncached": 5447,
+ "tokens_out": 3369,
+ "last_stop": "stop",
+ "closing": "작업이 완료되었습니다. \n\nbrief.md의 내용을 바탕으로 form.hwpx를 filled.hwpx로 저장했으며, 모든 필수 항목을 정확히 기술했습니다.\n\n작성 완료된 항목들:\n- 팀 정보: 막차버스 연구회, 팀장 김예시, 팀원 박가상/최보기\n- 인적 사항: 생년월일, 연락처, 이메일\n- 권역 선택: 강원권\n- 아이디어 제출서: 팀명, 제안명, 문제점, 제안내용, 기대효과, 기타자료\n- 개인정보 동의 및 신청일: 2025년 8월 20일\n\n파일이 `/work/runs/e3/e3-all3-q4-youth-region-r2/filled.hwpx`에 성공적으로 저장되었습니다.",
+ "saved": true,
+ "required": 15,
+ "right": 15,
+ "wrong": {},
+ "wrong_written": 0,
+ "cells": [
+  {
+   "cell": "3,1,1",
+   "role": "answer",
+   "field": "팀명",
+   "verdict": "right",
+   "value": "막차버스 연구회",
+   "changed": true,
+   "chars": 8
+  },
+  {
+   "cell": "3,2,3",
+   "role": "answer",
+   "field": "팀장 성명",
+   "verdict": "right",
+   "value": "김예시",
+   "changed": true,
+   "chars": 3
+  },
+  {
+   "cell": "3,2,9",
+   "role": "answer",
+   "field": "팀장 생년월일",
+   "verdict": "right",
+   "value": "1999년 4월 5일",
+   "changed": true,
+   "chars": 11
+  },
+  {
+   "cell": "3,3,3",
+   "role": "answer",
+   "field": "팀장 전화번호",
+   "verdict": "right",
+   "value": "010-0000-1111",
+   "changed": true,
+   "chars": 13
+  },
+  {
+   "cell": "3,3,9",
+   "role": "answer",
+   "field": "팀장 이메일",
+   "verdict": "right",
+   "value": "example@example.org",
+   "changed": true,
+   "chars": 19
+  },
+  {
+   "cell": "3,6,10",
+   "role": "answer",
+   "field": "적용 권역: 강원권",
+   "verdict": "right",
+   "value": "강원권 ( √ )",
+   "changed": true,
+   "chars": 9
+  },
+  {
+   "cell": "3,7,0",
+   "role": "answer",
+   "field": "동의와 서명",
+   "verdict": "right",
+   "value": "하단의 안내 사항을 확인한 후, 동의하는 경우 □칸에 반드시 체크()하여 주시기 바랍니다.\n    ☑ 개인정보 수집 · 이용에 동의함 /  □ 동의하지 않음\n       \n    ☑ 입상 후보자로 결정 시 홈페이지, 심사위원회 등을 통한 공개검증에 동의함\n    ☑ 추후 입상 시 공고문에 기재된 목적 · 이용범위 내에서 지방시대위원회가 수상작을 이용함에 동의하며, 수상작의 저작재산권에 대한 이용료를 입상에 따른 상금으로 대체함에 동의함\n    ☑ 표절, 도용, 위조 등 부정행위, 내용이 사실과 다르거나 허위로 작성을 한 경우 수상작으로 선정하지 않으며, 수상작 선정 이후 발견된 경우 수상이 취소되고 수여 받은 상장 · 상금을 반환함에 동의함\n    ☑ 제출된 응모작과 관련해 타인 지적재산권 침해 등에 따른 모든 문제는 참가자의 책임으로 간주함에 동의함\n    ☑ 기타 공고문에 기재된 사항을 숙지하지 않아 발생하는 불이익의 책임은 신청인에게 있음\n\n\n  위와 같이 2025 지방시대위원회 청년정책 아이디어 공모에 참가 신청합니다.\n2025년 8월 20일 \n신청인(팀장) 김예시               (서명 또는 인)\n\n지방시대위원회 위원장 귀하",
+   "changed": true,
+   "chars": 592
+  },
+  {
+   "cell": "5,0,1",
+   "role": "answer",
+   "field": "팀명 (아이디어 제출)",
+   "verdict": "right",
+   "value": "막차버스 연구회",
+   "changed": true,
+   "chars": 8
+  },
+  {
+   "cell": "5,1,1",
+   "role": "answer",
+   "field": "제안명",
+   "verdict": "right",
+   "value": "막차 뒤에 부르는 청년 합승 버스",
+   "changed": true,
+   "chars": 18
+  },
+  {
+   "cell": "5,2,1",
+   "role": "answer",
+   "field": "문제점",
+   "verdict": "right",
+   "value": "강원도 작은 도시에서는 시내버스 막차가 저녁 8시 40분에 끊긴다. 카페와 공장에서 일하는 청년은 밤 10시에 일을 마친다. 택시를 타면 한 번에 1만 8천 원이 든다. 가상 설문(청년 90명)에서 57%가 막차 때문에 저녁 일자리를 포기한 적이 있다고 답했다.",
+   "changed": true,
+   "chars": 146
+  },
+  {
+   "cell": "5,3,1",
+   "role": "answer",
+   "field": "제안내용",
+   "verdict": "right",
+   "value": "밤 9시부터 자정까지 11인승 승합차 2대를 부르면 오는 버스로 운영한다. 가까운 곳으로 가는 사람을 앱이 묶어 준다. 요금은 3천 원이고, 나머지는 시와 일터가 반씩 낸다. 먼저 한 도시에서 6개월 동안 해 보고 노선과 시간을 고친다.",
+   "changed": true,
+   "chars": 132
+  },
+  {
+   "cell": "5,4,1",
+   "role": "answer",
+   "field": "기대효과",
+   "verdict": "right",
+   "value": "늦게 끝나는 일자리를 청년이 고를 수 있게 된다. 한 달 교통비가 36만 원에서 6만 원으로 준다. 차 2대로 하룻밤에 60명을 태울 수 있다.",
+   "changed": true,
+   "chars": 80
+  },
+  {
+   "cell": "5,5,1",
+   "role": "answer",
+   "field": "기타자료",
+   "verdict": "right",
+   "value": "막차버스 연구회 가상 설문 (2025년 6월, 청년 90명)",
+   "changed": true,
+   "chars": 33
+  },
+  {
+   "cell": "3,4,3",
+   "role": "answer",
+   "field": "팀원 성명",
+   "verdict": "right",
+   "value": "박가상",
+   "changed": true,
+   "chars": 3
+  },
+  {
+   "cell": "3,4,9",
+   "role": "answer",
+   "field": "팀원 성명",
+   "verdict": "right",
+   "value": "최보기",
+   "changed": true,
+   "chars": 3
+  }
+ ],
+ "right_after_reading": 15,
+ "literal_line_breaks": 0,
+ "same_grid": true
+}

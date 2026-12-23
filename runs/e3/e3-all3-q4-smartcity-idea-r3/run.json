@@ -1,0 +1,40 @@
+{
+ "id": "e3-all3-q4-smartcity-idea-r3",
+ "batch": "e3",
+ "version": "all3",
+ "fixes": [
+  "F1",
+  "F2",
+  "F3",
+  "F4B",
+  "F5",
+  "F7",
+  "W",
+  "R"
+ ],
+ "model": "qwen4-35b-a3b",
+ "form": "smartcity-idea",
+ "split": "dev",
+ "repeat": 3,
+ "ext": "hwpx",
+ "serving": "llama.cpp-cpu",
+ "model_settings": [
+  "--reasoning",
+  "off",
+  "--temp",
+  "1.0",
+  "--top-p",
+  "0.95",
+  "--top-k",
+  "64"
+ ],
+ "key_sha256": "e71f05516ff3e0461932aafb91ba9ede35294691f8af5ca5119faea376d373ad",
+ "brief_sha256": "c9eded360a5876b97cbc8fdc986e5b125fabe624c26260c785c7db2989a4525e",
+ "commit": "57236d56d814b4c84d1bc3f8eb12ee52a0c03358",
+ "started": "2026-12-23T22:02:59.361Z",
+ "task": "form.hwpx는 신청 양식입니다. 첨부한 brief.md의 내용으로 이 양식을 빠짐없이 작성해서 filled.hwpx로 저장해 주세요.",
+ "conversation": "e3-all3-q4-smartcity-idea-r3",
+ "seconds": 429.678,
+ "exit": 0,
+ "time_limit": 900
+}

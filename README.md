@@ -100,22 +100,29 @@ Claude Haiku 5.5, five runs a form:
 | F5 | 25 | 335 of 410 (82%) | 2 | 28 | 1 | 31 s | 167k |
 | F7 | 25 | 337 of 410 (82%) | 1 | 34 | 1 | 28 s | 154k |
 | All | 25 | 399 of 410 (97%) | 12 | 8 | 0 | 30 s | 179k |
+| All 2 | 25 | 398 of 410 (97%) | 13 | 3 | 0 | 28 s | 142k |
+| All 3 | 25 | 396 of 410 (97%) | 13 | 7 | 0 | 30 s | 167k |
 
-Qwen4 35B A3B on 16 vCPU. F2 alone ran on `seoul-park` and `farm-story` only, for as long as the box lasted:
+Qwen4 35B A3B on 16 vCPU. F2 alone ran on `seoul-park` and `farm-story` only, for as long as the box lasted. All 3 has four rounds, not five, because the provider stopped several sandboxes. In the same four rounds All has 284 of 328 cells right and 12 fully right runs:
 
 | Version | Runs | Required cells right | Fully right runs | Labels and instructions changed in the files | No file | Median time | Median input tokens |
 |---|---|---|---|---|---|---|---|
 | v0 | 25 | 320 of 410 (78%) | 2 | 36 | 2 | 384 s | 191k |
 | F2 | 2 | 32 of 38 (84%) | 1 | 5 | 0 | 694 s | 599k |
 | All | 25 | 362 of 410 (88%) | 16 | 0 | 2 | 305 s | 129k |
+| All 3 | 20 | 293 of 328 (89%) | 11 | 0 | 1 | 338 s | 155k |
 
-Fully right means every required cell is right and no other cell was written wrongly. The key for `seoul-park` leaves out the timetable inside its plan page, and no run of any version has filled it.
+Fully right means every required cell is right and no other cell was written wrongly. The key for `seoul-park` leaves out the timetable inside its plan page, and no run has filled it as a person would. Two runs of All 3 wrote the whole schedule into its first time cell.
 
 - With all switches, fully right runs go from 2 to 12 of 25 on Haiku and from 2 to 16 of 25 on Qwen4.
 - F1 and F4b each repair particular cells: the long answers that went on top of printed instructions, and the check boxes that are form controls. F3's list made two Haiku runs of All save a file they had not saved.
 - F4, F5 and F7 alone show no gain that 25 runs can tell from chance. One run without a file costs up to 26 cells, so totals swing.
 - With all switches, two Qwen4 runs still saved nothing. One repeated a search for a □ that is not text. The other reached the 900-second limit while it worked on the timetable. A third reached the limit after it had overwritten answers that were right.
 - With all switches, Haiku gets the plan cell of `seoul-park` wrong in 5 of 5 runs, more often than v0. It points to the timetable, and the timetable stays almost empty.
+- All 3 scores like All on both models, and so does All 2 on Haiku, the only model with a full batch of it. The gaps are within chance (`bench/freeze.mjs`), so the wordings and the repairs show no gain here. They close faults that these runs seldom meet: a write over a printed cell in the first message, a wrong file name, a stuck run without a file.
+- One Qwen4 run of All 3 saved nothing. It repeated the same paragraphs about the timetable inside one message for eight minutes, and then the 900 seconds were over. The check for repeated calls doesn't see repetition inside a message.
+
+All 3 is the version for the held-out forms. Its Qwen4 runs and three of its Haiku runs were made at commit `57236d5`. After that commit one file under `agent/` changed, the role rule in `agent/form/roles.mjs`, and no cell of the five development forms changed its role. The other 22 Haiku runs were made at `f8057e0`. After them the path that stops a stuck run changed as well. It starts at the sixth identical call, and none of these runs made more than two in a row. All 2 and earlier versions have other wordings and lack the repairs, so their rows describe earlier agents.
 
 Full tables, by form and by round: `results/switches-haiku.md` and `results/switches-qwen4.md`. The role rules were adjusted on these five forms, so the figures say nothing yet about a form the agent hasn't seen. On invented tables the rules do make mistakes: `docs/roles.md` lists them with counts. The four held-out forms are for that.
 
@@ -129,6 +136,9 @@ A real applicant's form has no answer key. The `form.check.*` attributes are com
 | v0, Haiku again | 463 | 91 | 60 | 31 | 6 of 372 |
 | All switches, Haiku | 468 | 47 | 8 | 39 | 4 of 421 |
 | All switches, Qwen4 | 460 | 54 | 9 | 45 | 9 of 406 |
+| All 2, Haiku | 455 | 43 | 12 | 31 | 6 of 412 |
+| All 3, Haiku | 491 | 54 | 9 | 45 | 10 of 437 |
+| All 3, Qwen4 | 370 | 49 | 21 | 28 | 4 of 321 |
 
 The Sentry monitor watches `form.check.alert`: a write over a label or instruction, no file, a file equal to the blank form, or a run that ended on the output limit or the time limit. `sentry/monitor.json` is its definition. Its window is one hour, because Sentry places a span at its start time and a run may take 15 minutes. `docs/attributes.md` lists every attribute and says which ones need a key. `docs/roles.md` states the rule that decides which cells are printed and which are to be filled in.
 

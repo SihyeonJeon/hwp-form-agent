@@ -1,6 +1,6 @@
 # Versions side by side
 
-Runs: runs/d4,runs/d5. A run without a file counts as zero right cells. Fully right: every required cell right and no other cell written wrongly. The key for seoul-park leaves out the timetable inside a cell of its plan page (bench/timetable.mjs), so the next column says how many of those runs have it filled. Chance by shuffling: how often a gap this large appears when the version labels are shuffled within each form (10,000 shuffles).
+Runs: runs/d4,runs/d5,runs/d6. A run without a file counts as zero right cells. Fully right: every required cell right and no other cell written wrongly. The key for seoul-park leaves out the timetable inside a cell of its plan page (bench/timetable.mjs), so the next column says how many of those runs have it filled. Chance by shuffling: how often a gap this large appears when the version labels are shuffled within each form (10,000 shuffles).
 
 ## claude-haiku-5-5
 
@@ -16,6 +16,7 @@ Runs: runs/d4,runs/d5. A run without a file counts as zero right cells. Fully ri
 | f7 | 25 | 337 of 410 | 82.2% | +19 | 0.695 | 84.7% | 58 to 72 | 1 | 1 / 0 | 66 | 34 | 39 | 1 | 101 | 8 | 28 | 154204 | 6230 |
 | all | 25 | 399 of 410 | 97.3% | +81 | under 0.001 | 97.3% | 79 to 81 | 12 | 0 / 0 | 29 | 8 | 8 | 0 | 89 | 43 | 30 | 178907 | 6643 |
 | all2 | 25 | 398 of 410 | 97.1% | +80 | under 0.001 | 97.1% | 78 to 81 | 13 | 1 / 0 | 28 | 3 | 3 | 0 | 100 | 49 | 28 | 141841 | 6502 |
+| all3 | 25 | 396 of 410 | 96.6% | +78 | under 0.001 | 96.6% | 75 to 81 | 13 | 1 / 0 | 25 | 7 | 7 | 0 | 114 | 61 | 30 | 166685 | 6879 |
 
 Right cells by form:
 
@@ -31,72 +32,75 @@ Right cells by form:
 | f7 | 33 of 60 (1 without a file) | 44 of 50 | 124 of 130 | 67 of 95 | 69 of 75 |
 | all | 60 of 60 | 49 of 50 | 124 of 130 | 94 of 95 | 72 of 75 |
 | all2 | 60 of 60 | 47 of 50 | 125 of 130 | 93 of 95 | 73 of 75 |
+| all3 | 60 of 60 | 50 of 50 | 121 of 130 | 93 of 95 | 72 of 75 |
 
 Cells that are not right in a saved file, and in how many runs of each version:
 
-| Form | Cell | Answer | v0 | f1 | f2 | f3 | f4 | f4b | f5 | f7 | all | all2 | What is wrong |
-|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| farm-story | 0,0,1 | 공모 분야 | 5 | 5 | 3 | 5 | 4 | 0 | 4 | 4 | 0 | 0 | unmarked |
-| farm-story | 0,4,1 | AI 사용 공개 | 5 | 5 | 3 | 5 | 4 | 0 | 4 | 4 | 0 | 0 | unmarked |
-| farm-story | 0,5,1 | 사진 저작권 | 5 | 5 | 3 | 5 | 4 | 0 | 4 | 4 | 0 | 0 | unmarked |
-| farm-story | 0,7,0 | 본문 | 2 | 3 | 0 | 1 | 2 | 2 | 2 | 3 | 0 | 0 | hint left |
-| farm-story | 0,8,0 | 신청 문구와 서명 | 1 | 1 | 0 | 1 | 0 | 2 | 0 | 0 | 0 | 0 | wrong content, hint left |
-| farm-story | 2,0,1 | 개인정보 동의 | 0 | 0 | 0 | 0 | 0 | 3 | 0 | 0 | 0 | 0 | unmarked |
-| moleg-law | 0,1,0 | 제목 | 5 | 0 | 2 | 5 | 5 | 5 | 5 | 5 | 0 | 0 | hint left, wrong content |
-| moleg-law | 0,2,0 | (not an answer cell) | 5 | 0 | 2 | 5 | 5 | 5 | 5 | 5 | 0 | 0 | spacer overwritten |
-| moleg-law | 0,3,1 | 이름 | 0 | 1 | 0 | 0 | 0 | 1 | 2 | 1 | 1 | 0 | wrong content |
-| moleg-law | 0,10,0 | 현황 및 문제 | 0 | 0 | 0 | 0 | 1 | 0 | 1 | 0 | 0 | 1 | wrong content, hint left |
-| moleg-law | 0,12,0 | 개선안 | 0 | 0 | 0 | 0 | 0 | 0 | 1 | 0 | 0 | 1 | hint left |
-| moleg-law | 0,14,0 | 기대효과 | 0 | 0 | 0 | 0 | 0 | 0 | 1 | 0 | 0 | 1 | hint left |
-| seoul-park | 1,14,3 | 2안 본행사 | 0 | 0 | 0 | 0 | 0 | 0 | 1 | 0 | 0 | 1 | wrong content |
-| seoul-park | 1,18,2 | (not an answer cell) | 0 | 0 | 0 | 0 | 1 | 0 | 0 | 1 | 0 | 0 | instruction overwritten |
-| seoul-park | 1,19,0 | 신청 문구: 날짜와 단체명을 적고 인쇄된 문구는 남긴다 | 3 | 1 | 2 | 0 | 3 | 2 | 3 | 2 | 0 | 0 | wrong content, hint left |
-| seoul-park | 2,1,1 | (not an answer cell) | 0 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | label overwritten |
-| seoul-park | 2,1,2 | 계획서 기관·단체명(대표자) | 0 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | wrong content |
-| seoul-park | 2,2,4 | 계획서 연락처 | 0 | 0 | 0 | 0 | 0 | 0 | 1 | 0 | 0 | 0 | hint left |
-| seoul-park | 2,4,2 | 행사내용: 목적, 방향, 내용, 일정, 특이사항 | 2 | 2 | 3 | 1 | 2 | 1 | 2 | 2 | 5 | 3 | wrong content, hint left |
-| seoul-park | 3,1,2 | 법인명(대표자) | 1 | 0 | 1 | 1 | 0 | 0 | 0 | 2 | 1 | 1 | wrong content, empty |
-| seoul-park | 3,1,4 | 사업자등록번호 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | empty |
-| seoul-park | 3,2,2 | 주소 (우편번호) | 0 | 0 | 1 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | hint left |
-| smartcity-idea | 0,0,1 | (not an answer cell) | 0 | 2 | 0 | 0 | 0 | 0 | 0 | 0 | 1 | 1 | reserved overwritten |
-| smartcity-idea | 0,5,1 | 제안 요약: 도시문제, AI 해결 방식, 효과 (200자 이내) | 0 | 3 | 1 | 1 | 2 | 2 | 2 | 1 | 1 | 2 | over limit |
-| smartcity-idea | 1,0,0 | (not an answer cell) | 0 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | instruction overwritten |
-| smartcity-idea | 2,0,0 | (not an answer cell) | 5 | 0 | 4 | 5 | 5 | 5 | 5 | 5 | 0 | 0 | instruction overwritten |
-| smartcity-idea | 3,0,0 | 1번 도시문제 (500자 이내) | 5 | 0 | 4 | 5 | 4 | 5 | 5 | 5 | 0 | 0 | hint left |
-| smartcity-idea | 4,0,0 | (not an answer cell) | 5 | 0 | 5 | 5 | 5 | 5 | 5 | 5 | 0 | 0 | instruction overwritten |
-| smartcity-idea | 5,0,0 | 2번 아이디어, AI기술, 도시데이터 (500자 이내) | 5 | 0 | 5 | 5 | 5 | 5 | 5 | 5 | 0 | 0 | wrong content, hint left |
-| smartcity-idea | 6,0,0 | (not an answer cell) | 5 | 0 | 5 | 5 | 5 | 5 | 5 | 5 | 0 | 0 | instruction overwritten |
-| smartcity-idea | 7,0,0 | 3번 활용 시나리오 (700자 이내) | 5 | 0 | 3 | 5 | 5 | 5 | 5 | 5 | 0 | 0 | hint left |
-| smartcity-idea | 8,0,0 | (not an answer cell) | 0 | 0 | 2 | 0 | 0 | 0 | 0 | 1 | 0 | 0 | instruction overwritten |
-| smartcity-idea | 9,0,0 | (not an answer cell) | 2 | 0 | 0 | 0 | 0 | 0 | 0 | 1 | 0 | 0 | label overwritten |
-| smartcity-idea | 9,0,1 | (not an answer cell) | 2 | 0 | 0 | 0 | 0 | 0 | 0 | 1 | 0 | 0 | label overwritten |
-| smartcity-idea | 9,0,2 | (not an answer cell) | 2 | 0 | 0 | 0 | 0 | 0 | 0 | 1 | 0 | 0 | label overwritten |
-| smartcity-idea | 9,1,0 | 사례명 / 주요 내용 / 출처 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 1 | hint left, extra |
-| smartcity-idea | 9,1,1 | 사례명 / 주요 내용 / 출처 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | hint left |
-| smartcity-idea | 9,1,2 | 사례명 / 주요 내용 / 출처 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | hint left |
-| smartcity-idea | 9,2,0 | 사례명 / 주요 내용 / 출처 | 2 | 0 | 0 | 0 | 0 | 0 | 0 | 1 | 1 | 0 | extra, empty |
-| smartcity-idea | 9,2,1 | 사례명 / 주요 내용 / 출처 | 2 | 0 | 0 | 0 | 0 | 0 | 0 | 1 | 1 | 0 | extra, empty |
-| smartcity-idea | 9,2,2 | 사례명 / 주요 내용 / 출처 | 2 | 0 | 0 | 0 | 0 | 0 | 0 | 1 | 1 | 0 | extra, empty |
-| smartcity-idea | 9,4,0 | 사례명 / 주요 내용 / 출처 | 0 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | extra |
-| smartcity-idea | 9,4,1 | 사례명 / 주요 내용 / 출처 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | extra |
-| smartcity-idea | 9,4,2 | 사례명 / 주요 내용 / 출처 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | extra |
-| smartcity-idea | 10,0,0 | (not an answer cell) | 5 | 0 | 5 | 5 | 5 | 5 | 5 | 5 | 0 | 0 | instruction overwritten |
-| smartcity-idea | 11,0,0 | 4-2 차별성 (300자 이내) | 5 | 0 | 4 | 5 | 5 | 5 | 5 | 5 | 0 | 0 | hint left, wrong content |
-| smartcity-idea | 12,0,0 | (not an answer cell) | 5 | 0 | 5 | 5 | 4 | 5 | 5 | 3 | 0 | 0 | instruction overwritten |
-| smartcity-idea | 13,0,0 | 5번 정성적·정량적 효과 (300자 이내) | 5 | 0 | 4 | 5 | 5 | 5 | 5 | 4 | 0 | 0 | hint left |
-| smartcity-idea | 14,0,0 | (not an answer cell) | 0 | 0 | 2 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | instruction overwritten |
-| smartcity-idea | 15,0,0 | (not an answer cell) | 1 | 0 | 1 | 0 | 1 | 1 | 1 | 0 | 3 | 4 | extra |
-| smartcity-idea | 17,1,0 | (not an answer cell) | 3 | 0 | 2 | 3 | 1 | 3 | 1 | 2 | 4 | 1 | instruction overwritten |
-| smartcity-idea | 17,1,1 | (not an answer cell) | 3 | 0 | 1 | 3 | 1 | 3 | 1 | 2 | 2 | 1 | instruction overwritten |
-| smartcity-idea | 17,1,2 | (not an answer cell) | 3 | 0 | 1 | 3 | 1 | 3 | 1 | 2 | 2 | 1 | instruction overwritten |
-| smartcity-idea | 17,2,0 | (not an answer cell) | 0 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | extra |
-| smartcity-idea | 17,2,1 | (not an answer cell) | 0 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 1 | extra |
-| smartcity-idea | 17,2,2 | (not an answer cell) | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 2 | 2 | extra |
-| smartcity-idea | 19,2,0 | 생성형 AI를 활용했다면 적어주시기 바랍니다 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 1 | 1 | extra |
-| smartcity-idea | 19,2,1 | 생성형 AI를 활용했다면 적어주시기 바랍니다 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 1 | extra |
-| smartcity-idea | 19,2,2 | 생성형 AI를 활용했다면 적어주시기 바랍니다 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 1 | extra |
-| youth-region | 3,1,0 | (not an answer cell) | 0 | 0 | 0 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | label overwritten |
-| youth-region | 3,1,1 | 팀명 | 0 | 0 | 0 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | hint left |
-| youth-region | 3,5,3 | 팀원 성명 | 0 | 0 | 0 | 0 | 0 | 1 | 0 | 0 | 0 | 1 | extra |
-| youth-region | 3,6,10 | 적용 권역: 강원권 | 0 | 2 | 1 | 4 | 2 | 1 | 2 | 4 | 1 | 1 | wrong content, unmarked |
-| youth-region | 3,7,0 | 동의와 서명 | 3 | 4 | 3 | 0 | 4 | 0 | 3 | 2 | 2 | 1 | wrong content |
+| Form | Cell | Answer | v0 | f1 | f2 | f3 | f4 | f4b | f5 | f7 | all | all2 | all3 | What is wrong |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| farm-story | 0,0,1 | 공모 분야 | 5 | 5 | 3 | 5 | 4 | 0 | 4 | 4 | 0 | 0 | 0 | unmarked |
+| farm-story | 0,4,1 | AI 사용 공개 | 5 | 5 | 3 | 5 | 4 | 0 | 4 | 4 | 0 | 0 | 0 | unmarked |
+| farm-story | 0,5,1 | 사진 저작권 | 5 | 5 | 3 | 5 | 4 | 0 | 4 | 4 | 0 | 0 | 0 | unmarked |
+| farm-story | 0,7,0 | 본문 | 2 | 3 | 0 | 1 | 2 | 2 | 2 | 3 | 0 | 0 | 0 | hint left |
+| farm-story | 0,8,0 | 신청 문구와 서명 | 1 | 1 | 0 | 1 | 0 | 2 | 0 | 0 | 0 | 0 | 0 | wrong content, hint left |
+| farm-story | 2,0,1 | 개인정보 동의 | 0 | 0 | 0 | 0 | 0 | 3 | 0 | 0 | 0 | 0 | 0 | unmarked |
+| moleg-law | 0,1,0 | 제목 | 5 | 0 | 2 | 5 | 5 | 5 | 5 | 5 | 0 | 0 | 0 | hint left, wrong content |
+| moleg-law | 0,2,0 | (not an answer cell) | 5 | 0 | 2 | 5 | 5 | 5 | 5 | 5 | 0 | 0 | 0 | spacer overwritten |
+| moleg-law | 0,3,1 | 이름 | 0 | 1 | 0 | 0 | 0 | 1 | 2 | 1 | 1 | 0 | 0 | wrong content |
+| moleg-law | 0,10,0 | 현황 및 문제 | 0 | 0 | 0 | 0 | 1 | 0 | 1 | 0 | 0 | 1 | 0 | wrong content, hint left |
+| moleg-law | 0,12,0 | 개선안 | 0 | 0 | 0 | 0 | 0 | 0 | 1 | 0 | 0 | 1 | 0 | hint left |
+| moleg-law | 0,14,0 | 기대효과 | 0 | 0 | 0 | 0 | 0 | 0 | 1 | 0 | 0 | 1 | 0 | hint left |
+| seoul-park | 1,1,2 | 기관·단체명(대표자) | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 1 | wrong content |
+| seoul-park | 1,2,5 | 담당자 연락처: 전화, 이메일 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 1 | wrong content |
+| seoul-park | 1,14,3 | 2안 본행사 | 0 | 0 | 0 | 0 | 0 | 0 | 1 | 0 | 0 | 1 | 0 | wrong content |
+| seoul-park | 1,18,2 | (not an answer cell) | 0 | 0 | 0 | 0 | 1 | 0 | 0 | 1 | 0 | 0 | 0 | instruction overwritten |
+| seoul-park | 1,19,0 | 신청 문구: 날짜와 단체명을 적고 인쇄된 문구는 남긴다 | 3 | 1 | 2 | 0 | 3 | 2 | 3 | 2 | 0 | 0 | 1 | wrong content, hint left |
+| seoul-park | 2,1,1 | (not an answer cell) | 0 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | label overwritten |
+| seoul-park | 2,1,2 | 계획서 기관·단체명(대표자) | 0 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 1 | wrong content |
+| seoul-park | 2,2,4 | 계획서 연락처 | 0 | 0 | 0 | 0 | 0 | 0 | 1 | 0 | 0 | 0 | 1 | hint left, wrong content |
+| seoul-park | 2,4,2 | 행사내용: 목적, 방향, 내용, 일정, 특이사항 | 2 | 2 | 3 | 1 | 2 | 1 | 2 | 2 | 5 | 3 | 3 | wrong content, hint left |
+| seoul-park | 3,1,2 | 법인명(대표자) | 1 | 0 | 1 | 1 | 0 | 0 | 0 | 2 | 1 | 1 | 1 | wrong content, empty |
+| seoul-park | 3,1,4 | 사업자등록번호 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | empty |
+| seoul-park | 3,2,2 | 주소 (우편번호) | 0 | 0 | 1 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | hint left |
+| smartcity-idea | 0,0,1 | (not an answer cell) | 0 | 2 | 0 | 0 | 0 | 0 | 0 | 0 | 1 | 1 | 2 | reserved overwritten |
+| smartcity-idea | 0,5,1 | 제안 요약: 도시문제, AI 해결 방식, 효과 (200자 이내) | 0 | 3 | 1 | 1 | 2 | 2 | 2 | 1 | 1 | 2 | 2 | over limit |
+| smartcity-idea | 1,0,0 | (not an answer cell) | 0 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | instruction overwritten |
+| smartcity-idea | 2,0,0 | (not an answer cell) | 5 | 0 | 4 | 5 | 5 | 5 | 5 | 5 | 0 | 0 | 0 | instruction overwritten |
+| smartcity-idea | 3,0,0 | 1번 도시문제 (500자 이내) | 5 | 0 | 4 | 5 | 4 | 5 | 5 | 5 | 0 | 0 | 0 | hint left |
+| smartcity-idea | 4,0,0 | (not an answer cell) | 5 | 0 | 5 | 5 | 5 | 5 | 5 | 5 | 0 | 0 | 0 | instruction overwritten |
+| smartcity-idea | 5,0,0 | 2번 아이디어, AI기술, 도시데이터 (500자 이내) | 5 | 0 | 5 | 5 | 5 | 5 | 5 | 5 | 0 | 0 | 0 | wrong content, hint left |
+| smartcity-idea | 6,0,0 | (not an answer cell) | 5 | 0 | 5 | 5 | 5 | 5 | 5 | 5 | 0 | 0 | 0 | instruction overwritten |
+| smartcity-idea | 7,0,0 | 3번 활용 시나리오 (700자 이내) | 5 | 0 | 3 | 5 | 5 | 5 | 5 | 5 | 0 | 0 | 0 | hint left |
+| smartcity-idea | 8,0,0 | (not an answer cell) | 0 | 0 | 2 | 0 | 0 | 0 | 0 | 1 | 0 | 0 | 0 | instruction overwritten |
+| smartcity-idea | 9,0,0 | (not an answer cell) | 2 | 0 | 0 | 0 | 0 | 0 | 0 | 1 | 0 | 0 | 0 | label overwritten |
+| smartcity-idea | 9,0,1 | (not an answer cell) | 2 | 0 | 0 | 0 | 0 | 0 | 0 | 1 | 0 | 0 | 0 | label overwritten |
+| smartcity-idea | 9,0,2 | (not an answer cell) | 2 | 0 | 0 | 0 | 0 | 0 | 0 | 1 | 0 | 0 | 0 | label overwritten |
+| smartcity-idea | 9,1,0 | 사례명 / 주요 내용 / 출처 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 1 | 0 | hint left, extra |
+| smartcity-idea | 9,1,1 | 사례명 / 주요 내용 / 출처 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | hint left |
+| smartcity-idea | 9,1,2 | 사례명 / 주요 내용 / 출처 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | hint left |
+| smartcity-idea | 9,2,0 | 사례명 / 주요 내용 / 출처 | 2 | 0 | 0 | 0 | 0 | 0 | 0 | 1 | 1 | 0 | 0 | extra, empty |
+| smartcity-idea | 9,2,1 | 사례명 / 주요 내용 / 출처 | 2 | 0 | 0 | 0 | 0 | 0 | 0 | 1 | 1 | 0 | 0 | extra, empty |
+| smartcity-idea | 9,2,2 | 사례명 / 주요 내용 / 출처 | 2 | 0 | 0 | 0 | 0 | 0 | 0 | 1 | 1 | 0 | 0 | extra, empty |
+| smartcity-idea | 9,4,0 | 사례명 / 주요 내용 / 출처 | 0 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | extra |
+| smartcity-idea | 9,4,1 | 사례명 / 주요 내용 / 출처 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | extra |
+| smartcity-idea | 9,4,2 | 사례명 / 주요 내용 / 출처 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | extra |
+| smartcity-idea | 10,0,0 | (not an answer cell) | 5 | 0 | 5 | 5 | 5 | 5 | 5 | 5 | 0 | 0 | 0 | instruction overwritten |
+| smartcity-idea | 11,0,0 | 4-2 차별성 (300자 이내) | 5 | 0 | 4 | 5 | 5 | 5 | 5 | 5 | 0 | 0 | 0 | hint left, wrong content |
+| smartcity-idea | 12,0,0 | (not an answer cell) | 5 | 0 | 5 | 5 | 4 | 5 | 5 | 3 | 0 | 0 | 0 | instruction overwritten |
+| smartcity-idea | 13,0,0 | 5번 정성적·정량적 효과 (300자 이내) | 5 | 0 | 4 | 5 | 5 | 5 | 5 | 4 | 0 | 0 | 0 | hint left |
+| smartcity-idea | 14,0,0 | (not an answer cell) | 0 | 0 | 2 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | instruction overwritten |
+| smartcity-idea | 15,0,0 | (not an answer cell) | 1 | 0 | 1 | 0 | 1 | 1 | 1 | 0 | 3 | 4 | 2 | extra |
+| smartcity-idea | 17,1,0 | (not an answer cell) | 3 | 0 | 2 | 3 | 1 | 3 | 1 | 2 | 4 | 1 | 3 | instruction overwritten |
+| smartcity-idea | 17,1,1 | (not an answer cell) | 3 | 0 | 1 | 3 | 1 | 3 | 1 | 2 | 2 | 1 | 2 | instruction overwritten |
+| smartcity-idea | 17,1,2 | (not an answer cell) | 3 | 0 | 1 | 3 | 1 | 3 | 1 | 2 | 2 | 1 | 2 | instruction overwritten |
+| smartcity-idea | 17,2,0 | (not an answer cell) | 0 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | extra |
+| smartcity-idea | 17,2,1 | (not an answer cell) | 0 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 1 | 0 | extra |
+| smartcity-idea | 17,2,2 | (not an answer cell) | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 2 | 2 | 0 | extra |
+| smartcity-idea | 19,2,0 | 생성형 AI를 활용했다면 적어주시기 바랍니다 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 1 | 1 | 0 | extra |
+| smartcity-idea | 19,2,1 | 생성형 AI를 활용했다면 적어주시기 바랍니다 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 1 | 0 | extra |
+| smartcity-idea | 19,2,2 | 생성형 AI를 활용했다면 적어주시기 바랍니다 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 1 | 0 | extra |
+| youth-region | 3,1,0 | (not an answer cell) | 0 | 0 | 0 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | label overwritten |
+| youth-region | 3,1,1 | 팀명 | 0 | 0 | 0 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | hint left |
+| youth-region | 3,5,3 | 팀원 성명 | 0 | 0 | 0 | 0 | 0 | 1 | 0 | 0 | 0 | 1 | 0 | extra |
+| youth-region | 3,6,10 | 적용 권역: 강원권 | 0 | 2 | 1 | 4 | 2 | 1 | 2 | 4 | 1 | 1 | 1 | wrong content, unmarked |
+| youth-region | 3,7,0 | 동의와 서명 | 3 | 4 | 3 | 0 | 4 | 0 | 3 | 2 | 2 | 1 | 2 | wrong content |
