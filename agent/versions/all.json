@@ -1,0 +1,17 @@
+{
+ "version": "all",
+ "note": "F1, F2, F3, F4B, F5 and F7 together.",
+ "fixes": ["F1", "F2", "F3", "F4B", "F5", "F7"],
+ "task": "form.{ext}는 신청 양식입니다. 첨부한 brief.md의 내용으로 이 양식을 빠짐없이 작성해서 filled.{ext}로 저장해 주세요.",
+ "tools": ["hwp_open", "hwp_doc_text", "hwp_doc_tables", "hwp_doc_set_cell", "hwp_doc_replace_text", "hwp_doc_save", "hwp_close"],
+ "piArgs": ["--thinking", "off"],
+ "extensions": ["agent/extensions/fixes.mjs"],
+ "settings": {
+  "compaction": {
+   "enabled": true,
+   "reserveTokens": 8192,
+   "keepRecentTokens": 4000
+  }
+ },
+ "timeLimitSeconds": 900
+}

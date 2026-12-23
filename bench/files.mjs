@@ -1,6 +1,7 @@
 // Reading forms with rhwp, and the check-box controls of HWPX files, which rhwp's table export leaves out.
 import { execFileSync } from 'node:child_process';
 import { existsSync, readFileSync, writeFileSync } from 'node:fs';
+import { controlBoxes } from '../agent/form/boxes.mjs';
 export const ROOT = new URL('..', import.meta.url).pathname;
 export const RHWP = process.env.RHWP ?? '/opt/rhwp/rhwp/rhwp';
 export const json = p => JSON.parse(readFileSync(p, 'utf8'));
@@ -28,6 +29,11 @@ export function originalTables(id) {
   const cache = `${ROOT}forms/grids/${id}.json`;
   if (existsSync(cache)) return json(cache);
   const d = readTables(formPath(id)); writeFileSync(cache, JSON.stringify(d)); return d;
+}
+// The check-box controls of the blank form, kept beside its grid.
+export function originalBoxes(id) {
+  const cache = `${ROOT}forms/grids/${id}.boxes.json`; if (existsSync(cache)) return json(cache);
+  const d = controlBoxes(formPath(id), originalTables(id).tables); writeFileSync(cache, JSON.stringify(d)); return d;
 }
 export function pageCount(f) {
   try { return JSON.parse(execFileSync(RHWP, ['info', f, '--json'], { encoding: 'utf8', stdio: ['ignore', 'pipe', 'ignore'] })).pageCount; } catch { return undefined; }
