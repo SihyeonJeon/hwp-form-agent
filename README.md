@@ -8,7 +8,7 @@ An answer key for each form was written and sealed before the first run in this 
 
 ## Run it
 
-On a fresh Linux box with Docker (8 vCPU, 16 GB of memory for the small model, 32 GB for the larger ones):
+On a fresh Linux box with git and Docker (8 vCPU, 16 GB of memory for the small model, 32 GB for the larger ones):
 
 ```bash
 bash bench/box.sh run gemma-4-E4B-it moleg-law
