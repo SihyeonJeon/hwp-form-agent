@@ -1,0 +1,20 @@
+// node bench/compare.mjs --runs runs/d1 --out results/switches-haiku [--order v0,f1,...] : versions of the agent side by side.
+// Every figure comes from score.json, run.json and calls.jsonl of the saved runs.
+import { existsSync, readFileSync, readdirSync, writeFileSync } from 'node:fs';
+import { parseArgs } from 'node:util';
+import { json } from './files.mjs';
+const { values: a } = parseArgs({ options: { runs: { type: 'string' }, out: { type: 'string' }, order: { type: 'string', default: 'v0,f1,f2,f3,f4,f4b,f5,f7,all' } } });
+const lines = p => (existsSync(p) ? readFileSync(p, 'utf8').split('\n').filter(Boolean).map(l => JSON.parse(l)) : []), sum = (l, f) => l.reduce((n, x) => n + (f(x) || 0), 0), n = (l, f) => l.filter(f).length;
+const median = l => { const s = l.toSorted((x, y) => x - y), m = s.length >> 1; return s.length % 2 ? s[m] : (s[m - 1] + s[m]) / 2; };
+const runs = a.runs.split(',').flatMap(b => readdirSync(b).map(r => `${b}/${r}`)).filter(d => existsSync(`${d}/score.json`)).map(d => {
+  const m = json(`${d}/run.json`), s = json(`${d}/score.json`), c = lines(`${d}/calls.jsonl`), over = v => ['label_overwritten', 'instruction_overwritten'].includes(v);
+  return { model: m.model, version: m.version, form: m.form, repeat: m.repeat, right: s.right, required: s.required, saved: s.saved, full: s.saved && s.right === s.required && !s.wrong_written, wrong: s.wrong_written, printed: n(s.cells, x => over(x.verdict)), printed_calls: n(c, x => !x.error && over(x['form.write.verdict'])), rhwp: n(c, x => x.error && x['form.call.refused_by'] !== 'agent_check'), own: n(c, x => x.error && x['form.call.refused_by'] === 'agent_check'), seconds: m.seconds, tokens_in: s.tokens_in, tokens_out: s.tokens_out, stop: s.last_stop, compactions: s.compactions };
+});
+const table = (h, r) => [`| ${h.join(' | ')} |`, `|${h.map(() => '---').join('|')}|`, ...r.map(x => `| ${x.join(' | ')} |`)].join('\n'), order = a.order.split(','), out = ['# Versions side by side', '', `Runs: ${a.runs}. A run without a file counts as zero right cells. Fully right: every required cell right and no other cell written wrongly.`, ''];
+for (const model of [...new Set(runs.map(r => r.model))]) {
+  const R = runs.filter(r => r.model === model), V = order.filter(v => R.some(r => r.version === v)), of = v => R.filter(r => r.version === v), forms = [...new Set(R.map(r => r.form))];
+  const base = of('v0'), pct = l => sum(l, r => r.right) / sum(l, r => r.required), rounds = l => { const x = [...new Set(l.map(r => r.repeat))].map(k => sum(l.filter(r => r.repeat === k), r => r.right)); return `${Math.min(...x)} to ${Math.max(...x)}`; };
+  out.push(`## ${model}`, '', table(['Version', 'Runs', 'Right cells', 'Share', 'Against v0', 'Right cells per round, lowest to highest', 'Fully right runs', 'Wrong cells in the files', 'of these, labels and instructions', 'Calls that wrote over one', 'No file', 'Refused by rhwp', "Refused by the agent's checks", 'Median seconds', 'Median tokens in', 'Median tokens out'], V.map(v => { const l = of(v), d = base.length ? sum(l, r => r.right) - pct(base) * sum(l, r => r.required) : NaN; return [v, l.length, `${sum(l, r => r.right)} of ${sum(l, r => r.required)}`, `${(100 * pct(l)).toFixed(1)}%`, v === 'v0' || Number.isNaN(d) ? '' : `${d >= 0 ? '+' : ''}${Math.round(d)}`, rounds(l), n(l, r => r.full), sum(l, r => r.wrong), sum(l, r => r.printed), sum(l, r => r.printed_calls), n(l, r => !r.saved), sum(l, r => r.rhwp), sum(l, r => r.own), median(l.map(r => r.seconds)).toFixed(0), Math.round(median(l.map(r => r.tokens_in))), Math.round(median(l.map(r => r.tokens_out)))]; })), '');
+  out.push('Right cells by form:', '', table(['Version', ...forms], V.map(v => [v, ...forms.map(f => { const l = of(v).filter(r => r.form === f); return l.length ? `${sum(l, r => r.right)} of ${sum(l, r => r.required)}${n(l, r => !r.saved) ? ` (${n(l, r => !r.saved)} without a file)` : ''}` : ''; })])), '');
+}
+writeFileSync(`${a.out}.md`, out.join('\n')); writeFileSync(`${a.out}.json`, JSON.stringify(runs, null, 1) + '\n'); console.log(out.slice(4).join('\n'));
