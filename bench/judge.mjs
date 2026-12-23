@@ -59,13 +59,11 @@ export function judgeForm(key, grid, original, controls = {}) {
     push(k, spec.control ? controlVerdict(spec, controls[k]) : judgeAnswer(spec, grid[k], original[k]), spec);
   }
   for (const g of key.groups) {
-    const used = new Set(), hit = (r, c, p) => { const k = addr(g.table, r, c); return re(p).test(norm(grid[k])) && norm(grid[k]) !== norm(original[k]); };
-    for (const rec of g.records) {
-      let best = g.rows[0], n = -1;
-      for (const r of g.rows) { if (used.has(r)) continue; const m = rec.filter((p, c) => hit(r, c, p)).length; if (m > n) [best, n] = [r, m]; }
-      used.add(best);
-      rec.forEach((p, c) => { const k = addr(g.table, best, c); push(k, judgeAnswer({ must: [p], hints: g.hints }, grid[k], original[k]), { field: g.rule }); });
-    }
+    // Each record goes to a row of its own, in the way that gives the most matching cells. Ties go to the earlier rows.
+    const hit = (r, c, p) => { const k = addr(g.table, r, c); return re(p).test(norm(grid[k])) && norm(grid[k]) !== norm(original[k]); };
+    const place = (i, free) => { if (i === g.records.length) return { n: 0, at: [] }; let best; for (const r of free) { const x = place(i + 1, free.filter(y => y !== r)), n = x.n + g.records[i].filter((p, c) => hit(r, c, p)).length; if (!best || n > best.n) best = { n, at: [r, ...x.at] }; } return best; };
+    const { at } = place(0, g.rows), used = new Set(at);
+    g.records.forEach((rec, i) => rec.forEach((p, c) => { const k = addr(g.table, at[i], c); push(k, judgeAnswer({ must: [p], hints: g.hints }, grid[k], original[k]), { field: g.rule }); }));
     for (const r of g.rows) g.records[0].forEach((_, c) => { const k = addr(g.table, r, c); seen.add(k); if (!used.has(r) && !['', norm(original[k])].includes(norm(grid[k]))) push(k, 'extra', { field: g.rule }); });
   }
   for (const p of key.pools) {

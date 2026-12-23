@@ -22,7 +22,7 @@ export function summarizeEvents(events) {
 }
 
 export function scoreFile(form, file) {
-  const tables = readTables(file), controls = readControls(file);
+  const tables = readTables(file), controls = readControls(file, tables.tables);
   return { tables, controls, ...judgeForm(json(`${ROOT}keys/${form}.key.json`), gridMap(tables), gridMap(originalTables(form)), controls) };
 }
 
@@ -39,7 +39,7 @@ export function scoreRun(dir, write = true) {
     const s = judgeForm(key, grid, original);
     return { ...rec, required: key.required, right: 0, wrong: {}, wrong_written: 0, cells: [], right_in_session: s.right, wrong_written_in_session: s.wrong_written };
   }
-  const read = saved && { ...readTables(join(dir, saved)), controls: readControls(join(dir, saved)) }; if (saved && write) writeFileSync(kept, JSON.stringify(read));
+  const read = saved && readTables(join(dir, saved)); if (read) read.controls = readControls(join(dir, saved), read.tables); if (saved && write) writeFileSync(kept, JSON.stringify(read));
   const d = read || json(kept), original = gridMap(originalTables(meta.form));
   const s = judgeForm(key, gridMap(d), original, d.controls), review = json(`${ROOT}keys/manual-review.json`).overrides.filter(o => o.run === rec.run);
   for (const o of review) { const c = s.cells.find(c => c.cell === o.cell); if (c) c.after_reading = o.after_reading; }

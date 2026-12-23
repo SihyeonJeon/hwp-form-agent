@@ -11,7 +11,7 @@ Committed before the first counted run. Three minutes after that run had started
 | Write call | a `hwp_doc_set_cell` or `hwp_doc_replace_text` call that rhwp accepted. Every accepted call in every run counts, repeats included, saved or unsaved. Refused calls changed nothing and are counted beside the table |
 | Wrong write, by call | an accepted write to a cell the key doesn't list as an answer, or with text the key doesn't accept there. |
 | Left out, by call | three kinds of accepted call are neither right nor wrong and are counted beside the table: a write to a cell the key leaves open, a `hwp_doc_replace_text` call that changed no cell, and a `partial` replacement, which adds one of the facts a cell needs while others are still missing |
-| Wrong write, by cell | in runs that saved a file: a cell whose text changed and which the key does not accept in its final state. The signal is read from the last accepted write to that cell |
+| Wrong write, by cell | in runs that saved a file: a cell whose text changed and which the key does not accept in its final state. The signal is read from the last accepted write to that cell. The key-free checks of `bench/checks.mjs` need only the blank form and the text, so their table by cell reads the saved cell itself |
 | Green | the agent span has status `ok` |
 | Stopped by the limit | the runner's time limit ended the run |
 

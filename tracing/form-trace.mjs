@@ -127,7 +127,7 @@ export default function formTrace(pi) {
       'form.calls': count, 'form.refused': refused, 'form.longest_repeat': longest, 'form.writes': v, 'form.writes.not_right': v - ['right', 'partial', 'no_cell_changed', 'not_scored'].reduce((n, k) => n + (verdicts[k] ?? 0), 0), 'form.writes.overflow': overflowed, 'form.repeated_calls': repeats,
       'form.pages': filePages, 'form.pages_over_blank': filePages && filePages - blankPages, 'form.closing': closingClaim(lastStop === 'stop' ? closing : ''), 'form.mirror_differs': unmatched, 'form.compactions': compactions,
       'form.check.no_file': yes(f.no_file), 'form.check.same_as_blank': yes(f.same_as_blank), 'form.check.output_limit': yes(stop === 'output_limit'), 'form.check.time_limit': yes(stop === 'time_limit'), 'form.check.printed_over_writes': over, 'form.check.printed_cells': f.printed_cells.length, 'form.check.hints_left': f.hints.length, 'form.check.signs_empty': f.signs.length,
-      'form.check.flagged_writes': checksHit, 'form.check.alert': yes(alert.length), 'form.check.alert_reason': alert.join(','), 'form.check.asked_again': note.final?.length ?? 0, 'form.score_ms': Date.now() - t0,
+      'form.check.flagged_writes': checksHit, 'form.check.alert': yes(alert.length), 'form.check.alert_reason': alert.join(','), 'form.check.asked_again': note.final?.length ?? 0, 'form.check.saved_by_agent': yes(note.savedFor), 'form.score_ms': Date.now() - t0,
     });
   });
   pi.on('agent_settled', finish(true));

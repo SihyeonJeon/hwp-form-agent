@@ -1,13 +1,13 @@
 // What each table cell of a blank form is, read from the blank form alone. No key, no form name and no label text
 // is used here: only the grid (spans, neighbours, position) and the marks Korean forms print where something has to
 // be written: boxes, blank brackets, blank dates, list marks with nothing after them, a colon at the end of a line, signature marks, character limits, and
-// requests such as "write" or "enter".
+// requests such as "write" or "enter". A unit or a pair of marks beside a field name is a place to write as well.
 //
 //   answer       to be filled in; `hint` says that something is printed there which the answer replaces or completes
 //   label        a printed heading or field name
 //   instruction  printed guidance about another cell
 //   gap          an empty row or cell that only makes space
-//   unsure       printed text in a place where a form can also print a value. Nothing is refused there
+//   unsure       printed text in a place where a form can also print a value, such as a default. Nothing is refused there
 export const norm = s => String(s ?? '').replace(/\s+/g, ' ').trim();
 
 export const LIMIT = /(\d[\d,]*)\s*자\s*(?:이내|이하|내외|까지|미만)/;
@@ -19,6 +19,12 @@ export const BLANK = [/[□☐]/, /\(\s{1,}[-:.]?\s*\)/, /[:：]\s*\)/, /(?:^|[^
 const COLON_END = /[:：]\s*$/m;
 const blank = t => BLANK.some(r => r.test(t));
 export const limitOf = t => { const m = LIMIT.exec(t ?? ''); return m ? +m[1].replaceAll(',', '') : undefined; };
+// A cell that prints only what goes around a value: a unit or a count to complete ("명", "남   명, 여   명"), or marks with
+// room between them ("-     -", "@", "~", "20  .   .   ."). A finished number or date, or a row number, is none of these.
+const UNIT = /^(?:명|인|원|천원|만원|백만원|억원|개|건|회|부|권|매|장|대|세|살|년|월|일|시|분|초|시간|개월|주|주일|층|호|동|평|번|번지|차|점|팀|쪽|면|곳|종|학년|반|톤|리터|%|％|㎡|m2|m²|㎥|m|㎝|cm|㎞|km|㎏|kg|g|[￦₩$€])$/i, COUNT = /^(?:남|여|남자|여자|남성|여성|성인|총|계|합계|약|금|일금|만|제|각|외|월|연|주|일)$/;
+const room = t => /^\s{2,}\S|\S\s{2,}\S/.test(t);
+export const marksOnly = t => /^[\s\d.,:/()[\]_@~∼〜～–—-]+$/.test(t) && /[^\s\d]/.test(t) && (!/\d/.test(t) || room(t));
+export const unitOnly = t => { const w = norm(t).split(/[\s,./()·:~-]+/).filter(Boolean); return w.some(x => UNIT.test(x)) && w.every(x => UNIT.test(x) || COUNT.test(x)); };
 // A cell that prints only its limit, one bracketed remark, or one example.
 const hintOnly = t => (/^\s*\([^()]*\)\s*$/.test(t) || EXAMPLE.test(t) || (LIMIT.test(t) && norm(t).length <= 60));
 
@@ -40,10 +46,16 @@ export function cellRoles(doc) {
     // A row of short plain texts with something to fill in under every one of them.
     const plain = c => !empty(c) && !blank(c.text) && !EXAMPLE.test(c.text), open = c => c && (empty(c) || EXAMPLE.test(c.text) || EXAMPLE.test(first(c)?.text ?? ''));
     const heading = c => { const row = cells.filter(x => x.row === c.row); return row.length > 1 && row.every(x => plain(x) && norm(x.text).length <= 40 && open(below(x))); };
+    // Such a cell takes the value when printed text names it on its left and nothing on its right does the taking.
+    const left = c => at[`${c.row},${c.col - 1}`], frame = c => !empty(c) && (marksOnly(c.text) || unitOnly(c.text));
+    const framed = c => { const l = left(c), r = right(c); return c.col > 0 && l && frame(c) && !empty(l) && !blank(l.text) && !marksOnly(l.text) && !framed(l) && !(r && (empty(r) || blank(r.text) || frame(r))) && !heads(c); };
+    // A row of heads: two or more plain texts after the first cell, each with a cell of its own to fill in under it.
+    const heads = c => { const row = cells.filter(x => x.row === c.row), under = row.filter(x => x.col > 0).map(below); return row.every(plain) && under.length > 1 && new Set(under).size === under.length && under.every(x => x && answers(x)); };
     const answers = c => {
       if (empty(c)) return true;
       const s = c.text;
       if (heading(c)) return false;
+      if (framed(c)) return true;
       if (/[□☐]/.test(s) || EXAMPLE.test(first(c).text)) return true;
       if (!wide(c) && c.col === 0) return blank(s) && !right(c);
       if (!wide(c) && empty(right(c)) && !hintOnly(s)) return false;
@@ -60,8 +72,11 @@ export function cellRoles(doc) {
       }
       if (answers(c)) { put(t, c, 'answer', 'prints a blank, a limit, an example or a request'); continue; }
       const r = right(c), b = below(c);
+      // Text above an answer cell names it when it stands in a row of heads, or when the answer has no name on its own left.
+      // Otherwise it can be a printed value ("국적 | 대한민국" over "성명 | "), and is left undecided.
+      const names = b && answers(b) && (heads(c) || b.col === 0 || !left(b) || answers(left(b)));
       if (NOTICE.test(c.text) && (wide(c) || !r) && (REQUEST.test(c.text) || norm(c.text).length > 40 || !b)) put(t, c, 'instruction', 'marked as a note');
-      else if (heading(c) || wide(c) || (r && answers(r)) || (b && answers(b)) || (c.col === 0 && cells.some(x => x.row >= c.row && x.row < c.row + c.rowSpan && answers(x)))) put(t, c, 'label', 'names what stands beside or under it');
+      else if (heading(c) || wide(c) || (r && answers(r)) || names || (c.col === 0 && cells.some(x => x.row >= c.row && x.row < c.row + c.rowSpan && answers(x)))) put(t, c, 'label', 'names what stands beside or under it');
       else put(t, c, 'unsure', 'printed text with nothing to fill in beside or under it');
     }
   });

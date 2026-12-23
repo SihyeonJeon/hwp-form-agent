@@ -2773,9 +2773,10 @@
    "model": "qwen4-35b-a3b",
    "form": "seoul-park",
    "tool": "hwp_doc_replace_text",
-   "verdict": "no_cell_changed",
+   "cell": "1,11,3",
+   "verdict": "wrong_content",
    "flags": [
-    "no_change"
+    "many_cells"
    ]
   },
   {
@@ -2794,9 +2795,10 @@
    "model": "qwen4-35b-a3b",
    "form": "seoul-park",
    "tool": "hwp_doc_replace_text",
-   "verdict": "no_cell_changed",
+   "cell": "1,11,3",
+   "verdict": "wrong_content",
    "flags": [
-    "no_change"
+    "many_cells"
    ]
   },
   {
@@ -2826,7 +2828,9 @@
    "tool": "hwp_doc_set_cell",
    "cell": "1,11,3",
    "verdict": "right",
-   "flags": []
+   "flags": [
+    "no_change"
+   ]
   },
   {
    "run": "e1-all-q4-seoul-park-r2",

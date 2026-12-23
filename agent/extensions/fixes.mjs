@@ -11,6 +11,12 @@
 //       W2  F7 asks for a save, and doesn't end the run, while no file is saved
 //       W3  form_tick_box says when a box is a printed character and what to use; it also answers to the name with rhwp's prefix
 //       W4  F5's note says that empty cells of an inner table can't be filled, and where that content goes
+//   R   four repairs in the switches above, kept apart in the same way:
+//       R1  F1 knows the form before it judges a write, also when opening and writing come in one message
+//       R2  F3 looks for the file under the name the task gives (FORM_OUTPUT), and names a file saved under another
+//       R3  F3 reports changes made after the last save
+//       R4  F7 stops a run at the sixth identical call even with no file saved. The document as it then stands is saved first,
+//           by repeating the model's own accepted calls in a second rhwp process (a document it closed is saved as well). After F3 has asked, the count starts again
 // (F4, showing rhwp's own hwp_set_checkbox, is a line in the version file's tool list.)
 import { execFile } from 'node:child_process';
 import { existsSync } from 'node:fs';
@@ -35,13 +41,16 @@ export default function fixes(pi) {
   // What the tracing needs to know about a call and cannot see from outside: that it was refused here, and rhwp's own answer.
   const note = (globalThis.__formFixes ??= { refused: new Map(), raw: new Map() });
   let blank, roles = {}, boxes = [], file, saved, streak = 0, last, checked = false; const ticks = new Map();
+  // With R: the file the task asks for, the calls rhwp accepted, and the order of the last change and the last save.
+  let target, cwd0 = process.cwd(), seq = 0, lastEdit = 0, lastSave = 0; const accepted = [], started = new Map(), exists = f => Boolean(f) && existsSync(f);
+  const goal = () => (target ??= process.env.FORM_OUTPUT && resolve(cwd0, process.env.FORM_OUTPUT)), hasFile = () => exists(has('R') && goal() ? target : saved), named = f => String(f).split('/').pop();
   let queue = Promise.resolve(); const inTurn = f => (queue = queue.then(f, f));
 
   async function learn(path, cwd) {
     if (blank) return; file = resolve(cwd, path); const d = await tablesOf(file); roles = cellRoles(d); blank = gridOf(d); if (has('F4B')) boxes = controlBoxes(file, d.tables);
   }
   function refusal(name, args) {
-    if (has('W') && has('F7') && streak >= 3 && name !== 'hwp_doc_save' && !(saved && existsSync(saved))) return { kind: 'repeated_call', reason: `거부: 똑같은 호출이 ${streak}번 이어졌고 결과는 달라지지 않습니다. 저장한 파일이 아직 없으니 지금까지 쓴 내용을 먼저 hwp_doc_save로 저장하고, 그다음에 다른 방법을 쓰세요.` };
+    if (has('W') && has('F7') && streak >= 3 && name !== 'hwp_doc_save' && !hasFile()) return { kind: 'repeated_call', reason: `거부: 똑같은 호출이 ${streak}번 이어졌고 결과는 달라지지 않습니다. ${has('R') && goal() ? `${named(target)} 파일이` : '저장한 파일이'} 아직 없으니 지금까지 쓴 내용을 먼저 hwp_doc_save로 저장하고, 그다음에 다른 방법을 쓰세요.` };
     if (has('F7') && streak >= 3) return { kind: 'repeated_call', reason: `거부: 똑같은 호출이 ${streak}번 이어졌고 결과는 달라지지 않습니다. 다른 방법을 쓰거나, 남은 일이 없으면 저장하고 마치세요.`, terminate: streak >= 6 };
     if (!blank) return;
     const printed = (k, text) => { const x = roles[k]; return { kind: 'printed_cell', reason: `거부: ${where(k)}은 양식에 인쇄된 ${x.role === 'label' ? '항목 이름' : '안내문'}('${cut(blank[k])}')이라 바꾸지 않습니다.${text ?? ''}${x.answer ? ` 이 항목의 답은 ${where(x.answer)}에 씁니다.` : ''}` }; };
@@ -56,10 +65,23 @@ export default function fixes(pi) {
     }
   }
   // Decided before the tracing sees the call, so that its copy of the document does not take a write that never happened.
-  pi.on('tool_execution_start', e => {
-    const s = JSON.stringify([e.toolName, e.args]); streak = s === last ? streak + 1 : 1; last = s;
-    const r = refusal(short(e.toolName), e.args ?? {}); if (r) note.refused.set(e.toolCallId, r);
+  pi.on('tool_execution_start', async (e, ctx) => {
+    const s = JSON.stringify([e.toolName, e.args]), name = short(e.toolName); streak = s === last ? streak + 1 : 1; last = s;
+    if (has('R')) {
+      cwd0 = ctx?.cwd ?? cwd0; started.set(e.toolCallId, ++seq);
+      if (name === 'hwp_open' && !blank) try { await learn(e.args?.path, cwd0); } catch {}
+      if (has('F7') && streak >= 6 && !hasFile() && (await saveForModel())) return void note.refused.set(e.toolCallId, { kind: 'repeated_call', reason: `거부: 똑같은 호출이 ${streak}번 이어져 여기서 멈춥니다. ${named(target)} 파일이 없어서 지금까지 쓴 내용을 그 이름으로 저장해 두었습니다.`, terminate: true });
+    }
+    const r = refusal(name, e.args ?? {}); if (r) note.refused.set(e.toolCallId, r);
   });
+  async function saveForModel() {
+    if (!goal() || !accepted.some(c => c.tool === 'hwp_open')) return false; const p = rhwpProcess(RHWP, cwd0, 'form-save'); let docId;
+    try {
+      for (const c of accepted.toSorted((a, b) => a.seq - b.seq)) { const r = await p.call(c.tool, c.args); if (!r || r.error) return false; if (c.tool === 'hwp_open') docId = JSON.parse(r.text).docId; else docId = c.args.docId; }
+      const r = await p.call('hwp_doc_save', { docId, output: target }); if (!r || r.error || !existsSync(target)) return false;
+    } catch { return false; } finally { p.stop(); }
+    saved = target; lastSave = seq; note.savedFor = true; await inTurn(() => applyTicks(target)); return true;
+  }
   pi.on('tool_call', e => { const r = note.refused.get(e.toolCallId); if (r) return { block: true, reason: r.reason, terminate: r.terminate }; });
 
   const mark = (t, c) => { const k = `${t.index},${c.row},${c.col}`; return { role: has('F1') ? roleName(roles[k]) : undefined, boxes: boxes.filter(b => b.cell === k).map(b => `${ticks.get(`${k} ${b.caption}`) ?? b.on ? '☑' : '□'} ${b.caption}`) }; };
@@ -91,6 +113,11 @@ export default function fixes(pi) {
   pi.on('tool_result', async (e, ctx) => {
     const name = short(e.toolName), text = (e.content ?? []).map(c => c.text ?? '').join(''); if (e.isError) return;
     let d; try { d = JSON.parse(text); } catch { return; }
+    if (has('R')) {
+      const at = started.get(e.toolCallId) ?? seq, changed = name === 'hwp_doc_set_cell' || (name === 'hwp_doc_replace_text' && d.replacedCount > 0);
+      if (name === 'hwp_open' || changed) accepted.push({ seq: at, tool: name, args: e.input }); if (changed) lastEdit = Math.max(lastEdit, at);
+      if (name === 'hwp_doc_save' && (!goal() || resolve(ctx.cwd, e.input.output) === target)) lastSave = Math.max(lastSave, at);
+    }
     note.raw.set(e.toolCallId, text); const say = (t, isError = false) => ({ content: [{ type: 'text', text: t }], isError });
     if (name === 'hwp_open') { try { await learn(e.input.path, ctx.cwd); } catch {} return has('F2') ? say(`열림: docId ${d.docId}, ${d.pageCount}쪽`) : undefined; }
     if (name === 'hwp_doc_tables') return on.has('F1') || on.has('F2') || on.has('F5') || on.has('F4B') ? say(tables(d)) : undefined;
@@ -120,13 +147,16 @@ export default function fixes(pi) {
   if (has('F4B') && has('W')) pi.registerTool({ ...tickTool, name: 'mcp__rhwp__form_tick_box', label: 'mcp__rhwp__form_tick_box', description: 'form_tick_box와 같은 도구.' });
 
   if (has('F3')) pi.on('agent_before_settle', async e => {
-    if (checked) return; checked = true; const list = [];
-    if (!saved || !existsSync(saved)) list.push('저장된 파일이 없습니다. hwp_doc_save로 저장해야 합니다.');
+    if (checked) return; checked = true; const list = []; if (has('R') && goal() && existsSync(target)) saved = target;
+    if (has('R')) { streak = 0; last = undefined; }
+    if (has('R') && goal() && !existsSync(target)) list.push(exists(saved) ? `${named(saved)}(으)로 저장되어 있습니다. 작업에서 정한 파일 이름은 ${named(target)}입니다. hwp_doc_save로 그 이름으로 저장해야 합니다.` : `저장된 파일이 없습니다. hwp_doc_save로 ${named(target)}에 저장해야 합니다.`);
+    else if (!exists(saved)) list.push('저장된 파일이 없습니다. hwp_doc_save로 저장해야 합니다.');
     else if (blank) try {
       const d = await tablesOf(saved), found = Object.values(controlBoxes(saved, d.tables)), c = checkFile({ roles, blank, grid: gridOf(d), controls: { all: Object.fromEntries(found.map((b, i) => [i, b.on])) } });
       if (c.same_as_blank) list.push('저장된 파일이 빈 양식과 같습니다. 쓴 내용이 들어 있지 않습니다.');
       else { for (const k of c.hints) list.push(`${where(k)}: 안내 글이나 빈 자리가 인쇄된 그대로 남아 있습니다 ('${exact(blank[k])}').`); for (const k of c.signs) list.push(`${where(k)}: 서명란의 이름이 비어 있습니다.`); }
     } catch { list.push('저장된 파일을 다시 읽지 못했습니다.'); }
+    if (has('R') && hasFile() && lastEdit > lastSave) list.push('마지막으로 저장한 뒤에 바꾼 내용이 파일에 없습니다. hwp_doc_save로 다시 저장해야 합니다.');
     if (!list.length) return;
     note.final = list; const text = `저장한 파일을 자동으로 확인한 결과입니다.\n${list.map(l => `- ${l}`).join('\n')}\n빠진 것이면 채우고 다시 저장하세요. 신청 내용에 해당하지 않아 비워 둔 칸이면 그대로 두어도 됩니다.`;
     return { entries: [...e.entries, { type: 'custom_message', customType: 'form-check', content: text, display: false }], continue: true };

@@ -1,5 +1,5 @@
 {
- "note": "Runs left out of the tables, with the reason. Counted runs are b2 (Gemma 4 E4B), b2-8vcpu (Qwen4 on 8 vCPU, its own row), b3 (Qwen4 on 16 vCPU) and c1 with c2 (Claude Haiku 5.5) for v0, and d4 with d5 (Claude Haiku 5.5) and e1 with e2 (Qwen4 on 16 vCPU) for the switches.",
+ "note": "Runs left out of the tables, with the reason. Counted runs are b2 (Gemma 4 E4B), b2-8vcpu (Qwen4 on 8 vCPU, its own row), b3 (Qwen4 on 16 vCPU) and c1 with c2 (Claude Haiku 5.5) for v0, and d4, d5 and d6 (Claude Haiku 5.5) and e1 and e3 (Qwen4 on 16 vCPU) for the switches.",
  "runs": [
   {
    "batch": "m1",
@@ -362,7 +362,9 @@
    "runs": [
     "f1 smartcity-idea r3",
     "f4b youth-region r3",
-    "f4 moleg-law r3"
+    "f4 moleg-law r3",
+    "all smartcity-idea r5",
+    "f5 moleg-law r2"
    ],
    "reason": "running when the box stopped: they have model and tool spans and no agent span"
   },
@@ -373,6 +375,24 @@
     "f2 seoul-park r2"
    ],
    "reason": "running when the box reached the end of its time and was deleted"
+  },
+  {
+   "batch": "e2",
+   "environment": "m2-qwen4",
+   "runs": [
+    "all2 seoul-park r1",
+    "all2 smartcity-idea r1",
+    "all2 moleg-law r1"
+   ],
+   "reason": "Qwen4 on version all2, stopped after three runs: a check of the switches had found faults that all2 did not repair, and version all3 took its place. Saved in runs/e2"
+  },
+  {
+   "batch": "e2",
+   "environment": "m2-qwen4",
+   "runs": [
+    "all2 youth-region r1"
+   ],
+   "reason": "running when the batch was stopped: it has model and tool spans and no agent span"
   },
   {
    "batch": "repro",

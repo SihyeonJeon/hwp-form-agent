@@ -11,15 +11,14 @@
  "closing": "The form is filled and saved to `/work/runs/d4/d4-v0-claude-haiku-5-5-smartcity-idea-r2/filled.hwpx`.\n\n**Filled in:**\n- **Basics:** title, service (2-1), city (세종), idea name \"먼저 켜지는 골목 신호등\", and a summary within the 200-char limit.\n- **1. 도시문제:** target, place, and the 68% survey result.\n- **2. AI 아이디어:** core idea, AI methods (object detection, path prediction), and city data.\n- **2-2. 시나리오:** the 8am school-route flow, from forecast to the 5-second red light.\n- **3. 실현 가능성:** two reference cases (smart crosswalk, school-zone speed sign) and the differentiation.\n- **4. 기대효과:** qualitative ef",
  "saved": true,
  "required": 19,
- "right": 8,
+ "right": 11,
  "wrong": {
   "hint_left": 5,
-  "wrong_content": 3,
   "empty": 3,
   "instruction_overwritten": 8,
   "label_overwritten": 3
  },
- "wrong_written": 14,
+ "wrong_written": 11,
  "cells": [
   {
    "cell": "0,1,1",
@@ -120,33 +119,6 @@
    "limit": 300
   },
   {
-   "cell": "9,1,0",
-   "role": "answer",
-   "field": "사례명 / 주요 내용 / 출처",
-   "verdict": "wrong_content",
-   "value": "스쿨존 과속 표시판 (해외, 여러 도시)",
-   "changed": true,
-   "chars": 22
-  },
-  {
-   "cell": "9,1,1",
-   "role": "answer",
-   "field": "사례명 / 주요 내용 / 출처",
-   "verdict": "wrong_content",
-   "value": "다가오는 차의 속도를 화면에 보여 줘 감속을 유도",
-   "changed": true,
-   "chars": 27
-  },
-  {
-   "cell": "9,1,2",
-   "role": "answer",
-   "field": "사례명 / 주요 내용 / 출처",
-   "verdict": "wrong_content",
-   "value": "도시 교통국 안내 페이지",
-   "changed": true,
-   "chars": 13
-  },
-  {
    "cell": "9,2,0",
    "role": "answer",
    "field": "사례명 / 주요 내용 / 출처",
@@ -172,6 +144,33 @@
    "value": "",
    "changed": false,
    "chars": 0
+  },
+  {
+   "cell": "9,1,0",
+   "role": "answer",
+   "field": "사례명 / 주요 내용 / 출처",
+   "verdict": "right",
+   "value": "스쿨존 과속 표시판 (해외, 여러 도시)",
+   "changed": true,
+   "chars": 22
+  },
+  {
+   "cell": "9,1,1",
+   "role": "answer",
+   "field": "사례명 / 주요 내용 / 출처",
+   "verdict": "right",
+   "value": "다가오는 차의 속도를 화면에 보여 줘 감속을 유도",
+   "changed": true,
+   "chars": 27
+  },
+  {
+   "cell": "9,1,2",
+   "role": "answer",
+   "field": "사례명 / 주요 내용 / 출처",
+   "verdict": "right",
+   "value": "도시 교통국 안내 페이지",
+   "changed": true,
+   "chars": 13
   },
   {
    "cell": "19,1,0",
@@ -300,7 +299,7 @@
    "chars": 0
   }
  ],
- "right_after_reading": 8,
+ "right_after_reading": 11,
  "literal_line_breaks": 0,
  "same_grid": true
 }

@@ -7010,21 +7010,6 @@
     "hint_left"
    ],
    [
-    "9,1,0",
-    "사례명 / 주요 내용 / 출처",
-    "wrong_content"
-   ],
-   [
-    "9,1,1",
-    "사례명 / 주요 내용 / 출처",
-    "wrong_content"
-   ],
-   [
-    "9,1,2",
-    "사례명 / 주요 내용 / 출처",
-    "wrong_content"
-   ],
-   [
     "9,2,0",
     "사례명 / 주요 내용 / 출처",
     "empty"
@@ -7095,12 +7080,12 @@
     "instruction_overwritten"
    ]
   ],
-  "right": 8,
+  "right": 11,
   "required": 19,
   "saved": true,
   "full": false,
   "timetable": false,
-  "wrong": 14,
+  "wrong": 11,
   "printed": 11,
   "printed_calls": 13,
   "rhwp": 3,
@@ -8119,21 +8104,6 @@
     "hint_left"
    ],
    [
-    "9,1,0",
-    "사례명 / 주요 내용 / 출처",
-    "wrong_content"
-   ],
-   [
-    "9,1,1",
-    "사례명 / 주요 내용 / 출처",
-    "wrong_content"
-   ],
-   [
-    "9,1,2",
-    "사례명 / 주요 내용 / 출처",
-    "wrong_content"
-   ],
-   [
     "9,2,0",
     "사례명 / 주요 내용 / 출처",
     "empty"
@@ -8204,12 +8174,12 @@
     "instruction_overwritten"
    ]
   ],
-  "right": 8,
+  "right": 11,
   "required": 19,
   "saved": true,
   "full": false,
   "timetable": false,
-  "wrong": 14,
+  "wrong": 11,
   "printed": 11,
   "printed_calls": 12,
   "rhwp": 5,
@@ -8591,6 +8561,683 @@
   "seconds": 41.568,
   "tokens_in": 199594,
   "tokens_out": 10735,
+  "stop": "stop"
+ },
+ {
+  "model": "claude-haiku-5-5",
+  "version": "all2",
+  "form": "farm-story",
+  "repeat": 1,
+  "bad": [],
+  "right": 12,
+  "required": 12,
+  "saved": true,
+  "full": true,
+  "timetable": false,
+  "wrong": 0,
+  "printed": 0,
+  "printed_calls": 0,
+  "rhwp": 5,
+  "own": 0,
+  "seconds": 22.499,
+  "tokens_in": 111718,
+  "tokens_out": 5376,
+  "stop": "stop"
+ },
+ {
+  "model": "claude-haiku-5-5",
+  "version": "all2",
+  "form": "farm-story",
+  "repeat": 2,
+  "bad": [],
+  "right": 12,
+  "required": 12,
+  "saved": true,
+  "full": true,
+  "timetable": false,
+  "wrong": 0,
+  "printed": 0,
+  "printed_calls": 0,
+  "rhwp": 4,
+  "own": 0,
+  "seconds": 20.255,
+  "tokens_in": 91165,
+  "tokens_out": 5090,
+  "stop": "stop"
+ },
+ {
+  "model": "claude-haiku-5-5",
+  "version": "all2",
+  "form": "farm-story",
+  "repeat": 3,
+  "bad": [],
+  "right": 12,
+  "required": 12,
+  "saved": true,
+  "full": true,
+  "timetable": false,
+  "wrong": 0,
+  "printed": 0,
+  "printed_calls": 0,
+  "rhwp": 5,
+  "own": 1,
+  "seconds": 21.662,
+  "tokens_in": 94948,
+  "tokens_out": 5386,
+  "stop": "stop"
+ },
+ {
+  "model": "claude-haiku-5-5",
+  "version": "all2",
+  "form": "farm-story",
+  "repeat": 4,
+  "bad": [],
+  "right": 12,
+  "required": 12,
+  "saved": true,
+  "full": true,
+  "timetable": false,
+  "wrong": 0,
+  "printed": 0,
+  "printed_calls": 0,
+  "rhwp": 2,
+  "own": 0,
+  "seconds": 18.647,
+  "tokens_in": 77249,
+  "tokens_out": 4478,
+  "stop": "stop"
+ },
+ {
+  "model": "claude-haiku-5-5",
+  "version": "all2",
+  "form": "farm-story",
+  "repeat": 5,
+  "bad": [],
+  "right": 12,
+  "required": 12,
+  "saved": true,
+  "full": true,
+  "timetable": false,
+  "wrong": 0,
+  "printed": 0,
+  "printed_calls": 0,
+  "rhwp": 3,
+  "own": 2,
+  "seconds": 27.896,
+  "tokens_in": 200482,
+  "tokens_out": 6018,
+  "stop": "stop"
+ },
+ {
+  "model": "claude-haiku-5-5",
+  "version": "all2",
+  "form": "moleg-law",
+  "repeat": 1,
+  "bad": [],
+  "right": 10,
+  "required": 10,
+  "saved": true,
+  "full": true,
+  "timetable": false,
+  "wrong": 0,
+  "printed": 0,
+  "printed_calls": 0,
+  "rhwp": 5,
+  "own": 0,
+  "seconds": 22.901,
+  "tokens_in": 73604,
+  "tokens_out": 5199,
+  "stop": "stop"
+ },
+ {
+  "model": "claude-haiku-5-5",
+  "version": "all2",
+  "form": "moleg-law",
+  "repeat": 2,
+  "bad": [],
+  "right": 10,
+  "required": 10,
+  "saved": true,
+  "full": true,
+  "timetable": false,
+  "wrong": 0,
+  "printed": 0,
+  "printed_calls": 0,
+  "rhwp": 4,
+  "own": 2,
+  "seconds": 35.616,
+  "tokens_in": 287449,
+  "tokens_out": 7389,
+  "stop": "stop"
+ },
+ {
+  "model": "claude-haiku-5-5",
+  "version": "all2",
+  "form": "moleg-law",
+  "repeat": 3,
+  "bad": [],
+  "right": 10,
+  "required": 10,
+  "saved": true,
+  "full": true,
+  "timetable": false,
+  "wrong": 0,
+  "printed": 0,
+  "printed_calls": 0,
+  "rhwp": 4,
+  "own": 1,
+  "seconds": 24.255,
+  "tokens_in": 110613,
+  "tokens_out": 5610,
+  "stop": "stop"
+ },
+ {
+  "model": "claude-haiku-5-5",
+  "version": "all2",
+  "form": "moleg-law",
+  "repeat": 4,
+  "bad": [
+   [
+    "0,10,0",
+    "현황 및 문제",
+    "hint_left"
+   ],
+   [
+    "0,12,0",
+    "개선안",
+    "hint_left"
+   ],
+   [
+    "0,14,0",
+    "기대효과",
+    "hint_left"
+   ]
+  ],
+  "right": 7,
+  "required": 10,
+  "saved": true,
+  "full": false,
+  "timetable": false,
+  "wrong": 3,
+  "printed": 0,
+  "printed_calls": 0,
+  "rhwp": 1,
+  "own": 2,
+  "seconds": 28.347,
+  "tokens_in": 204923,
+  "tokens_out": 5885,
+  "stop": "stop"
+ },
+ {
+  "model": "claude-haiku-5-5",
+  "version": "all2",
+  "form": "moleg-law",
+  "repeat": 5,
+  "bad": [],
+  "right": 10,
+  "required": 10,
+  "saved": true,
+  "full": true,
+  "timetable": false,
+  "wrong": 0,
+  "printed": 0,
+  "printed_calls": 0,
+  "rhwp": 5,
+  "own": 0,
+  "seconds": 19.97,
+  "tokens_in": 62543,
+  "tokens_out": 5088,
+  "stop": "stop"
+ },
+ {
+  "model": "claude-haiku-5-5",
+  "version": "all2",
+  "form": "seoul-park",
+  "repeat": 1,
+  "bad": [
+   [
+    "2,4,2",
+    "행사내용: 목적, 방향, 내용, 일정, 특이사항",
+    "wrong_content"
+   ]
+  ],
+  "right": 25,
+  "required": 26,
+  "saved": true,
+  "full": false,
+  "timetable": false,
+  "wrong": 1,
+  "printed": 0,
+  "printed_calls": 0,
+  "rhwp": 2,
+  "own": 2,
+  "seconds": 31.963,
+  "tokens_in": 165505,
+  "tokens_out": 7718,
+  "stop": "stop"
+ },
+ {
+  "model": "claude-haiku-5-5",
+  "version": "all2",
+  "form": "seoul-park",
+  "repeat": 2,
+  "bad": [],
+  "right": 26,
+  "required": 26,
+  "saved": true,
+  "full": true,
+  "timetable": false,
+  "wrong": 0,
+  "printed": 0,
+  "printed_calls": 0,
+  "rhwp": 4,
+  "own": 1,
+  "seconds": 28.13,
+  "tokens_in": 125801,
+  "tokens_out": 7115,
+  "stop": "stop"
+ },
+ {
+  "model": "claude-haiku-5-5",
+  "version": "all2",
+  "form": "seoul-park",
+  "repeat": 3,
+  "bad": [
+   [
+    "2,4,2",
+    "행사내용: 목적, 방향, 내용, 일정, 특이사항",
+    "wrong_content"
+   ],
+   [
+    "3,1,2",
+    "법인명(대표자)",
+    "wrong_content"
+   ]
+  ],
+  "right": 24,
+  "required": 26,
+  "saved": true,
+  "full": false,
+  "timetable": false,
+  "wrong": 2,
+  "printed": 0,
+  "printed_calls": 0,
+  "rhwp": 2,
+  "own": 1,
+  "seconds": 27.82,
+  "tokens_in": 131309,
+  "tokens_out": 7342,
+  "stop": "stop"
+ },
+ {
+  "model": "claude-haiku-5-5",
+  "version": "all2",
+  "form": "seoul-park",
+  "repeat": 4,
+  "bad": [
+   [
+    "1,14,3",
+    "2안 본행사",
+    "wrong_content"
+   ]
+  ],
+  "right": 25,
+  "required": 26,
+  "saved": true,
+  "full": false,
+  "timetable": false,
+  "wrong": 1,
+  "printed": 0,
+  "printed_calls": 0,
+  "rhwp": 5,
+  "own": 4,
+  "seconds": 41.71,
+  "tokens_in": 256188,
+  "tokens_out": 10267,
+  "stop": "stop"
+ },
+ {
+  "model": "claude-haiku-5-5",
+  "version": "all2",
+  "form": "seoul-park",
+  "repeat": 5,
+  "bad": [
+   [
+    "2,4,2",
+    "행사내용: 목적, 방향, 내용, 일정, 특이사항",
+    "wrong_content"
+   ]
+  ],
+  "right": 25,
+  "required": 26,
+  "saved": true,
+  "full": false,
+  "timetable": false,
+  "wrong": 1,
+  "printed": 0,
+  "printed_calls": 0,
+  "rhwp": 2,
+  "own": 1,
+  "seconds": 32.319,
+  "tokens_in": 174071,
+  "tokens_out": 7680,
+  "stop": "stop"
+ },
+ {
+  "model": "claude-haiku-5-5",
+  "version": "all2",
+  "form": "smartcity-idea",
+  "repeat": 1,
+  "bad": [
+   [
+    "15,0,0",
+    "",
+    "extra"
+   ],
+   [
+    "17,2,2",
+    "",
+    "extra"
+   ]
+  ],
+  "right": 19,
+  "required": 19,
+  "saved": true,
+  "full": false,
+  "timetable": false,
+  "wrong": 2,
+  "printed": 0,
+  "printed_calls": 0,
+  "rhwp": 6,
+  "own": 5,
+  "seconds": 49.904,
+  "tokens_in": 252363,
+  "tokens_out": 12965,
+  "stop": "stop"
+ },
+ {
+  "model": "claude-haiku-5-5",
+  "version": "all2",
+  "form": "smartcity-idea",
+  "repeat": 2,
+  "bad": [
+   [
+    "0,5,1",
+    "제안 요약: 도시문제, AI 해결 방식, 효과 (200자 이내)",
+    "over_limit"
+   ],
+   [
+    "9,1,0",
+    "사례명 / 주요 내용 / 출처",
+    "extra"
+   ],
+   [
+    "19,2,0",
+    "생성형 AI를 활용했다면 적어주시기 바랍니다",
+    "extra"
+   ],
+   [
+    "19,2,1",
+    "생성형 AI를 활용했다면 적어주시기 바랍니다",
+    "extra"
+   ],
+   [
+    "19,2,2",
+    "생성형 AI를 활용했다면 적어주시기 바랍니다",
+    "extra"
+   ],
+   [
+    "0,0,1",
+    "",
+    "reserved_overwritten"
+   ],
+   [
+    "15,0,0",
+    "",
+    "extra"
+   ],
+   [
+    "17,1,0",
+    "",
+    "instruction_overwritten"
+   ],
+   [
+    "17,1,1",
+    "",
+    "instruction_overwritten"
+   ],
+   [
+    "17,1,2",
+    "",
+    "instruction_overwritten"
+   ],
+   [
+    "17,2,1",
+    "",
+    "extra"
+   ]
+  ],
+  "right": 18,
+  "required": 19,
+  "saved": true,
+  "full": false,
+  "timetable": false,
+  "wrong": 11,
+  "printed": 3,
+  "printed_calls": 3,
+  "rhwp": 2,
+  "own": 7,
+  "seconds": 46.825,
+  "tokens_in": 247377,
+  "tokens_out": 11792,
+  "stop": "stop"
+ },
+ {
+  "model": "claude-haiku-5-5",
+  "version": "all2",
+  "form": "smartcity-idea",
+  "repeat": 3,
+  "bad": [],
+  "right": 19,
+  "required": 19,
+  "saved": true,
+  "full": true,
+  "timetable": false,
+  "wrong": 0,
+  "printed": 0,
+  "printed_calls": 0,
+  "rhwp": 5,
+  "own": 0,
+  "seconds": 39.566,
+  "tokens_in": 200187,
+  "tokens_out": 9739,
+  "stop": "stop"
+ },
+ {
+  "model": "claude-haiku-5-5",
+  "version": "all2",
+  "form": "smartcity-idea",
+  "repeat": 4,
+  "bad": [
+   [
+    "15,0,0",
+    "",
+    "extra"
+   ],
+   [
+    "17,2,2",
+    "",
+    "extra"
+   ]
+  ],
+  "right": 19,
+  "required": 19,
+  "saved": true,
+  "full": false,
+  "timetable": false,
+  "wrong": 2,
+  "printed": 0,
+  "printed_calls": 0,
+  "rhwp": 4,
+  "own": 6,
+  "seconds": 46.448,
+  "tokens_in": 214944,
+  "tokens_out": 11976,
+  "stop": "stop"
+ },
+ {
+  "model": "claude-haiku-5-5",
+  "version": "all2",
+  "form": "smartcity-idea",
+  "repeat": 5,
+  "bad": [
+   [
+    "0,5,1",
+    "제안 요약: 도시문제, AI 해결 방식, 효과 (200자 이내)",
+    "over_limit"
+   ],
+   [
+    "15,0,0",
+    "",
+    "extra"
+   ]
+  ],
+  "right": 18,
+  "required": 19,
+  "saved": true,
+  "full": false,
+  "timetable": false,
+  "wrong": 2,
+  "printed": 0,
+  "printed_calls": 0,
+  "rhwp": 5,
+  "own": 8,
+  "seconds": 47.731,
+  "tokens_in": 292688,
+  "tokens_out": 12090,
+  "stop": "stop"
+ },
+ {
+  "model": "claude-haiku-5-5",
+  "version": "all2",
+  "form": "youth-region",
+  "repeat": 1,
+  "bad": [],
+  "right": 15,
+  "required": 15,
+  "saved": true,
+  "full": true,
+  "timetable": false,
+  "wrong": 0,
+  "printed": 0,
+  "printed_calls": 0,
+  "rhwp": 2,
+  "own": 1,
+  "seconds": 23.879,
+  "tokens_in": 112260,
+  "tokens_out": 5557,
+  "stop": "stop"
+ },
+ {
+  "model": "claude-haiku-5-5",
+  "version": "all2",
+  "form": "youth-region",
+  "repeat": 2,
+  "bad": [
+   [
+    "3,5,3",
+    "팀원 성명",
+    "extra"
+   ]
+  ],
+  "right": 15,
+  "required": 15,
+  "saved": true,
+  "full": false,
+  "timetable": false,
+  "wrong": 1,
+  "printed": 0,
+  "printed_calls": 0,
+  "rhwp": 3,
+  "own": 1,
+  "seconds": 23.394,
+  "tokens_in": 100372,
+  "tokens_out": 5536,
+  "stop": "stop"
+ },
+ {
+  "model": "claude-haiku-5-5",
+  "version": "all2",
+  "form": "youth-region",
+  "repeat": 3,
+  "bad": [
+   [
+    "3,6,10",
+    "적용 권역: 강원권",
+    "wrong_content"
+   ]
+  ],
+  "right": 14,
+  "required": 15,
+  "saved": true,
+  "full": false,
+  "timetable": false,
+  "wrong": 1,
+  "printed": 0,
+  "printed_calls": 0,
+  "rhwp": 1,
+  "own": 0,
+  "seconds": 24.848,
+  "tokens_in": 141841,
+  "tokens_out": 5655,
+  "stop": "stop"
+ },
+ {
+  "model": "claude-haiku-5-5",
+  "version": "all2",
+  "form": "youth-region",
+  "repeat": 4,
+  "bad": [],
+  "right": 15,
+  "required": 15,
+  "saved": true,
+  "full": true,
+  "timetable": false,
+  "wrong": 0,
+  "printed": 0,
+  "printed_calls": 0,
+  "rhwp": 9,
+  "own": 1,
+  "seconds": 26.28,
+  "tokens_in": 110010,
+  "tokens_out": 6502,
+  "stop": "stop"
+ },
+ {
+  "model": "claude-haiku-5-5",
+  "version": "all2",
+  "form": "youth-region",
+  "repeat": 5,
+  "bad": [
+   [
+    "3,7,0",
+    "동의와 서명",
+    "wrong_content"
+   ]
+  ],
+  "right": 14,
+  "required": 15,
+  "saved": true,
+  "full": false,
+  "timetable": false,
+  "wrong": 1,
+  "printed": 0,
+  "printed_calls": 0,
+  "rhwp": 10,
+  "own": 3,
+  "seconds": 34.834,
+  "tokens_in": 188288,
+  "tokens_out": 8180,
   "stop": "stop"
  }
 ]

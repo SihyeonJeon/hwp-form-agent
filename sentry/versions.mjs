@@ -2,7 +2,7 @@
 // POST /api/0/organizations/ORG/dashboards/. Versions are Sentry releases. The runs behind it are the counted ones of the version comparison: test
 // runs are left out by batch. v0's first runs were sent before form.model existed, so models are told apart by batch.
 const [title] = process.argv.slice(2), num = n => `tags[${n},number]`;
-const HAIKU = 'form.batch:[d4,d5]', QWEN = 'form.batch:[b3,e1,e2]', RUN = 'gen_ai.operation.name:invoke_agent', FIRST = 'form.batch:[d4,d5,e1,e2]';
+const HAIKU = 'form.batch:[d4,d5,d6]', QWEN = 'form.batch:[b3,e1,e3]', RUN = 'gen_ai.operation.name:invoke_agent', FIRST = 'form.batch:[d4,d5,d6,e1,e3]';
 const widget = (title, description, conditions, columns, orderby, [x, y, w, h], displayType = 'table') => {
   const names = columns.map(c => c[0]), aggregates = names.filter(n => /\(.*\)$/.test(n));
   return { title, description, displayType, widgetType: 'spans', interval: '1h', layout: { x, y, w, h, minH: 1 }, queries: [{ name: '', conditions, columns: names.filter(n => !aggregates.includes(n)), aggregates, fields: names, fieldAliases: columns.map(c => c[1] ?? ''), orderby }] };

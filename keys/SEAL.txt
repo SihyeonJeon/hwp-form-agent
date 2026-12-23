@@ -26,4 +26,7 @@ e3fae95ddf443505e7c3b1e29454a9fdc85b7f57d61595b6f06ada4e0076e478  keys/guri-poli
 e99fa67527a58b6f827388e08707694d36ae9765709d7a3da24c13e672a1a643  keys/seoul-park.key.json
 e71f05516ff3e0461932aafb91ba9ede35294691f8af5ca5119faea376d373ad  keys/smartcity-idea.key.json
 57348d5a49d89b2d6f148eca17489bf91e6a12494eeafdfdb0a93712d0aa56ee  keys/youth-region.key.json
-bf477c96705e09342b554fdd101049bef79c6ddfeb33e98d9a1c3d6bc5acd7ed  bench/judge.mjs
+# bench/judge.mjs changed on 2026-12-24, after the seal. Until then: bf477c96705e09342b554fdd101049bef79c6ddfeb33e98d9a1c3d6bc5acd7ed
+# Reason: when no row matched the first of several repeated records, that record took the first row, and a right record
+# standing there was marked wrong. Two runs changed, both on smartcity-idea: right cells 8 to 11. Keys, briefs and forms are as sealed.
+59476b6c7f69c5040ba5eceb568029cd50a1ec9db0d4499878a742fea00f2a58  bench/judge.mjs

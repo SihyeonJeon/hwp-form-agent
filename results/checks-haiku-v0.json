@@ -7487,7 +7487,7 @@
    "model": "claude-haiku-5-5",
    "form": "smartcity-idea",
    "cell": "9,1,0",
-   "verdict": "wrong_content",
+   "verdict": "right",
    "flags": []
   },
   {
@@ -7495,7 +7495,7 @@
    "model": "claude-haiku-5-5",
    "form": "smartcity-idea",
    "cell": "9,1,1",
-   "verdict": "wrong_content",
+   "verdict": "right",
    "flags": []
   },
   {
@@ -7503,7 +7503,7 @@
    "model": "claude-haiku-5-5",
    "form": "smartcity-idea",
    "cell": "9,1,2",
-   "verdict": "wrong_content",
+   "verdict": "right",
    "flags": []
   },
   {

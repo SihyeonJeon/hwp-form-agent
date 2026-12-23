@@ -4,7 +4,7 @@ import { existsSync, readFileSync, readdirSync, writeFileSync } from 'node:fs';
 import { parseArgs } from 'node:util';
 import { json } from './files.mjs';
 import { timetableFilled } from './timetable.mjs';
-const { values: a } = parseArgs({ options: { runs: { type: 'string' }, out: { type: 'string' }, order: { type: 'string', default: 'v0,f1,f2,f3,f4,f4b,f5,f7,all,all2' } } });
+const { values: a } = parseArgs({ options: { runs: { type: 'string' }, out: { type: 'string' }, order: { type: 'string', default: 'v0,f1,f2,f3,f4,f4b,f5,f7,all,all2,all3' } } });
 const lines = p => (existsSync(p) ? readFileSync(p, 'utf8').split('\n').filter(Boolean).map(l => JSON.parse(l)) : []), sum = (l, f) => l.reduce((n, x) => n + (f(x) || 0), 0), n = (l, f) => l.filter(f).length;
 const median = l => { const s = l.toSorted((x, y) => x - y), m = s.length >> 1; return s.length % 2 ? s[m] : (s[m - 1] + s[m]) / 2; };
 const runs = a.runs.split(',').flatMap(b => readdirSync(b).map(r => `${b}/${r}`)).filter(d => existsSync(`${d}/score.json`)).map(d => {

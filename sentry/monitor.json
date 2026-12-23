@@ -1,5 +1,5 @@
 {
- "name": "Run needs a look: printed cell overwritten, nothing saved, or output limit",
+ "name": "Run needs a look: printed cell overwritten, nothing saved, or a limit reached",
  "type": "metric_issue",
  "owner": null,
  "workflowIds": [],

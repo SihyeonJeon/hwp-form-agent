@@ -29,10 +29,13 @@ export function writesOf(dir) {
     if (done) {
       if (c.tool === 'hwp_doc_set_cell') { const k = `${args.table},${args.row},${args.col}`, text = String(args.text ?? ''); w.cell = k; w.changed = [{ cell: k, before: now[k], after: text }]; Object.assign(w, judgeWrite(key, k, text, blank[k])); now[k] = text; }
       else {
-        // rhwp's listing trims a cell's last line, so the searched text is compared without spaces at its ends.
+        // rhwp's listing trims a cell's last line, so the searched text is compared without spaces at its ends. It trims the
+        // spaces a cell starts with too, and a searched text can be spaces alone: when no cell is found this way though rhwp
+        // counts a replacement, the cells are those the tracing saw change, less any that another call of the log wrote.
         const low = t => (args.caseSensitive === false ? String(t).toLowerCase() : String(t)), find = String(args.find ?? ''), has = t => low(t ?? '').includes(low(find)) || low(t ?? '').split('\n').some(l => l.trimEnd().endsWith(low(find).trimEnd()));
         w.count = answer.replacedCount ?? c['form.replace.count']; const logged = Object.fromEntries((c.cells ?? []).map(x => [x.cell, x.after]));
-        w.changed = (w.count === 0 ? [] : Object.keys(now).filter(k => norm(find) && has(now[k]))).map(k => ({ cell: k, before: now[k], after: logged[k] ?? (now[k].includes(find) ? now[k].replaceAll(find, String(args.replace ?? '')) : now[k].replace(find.trimEnd(), String(args.replace ?? ''))) })).filter(x => x.before !== x.after)
+        const same = args.find === args.replace, found = w.count === 0 || same ? [] : Object.keys(now).filter(k => norm(find) && has(now[k])), wrote = x => Object.values(log).some(o => o.tool === 'hwp_doc_set_cell' && `${o.args.table},${o.args.row},${o.args.col}` === x.cell && String(o.args.text ?? '') === x.after);
+        w.changed = (!found.length && w.count > 0 && !same ? (c.cells ?? []).filter(x => !wrote(x)).map(x => ({ cell: x.cell, before: now[x.cell], after: x.after })) : found.map(k => ({ cell: k, before: now[k], after: logged[k] ?? (now[k].includes(find) ? now[k].replaceAll(find, String(args.replace ?? '')) : now[k].replace(find.trimEnd(), String(args.replace ?? ''))) }))).filter(x => x.before !== x.after)
           .map(x => { const j = judgeWrite(key, x.cell, x.after, blank[x.cell]); if (j.verdict === 'wrong_content' && facts(x.cell, x.after) > facts(x.cell, x.before)) j.verdict = 'partial'; now[x.cell] = x.after; return { ...x, ...j }; });
         const worst = w.changed.find(x => !['right', 'partial'].includes(x.verdict)) ?? w.changed.find(x => x.verdict === 'partial');
         w.cell = w.changed[0]?.cell; w.role = (worst ?? w.changed[0])?.role; w.verdict = !w.changed.length ? 'no_cell_changed' : worst?.verdict ?? 'right';

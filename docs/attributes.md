@@ -46,6 +46,7 @@
 | `form.check.no_file`, `form.check.same_as_blank`, `form.check.output_limit`, `form.check.time_limit` | key-free | the other four parts of the alert |
 | `form.check.printed_cells`, `form.check.hints_left`, `form.check.signs_empty` | key-free | in the saved file: printed cells changed, hints still there, signature lines without a name |
 | `form.check.asked_again` | key-free | points the final check (F3) handed back to the agent |
+| `form.check.saved_by_agent` | key-free | `yes` when F7 stopped the run with no file saved and wrote the document out itself, from the model's own accepted calls |
 | `form.stop`, `form.saved`, `form.closing`, `form.compactions` | key-free | how the run ended, whether a file exists, what the closing message claims, how often pi compacted the context |
 | `form.calls`, `form.refused`, `form.repeated_calls`, `form.longest_repeat`, `form.writes`, `form.writes.overflow` | key-free | counts |
 | `form.pages`, `form.pages.blank`, `form.pages_over_blank` | key-free | page counts of the saved file and the blank form |

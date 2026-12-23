@@ -7,20 +7,11 @@ export const RHWP = process.env.RHWP ?? '/opt/rhwp/rhwp/rhwp';
 export const json = p => JSON.parse(readFileSync(p, 'utf8'));
 export const readTables = f => JSON.parse(execFileSync(RHWP, ['export-tables', f, '--json'], { encoding: 'utf8', maxBuffer: 1 << 26, stdio: ['ignore', 'pipe', 'ignore'] }));
 
-// {"table,row,col": {caption: checked}} for each cell of an HWPX file that holds check-box controls.
-export function readControls(f) {
-  if (!f.endsWith('.hwpx')) return {};
-  const xml = execFileSync('unzip', ['-p', f, 'Contents/section*.xml'], { encoding: 'utf8', maxBuffer: 1 << 26 });
-  const out = {}, stack = []; let table = -1;
-  for (const m of xml.matchAll(/<hp:tbl\b|<\/hp:tbl>|<hp:tc\b|<\/hp:tc>|<hp:cellAddr colAddr="(\d+)" rowAddr="(\d+)"|<hp:checkBtn\b[^>]*>/g)) {
-    const s = m[0];
-    if (s === '<hp:tbl') stack.push({ table: ++table });
-    else if (s === '</hp:tbl>') stack.pop();
-    else if (s === '<hp:tc') stack.at(-1).boxes = {};
-    else if (s.startsWith('<hp:cellAddr')) stack.at(-1).at = `${stack.at(-1).table},${m[2]},${m[1]}`;
-    else if (s === '</hp:tc>') { const t = stack.at(-1); if (Object.keys(t.boxes).length) out[t.at] = t.boxes; }
-    else if (stack.length) stack.at(-1).boxes[/caption="([^"]*)"/.exec(s)[1].trim()] = /value="CHECKED"/.test(s);
-  }
+// {"table,row,col": {caption: checked}} for each cell of an HWPX file that holds check-box controls. Read by the same code
+// the agent uses, so both number the tables as rhwp does: a table inside a cell has no number, and its boxes no address.
+export function readControls(f, tables) {
+  const out = {}; if (!f.endsWith('.hwpx')) return out;
+  for (const b of controlBoxes(f, (tables ?? readTables(f).tables).map((t, i) => ({ ...t, index: t.index ?? i })))) (out[b.cell] ??= {})[b.caption] = b.on;
   return out;
 }
 

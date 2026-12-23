@@ -76,6 +76,13 @@ F4 and F4b change the tool set, so each has its own row. "All" is F1, F2, F3, F4
 3. `form_tick_box` says when a box is a printed character and which tool changes it. It also answers to the name with rhwp's prefix.
 4. The note about inner tables says that their empty cells can't be filled, and that the content belongs in the text of the outer cell.
 
+"All 3" is All 2 with repairs for faults that an independent check of the switches found with invented tables and a stand-in model:
+
+1. F1 reads a printed unit or placeholder beside a field name (`명`, `- -`, `@`, `~`) as a place to write. A printed text that can be a default value is left undecided, and a write there goes through.
+2. F1 knows the form before it judges a write, also when the model opens and writes in one message.
+3. F3 looks for the file under the name the task gives, and reports changes made after the last save.
+4. F7 ends a run at the sixth identical call with a file. If none was saved, the agent saves the document as the model's own calls left it, and the trace says so in `form.check.saved_by_agent`.
+
 ## What the switches changed
 
 The five development forms, the same limits as v0. On Haiku, v0 was run again in the same batch, so its row differs from the first table.
@@ -84,14 +91,14 @@ Claude Haiku 5.5, five runs a form:
 
 | Version | Runs | Required cells right | Fully right runs | Labels and instructions changed in the files | No file | Median time | Median input tokens |
 |---|---|---|---|---|---|---|---|
-| v0 | 25 | 315 of 410 (77%) | 2 | 40 | 1 | 30 s | 161k |
+| v0 | 25 | 318 of 410 (78%) | 2 | 40 | 1 | 30 s | 161k |
 | F1 | 25 | 352 of 410 (86%) | 7 | 0 | 1 | 32 s | 192k |
 | F2 | 25 | 315 of 410 (77%) | 3 | 33 | 3 | 26 s | 107k |
 | F3 | 25 | 356 of 410 (87%) | 4 | 35 | 0 | 29 s | 184k |
 | F4 | 25 | 341 of 410 (83%) | 0 | 28 | 1 | 30 s | 185k |
 | F4b | 25 | 352 of 410 (86%) | 6 | 35 | 1 | 30 s | 153k |
 | F5 | 25 | 335 of 410 (82%) | 2 | 28 | 1 | 31 s | 167k |
-| F7 | 25 | 334 of 410 (81%) | 1 | 34 | 1 | 28 s | 154k |
+| F7 | 25 | 337 of 410 (82%) | 1 | 34 | 1 | 28 s | 154k |
 | All | 25 | 399 of 410 (97%) | 12 | 8 | 0 | 30 s | 179k |
 
 Qwen4 35B A3B on 16 vCPU. F2 alone ran on `seoul-park` and `farm-story` only, for as long as the box lasted:
@@ -105,7 +112,7 @@ Qwen4 35B A3B on 16 vCPU. F2 alone ran on `seoul-park` and `farm-story` only, fo
 Fully right means every required cell is right and no other cell was written wrongly. The key for `seoul-park` leaves out the timetable inside its plan page, and no run of any version has filled it.
 
 - With all switches, fully right runs go from 2 to 12 of 25 on Haiku and from 2 to 16 of 25 on Qwen4.
-- F1 and F4b each repair particular cells: the long answers that went on top of printed instructions, and the check boxes that are form controls. F3 ends the runs that stop without saving.
+- F1 and F4b each repair particular cells: the long answers that went on top of printed instructions, and the check boxes that are form controls. F3's list made two Haiku runs of All save a file they had not saved.
 - F4, F5 and F7 alone show no gain that 25 runs can tell from chance. One run without a file costs up to 26 cells, so totals swing.
 - With all switches, two Qwen4 runs still saved nothing. One repeated a search for a □ that is not text. The other reached the 900-second limit while it worked on the timetable. A third reached the limit after it had overwritten answers that were right.
 - With all switches, Haiku gets the plan cell of `seoul-park` wrong in 5 of 5 runs, more often than v0. It points to the timetable, and the timetable stays almost empty.
@@ -121,7 +128,7 @@ A real applicant's form has no answer key. The `form.check.*` attributes are com
 | v0, three models | 1064 | 292 | 204 | 88 | 7 of 772 |
 | v0, Haiku again | 463 | 91 | 60 | 31 | 6 of 372 |
 | All switches, Haiku | 468 | 47 | 8 | 39 | 4 of 421 |
-| All switches, Qwen4 | 458 | 52 | 9 | 43 | 8 of 406 |
+| All switches, Qwen4 | 460 | 54 | 9 | 45 | 9 of 406 |
 
 The Sentry monitor watches `form.check.alert`: a write over a label or instruction, no file, a file equal to the blank form, or a run that ended on the output limit or the time limit. `sentry/monitor.json` is its definition. Its window is one hour, because Sentry places a span at its start time and a run may take 15 minutes. `docs/attributes.md` lists every attribute and says which ones need a key.
 

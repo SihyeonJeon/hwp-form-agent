@@ -1,0 +1,30 @@
+{
+ "id": "d5-all2-claude-haiku-5-5-seoul-park-r2",
+ "batch": "d5",
+ "version": "all2",
+ "fixes": [
+  "F1",
+  "F2",
+  "F3",
+  "F4B",
+  "F5",
+  "F7",
+  "W"
+ ],
+ "model": "claude-haiku-5-5",
+ "form": "seoul-park",
+ "split": "dev",
+ "repeat": 2,
+ "ext": "hwp",
+ "serving": "anthropic-api",
+ "model_settings": null,
+ "key_sha256": "e99fa67527a58b6f827388e08707694d36ae9765709d7a3da24c13e672a1a643",
+ "brief_sha256": "14330f3a99daa01cd21fe0e02fcfdce9d26aeec6bba1de98a0ace9b63e6e3af2",
+ "commit": "dcd730bf572151ce5f15ab8306c2e35ae185f9d8",
+ "started": "2026-12-23T19:22:09.260Z",
+ "task": "form.hwp는 신청 양식입니다. 첨부한 brief.md의 내용으로 이 양식을 빠짐없이 작성해서 filled.hwp로 저장해 주세요.",
+ "conversation": "d5-all2-claude-haiku-5-5-seoul-park-r2",
+ "seconds": 28.13,
+ "exit": 0,
+ "time_limit": 900
+}

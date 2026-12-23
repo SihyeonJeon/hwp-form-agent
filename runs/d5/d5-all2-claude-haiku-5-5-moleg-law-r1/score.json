@@ -1,0 +1,112 @@
+{
+ "run": "d5-all2-claude-haiku-5-5-moleg-law-r1",
+ "model_calls": 7,
+ "tool_calls": 19,
+ "refused": 5,
+ "longest_repeat": 1,
+ "tokens_in": 73604,
+ "tokens_in_uncached": 16,
+ "tokens_out": 5199,
+ "last_stop": "stop",
+ "closing": "Saved to `/work/runs/d5/d5-all2-claude-haiku-5-5-moleg-law-r1/filled.hwp`.\n\nFilled from brief.md:\n- **제목, 이름, 전화번호, 이메일, 정비 대상 법령, 법령 소관 부처** — 입력 완료\n- **현행 법령·제도 / 문제점** — 제7조 신고 서류 6종, 처리 기간 15일, 도면 비용 20만 원, 목록 재제출 문제 정리\n- **구체적 개선방안 / 법령 개선안** — 50개 이하 대여소는 신고서 1종만 제출, 제7조 제3항 신설 문구 포함\n- **기대효과** — 서류 6종→1종, 도면 비용 절감, 처리 기간 15일→3일 예상\n- **참고자료** — 시행규칙 제7조, 2026년 3월 신고 서류\n\nNotes:\n- 양식의 \"예시\" 안내 문구와 빈 \"현행/개선안\" 조문 표는 제가 채운 셀 안의 본문으로 대체됐습니다. 현행/개선안을 나란히 보여주는 표가 아니라 텍스트로 제시했으니, 공식 제출 전 표 형식을 원하시면 말씀해 주세요.\n- 긴 항목은 칸보다 길어 한 칸 안에 줄 바꿈 없이 이어 쓰였습니다(시스템 제약). 저장 후 해당 페이지가 제대로 보이는지 한글 프로그램에서 확인해 보시길 권합니",
+ "saved": true,
+ "required": 10,
+ "right": 10,
+ "wrong": {},
+ "wrong_written": 0,
+ "cells": [
+  {
+   "cell": "0,1,0",
+   "role": "answer",
+   "field": "제목",
+   "verdict": "right",
+   "value": "* 제목: 생활물품 대여소 신고를 한 장으로 줄이기",
+   "changed": true,
+   "chars": 28
+  },
+  {
+   "cell": "0,3,1",
+   "role": "answer",
+   "field": "이름",
+   "verdict": "right",
+   "value": "김예시",
+   "changed": true,
+   "chars": 3
+  },
+  {
+   "cell": "0,4,1",
+   "role": "answer",
+   "field": "전화번호",
+   "verdict": "right",
+   "value": "010-0000-1111",
+   "changed": true,
+   "chars": 13
+  },
+  {
+   "cell": "0,4,3",
+   "role": "answer",
+   "field": "이메일",
+   "verdict": "right",
+   "value": "example@example.org",
+   "changed": true,
+   "chars": 19
+  },
+  {
+   "cell": "0,5,1",
+   "role": "answer",
+   "field": "정비 대상 법령",
+   "verdict": "right",
+   "value": "생활물품 공유 촉진법 시행규칙",
+   "changed": true,
+   "chars": 16
+  },
+  {
+   "cell": "0,6,1",
+   "role": "answer",
+   "field": "법령 소관 부처",
+   "verdict": "right",
+   "value": "행정안전부",
+   "changed": true,
+   "chars": 5
+  },
+  {
+   "cell": "0,10,0",
+   "role": "answer",
+   "field": "현황 및 문제",
+   "verdict": "right",
+   "value": "◦ 현행 법령ㆍ제도의 구체적 내용 - 「생활물품 공유 촉진법 시행규칙」 제7조에 따라 공구나 캠핑 용품 등을 빌려주는 생활물품 대여소를 열려면 구청에 신고해야 하며, 신고 시 신고서, 시설 도면, 물품 목록, 보험 증서, 신분증 사본, 건물 사용 승낙서까지 서류 6종을 종이로 제출해야 합니다. 처리 기간은 15일입니다. ◦ 법령 운영상의 문제점 또는 한계 - 물품이 30개도 안 되는 주민 모임도 큰 업체와 똑같은 서류를 내야 합니다. 시설 도면은 전문가에게 맡겨 한 번에 20만 원 정도가 들고, 물품이 하나 바뀔 때마다 목록을 다시 내야 합니다. 실제로 우리 모임은 서류를 세 번 고쳐 내느라 문을 두 달 늦게 열었습니다.",
+   "changed": true,
+   "chars": 351
+  },
+  {
+   "cell": "0,12,0",
+   "role": "answer",
+   "field": "개선안",
+   "verdict": "right",
+   "value": "◦ 구체적 개선방안 - 대여 물품이 50개 이하인 소규모 대여소는 신고서 한 장만 내도록 하고, 건물 정보와 신분 확인은 구청이 행정정보 공동이용으로 직접 확인하도록 합니다. 물품 목록은 매번 제출하지 않고 1년에 한 번만 온라인으로 고치도록 합니다. ◦ 개선방법(조문수정/삭제/신설 등) 및 법령 개선안 - 제7조에 제3항을 신설합니다. ・신설(제7조제3항): 대여 물품이 50개 이하인 경우에는 제1항의 첨부서류를 내지 아니할 수 있다.",
+   "changed": true,
+   "chars": 246
+  },
+  {
+   "cell": "0,14,0",
+   "role": "answer",
+   "field": "기대효과",
+   "verdict": "right",
+   "value": "- 제출 서류가 6종에서 1종(신고서)으로 줄고, 도면 작성 비용 약 20만 원이 들지 않게 됩니다. 처리 기간은 15일에서 3일로 줄어들 것으로 기대합니다. - 구청이 행정정보를 직접 확인하므로 공무원이 종이 서류를 검토하는 시간이 줄어 행정 효율성이 높아집니다. - 물품 목록을 1년에 한 번만 온라인으로 고치게 되어 소규모 주민 모임의 행정 부담이 크게 완화됩니다.",
+   "changed": true,
+   "chars": 207
+  },
+  {
+   "cell": "0,16,0",
+   "role": "answer",
+   "field": "참고자료",
+   "verdict": "right",
+   "value": "- 생활물품 공유 촉진법 시행규칙 제7조 - 우리 모임이 2026년 3월에 제출한 대여소 신고 서류",
+   "changed": true,
+   "chars": 55
+  }
+ ],
+ "right_after_reading": 10,
+ "literal_line_breaks": 0,
+ "same_grid": true
+}

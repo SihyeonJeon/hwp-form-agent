@@ -6,25 +6,25 @@ Runs: runs/e1, version all. Replayed from the logs with bench/checks.mjs; no run
 
 ### By call
 
-677 accepted write calls: 458 judged, 219 left out of right and wrong (partial 73, no cell changed 146, not scored 0).
+677 accepted write calls: 460 judged, 217 left out of right and wrong (partial 73, no cell changed 144, not scored 0).
 
-| Key-free check | Wrong, flagged | Wrong, missed | Right, flagged | Right, all | N | Left out, flagged (of 219) |
+| Key-free check | Wrong, flagged | Wrong, missed | Right, flagged | Right, all | N | Left out, flagged (of 217) |
 |---|---|---|---|---|---|---|
-| Wrote over a printed label or instruction | 0 | 52 | 0 | 406 | 458 | 0 |
-| Replacement matched nothing | 0 | 52 | 0 | 406 | 458 | 109 |
-| Call changed no cell | 5 | 47 | 7 | 406 | 458 | 146 |
-| A printed hint is still in the cell | 4 | 48 | 1 | 406 | 458 | 19 |
-| Longer than the limit printed in the cell | 0 | 52 | 0 | 406 | 458 | 0 |
-| Typed text into a cell whose answer is a check-box control | 0 | 52 | 0 | 406 | 458 | 0 |
-| Any of these | 9 | 43 | 8 | 406 | 458 | 165 |
-| One replacement changed more than 3 cells | 3 | 49 | 0 | 406 | 458 | 0 |
-| Any of the seven | 11 | 41 | 8 | 406 | 458 | 165 |
+| Wrote over a printed label or instruction | 0 | 54 | 0 | 406 | 460 | 0 |
+| Replacement matched nothing | 0 | 54 | 0 | 406 | 460 | 109 |
+| Call changed no cell | 5 | 49 | 8 | 406 | 460 | 144 |
+| A printed hint is still in the cell | 4 | 50 | 1 | 406 | 460 | 19 |
+| Longer than the limit printed in the cell | 0 | 54 | 0 | 406 | 460 | 0 |
+| Typed text into a cell whose answer is a check-box control | 0 | 54 | 0 | 406 | 460 | 0 |
+| Any of these | 9 | 45 | 9 | 406 | 460 | 163 |
+| One replacement changed more than 3 cells | 5 | 49 | 0 | 406 | 460 | 0 |
+| Any of the seven | 13 | 41 | 9 | 406 | 460 | 163 |
 
 Wrong calls by kind, and how many of each a key-free check marks:
 
 | Kind (from the key) | Wrong calls | Marked without a key | Only the key shows it |
 |---|---|---|---|
-| wrong content | 38 | 4 | 34 |
+| wrong content | 40 | 6 | 34 |
 | unchanged | 6 | 4 | 2 |
 | hint left | 4 | 2 | 2 |
 | reserved overwritten | 4 | 1 | 3 |

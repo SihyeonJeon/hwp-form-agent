@@ -42,15 +42,15 @@ Cells changed in the saved files. A call that changed nothing leaves no cell, so
 
 | Key-free check | Wrong, flagged | Wrong, missed | Right, flagged | Right, all | N |
 |---|---|---|---|---|---|
-| Wrote over a printed label or instruction | 31 | 42 | 0 | 315 | 388 |
-| Replacement matched nothing | 0 | 73 | 0 | 315 | 388 |
-| Call changed no cell | 0 | 73 | 0 | 315 | 388 |
-| A printed hint is still in the cell | 4 | 69 | 1 | 315 | 388 |
-| Longer than the limit printed in the cell | 0 | 73 | 0 | 315 | 388 |
-| Typed text into a cell whose answer is a check-box control | 13 | 60 | 0 | 315 | 388 |
-| Any of these | 48 | 25 | 1 | 315 | 388 |
-| One replacement changed more than 3 cells | 0 | 73 | 0 | 315 | 388 |
-| Any of the seven | 48 | 25 | 1 | 315 | 388 |
+| Wrote over a printed label or instruction | 31 | 39 | 0 | 318 | 388 |
+| Replacement matched nothing | 0 | 70 | 0 | 318 | 388 |
+| Call changed no cell | 0 | 70 | 0 | 318 | 388 |
+| A printed hint is still in the cell | 4 | 66 | 1 | 318 | 388 |
+| Longer than the limit printed in the cell | 0 | 70 | 0 | 318 | 388 |
+| Typed text into a cell whose answer is a check-box control | 13 | 57 | 0 | 318 | 388 |
+| Any of these | 48 | 22 | 1 | 318 | 388 |
+| One replacement changed more than 3 cells | 0 | 70 | 0 | 318 | 388 |
+| Any of the seven | 48 | 22 | 1 | 318 | 388 |
 
 ### By run
 
