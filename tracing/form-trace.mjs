@@ -36,7 +36,7 @@ export default function formTrace(pi) {
   const free = { roles: cellRoles(originalTables(run.form)), blank: original, boxes: originalBoxes(run.form) }, note = (globalThis.__formFixes ??= { refused: new Map(), raw: new Map() });
   const scope = getGlobalScope(), calls = new Map();
   let live = [], last, repeat = 0, longest = 0, count = 0, refused = 0, scored = false, lastStop;
-  const verdicts = {}, shadow = rhwpProcess(RHWP, run.dir, 'mirror'), blankPages = pageCount(`${run.dir}/form.${run.ext}`); let pages = blankPages, unmatched = 0, overflowed = 0, repeats = 0, closing = '', over = 0, checksHit = 0, compactions = 0;
+  const verdicts = {}, shadow = rhwpProcess(RHWP, run.dir, 'mirror'), blankPages = pageCount(`${run.dir}/form.${run.ext}`); const pagesOf = {}; let unmatched = 0, overflowed = 0, repeats = 0, closing = '', over = 0, checksHit = 0, compactions = 0;
   // How many of the facts a cell needs its text holds. A replacement that adds one but not the last is `partial`.
   const facts = (k, text) => (key.cells[k]?.must ?? []).filter(m => new RegExp(m, 's').test(norm(text))).length;
   const short = n => n.replace(/^mcp__rhwp__/, '');
@@ -50,11 +50,11 @@ export default function formTrace(pi) {
   })));
 
   pi.on('tool_execution_start', safe(async e => {
-    clear(); const name = short(e.toolName), args = e.args ?? {}, before = pages; let same; const mine = note.refused.get(e.toolCallId);
+    clear(); const name = short(e.toolName), args = e.args ?? {}, before = pagesOf[args.docId] ?? blankPages; let after = before, same; const mine = note.refused.get(e.toolCallId);
     if (!mine && MIRRORED.includes(name)) {
       same = await shadow.call(name, args);
-      if (name === 'hwp_open' && same && !same.error) try { const { docId } = JSON.parse(same.text); docs[docId] = gridMap(JSON.parse((await shadow.call('hwp_doc_tables', { docId })).text)); } catch {}
-      if (EDITS.includes(name) && same && !same.error) try { pages = JSON.parse((await shadow.call('hwp_doc_info', { docId: args.docId })).text).pageCount ?? pages; } catch {}
+      if (name === 'hwp_open' && same && !same.error) try { const { docId, pageCount } = JSON.parse(same.text); pagesOf[docId] = pageCount; docs[docId] = gridMap(JSON.parse((await shadow.call('hwp_doc_tables', { docId })).text)); } catch {}
+      if (EDITS.includes(name) && same && !same.error) try { after = pagesOf[args.docId] = JSON.parse((await shadow.call('hwp_doc_info', { docId: args.docId })).text).pageCount ?? before; } catch {}
       // A replacement names no cell, so the cells it changed are read from the mirror and judged one by one.
       if (name === 'hwp_doc_replace_text' && same && !same.error) try {
         const current = cellsOf(args.docId), now = gridMap(JSON.parse((await shadow.call('hwp_doc_tables', { docId: args.docId })).text));
@@ -64,7 +64,7 @@ export default function formTrace(pi) {
     // pi starts every call of a message before the first one ends, so a cell's text before and after belongs to the start.
     let was; if (name === 'hwp_doc_set_cell') { const k = `${args.table},${args.row},${args.col}`, current = cellsOf(args.docId); was = current[k]; if (same && !same.error) current[k] = String(args.text ?? ''); }
     const s = JSON.stringify([e.toolName, e.args]); repeat = s === last ? repeat + 1 : 1; last = s; longest = Math.max(longest, repeat); count++; if (repeat > 1) repeats++;
-    calls.set(e.toolCallId, { args, repeat, same, before, after: pages, mine, was });
+    calls.set(e.toolCallId, { args, repeat, same, before, after, mine, was });
   }));
 
   pi.on('tool_execution_end', safe(e => {
@@ -96,7 +96,7 @@ export default function formTrace(pi) {
         attrs['form.write.changed'] = yes(norm(old) !== norm(args.text)); attrs['form.write.overflow'] = yes(out.overflow?.length); attrs['form.write.changed_pages'] = out.changedPages?.length; if (out.overflow?.length) overflowed++;
         verdicts[attrs['form.write.verdict']] = (verdicts[attrs['form.write.verdict']] ?? 0) + 1;
       }
-    } else if (name === 'hwp_doc_replace_text' && done) { try { attrs['form.replace.count'] = JSON.parse(text).replacedCount; } catch {}
+    } else if (name === 'hwp_doc_replace_text' && done) { try { const r = JSON.parse(text); attrs['form.replace.count'] = r.replacedCount; attrs['form.write.changed_pages'] = r.changedPages?.length; } catch {}
       const cells = same?.cells ?? []; const wrong = cells.find(c => !['right', 'partial'].includes(c.verdict)) ?? cells.find(c => c.verdict === 'partial');
       Object.assign(attrs, { 'form.write.cells': cells.length, 'form.write.cell': cells[0]?.cell, 'form.write.role': (wrong ?? cells[0])?.role, 'form.write.verdict': !cells.length ? 'no_cell_changed' : wrong?.verdict ?? 'right' });
       verdicts[attrs['form.write.verdict']] = (verdicts[attrs['form.write.verdict']] ?? 0) + 1;
