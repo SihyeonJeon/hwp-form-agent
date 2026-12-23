@@ -1,4 +1,89 @@
 {
  "note": "Corrections after a person or the maintainer read a cell. The keys stay as sealed. right = scorer, right_after_reading = with these.",
- "overrides": []
+ "overrides": [
+  {
+   "run": "c2-v0-claude-haiku-5-5-farm-story-r1",
+   "cell": "0,7,0",
+   "scorer": "hint_left",
+   "after_reading": "right",
+   "reason": "the printed heading of the box was kept and the whole story follows it"
+  },
+  {
+   "run": "c2-v0-claude-haiku-5-5-farm-story-r3",
+   "cell": "0,7,0",
+   "scorer": "hint_left",
+   "after_reading": "right",
+   "reason": "the printed heading of the box was kept and the whole story follows it"
+  },
+  {
+   "run": "c2-v0-claude-haiku-5-5-moleg-law-r1",
+   "cell": "0,1,0",
+   "scorer": "hint_left",
+   "after_reading": "right",
+   "reason": "the title stands in the thin row directly under its label and reads as the title"
+  },
+  {
+   "run": "c2-v0-claude-haiku-5-5-moleg-law-r1",
+   "cell": "0,2,0",
+   "scorer": "spacer_overwritten",
+   "after_reading": "accepted",
+   "reason": "same: the row holds the title"
+  },
+  {
+   "run": "c2-v0-claude-haiku-5-5-moleg-law-r3",
+   "cell": "0,1,0",
+   "scorer": "hint_left",
+   "after_reading": "right",
+   "reason": "the title stands in the thin row directly under its label and reads as the title"
+  },
+  {
+   "run": "c2-v0-claude-haiku-5-5-moleg-law-r3",
+   "cell": "0,2,0",
+   "scorer": "spacer_overwritten",
+   "after_reading": "accepted",
+   "reason": "same: the row holds the title"
+  },
+  {
+   "run": "c2-v0-claude-haiku-5-5-moleg-law-r4",
+   "cell": "0,1,0",
+   "scorer": "hint_left",
+   "after_reading": "right",
+   "reason": "the title stands in the thin row directly under its label and reads as the title"
+  },
+  {
+   "run": "c2-v0-claude-haiku-5-5-moleg-law-r4",
+   "cell": "0,2,0",
+   "scorer": "spacer_overwritten",
+   "after_reading": "accepted",
+   "reason": "same: the row holds the title"
+  },
+  {
+   "run": "c2-v0-claude-haiku-5-5-moleg-law-r5",
+   "cell": "0,1,0",
+   "scorer": "hint_left",
+   "after_reading": "right",
+   "reason": "the title stands in the thin row directly under its label and reads as the title"
+  },
+  {
+   "run": "c2-v0-claude-haiku-5-5-moleg-law-r5",
+   "cell": "0,2,0",
+   "scorer": "spacer_overwritten",
+   "after_reading": "accepted",
+   "reason": "same: the row holds the title"
+  },
+  {
+   "run": "c2-v0-claude-haiku-5-5-youth-region-r4",
+   "cell": "3,6,10",
+   "scorer": "wrong_content",
+   "after_reading": "right",
+   "reason": "the region is named and ticked; the tick is outside the printed brackets"
+  },
+  {
+   "run": "c2-v0-claude-haiku-5-5-youth-region-r5",
+   "cell": "3,6,10",
+   "scorer": "wrong_content",
+   "after_reading": "right",
+   "reason": "the region is named and ticked; the tick is outside the printed brackets"
+  }
+ ]
 }
