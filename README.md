@@ -69,6 +69,13 @@ Each switch is off in v0 and was run alone, then with the others. The rules in t
 
 F4 and F4b change the tool set, so each has its own row. "All" is F1, F2, F3, F4b, F5 and F7.
 
+"All 2" is All with four changes of wording, each from a failure in the runs of All:
+
+1. A search for the caption of a check-box control gets the name of `form_tick_box` and the cell in its answer.
+2. A run that repeats one call is told to save first, and it isn't ended while no file is saved.
+3. `form_tick_box` says when a box is a printed character and which tool changes it. It also answers to the name with rhwp's prefix.
+4. The note about inner tables says that their empty cells can't be filled, and that the content belongs in the text of the outer cell.
+
 ## What the switches changed
 
 The five development forms, the same limits as v0. On Haiku, v0 was run again in the same batch, so its row differs from the first table.
@@ -116,7 +123,7 @@ A real applicant's form has no answer key. The `form.check.*` attributes are com
 | All switches, Haiku | 468 | 47 | 8 | 39 | 4 of 421 |
 | All switches, Qwen4 | 458 | 52 | 9 | 43 | 8 of 406 |
 
-The Sentry monitor watches `form.check.alert`: a write over a label or instruction, no file, a file equal to the blank form, or a run that ended on the output limit. `sentry/monitor.json` is its definition. Its window is one hour, because Sentry places a span at its start time and a run may take 15 minutes. `docs/attributes.md` lists every attribute and says which ones need a key.
+The Sentry monitor watches `form.check.alert`: a write over a label or instruction, no file, a file equal to the blank form, or a run that ended on the output limit or the time limit. `sentry/monitor.json` is its definition. Its window is one hour, because Sentry places a span at its start time and a run may take 15 minutes. `docs/attributes.md` lists every attribute and says which ones need a key.
 
 ## Forms
 

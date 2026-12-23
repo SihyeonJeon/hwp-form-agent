@@ -6,6 +6,11 @@
 //   F4B a tool that ticks check boxes which are form controls in an HWPX file
 //   F5  names the cells that hold another table, and says what to use for the inner one
 //   F7  a replacement that matches or changes nothing is a failure; identical calls in a row are stopped
+//   W   four changes of wording in the switches above, kept apart so that version `all` stays as it was measured:
+//       W1  F7's failure names form_tick_box when the searched text is the caption of a check-box control
+//       W2  F7 asks for a save, and doesn't end the run, while no file is saved
+//       W3  form_tick_box says when a box is a printed character and what to use; it also answers to the name with rhwp's prefix
+//       W4  F5's note says that empty cells of an inner table can't be filled, and where that content goes
 // (F4, showing rhwp's own hwp_set_checkbox, is a line in the version file's tool list.)
 import { execFile } from 'node:child_process';
 import { existsSync } from 'node:fs';
@@ -22,7 +27,7 @@ const where = k => { const [t, r, c] = k.split(','); return `표 ${t} (행 ${r},
 const tablesOf = f => new Promise((ok, no) => execFile(RHWP, ['export-tables', f, '--json'], { encoding: 'utf8', maxBuffer: 1 << 26 }, (e, out) => (e ? no(e) : ok(JSON.parse(out)))));
 const gridOf = d => Object.fromEntries(d.tables.flatMap((t, i) => t.cells.map(c => [`${t.index ?? i},${c.row},${c.col}`, c.text])));
 const ROLE_LEGEND = 'role 뜻: label = 인쇄된 항목 이름, instruction = 인쇄된 안내문 (둘 다 쓰면 거부됨). answer = 답을 쓸 빈칸. hint = 답을 쓸 칸이며 안내 글이나 빈 자리 표시가 인쇄되어 있음: 안내 글은 답으로 바꾸고, 콜론(:) 앞의 항목 이름과 목록의 소제목은 남긴 채 그 뒤에 답을 씀. space = 간격용 빈칸. role이 없으면 판단하지 못한 칸.';
-const nestedNote = d => { const at = d.tables.flatMap((t, i) => t.cells.filter(c => c.nested?.length).map(c => `표 ${t.index ?? i} (행 ${c.row}, 열 ${c.col})`)); return at.length && `다른 표가 안에 들어 있는 칸은 ${at.join(', ')}뿐임. 그 안쪽 표에는 번호가 없어서 거기 인쇄된 글자만 hwp_doc_replace_text의 find에 넣어 바꿈. 나머지 칸은 모두 표 번호, 행, 열로 hwp_doc_set_cell에 쓸 수 있음.`; };
+const nestedNote = (d, w) => { const at = d.tables.flatMap((t, i) => t.cells.filter(c => c.nested?.length).map(c => `표 ${t.index ?? i} (행 ${c.row}, 열 ${c.col})`)); return at.length && `다른 표가 안에 들어 있는 칸은 ${at.join(', ')}뿐임. 그 안쪽 표에는 번호가 없어서 거기 인쇄된 글자만 hwp_doc_replace_text의 find에 넣어 바꿈.${w ? ' 안쪽 표의 빈칸은 채울 수 없으니, 거기 들어갈 내용은 그 표를 담은 칸의 글에 씀.' : ''} 나머지 칸은 모두 표 번호, 행, 열로 hwp_doc_set_cell에 쓸 수 있음.`; };
 const roleName = x => ({ gap: 'space', unsure: undefined, answer: x?.hint ? 'hint' : 'answer' })[x?.role] ?? (isPrinted(x?.role) ? x.role : undefined);
 
 export default function fixes(pi) {
@@ -36,6 +41,7 @@ export default function fixes(pi) {
     if (blank) return; file = resolve(cwd, path); const d = await tablesOf(file); roles = cellRoles(d); blank = gridOf(d); if (has('F4B')) boxes = controlBoxes(file, d.tables);
   }
   function refusal(name, args) {
+    if (has('W') && has('F7') && streak >= 3 && name !== 'hwp_doc_save' && !(saved && existsSync(saved))) return { kind: 'repeated_call', reason: `거부: 똑같은 호출이 ${streak}번 이어졌고 결과는 달라지지 않습니다. 저장한 파일이 아직 없으니 지금까지 쓴 내용을 먼저 hwp_doc_save로 저장하고, 그다음에 다른 방법을 쓰세요.` };
     if (has('F7') && streak >= 3) return { kind: 'repeated_call', reason: `거부: 똑같은 호출이 ${streak}번 이어졌고 결과는 달라지지 않습니다. 다른 방법을 쓰거나, 남은 일이 없으면 저장하고 마치세요.`, terminate: streak >= 6 };
     if (!blank) return;
     const printed = (k, text) => { const x = roles[k]; return { kind: 'printed_cell', reason: `거부: ${where(k)}은 양식에 인쇄된 ${x.role === 'label' ? '항목 이름' : '안내문'}('${cut(blank[k])}')이라 바꾸지 않습니다.${text ?? ''}${x.answer ? ` 이 항목의 답은 ${where(x.answer)}에 씁니다.` : ''}` }; };
@@ -58,7 +64,7 @@ export default function fixes(pi) {
 
   const mark = (t, c) => { const k = `${t.index},${c.row},${c.col}`; return { role: has('F1') ? roleName(roles[k]) : undefined, boxes: boxes.filter(b => b.cell === k).map(b => `${ticks.get(`${k} ${b.caption}`) ?? b.on ? '☑' : '□'} ${b.caption}`) }; };
   const rows = (t, head, pad = '') => t.cells.flatMap(c => { const m = head ? mark(t, c) : { boxes: [] }; return [`${pad}[${c.row},${c.col}${c.rowSpan > 1 || c.colSpan > 1 ? ` ${c.rowSpan}x${c.colSpan}` : ''}]${m.role ? ` <${m.role}>` : ''} ${c.text.replace(/\n\s*\n/g, '\n').replace(/^\n+|\s+$/g, '')}${m.boxes.length ? ` (체크 상자: ${m.boxes.join(' ')})` : ''}`, ...(c.nested ?? []).flatMap(n => [`${pad}  칸 안의 표 (번호 없음)`, ...rows(n, false, `${pad}  `)])]; });
-  const notes = d => [has('F1') && ROLE_LEGEND, has('F5') && nestedNote(d), has('F4B') && boxes.length && '체크 상자가 있는 칸은 form_tick_box로 표시함.'].filter(Boolean);
+  const notes = d => [has('F1') && ROLE_LEGEND, has('F5') && nestedNote(d, has('W')), has('F4B') && boxes.length && '체크 상자가 있는 칸은 form_tick_box로 표시함.'].filter(Boolean);
   function tables(d) {
     d.tables.forEach((t, i) => { t.index ??= i; }); const n = notes(d);
     if (has('F2')) return [...n, '형식: [행,열 세로칸수x가로칸수] 칸의 글. 표 번호, 행, 열은 0부터.', ...d.tables.flatMap(t => [`표 ${t.index} (${t.rows}행 ${t.cols}열)`, ...rows(t, true)])].join('\n');
@@ -78,6 +84,8 @@ export default function fixes(pi) {
     } finally { p.stop(); }
     return done;
   };
+  // The text without box marks and spaces, when captions of the form's check-box controls are all it holds.
+  const captionsIn = find => { let rest = norm(String(find).replace(/[□☐■☑☒▣✓✔√]/g, ' ')).replaceAll(' ', ''); const hit = []; if (rest) for (const b of [...boxes].sort((x, y) => y.caption.length - x.caption.length)) { const c = norm(b.caption).replaceAll(' ', ''); if (c && rest.includes(c)) { hit.push(b); rest = rest.replace(c, ''); } } return rest ? [] : hit; };
   const ticksOf = done => [...ticks.keys()].map(id => { const [k, ...c] = id.split(' '); return `${where(k)} '${c.join(' ')}' ${done.includes(id) ? '표시됨' : '표시 실패'}`; }).join(', ');
 
   pi.on('tool_result', async (e, ctx) => {
@@ -86,6 +94,7 @@ export default function fixes(pi) {
     note.raw.set(e.toolCallId, text); const say = (t, isError = false) => ({ content: [{ type: 'text', text: t }], isError });
     if (name === 'hwp_open') { try { await learn(e.input.path, ctx.cwd); } catch {} return has('F2') ? say(`열림: docId ${d.docId}, ${d.pageCount}쪽`) : undefined; }
     if (name === 'hwp_doc_tables') return on.has('F1') || on.has('F2') || on.has('F5') || on.has('F4B') ? say(tables(d)) : undefined;
+    if (name === 'hwp_doc_replace_text' && has('W') && has('F7') && has('F4B') && d.replacedCount === 0) { const hit = captionsIn(e.input.find); if (hit.length) return say(`실패: 바뀐 곳이 없습니다. '${exact(e.input.find)}'은 문서의 글자가 아니라 체크 상자의 이름입니다. form_tick_box로 표시하세요: ${hit.map(b => `${where(b.cell)} '${b.caption}'`).join(', ')}`, true); }
     if (name === 'hwp_doc_replace_text' && has('F7') && (d.replacedCount === 0 || e.input.find === e.input.replace)) return say(`실패: 바뀐 곳이 없습니다. ${d.replacedCount === 0 ? `문서에 '${exact(e.input.find)}'과 똑같은 글자가 없습니다. find는 문서에 있는 한 줄 안의 글자를 띄어쓰기까지 그대로 써야 합니다.` : 'find와 replace가 같습니다.'} 표의 칸이면 hwp_doc_set_cell로 쓸 수 있습니다.`, true);
     if (name === 'hwp_doc_save') { const out = resolve(ctx.cwd, e.input.output); saved = out; const done = await inTurn(() => applyTicks(out)), tail = ticks.size ? ` 체크 상자: ${ticksOf(done)}.` : ''; if (has('F2')) return say(`저장됨: ${e.input.output}.${tail}`); return tail ? say(JSON.stringify({ ...d, checkBoxes: tail.trim() })) : undefined; }
     if (!has('F2')) return;
@@ -95,17 +104,20 @@ export default function fixes(pi) {
     if (name === 'hwp_close') return say('닫힘.');
   });
 
-  if (has('F4B')) pi.registerTool({
+  const tickTool = {
     name: 'form_tick_box', label: 'form_tick_box', description: '표의 칸 안에 있는 체크 상자(양식 개체)를 표시하거나 지운다. hwp_doc_tables 결과에 체크 상자로 나오는 칸에만 쓴다. 표시는 hwp_doc_save로 저장한 파일에 들어간다. 모든 좌표는 0부터.',
     parameters: { type: 'object', properties: { table: { type: 'integer', minimum: 0, description: '표 번호' }, row: { type: 'integer', minimum: 0 }, col: { type: 'integer', minimum: 0 }, caption: { type: 'string', description: '체크 상자 옆 글 그대로' }, checked: { type: 'boolean', description: '기본 true. false면 표시를 지운다' } }, required: ['table', 'row', 'col', 'caption'] },
     async execute(id, a) {
       const k = `${a.table},${a.row},${a.col}`, here = boxes.filter(b => b.cell === k), b = here.find(b => norm(b.caption) === norm(a.caption));
+      if (!b && has('W') && !here.length && /[□☐]/.test(blank?.[k] ?? '')) throw new Error(`${where(k)}의 네모는 체크 상자가 아니라 인쇄된 글자입니다. hwp_doc_replace_text로 옆 글자까지 함께 찾아 바꾸세요. 칸의 글: '${exact(blank[k])}'`);
       if (!b) throw new Error(here.length ? `그 칸에 '${a.caption}' 상자가 없습니다. 선택지: ${here.map(b => b.caption).join(', ')}` : `${where(k)}에는 체크 상자가 없습니다.${boxes.length ? ` 체크 상자가 있는 칸: ${[...new Set(boxes.map(b => b.cell))].map(where).join(', ')}` : ' 이 양식의 네모는 글자입니다: hwp_doc_set_cell이나 hwp_doc_replace_text로 바꾸세요.'}`);
       ticks.set(`${k} ${b.caption}`, a.checked !== false); let tail = '저장할 때 파일에 들어갑니다.';
       if (saved) { const done = await inTurn(() => applyTicks(saved)); tail = done.includes(`${k} ${b.caption}`) ? '저장한 파일에도 넣었습니다.' : tail; }
       return { content: [{ type: 'text', text: `${where(k)} '${b.caption}' ${a.checked === false ? '지움' : '표시'}. ${tail}` }], details: {} };
     },
-  });
+  };
+  if (has('F4B')) pi.registerTool(tickTool);
+  if (has('F4B') && has('W')) pi.registerTool({ ...tickTool, name: 'mcp__rhwp__form_tick_box', label: 'mcp__rhwp__form_tick_box', description: 'form_tick_box와 같은 도구.' });
 
   if (has('F3')) pi.on('agent_before_settle', async e => {
     if (checked) return; checked = true; const list = [];

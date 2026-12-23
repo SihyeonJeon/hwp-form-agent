@@ -41,9 +41,9 @@
 
 | Attribute | Kind | Meaning |
 |---|---|---|
-| `form.check.alert`, `form.check.alert_reason` | key-free | `yes` when a write went over a label or instruction, no file was saved, the file equals the blank form, or the run ended on the output limit. The Sentry monitor (`sentry/monitor.json`) watches this |
+| `form.check.alert`, `form.check.alert_reason` | key-free | `yes` when a write went over a label or instruction, no file was saved, the file equals the blank form, or the run ended on the output limit or the time limit. The time limit was added after the `all` runs. The Sentry monitor (`sentry/monitor.json`) watches this |
 | `form.check.printed_over_writes`, `form.check.flagged_writes` | key-free | writes over printed cells; writes with any check fired |
-| `form.check.no_file`, `form.check.same_as_blank`, `form.check.output_limit` | key-free | the other three parts of the alert |
+| `form.check.no_file`, `form.check.same_as_blank`, `form.check.output_limit`, `form.check.time_limit` | key-free | the other four parts of the alert |
 | `form.check.printed_cells`, `form.check.hints_left`, `form.check.signs_empty` | key-free | in the saved file: printed cells changed, hints still there, signature lines without a name |
 | `form.check.asked_again` | key-free | points the final check (F3) handed back to the agent |
 | `form.stop`, `form.saved`, `form.closing`, `form.compactions` | key-free | how the run ended, whether a file exists, what the closing message claims, how often pi compacted the context |

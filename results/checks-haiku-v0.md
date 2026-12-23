@@ -17,6 +17,8 @@ Runs: runs/d4, version v0. Replayed from the logs with bench/checks.mjs; no run 
 | Longer than the limit printed in the cell | 2 | 89 | 0 | 372 | 463 | 0 |
 | Typed text into a cell whose answer is a check-box control | 17 | 74 | 0 | 372 | 463 | 0 |
 | Any of these | 60 | 31 | 6 | 372 | 463 | 45 |
+| One replacement changed more than 3 cells | 3 | 88 | 0 | 372 | 463 | 0 |
+| Any of the seven | 62 | 29 | 6 | 372 | 463 | 45 |
 
 Wrong calls by kind, and how many of each a key-free check marks:
 
@@ -28,7 +30,7 @@ Wrong calls by kind, and how many of each a key-free check marks:
 | label overwritten | 8 | 8 | 0 |
 | unchanged | 7 | 4 | 3 |
 | spacer overwritten | 5 | 0 | 5 |
-| wrong choice | 3 | 0 | 3 |
+| wrong choice | 3 | 2 | 1 |
 | empty | 3 | 0 | 3 |
 | hint left | 2 | 2 | 0 |
 | over limit | 2 | 2 | 0 |
@@ -47,6 +49,8 @@ Cells changed in the saved files. A call that changed nothing leaves no cell, so
 | Longer than the limit printed in the cell | 0 | 73 | 0 | 315 | 388 |
 | Typed text into a cell whose answer is a check-box control | 13 | 60 | 0 | 315 | 388 |
 | Any of these | 48 | 25 | 1 | 315 | 388 |
+| One replacement changed more than 3 cells | 0 | 73 | 0 | 315 | 388 |
+| Any of the seven | 48 | 25 | 1 | 315 | 388 |
 
 ### By run
 
@@ -61,5 +65,7 @@ Right means every required cell is right and nothing else was written.
 | Saved file: a label or instruction is changed | 5 | 18 | 0 | 2 | 25 |
 | Saved file: a printed hint is left | 10 | 13 | 0 | 2 | 25 |
 | Saved file: a signature line is empty | 7 | 16 | 0 | 2 | 25 |
-| Alert rule: any of the first four | 6 | 17 | 0 | 2 | 25 |
+| Alert rule of M2: any of the first four | 6 | 17 | 0 | 2 | 25 |
+| Run ended on the time limit | 0 | 23 | 0 | 2 | 25 |
+| Alert rule: the time limit too | 6 | 17 | 0 | 2 | 25 |
 

@@ -1,5 +1,5 @@
 {
- "note": "Runs left out of the tables, with the reason. Counted runs are b2 (Gemma 4 E4B), b2-8vcpu (Qwen4 on 8 vCPU, its own row), b3 (Qwen4 on 16 vCPU) and c1 with c2 (Claude Haiku 5.5) for v0, and d4 (Claude Haiku 5.5) and e1 (Qwen4 on 16 vCPU) for the switches.",
+ "note": "Runs left out of the tables, with the reason. Counted runs are b2 (Gemma 4 E4B), b2-8vcpu (Qwen4 on 8 vCPU, its own row), b3 (Qwen4 on 16 vCPU) and c1 with c2 (Claude Haiku 5.5) for v0, and d4 with d5 (Claude Haiku 5.5) and e1 with e2 (Qwen4 on 16 vCPU) for the switches.",
  "runs": [
   {
    "batch": "m1",

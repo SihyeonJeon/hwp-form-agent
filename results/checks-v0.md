@@ -17,6 +17,8 @@ Runs: runs/b2,runs/b3,runs/c1,runs/c2. Replayed from the logs with bench/checks.
 | Longer than the limit printed in the cell | 5 | 287 | 0 | 772 | 1064 | 0 |
 | Typed text into a cell whose answer is a check-box control | 39 | 253 | 0 | 772 | 1064 | 0 |
 | Any of these | 204 | 88 | 7 | 772 | 1064 | 206 |
+| One replacement changed more than 3 cells | 1 | 291 | 0 | 772 | 1064 | 0 |
+| Any of the seven | 205 | 87 | 7 | 772 | 1064 | 206 |
 
 Wrong calls by kind, and how many of each a key-free check marks:
 
@@ -32,7 +34,7 @@ Wrong calls by kind, and how many of each a key-free check marks:
 | over limit | 6 | 6 | 0 |
 | empty | 4 | 4 | 0 |
 | extra | 3 | 0 | 3 |
-| wrong choice | 2 | 0 | 2 |
+| wrong choice | 2 | 1 | 1 |
 | reserved overwritten | 1 | 0 | 1 |
 
 ### By cell
@@ -48,6 +50,8 @@ Cells changed in the saved files. A call that changed nothing leaves no cell, so
 | Longer than the limit printed in the cell | 2 | 160 | 0 | 654 | 816 |
 | Typed text into a cell whose answer is a check-box control | 24 | 138 | 0 | 654 | 816 |
 | Any of these | 118 | 44 | 1 | 654 | 816 |
+| One replacement changed more than 3 cells | 0 | 162 | 0 | 654 | 816 |
+| Any of the seven | 118 | 44 | 1 | 654 | 816 |
 
 ### By run
 
@@ -62,7 +66,9 @@ Right means every required cell is right and nothing else was written.
 | Saved file: a label or instruction is changed | 23 | 49 | 0 | 3 | 75 |
 | Saved file: a printed hint is left | 38 | 34 | 0 | 3 | 75 |
 | Saved file: a signature line is empty | 28 | 44 | 0 | 3 | 75 |
-| Alert rule: any of the first four | 47 | 25 | 0 | 3 | 75 |
+| Alert rule of M2: any of the first four | 47 | 25 | 0 | 3 | 75 |
+| Run ended on the time limit | 0 | 72 | 0 | 3 | 75 |
+| Alert rule: the time limit too | 47 | 25 | 0 | 3 | 75 |
 
 ## claude-haiku-5-5
 
@@ -79,6 +85,8 @@ Right means every required cell is right and nothing else was written.
 | Longer than the limit printed in the cell | 3 | 79 | 0 | 371 | 453 | 0 |
 | Typed text into a cell whose answer is a check-box control | 14 | 68 | 0 | 371 | 453 | 0 |
 | Any of these | 55 | 27 | 4 | 371 | 453 | 38 |
+| One replacement changed more than 3 cells | 1 | 81 | 0 | 371 | 453 | 0 |
+| Any of the seven | 56 | 26 | 4 | 371 | 453 | 38 |
 
 Wrong calls by kind, and how many of each a key-free check marks:
 
@@ -92,7 +100,7 @@ Wrong calls by kind, and how many of each a key-free check marks:
 | hint left | 4 | 4 | 0 |
 | label overwritten | 3 | 3 | 0 |
 | over limit | 3 | 3 | 0 |
-| wrong choice | 2 | 0 | 2 |
+| wrong choice | 2 | 1 | 1 |
 | extra | 1 | 0 | 1 |
 
 ### By cell
@@ -108,6 +116,8 @@ Cells changed in the saved files. A call that changed nothing leaves no cell, so
 | Longer than the limit printed in the cell | 1 | 55 | 0 | 328 | 384 |
 | Typed text into a cell whose answer is a check-box control | 12 | 44 | 0 | 328 | 384 |
 | Any of these | 37 | 19 | 1 | 328 | 384 |
+| One replacement changed more than 3 cells | 0 | 56 | 0 | 328 | 384 |
+| Any of the seven | 37 | 19 | 1 | 328 | 384 |
 
 ### By run
 
@@ -122,7 +132,9 @@ Right means every required cell is right and nothing else was written.
 | Saved file: a label or instruction is changed | 5 | 19 | 0 | 1 | 25 |
 | Saved file: a printed hint is left | 9 | 15 | 0 | 1 | 25 |
 | Saved file: a signature line is empty | 6 | 18 | 0 | 1 | 25 |
-| Alert rule: any of the first four | 9 | 15 | 0 | 1 | 25 |
+| Alert rule of M2: any of the first four | 9 | 15 | 0 | 1 | 25 |
+| Run ended on the time limit | 0 | 24 | 0 | 1 | 25 |
+| Alert rule: the time limit too | 9 | 15 | 0 | 1 | 25 |
 
 ## gemma-4-E4B-it
 
@@ -139,6 +151,8 @@ Right means every required cell is right and nothing else was written.
 | Longer than the limit printed in the cell | 0 | 41 | 0 | 6 | 47 | 0 |
 | Typed text into a cell whose answer is a check-box control | 0 | 41 | 0 | 6 | 47 | 0 |
 | Any of these | 32 | 9 | 0 | 6 | 47 | 21 |
+| One replacement changed more than 3 cells | 0 | 41 | 0 | 6 | 47 | 0 |
+| Any of the seven | 32 | 9 | 0 | 6 | 47 | 21 |
 
 Wrong calls by kind, and how many of each a key-free check marks:
 
@@ -161,6 +175,8 @@ Cells changed in the saved files. A call that changed nothing leaves no cell, so
 | Longer than the limit printed in the cell | 0 | 38 | 0 | 6 | 44 |
 | Typed text into a cell whose answer is a check-box control | 0 | 38 | 0 | 6 | 44 |
 | Any of these | 29 | 9 | 0 | 6 | 44 |
+| One replacement changed more than 3 cells | 0 | 38 | 0 | 6 | 44 |
+| Any of the seven | 29 | 9 | 0 | 6 | 44 |
 
 ### By run
 
@@ -175,7 +191,9 @@ Right means every required cell is right and nothing else was written.
 | Saved file: a label or instruction is changed | 9 | 16 | 0 | 0 | 25 |
 | Saved file: a printed hint is left | 20 | 5 | 0 | 0 | 25 |
 | Saved file: a signature line is empty | 12 | 13 | 0 | 0 | 25 |
-| Alert rule: any of the first four | 25 | 0 | 0 | 0 | 25 |
+| Alert rule of M2: any of the first four | 25 | 0 | 0 | 0 | 25 |
+| Run ended on the time limit | 0 | 25 | 0 | 0 | 25 |
+| Alert rule: the time limit too | 25 | 0 | 0 | 0 | 25 |
 
 ## qwen4-35b-a3b
 
@@ -192,6 +210,8 @@ Right means every required cell is right and nothing else was written.
 | Longer than the limit printed in the cell | 2 | 167 | 0 | 395 | 564 | 0 |
 | Typed text into a cell whose answer is a check-box control | 25 | 144 | 0 | 395 | 564 | 0 |
 | Any of these | 117 | 52 | 3 | 395 | 564 | 147 |
+| One replacement changed more than 3 cells | 0 | 169 | 0 | 395 | 564 | 0 |
+| Any of the seven | 117 | 52 | 3 | 395 | 564 | 147 |
 
 Wrong calls by kind, and how many of each a key-free check marks:
 
@@ -222,6 +242,8 @@ Cells changed in the saved files. A call that changed nothing leaves no cell, so
 | Longer than the limit printed in the cell | 1 | 67 | 0 | 320 | 388 |
 | Typed text into a cell whose answer is a check-box control | 12 | 56 | 0 | 320 | 388 |
 | Any of these | 52 | 16 | 0 | 320 | 388 |
+| One replacement changed more than 3 cells | 0 | 68 | 0 | 320 | 388 |
+| Any of the seven | 52 | 16 | 0 | 320 | 388 |
 
 ### By run
 
@@ -236,5 +258,7 @@ Right means every required cell is right and nothing else was written.
 | Saved file: a label or instruction is changed | 9 | 14 | 0 | 2 | 25 |
 | Saved file: a printed hint is left | 9 | 14 | 0 | 2 | 25 |
 | Saved file: a signature line is empty | 10 | 13 | 0 | 2 | 25 |
-| Alert rule: any of the first four | 13 | 10 | 0 | 2 | 25 |
+| Alert rule of M2: any of the first four | 13 | 10 | 0 | 2 | 25 |
+| Run ended on the time limit | 0 | 23 | 0 | 2 | 25 |
+| Alert rule: the time limit too | 13 | 10 | 0 | 2 | 25 |
 

@@ -23,14 +23,17 @@ for (const dir of a.runs.split(',').flatMap(b => readdirSync(b).map(r => `${b}/$
   }
   const kept = `${dir}/filled.tables.json`, d = s.saved && existsSync(kept) ? json(kept) : undefined, f = checkFile({ roles, blank, grid: d && gridMap(d), controls: d?.controls });
   if (s.saved) for (const c of s.cells.filter(c => c.changed)) cells.push({ ...at, cell: c.cell, verdict: c.verdict, flags: [['printed_over', isPrinted(roles[c.cell]?.role)], ['hint_left', roles[c.cell]?.role === 'answer' && hintLeft(blank[c.cell], c.value)], ['over_limit', roles[c.cell]?.limit && c.value.trim().length > roles[c.cell].limit], ['beside_box', boxes.some(b => b.cell === c.cell)]].filter(x => x[1]).map(x => x[0]) });
-  runs.push({ ...at, right: s.saved && s.right === s.required && !s.wrong_written, no_file: f.no_file, same_as_blank: f.same_as_blank, output_limit: s.last_stop === 'length', printed_write: over > 0, printed_cells: f.printed_cells.length, hints: f.hints.length, signs: f.signs.length });
+  runs.push({ ...at, right: s.saved && s.right === s.required && !s.wrong_written, no_file: f.no_file, same_as_blank: f.same_as_blank, output_limit: s.last_stop === 'length', time_limit: meta.exit === 124, printed_write: over > 0, printed_cells: f.printed_cells.length, hints: f.hints.length, signs: f.signs.length });
 }
-const NAMES = { printed_over: 'Wrote over a printed label or instruction', no_match: 'Replacement matched nothing', no_change: 'Call changed no cell', hint_left: 'A printed hint is still in the cell', over_limit: 'Longer than the limit printed in the cell', beside_box: 'Typed text into a cell whose answer is a check-box control' };
+const NAMES = { printed_over: 'Wrote over a printed label or instruction', no_match: 'Replacement matched nothing', no_change: 'Call changed no cell', hint_left: 'A printed hint is still in the cell', over_limit: 'Longer than the limit printed in the cell', beside_box: 'Typed text into a cell whose answer is a check-box control', many_cells: 'One replacement changed more than 3 cells' };
 const RUN = [['No file saved', r => r.no_file], ['Saved file equals the blank form', r => r.same_as_blank], ['Run ended on the output limit', r => r.output_limit], ['1 write or more over a label or instruction', r => r.printed_write], ['Saved file: a label or instruction is changed', r => r.printed_cells], ['Saved file: a printed hint is left', r => r.hints], ['Saved file: a signature line is empty', r => r.signs]];
-RUN.push(['Alert rule: any of the first four', r => RUN.slice(0, 4).some(([, f]) => f(r))]);
+RUN.push(['Alert rule of M2: any of the first four', r => RUN.slice(0, 4).some(([, f]) => f(r))]);
+RUN.push(['Run ended on the time limit', r => r.time_limit], ['Alert rule: the time limit too', r => r.time_limit || RUN.slice(0, 4).some(([, f]) => f(r))]);
 const table = (head, rows) => [`| ${head.join(' | ')} |`, `|${head.map(() => '---').join('|')}|`, ...rows.map(r => `| ${r.join(' | ')} |`)].join('\n'), n = (l, f) => l.filter(f).length;
 const HEAD = ['Key-free check', 'Wrong, flagged', 'Wrong, missed', 'Right, flagged', 'Right, all', 'N'], wrong = x => x.verdict !== 'right';
-const rowsOf = (l, extra) => [...WRITE_CHECKS.map(k => [NAMES[k], x => x.flags.includes(k)]), ['Any of these', x => x.flags.length > 0]].map(([t, f]) => [t, n(l, x => wrong(x) && f(x)), n(l, x => wrong(x) && !f(x)), n(l, x => !wrong(x) && f(x)), n(l, x => !wrong(x)), l.length, ...(extra ? [n(extra, f)] : [])]);
+// The first six checks and their total stay as they were, so the tables can be compared. many_cells came later.
+const SIX = WRITE_CHECKS.filter(k => k !== 'many_cells'), six = x => x.flags.some(k => k !== 'many_cells');
+const rowsOf = (l, extra) => [...SIX.map(k => [NAMES[k], x => x.flags.includes(k)]), ['Any of these', six], [NAMES.many_cells, x => x.flags.includes('many_cells')], ['Any of the seven', x => x.flags.length > 0]].map(([t, f]) => [t, n(l, x => wrong(x) && f(x)), n(l, x => wrong(x) && !f(x)), n(l, x => !wrong(x) && f(x)), n(l, x => !wrong(x)), l.length, ...(extra ? [n(extra, f)] : [])]);
 function section(title, C, K, R) {
   const judged = C.filter(c => !LEFT_OUT.includes(c.verdict)), out = C.filter(c => LEFT_OUT.includes(c.verdict)), kinds = {};
   for (const c of judged.filter(wrong)) { const k = (kinds[c.verdict] ??= [0, 0]); k[0]++; if (c.flags.length) k[1]++; }

@@ -20,6 +20,8 @@ export function hintLeft(blank, now) {
 // A signature line that reads as it was printed, or holds only blanks before the mark.
 export const signEmpty = (blank, now) => String(blank ?? '').split('\n').some(l => SIGN.test(l) && !/^\s*※/.test(l) && String(now ?? '').split('\n').some(m => SIGN.test(m) && !/^\s*※/.test(m) && (flat(m) === flat(l) || /[:：][\s○◯〇]*\(?\s*(?:서명|인|직인|날인)/.test(m))));
 
+// One replacement may fill the same fact on three papers of a form. The reason is in docs/attributes.md.
+export const CELLS_AT_ONCE = 3;
 // One write call. changed: [{cell, before, after}], the cells it altered, or for hwp_doc_set_cell the cell it named.
 export function checkCall({ tool, roles, blank, changed, count, boxes = [] }) {
   const real = changed.filter(c => norm(c.before) !== norm(c.after)), over = real.filter(c => isPrinted(roles[c.cell]?.role) && norm(c.after) !== norm(blank[c.cell]));
@@ -27,10 +29,10 @@ export function checkCall({ tool, roles, blank, changed, count, boxes = [] }) {
   return {
     role: roles[(over[0] ?? real[0] ?? changed[0])?.cell]?.role, printed_over: over.length > 0, no_match: tool === 'hwp_doc_replace_text' && count === 0, no_change: !real.length,
     hint_left: answers.some(c => hintLeft(blank[c.cell], c.after)), over_limit: answers.some(c => roles[c.cell].limit && String(c.after).trim().length > roles[c.cell].limit), over,
-    beside_box: real.some(c => boxes.some(b => b.cell === c.cell)),
+    beside_box: real.some(c => boxes.some(b => b.cell === c.cell)), many_cells: tool === 'hwp_doc_replace_text' && real.length > CELLS_AT_ONCE,
   };
 }
-export const WRITE_CHECKS = ['printed_over', 'no_match', 'no_change', 'hint_left', 'over_limit', 'beside_box'];
+export const WRITE_CHECKS = ['printed_over', 'no_match', 'no_change', 'hint_left', 'over_limit', 'beside_box', 'many_cells'];
 
 // A saved file against the blank form. grid: its cells, undefined when nothing was saved.
 export function checkFile({ roles, blank, grid, controls }) {

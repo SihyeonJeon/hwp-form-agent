@@ -17,12 +17,14 @@ Runs: runs/e1, version all. Replayed from the logs with bench/checks.mjs; no run
 | Longer than the limit printed in the cell | 0 | 52 | 0 | 406 | 458 | 0 |
 | Typed text into a cell whose answer is a check-box control | 0 | 52 | 0 | 406 | 458 | 0 |
 | Any of these | 9 | 43 | 8 | 406 | 458 | 165 |
+| One replacement changed more than 3 cells | 3 | 49 | 0 | 406 | 458 | 0 |
+| Any of the seven | 11 | 41 | 8 | 406 | 458 | 165 |
 
 Wrong calls by kind, and how many of each a key-free check marks:
 
 | Kind (from the key) | Wrong calls | Marked without a key | Only the key shows it |
 |---|---|---|---|
-| wrong content | 38 | 2 | 36 |
+| wrong content | 38 | 4 | 34 |
 | unchanged | 6 | 4 | 2 |
 | hint left | 4 | 2 | 2 |
 | reserved overwritten | 4 | 1 | 3 |
@@ -40,6 +42,8 @@ Cells changed in the saved files. A call that changed nothing leaves no cell, so
 | Longer than the limit printed in the cell | 0 | 11 | 0 | 350 | 361 |
 | Typed text into a cell whose answer is a check-box control | 0 | 11 | 0 | 350 | 361 |
 | Any of these | 1 | 10 | 0 | 350 | 361 |
+| One replacement changed more than 3 cells | 0 | 11 | 0 | 350 | 361 |
+| Any of the seven | 1 | 10 | 0 | 350 | 361 |
 
 ### By run
 
@@ -54,5 +58,7 @@ Right means every required cell is right and nothing else was written.
 | Saved file: a label or instruction is changed | 0 | 9 | 0 | 16 | 25 |
 | Saved file: a printed hint is left | 3 | 6 | 3 | 16 | 25 |
 | Saved file: a signature line is empty | 0 | 9 | 0 | 16 | 25 |
-| Alert rule: any of the first four | 2 | 7 | 0 | 16 | 25 |
+| Alert rule of M2: any of the first four | 2 | 7 | 0 | 16 | 25 |
+| Run ended on the time limit | 2 | 7 | 0 | 16 | 25 |
+| Alert rule: the time limit too | 3 | 6 | 0 | 16 | 25 |
 

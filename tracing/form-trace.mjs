@@ -118,7 +118,7 @@ export default function formTrace(pi) {
     const s = file ? scoreFile(run.form, `${run.dir}/${file}`) : { right: 0, wrong: {}, wrong_written: 0 };
     const filePages = file ? pageCount(`${run.dir}/${file}`) : undefined;
     const f = checkFile({ ...free, grid: s.tables && gridMap(s.tables), controls: s.controls }), stop = !ended || e?.aborted ? 'time_limit' : STOPS[lastStop] ?? 'finished';
-    const alert = [f.no_file && 'no_file', f.same_as_blank && 'same_as_blank', stop === 'output_limit' && 'output_limit', over && 'printed_over'].filter(Boolean);
+    const alert = [f.no_file && 'no_file', f.same_as_blank && 'same_as_blank', stop === 'output_limit' && 'output_limit', stop === 'time_limit' && 'time_limit', over && 'printed_over'].filter(Boolean);
     const v = Object.values(verdicts).reduce((a, b) => a + b, 0);
     set({
       'form.outcome': !file ? 'no_file' : s.right === key.required && !s.wrong_written ? 'correct' : 'wrong', 'form.stop': stop, 'form.saved': yes(file),
@@ -126,7 +126,7 @@ export default function formTrace(pi) {
       ...Object.fromEntries(Object.entries(s.wrong).map(([k, n]) => [`form.score.${k}`, n])),
       'form.calls': count, 'form.refused': refused, 'form.longest_repeat': longest, 'form.writes': v, 'form.writes.not_right': v - ['right', 'partial', 'no_cell_changed', 'not_scored'].reduce((n, k) => n + (verdicts[k] ?? 0), 0), 'form.writes.overflow': overflowed, 'form.repeated_calls': repeats,
       'form.pages': filePages, 'form.pages_over_blank': filePages && filePages - blankPages, 'form.closing': closingClaim(lastStop === 'stop' ? closing : ''), 'form.mirror_differs': unmatched, 'form.compactions': compactions,
-      'form.check.no_file': yes(f.no_file), 'form.check.same_as_blank': yes(f.same_as_blank), 'form.check.output_limit': yes(stop === 'output_limit'), 'form.check.printed_over_writes': over, 'form.check.printed_cells': f.printed_cells.length, 'form.check.hints_left': f.hints.length, 'form.check.signs_empty': f.signs.length,
+      'form.check.no_file': yes(f.no_file), 'form.check.same_as_blank': yes(f.same_as_blank), 'form.check.output_limit': yes(stop === 'output_limit'), 'form.check.time_limit': yes(stop === 'time_limit'), 'form.check.printed_over_writes': over, 'form.check.printed_cells': f.printed_cells.length, 'form.check.hints_left': f.hints.length, 'form.check.signs_empty': f.signs.length,
       'form.check.flagged_writes': checksHit, 'form.check.alert': yes(alert.length), 'form.check.alert_reason': alert.join(','), 'form.check.asked_again': note.final?.length ?? 0, 'form.score_ms': Date.now() - t0,
     });
   });
