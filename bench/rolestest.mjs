@@ -1,6 +1,7 @@
 // node bench/rolestest.mjs [--open] : the rule of docs/roles.md on small invented tables (rolestables.json), none of them from
 // a form in this repository. Needs no key, no rhwp and no model. A = a person writes here, so a write must not be refused.
-// S = printed, and a write has to be refused. L = printed too, but the rule leaves it open: counted, not failed; --open lists them.
+// S = printed, and a write has to be refused. L = printed too, but the rule leaves it open. R = a person writes here and the
+// rule refuses it, a known limit of docs/roles.md. L and R are counted and not failed; --open lists them.
 import { readFileSync } from 'node:fs';
 import { cellRoles } from '../agent/form/roles.mjs';
 import { isPrinted } from '../agent/form/checks.mjs';
@@ -15,7 +16,7 @@ for (const [set, cases] of Object.entries(JSON.parse(readFileSync(new URL('roles
   for (const [name, want, rows] of cases) {
     const t = table(rows), r = cellRoles({ tables: [t] }), show = [];
     t.cells.forEach((c, i) => { const role = r[`0,${c.row},${c.col}`].role, text = JSON.stringify(c.text.trim());
-      if (want[i] === 'A') { writes++; if (isPrinted(role)) { refused++; bad++; show.push(`right write REFUSED: ${text}`); } return; }
+      if ('AR'.includes(want[i])) { writes++; if (isPrinted(role)) { refused++; if (want[i] === 'A') bad++; if (want[i] === 'A' || process.argv.includes('--open')) show.push(`right write ${want[i] === 'A' ? 'REFUSED' : 'refused, known limit'}: ${text}`); } return; }
       printed++; if (isPrinted(role)) return; open++; if (want[i] === 'S') bad++;
       if (want[i] === 'S' || process.argv.includes('--open')) show.push(`${want[i] === 'S' ? 'printed, NOT refused' : `left open (${role})`}: ${text}`); });
     if (show.length) console.log(`${name}: ${show.join(' | ')}`);

@@ -26,7 +26,7 @@ const room = t => /^\s{2,}\S|\S\s{2,}\S/.test(t);
 export const marksOnly = t => /^[\s\d.,:/()[\]_@~∼〜～–—-]+$/.test(t) && /[^\s\d]/.test(t) && (!/\d/.test(t) || room(t));
 export const unitOnly = t => { const w = norm(t).split(/[\s,./()·:~-]+/).filter(Boolean); return w.some(x => UNIT.test(x)) && w.every(x => UNIT.test(x) || COUNT.test(x)); };
 // A row number or a year is no name. The words are those a table uses over its first column, whatever it lists.
-const NUMBER = /^\(?(?:\d+|[①-⑳])\s*[.)]?\s*(?:년|월|차|회|호)?$/, LIST = /^(?:구\s*분|항\s*목|번\s*호|순\s*번|연\s*번|일련\s*번호|비\s*목|세\s*목|요\s*일|(?:.*\s)?항\s*목|no\.?)$/i, UNITNAME = /단\s*위/;
+const NUMBER = /^\(?(?:\d+|[①-⑳])\s*[.)]?\s*(?:년|월|차|회|호)?$/, LIST = /^(?:구\s*분|항\s*목|번\s*호|순\s*번|연\s*번|일련\s*번호|비\s*목|세\s*목|요\s*일|(?:.*\s)?항\s*목|no\.?)$/i, UNITNAME = /^\s*\(?\s*단\s*위\s*(?:[:：(].*)?\)?\s*$/;
 // A cell that prints only its limit, one bracketed remark, or one example.
 const hintOnly = t => (/^\s*\([^()]*\)\s*$/.test(t) || EXAMPLE.test(t) || (LIMIT.test(t) && norm(t).length <= 60));
 
@@ -58,15 +58,17 @@ export function cellRoles(doc) {
       if (row.length < 2 || !row.every((x, i) => (i === 0 && x.col === 0 && empty(x)) || (plain(x) && (!frame(x) || bare(x)) && norm(x.text).length <= 40))) return false;
       const lead = row.find(x => x.col === 0), rest = row.filter(x => x !== lead), under = lead ? own(lead) : [], list = lead && under.length && LIST.test(norm(lead.text)), units = row.some(frame), direct = x => own(x).find(y => y.row === x.row + x.rowSpan);
       if (units && row[0].row > 0 && row.some(x => frame(x) && headed(x))) return false;
-      const ok = x => x && (units && !list ? empty(x) : takes(x)), every = x => own(x).length > 0 && own(x).every(ok);
+      // A unit as a head ("시간" over cells that print "시간" or "~") counts when another head of the row has an empty cell under it.
+      const begun = units && row.some(h => named(h) && empty(direct(h))), ok = (x, h) => x && (!units || list ? takes(x) : empty(x) || (begun && (frame(h) ? marksOnly(x.text) || norm(x.text) === norm(h.text) : takes(x))));
+      const every = h => own(h).length > 0 && own(h).every(x => ok(x, h)), some = h => own(h).some(x => ok(x, h)), next = h => ok(direct(h), h);
       if (list && (rest.length > 1 ? rest.some(every) : rest.every(every))) return true;
-      if (lead && under.length && under.every(x => NUMBER.test(norm(x.text))) && rest.some(x => own(x).some(ok))) return true;
-      return !pairs(row) && ((!empty(row[0]) && row.every(x => ok(direct(x)))) || (rest.filter(x => ok(direct(x))).length > 1 && rest.every(x => own(x).some(ok))));
+      if (lead && under.length && under.every(x => NUMBER.test(norm(x.text))) && rest.some(some)) return true;
+      return !pairs(row) && ((!empty(row[0]) && row.every(next)) || (rest.filter(next).length > 1 && rest.every(some)));
     };
     // The head over a cell: up its column over cells that are filled in themselves, to a text in a row of heads.
     const headed = c => { let u = above(c); while (u && takes(u) && !(plain(u) && u.row === 0)) u = above(u); return u && u.col === c.col && u.colSpan === c.colSpan && plain(u) && heads(u) ? u : undefined; };
-    // A mark between two cells that are filled in, such as the ~ of a range.
-    const between = c => { const l = left(c), r = right(c); return /^[~∼〜～:/@–—-]$/.test(norm(c.text)) && l && r && takes(l) && takes(r); };
+    // A mark between two cells that are filled in, such as the ~ of a range. Under a head of its own it's a cell to fill in.
+    const between = c => { const l = left(c), r = right(c); return /^[~∼〜～:/@–—-]$/.test(norm(c.text)) && l && r && takes(l) && takes(r) && !headed(c); };
     const framed = c => {
       if (!frame(c) || heads(c) || between(c)) return false; const h = headed(c), l = left(c), r = right(c), u = above(c); if (h) return !UNITNAME.test(h.text);
       if (r && empty(r)) return false; if (!l) return Boolean(u) && named(u) && !UNITNAME.test(u.text);
