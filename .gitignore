@@ -1,7 +1,9 @@
 node_modules/
-forms/grids/*.json
 forms/files/smartcity-idea.hwpx
-runs/**/session/
+forms/grids/*.json
 runs/**/form.hwp*
-runs/**/brief.md
+runs/**/session/
+runs/**/pages/
+runs/**/events.jsonl
+runs/requests.jsonl
 .env

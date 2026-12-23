@@ -29,3 +29,6 @@ export function originalTables(id) {
   if (existsSync(cache)) return json(cache);
   const d = readTables(formPath(id)); writeFileSync(cache, JSON.stringify(d)); return d;
 }
+export function pageCount(f) {
+  try { return JSON.parse(execFileSync(RHWP, ['info', f, '--json'], { encoding: 'utf8', stdio: ['ignore', 'pipe', 'ignore'] })).pageCount; } catch { return undefined; }
+}

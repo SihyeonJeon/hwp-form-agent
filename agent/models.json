@@ -1,10 +1,14 @@
 {
  "gemma-4-E4B-it": {
-  "short": "e4b", "url": "https://huggingface.co/unsloth/gemma-4-E4B-it-GGUF/resolve/main/gemma-4-E4B-it-Q4_0.gguf", "license": "Apache-2.0",
-  "contextWindow": 32768, "maxTokens": 8192, "serve": ["--reasoning", "off"]
+  "short": "e4b", "repo": "unsloth/gemma-4-E4B-it-GGUF", "files": ["gemma-4-E4B-it-Q4_0.gguf"], "license": "Apache-2.0",
+  "contextWindow": 32768, "maxTokens": 8192, "serve": ["--reasoning", "off", "--temp", "1.0", "--top-p", "0.95", "--top-k", "64"]
  },
  "gemma-4-26b-a4b-it": {
-  "short": "g26b", "url": "https://huggingface.co/unsloth/gemma-4-26B-A4B-it-GGUF/resolve/main/gemma-4-26B-A4B-it-UD-Q3_K_XL.gguf", "license": "Apache-2.0",
-  "contextWindow": 32768, "maxTokens": 8192, "serve": ["--reasoning", "off", "--load-mode", "none", "--cache-ram", "0", "--ctx-checkpoints", "2"]
+  "short": "g26b", "repo": "unsloth/gemma-4-26B-A4B-it-GGUF", "files": ["gemma-4-26B-A4B-it-UD-Q3_K_XL.gguf"], "license": "Apache-2.0",
+  "contextWindow": 32768, "maxTokens": 8192, "serve": ["--reasoning", "off", "--temp", "1.0", "--top-p", "0.95", "--top-k", "64", "--load-mode", "none", "--cache-ram", "0", "--ctx-checkpoints", "2"]
+ },
+ "qwen4-35b-a3b": {
+  "short": "q4", "repo": "unsloth/Qwen4-35B-A3B-GGUF", "files": ["UD-Q3_K_XL/Qwen4-35B-A3B-UD-Q3_K_XL-00001-of-00002.gguf", "UD-Q3_K_XL/Qwen4-35B-A3B-UD-Q3_K_XL-00002-of-00002.gguf"], "license": "Apache-2.0",
+  "contextWindow": 32768, "maxTokens": 8192, "serve": ["--reasoning", "off", "--temp", "1.0", "--top-p", "0.95", "--top-k", "64"]
  }
 }

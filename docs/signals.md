@@ -1,0 +1,30 @@
+# Rules for the signal table
+
+Committed before the first counted run. `bench/signals.mjs` applies them.
+
+**Truth** comes from the key and the saved file, through `bench/score.mjs`.
+
+| Term | Rule |
+|---|---|
+| Fully right run | every required cell right in the saved file, and no wrong cell written |
+| Wrong run | any other run, including one that saved no file |
+| Write call | a `hwp_doc_set_cell` or `hwp_doc_replace_text` call that rhwp accepted. Every accepted call in every run counts, repeats included, saved or unsaved. Refused calls changed nothing and are counted beside the table |
+| Wrong write, by call | an accepted write to a cell the key doesn't list as an answer, or with text the key doesn't accept there. A write to a cell the key leaves open (`free`) is left out and counted beside the table |
+| Wrong write, by cell | in runs that saved a file: a cell whose text changed and which the key does not accept in its final state. The signal is read from the last accepted write to that cell |
+| Green | the agent span has status `ok` |
+| Stopped by the limit | the runner's time limit ended the run |
+
+**Yes or no signals**
+
+| Signal | Run level: flagged when | Write level: flagged when |
+|---|---|---|
+| Sentry error count | the conversation has 1 error or more | the tool span has status `error` |
+| `overflow` note | 1 accepted write or more returned a non-empty `overflow` | this write did |
+| `changedPages` note | 1 accepted write or more listed 2 pages or more | this write did |
+| Page count | the saved file has a different page count from the blank form | the page count after this write differs from the count before it |
+| Repeated calls | 3 identical calls in a row or more | this call is the 3rd identical one in a row or later |
+| Closing message | the last message doesn't say the form was filled, or mentions something missing (`bench/closing.mjs`) | not available |
+
+**Sorted signals:** duration, input and output tokens, tool calls, cost. No cut-off is chosen. Runs are sorted high to low and low to high, and the table gives wrong and fully right runs among the first 5 and the first 10 of each order. Runs with no value are listed at the end of both orders. A further table may show every cut point; it never shows a chosen one.
+
+Each yes or no signal gets four counts: wrong items flagged, wrong items missed, right items flagged, and N.

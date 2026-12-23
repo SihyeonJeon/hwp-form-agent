@@ -1,5 +1,6 @@
 // node bench/score.mjs RUN_DIR... : score saved runs against their keys, without a model.
-// Reads filled.tables.json when it is there, otherwise the filled form through rhwp. Writes score.json.
+// Reads the filled form through rhwp and writes score.json. filled.tables.json keeps the text of its cells; it is read
+// only when the filled form itself is not there.
 import { existsSync, readFileSync, readdirSync, writeFileSync } from 'node:fs';
 import { gunzipSync } from 'node:zlib';
 import { basename, join } from 'node:path';
@@ -28,7 +29,7 @@ export function scoreRun(dir) {
   const meta = json(join(dir, 'run.json')), key = json(`${ROOT}keys/${meta.form}.key.json`), saved = readdirSync(dir).find(f => f.startsWith('filled.hwp')), kept = join(dir, 'filled.tables.json');
   const rec = { run: basename(dir), ...summarizeEvents(readEvents(dir)), saved: Boolean(saved) || existsSync(kept) };
   if (!rec.saved) return { ...rec, required: key.required, right: 0, wrong: {}, wrong_written: 0, cells: [] };
-  if (!existsSync(kept)) writeFileSync(kept, JSON.stringify({ ...readTables(join(dir, saved)), controls: readControls(join(dir, saved)) }));
+  if (saved) writeFileSync(kept, JSON.stringify({ ...readTables(join(dir, saved)), controls: readControls(join(dir, saved)) }));
   const d = json(kept), original = gridMap(originalTables(meta.form));
   const s = judgeForm(key, gridMap(d), original, d.controls), review = json(`${ROOT}keys/manual-review.json`).overrides.filter(o => o.run === rec.run);
   for (const o of review) { const c = s.cells.find(c => c.cell === o.cell); if (c) c.after_reading = o.after_reading; }
