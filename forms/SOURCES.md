@@ -1,6 +1,6 @@
 # Where the forms come from
 
-Nine published application forms. Each file is the one the publisher offers for download, unchanged. The pages below were opened on 2026-12-23, when the files were fetched, and the reuse terms were read again on 2026-12-24. Quotations are in the original Korean, with a translation after each.
+Thirteen published application forms: five for development, four held out as set A, and four held out as set B. Each file is the one the publisher offers for download, unchanged. The pages of the first nine were opened on 2026-12-23, when the files were fetched, and their reuse terms were read again on 2026-12-24. The four of set B were chosen, fetched and given a brief and a key by another agent on 2026-12-24, before this repository received them. Quotations are in the original Korean, with a translation after each.
 
 ## The statute
 
@@ -10,7 +10,7 @@ Copyright Act of Korea, Article 24-2, paragraph 1, as in force since 2026-10-29 
 
 *Works that the State or a local government made in the course of its duties and published, or whose economic rights it holds in full by contract, may be used without permission. There are exceptions, where a work falls under one of the following.* The four exceptions are: information touching national security, private life or trade secrets, information whose disclosure another law restricts, and works registered with the Korea Copyright Commission and managed as state or public property.
 
-Eight of the nine forms were published by the State or a local government. The ninth belongs to an association and stays out of this repository.
+Twelve of the forms were published by the State or a local government. One belongs to an association. That form and `mois-safety`, whose publisher asks for prior consultation, stay out of this repository.
 
 KOGL is the Korea Open Government License. Type 1 asks for attribution and allows commercial use and changes.
 
@@ -91,7 +91,7 @@ The ministry's [copyright policy](https://www.mofa.go.kr/www/wpge/m_4190/content
 
 *This work may be used under KOGL type 1, attribution.*
 
-### `guri-policy` (held out)
+### `guri-policy` (held out, set A)
 
 | | |
 |---|---|
@@ -108,7 +108,7 @@ The city's [copyright page](https://www.guri.go.kr/www/contents.do?key=788) says
 
 *Works on the city's website whose economic rights the city holds in full may be used without separate permission under Article 24-2.* It adds that such works carry the type 1 mark, and asks users to talk to the city before using material without one.
 
-### `seoul-paperwork` (held out)
+### `seoul-paperwork` (held out, set A)
 
 | | |
 |---|---|
@@ -119,7 +119,7 @@ The city's [copyright page](https://www.guri.go.kr/www/contents.do?key=788) says
 | Mark on the page | none: no KOGL mark and no terms of reuse for the attachment |
 | Terms used | Copyright Act, Article 24-2, and the city's copyright policy quoted under `seoul-park` |
 
-### `heritage` (held out)
+### `heritage` (held out, set A)
 
 | | |
 |---|---|
@@ -136,7 +136,7 @@ The service's [copyright policy](https://www.khs.go.kr/html/HtmlPage.do?pg=/guid
 
 *Works whose rights the service holds in full, or that the holder agreed to mark, carry a KOGL mark and may be used without separate permission.* It asks users to talk to the service before using material without a mark.
 
-### `procurement` (held out)
+### `procurement` (held out, set A)
 
 | | |
 |---|---|
@@ -152,6 +152,68 @@ The service's [copyright policy](https://www.pps.go.kr/kor/content.do?key=00147)
 > 저작권법 제24조의2(공공저작물의 자유이용)에 따라 조달청 홈페이지에서 제공하는 자료 중에서 조달청이 저작재산권의 전부를 보유한 저작물의 경우에는 별도의 이용허락 없이 자유이용 이 가능합니다.
 
 *Works on the service's website whose economic rights it holds in full may be used without separate permission under Article 24-2.* It adds that such works carry the type 1 mark, that the source must be named, and that material without a mark needs a word with the site's staff first.
+
+### `mafra-rules` (held out, set B)
+
+| | |
+|---|---|
+| Form | 「2026년 농식품 규제합리화 공모」 신청서, application for the food and farming regulation contest |
+| Publisher | Ministry of Agriculture, Food and Rural Affairs |
+| Page | <https://www.mafra.go.kr/bbs/home/791/577934/artclView.do> |
+| File | `mafra-rules.hwpx`, fetched 2026-12-24 |
+| Mark on the page | KOGL type 1 |
+| Terms used | KOGL type 1, attribution |
+
+> 농림축산식품부 이(가) 창작한 2026년 대국민 농식품 규제합리화 공모전 개최 알림 저작물은 "공공누리" 출처표시 조건에 따라 이용 할 수 있습니다.
+
+*This work by the ministry may be used under KOGL, attribution.*
+
+### `mois-safety` (held out, set B)
+
+| | |
+|---|---|
+| Form | 2026년 안전교육 영상 공모전 제출서식, entry forms of the safety education video contest |
+| Publisher | Ministry of the Interior and Safety |
+| Page | <https://www.mois.go.kr/frt/bbs/type013/commonSelectBoardArticle.do?bbsId=BBSMSTR_000000000006&nttId=129314> |
+| File | kept out of this repository. `forms/fetch.sh` downloads it at setup and checks its hash |
+| Mark on the page | "© Ministry of the Interior and Safety. All rights reserved." No KOGL mark |
+| Terms used | none granted |
+
+The ministry's [copyright policy](https://www.mois.go.kr/frt/sub/a08/copyrightPolicy/screen.do) says:
+
+> 공공누리가 부착되지 않은 자료들을 사용하고자 할 경우에는 담당자와 사전에 협의한 이후에 이용하여 주시기 바랍니다.
+
+*Please talk to the person in charge before using material without a KOGL mark.*
+
+### `uiwang-sns` (held out, set B)
+
+| | |
+|---|---|
+| Form | 2026년 의왕시 SNS 서포터즈 지원서, application to join the city's social media supporters |
+| Publisher | Uiwang City |
+| Page | <https://www.uiwang.go.kr/UWKORINFO0101/6995878> |
+| File | `uiwang-sns.hwp`, fetched 2026-12-24 |
+| Mark on the page | KOGL type 1 |
+| Terms used | KOGL type 1, attribution |
+
+> 의왕시청이 창작한 저작권 보호분야 {공지사항} 저작물은 "공공누리" 출처표시 조건에 따라 이용 할 수 있습니다.
+
+*This work by Uiwang City may be used under KOGL, attribution.*
+
+### `incheon-budget` (held out, set B)
+
+| | |
+|---|---|
+| Form | 주민제안사업 신청서 (2026년 주민참여예산), project proposal for the city's participatory budget |
+| Publisher | Incheon Metropolitan City |
+| Page | <https://www.incheon.go.kr/budget/BUD060101/3063937> |
+| File | `incheon-budget.hwp`, fetched 2026-12-24 |
+| Mark on the page | KOGL type 1 |
+| Terms used | KOGL type 1, attribution |
+
+> 이 게시물은 "공공누리"의 자유이용허락 표시제도에 따라 이용할 수 있습니다.
+
+*This post may be used under the KOGL free-use mark.*
 
 ## Filled copies
 

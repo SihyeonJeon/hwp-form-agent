@@ -1,0 +1,14 @@
+# Set B, sealed by its author before the import. Hashes as delivered.
+# sealed 2026-12-23T15:42:57Z
+ff992fc626e2654936c7bcbdd9c3c7263d2aed7f2bb653281a5620d2f5a38809  forms/files/incheon-budget.hwp
+7d2a180ffa7c6a7968fda4ada443be8789f599c2a06c083b226991a143d67a27  forms/files/uiwang-sns.hwp
+9181ce18f92dd77aeaff53cf65cd4366f46051713adc2cf491db32f36178875d  forms/files/mafra-rules.hwpx
+9f6b01ec54c6ed941200715b55c091f9c5a0e7c43e8580099b9bb3238301f411  forms/files/mois-safety.hwpx
+8026edc739cd43db122d6b739f0fe65024ca9ea2ee2c1e925835b9eda29a081f  briefs/incheon-budget.md
+915a6e2f6ecfa89430f426e7c6eedd9667da2effa5d268b2c8239331d6e33a06  briefs/mafra-rules.md
+a8b1b5d5a5ffb53aec2c01b59146f85275864127a2d743be5bc9d12fcaa073ef  briefs/mois-safety.md
+3b08596d1f959c74cde3bf37bf9828ea55554b17703387a380b4a9927cbcdd3c  briefs/uiwang-sns.md
+cfaf5dd9056071e3b79a4dfcf7b7fb9dce17220821ed708c9a9fc6b4d9df115c  keys/incheon-budget.key.json
+2964b664671dcba9da210484be20adfd47a745b64b827054069e469f99b304d4  keys/mafra-rules.key.json
+327973119d4e2f82381fe561c12154e339a65dab433bb62eb2580f91507fddd8  keys/mois-safety.key.json
+4bda54c7346ef01ba62168e45ecf946762142cfaaf7de11733b6c9f6cc0f1fab  keys/uiwang-sns.key.json
