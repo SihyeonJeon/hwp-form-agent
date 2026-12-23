@@ -1,10 +1,10 @@
 // node bench/checks.mjs --runs runs/b2,runs/b3,runs/c1,runs/c2 --out results/checks-v0 [--version v0]
 // What the key-free checks (agent/form/checks.mjs) say about saved runs, against the scorer's truth. Replayed from
-// calls.jsonl and the kept cell text, so it needs no model, no rhwp and no Sentry. The checks see the blank form and the
+// calls.jsonl and the kept cell text, so it needs no model and no Sentry (rhwp only for the blank forms). The checks see the blank form and the
 // calls; only the two truth columns come from a key.
 import { existsSync, readFileSync, readdirSync, writeFileSync } from 'node:fs';
 import { parseArgs } from 'node:util';
-import { gridMap, judgeWrite } from './judge.mjs';
+import { gridMap, judgeWrite, norm } from './judge.mjs';
 import { ROOT, json, originalBoxes, originalTables } from './files.mjs';
 import { cellRoles } from '../agent/form/roles.mjs';
 import { WRITE_CHECKS, checkCall, checkFile, hintLeft, isPrinted } from '../agent/form/checks.mjs';
@@ -12,16 +12,24 @@ const { values: a } = parseArgs({ options: { runs: { type: 'string' }, out: { ty
 const LEFT_OUT = ['partial', 'no_cell_changed', 'not_scored'], EDITS = ['hwp_doc_set_cell', 'hwp_doc_replace_text'], forms = {};
 const form = f => (forms[f] ??= (() => { const d = originalTables(f); return { blank: gridMap(d), roles: cellRoles(d), boxes: originalBoxes(f), key: json(`${ROOT}keys/${f}.key.json`) }; })());
 const lines = p => (existsSync(p) ? readFileSync(p, 'utf8').split('\n').filter(Boolean).map(l => JSON.parse(l)) : []);
-const calls = [], cells = [], runs = [];
+const calls = [], cells = [], runs = [], moved = [];
 for (const dir of a.runs.split(',').flatMap(b => readdirSync(b).map(r => `${b}/${r}`)).filter(d => existsSync(`${d}/score.json`))) {
   const meta = json(`${dir}/run.json`), s = json(`${dir}/score.json`); if (a.version && meta.version !== a.version) continue;
   const { blank, roles, boxes, key } = form(meta.form), current = { ...blank }, at = { run: meta.id, model: meta.model, form: meta.form };
-  let over = 0;
-  for (const c of lines(`${dir}/calls.jsonl`)) if (EDITS.includes(c.tool) && !c.error) {
-    const k = c.tool === 'hwp_doc_set_cell' ? `${c.args.table},${c.args.row},${c.args.col}` : undefined;
-    const changed = k ? [{ cell: k, before: current[k], after: String(c.args.text ?? '') }] : c.cells ?? [];
+  let over = 0; const docs = {}, opened = [];
+  // Each document the agent opened starts from the file it was opened from: the blank form, or what was saved last.
+  const cellsOf = id => (docs[id] ??= /form\.hwpx?$/.test(opened[Object.keys(docs).length] ?? 'form.hwp') ? { ...blank } : { ...(Object.values(docs).at(-1) ?? blank) });
+  for (const c of lines(`${dir}/calls.jsonl`)) {
+    if (c.tool === 'hwp_open' && !c.error) opened.push(c.args.path);
+    if (!EDITS.includes(c.tool) || (c.error && c['form.call.refused_by'] !== 'agent_check') || c['form.call.refusal'] === 'printed_cell' || c['form.call.refusal'] === 'box_cell' || c['form.call.refusal'] === 'repeated_call') continue;
+    const current = cellsOf(c.args.docId), k = c.tool === 'hwp_doc_set_cell' ? `${c.args.table},${c.args.row},${c.args.col}` : undefined;
+    // v0's log could list a neighbouring call's cells under a replacement; only cells that held the searched text are its own.
+    const own = (c.cells ?? []).filter(x => norm(x.before).includes(norm(c.args.find)));
+    const changed = k ? [{ cell: k, before: current[k], after: String(c.args.text ?? '') }] : own;
     const x = checkCall({ tool: c.tool, roles, blank, changed, boxes, count: c['form.replace.count'] }); for (const y of changed) current[y.cell] = y.after;
-    const verdict = k ? judgeWrite(key, k, c.args.text, blank[k]).verdict : c['form.write.verdict'];
+    const worst = own.find(y => !['right', 'partial'].includes(y.verdict)) ?? own.find(y => y.verdict === 'partial');
+    const verdict = k ? judgeWrite(key, k, c.args.text, blank[k]).verdict : !own.length ? 'no_cell_changed' : worst?.verdict ?? 'right';
+    if (!k && verdict !== c['form.write.verdict']) moved.push([meta.id, c['form.write.verdict'], verdict]);
     calls.push({ ...at, tool: c.tool, cell: changed[0]?.cell, verdict, flags: WRITE_CHECKS.filter(n => x[n]) }); if (x.printed_over) over++;
   }
   const kept = `${dir}/filled.tables.json`, d = s.saved && existsSync(kept) ? json(kept) : undefined, f = checkFile({ roles, blank, grid: d && gridMap(d), controls: d?.controls });
@@ -45,4 +53,4 @@ function section(title, C, K, R) {
 const models = [...new Set(runs.map(r => r.model))].sort(), pick = m => [calls, cells, runs].map(l => l.filter(x => x.model === m));
 const md = ['# Key-free checks against the key', '', `Runs: ${a.runs}${a.version ? `, version ${a.version}` : ''}. Replayed from the logs with bench/checks.mjs; no run was repeated.`, '', section('All models', calls, cells, runs), ...(models.length > 1 ? models.map(m => section(m, ...pick(m))) : [])].join('\n');
 writeFileSync(`${a.out}.md`, md + '\n'); writeFileSync(`${a.out}.json`, JSON.stringify({ runs, calls, cells }, null, 1) + '\n');
-const w = calls.filter(c => !LEFT_OUT.includes(c.verdict) && wrong(c)); console.log(`${runs.length} runs, ${w.length} wrong calls, ${n(w, c => c.flags.length)} marked without a key`);
+const w = calls.filter(c => !LEFT_OUT.includes(c.verdict) && wrong(c)); console.log(`${runs.length} runs, ${w.length} wrong calls, ${n(w, c => c.flags.length)} marked without a key`); if (moved.length) console.log(`${moved.length} replacements judged again: ${moved.map(m => `${m[1]} -> ${m[2]}`).join(', ')}`);
