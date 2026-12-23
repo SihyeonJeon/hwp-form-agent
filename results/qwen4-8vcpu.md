@@ -17,7 +17,8 @@ After reading the cells (keys/manual-review.json): 46 required cells right, 2 ru
 | `changedPages` lists 2 pages or more | 2 | 2 | 0 | 1 | 5 |
 | Page count of the saved file differs from the blank form | 2 | 2 | 0 | 1 | 5 |
 | 3 identical calls in a row or more | 0 | 4 | 0 | 1 | 5 |
-| Closing message doesn't claim the form is filled | 2 | 2 | 0 | 1 | 5 |
+| Closing message, pattern: doesn't claim the form is filled | 2 | 2 | 0 | 1 | 5 |
+| Closing message, read by a person or agent: names anything open | 3 | 1 | 0 | 1 | 5 |
 
 ### Runs, sorted signals
 
@@ -51,7 +52,7 @@ Last state of each written cell in the 4 runs that saved a file. 1 run saved non
 |---|---|---|---|---|---|
 | Tool span has status `error` | 0 | 11 | 0 | 45 | 56 |
 | `overflow` note | 5 | 6 | 13 | 45 | 56 |
-| `changedPages` lists 2 pages or more | 1 | 10 | 10 | 45 | 56 |
+| `changedPages` lists 2 pages or more | 2 | 9 | 10 | 45 | 56 |
 | Page count changed with this write | 0 | 11 | 1 | 45 | 56 |
 | 3rd identical call in a row or later | 0 | 11 | 0 | 45 | 56 |
 
@@ -80,6 +81,10 @@ Runs in order of each sorted signal, high to low: W is a wrong run, R a fully ri
 | qwen4-35b-a3b | Output tokens | WWRWW |
 | qwen4-35b-a3b | Tool calls | WWRWW |
 | qwen4-35b-a3b | Cost shown by Sentry | WWRWW |
+
+## Verdicts that differ from the span
+
+None.
 
 ## Sentry against the event logs
 

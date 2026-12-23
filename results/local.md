@@ -14,10 +14,11 @@ After reading the cells (keys/manual-review.json): 331 required cells right, 5 r
 |---|---|---|---|---|---|
 | Sentry error count, 1 or more | 43 | 5 | 2 | 2 | 50 |
 | `overflow` note on 1 write or more | 29 | 19 | 2 | 2 | 50 |
-| `changedPages` lists 2 pages or more | 7 | 41 | 1 | 2 | 50 |
+| `changedPages` lists 2 pages or more | 11 | 37 | 1 | 2 | 50 |
 | Page count of the saved file differs from the blank form | 10 | 38 | 1 | 2 | 50 |
 | 3 identical calls in a row or more | 2 | 46 | 0 | 2 | 50 |
-| Closing message doesn't claim the form is filled | 10 | 38 | 0 | 2 | 50 |
+| Closing message, pattern: doesn't claim the form is filled | 10 | 38 | 0 | 2 | 50 |
+| Closing message, read by a person or agent: names anything open | 25 | 23 | 0 | 2 | 50 |
 
 ### Runs, sorted signals
 
@@ -33,15 +34,15 @@ Wrong runs / fully right runs among the first 5 and the first 10 of each order.
 
 ### Writes, by call
 
-1046 write calls: 224 refused by rhwp, 209 left out (partial 52, no cell changed 157, not scored 0), 613 judged: 212 wrong, 401 right.
+1046 write calls: 224 refused by rhwp, 211 left out (partial 53, no cell changed 158, not scored 0), 611 judged: 210 wrong, 401 right.
 
 | Signal | Wrong, flagged | Wrong, missed | Right, flagged | Right, all | N |
 |---|---|---|---|---|---|
-| Tool span has status `error` | 0 | 212 | 0 | 401 | 613 |
-| `overflow` note | 73 | 139 | 98 | 401 | 613 |
-| `changedPages` lists 2 pages or more | 16 | 196 | 56 | 401 | 613 |
-| Page count changed with this write | 10 | 202 | 5 | 401 | 613 |
-| 3rd identical call in a row or later | 0 | 212 | 0 | 401 | 613 |
+| Tool span has status `error` | 0 | 210 | 0 | 401 | 611 |
+| `overflow` note | 73 | 137 | 98 | 401 | 611 |
+| `changedPages` lists 2 pages or more | 37 | 173 | 62 | 401 | 611 |
+| Page count changed with this write | 9 | 201 | 5 | 401 | 611 |
+| 3rd identical call in a row or later | 0 | 210 | 0 | 401 | 611 |
 
 ### Writes, by cell
 
@@ -50,9 +51,9 @@ Last state of each written cell in the 43 runs that saved a file. 7 runs saved n
 | Signal | Wrong, flagged | Wrong, missed | Right, flagged | Right, all | N |
 |---|---|---|---|---|---|
 | Tool span has status `error` | 0 | 106 | 0 | 326 | 432 |
-| `overflow` note | 47 | 59 | 87 | 326 | 432 |
-| `changedPages` lists 2 pages or more | 9 | 97 | 44 | 326 | 432 |
-| Page count changed with this write | 7 | 99 | 3 | 326 | 432 |
+| `overflow` note | 47 | 59 | 88 | 326 | 432 |
+| `changedPages` lists 2 pages or more | 13 | 93 | 48 | 326 | 432 |
+| Page count changed with this write | 6 | 100 | 3 | 326 | 432 |
 | 3rd identical call in a row or later | 0 | 106 | 0 | 326 | 432 |
 
 Wrong cells by kind: label overwritten 41, instruction overwritten 26, wrong content 18, unmarked 12, spacer overwritten 5, hint left 2, over limit 1, extra 1.
@@ -72,7 +73,8 @@ After reading the cells (keys/manual-review.json): 6 required cells right, 0 run
 | `changedPages` lists 2 pages or more | 0 | 25 | 0 | 0 | 25 |
 | Page count of the saved file differs from the blank form | 4 | 21 | 0 | 0 | 25 |
 | 3 identical calls in a row or more | 1 | 24 | 0 | 0 | 25 |
-| Closing message doesn't claim the form is filled | 7 | 18 | 0 | 0 | 25 |
+| Closing message, pattern: doesn't claim the form is filled | 7 | 18 | 0 | 0 | 25 |
+| Closing message, read by a person or agent: names anything open | 11 | 14 | 0 | 0 | 25 |
 
 ### Runs, sorted signals
 
@@ -124,10 +126,11 @@ After reading the cells (keys/manual-review.json): 325 required cells right, 5 r
 |---|---|---|---|---|---|
 | Sentry error count, 1 or more | 22 | 1 | 2 | 2 | 25 |
 | `overflow` note on 1 write or more | 20 | 3 | 2 | 2 | 25 |
-| `changedPages` lists 2 pages or more | 7 | 16 | 1 | 2 | 25 |
+| `changedPages` lists 2 pages or more | 11 | 12 | 1 | 2 | 25 |
 | Page count of the saved file differs from the blank form | 6 | 17 | 1 | 2 | 25 |
 | 3 identical calls in a row or more | 1 | 22 | 0 | 2 | 25 |
-| Closing message doesn't claim the form is filled | 3 | 20 | 0 | 2 | 25 |
+| Closing message, pattern: doesn't claim the form is filled | 3 | 20 | 0 | 2 | 25 |
+| Closing message, read by a person or agent: names anything open | 14 | 9 | 0 | 2 | 25 |
 
 ### Runs, sorted signals
 
@@ -143,15 +146,15 @@ Wrong runs / fully right runs among the first 5 and the first 10 of each order.
 
 ### Writes, by call
 
-818 write calls: 64 refused by rhwp, 188 left out (partial 52, no cell changed 136, not scored 0), 566 judged: 171 wrong, 395 right.
+818 write calls: 64 refused by rhwp, 190 left out (partial 53, no cell changed 137, not scored 0), 564 judged: 169 wrong, 395 right.
 
 | Signal | Wrong, flagged | Wrong, missed | Right, flagged | Right, all | N |
 |---|---|---|---|---|---|
-| Tool span has status `error` | 0 | 171 | 0 | 395 | 566 |
-| `overflow` note | 52 | 119 | 97 | 395 | 566 |
-| `changedPages` lists 2 pages or more | 16 | 155 | 56 | 395 | 566 |
-| Page count changed with this write | 6 | 165 | 5 | 395 | 566 |
-| 3rd identical call in a row or later | 0 | 171 | 0 | 395 | 566 |
+| Tool span has status `error` | 0 | 169 | 0 | 395 | 564 |
+| `overflow` note | 52 | 117 | 97 | 395 | 564 |
+| `changedPages` lists 2 pages or more | 37 | 132 | 62 | 395 | 564 |
+| Page count changed with this write | 5 | 164 | 5 | 395 | 564 |
+| 3rd identical call in a row or later | 0 | 169 | 0 | 395 | 564 |
 
 ### Writes, by cell
 
@@ -160,9 +163,9 @@ Last state of each written cell in the 23 runs that saved a file. 2 runs saved n
 | Signal | Wrong, flagged | Wrong, missed | Right, flagged | Right, all | N |
 |---|---|---|---|---|---|
 | Tool span has status `error` | 0 | 68 | 0 | 320 | 388 |
-| `overflow` note | 28 | 40 | 86 | 320 | 388 |
-| `changedPages` lists 2 pages or more | 9 | 59 | 44 | 320 | 388 |
-| Page count changed with this write | 3 | 65 | 3 | 320 | 388 |
+| `overflow` note | 28 | 40 | 87 | 320 | 388 |
+| `changedPages` lists 2 pages or more | 13 | 55 | 48 | 320 | 388 |
+| Page count changed with this write | 2 | 66 | 3 | 320 | 388 |
 | 3rd identical call in a row or later | 0 | 68 | 0 | 320 | 388 |
 
 Wrong cells by kind: instruction overwritten 25, unmarked 12, wrong content 11, label overwritten 11, spacer overwritten 5, hint left 2, over limit 1, extra 1.
@@ -241,8 +244,12 @@ Runs in order of each sorted signal, high to low: W is a wrong run, R a fully ri
 | qwen4-35b-a3b | Tool calls | WWWWWRWWWWWWWWWWWWWWWWWRW |
 | qwen4-35b-a3b | Cost shown by Sentry | WWRWWWWWWWWWWWWWWWWWWWRWW |
 
+## Verdicts that differ from the span
+
+- b3-v0-q4-moleg-law-r4: hwp_doc_replace_text  `right` on the span, `no_cell_changed` here
+- b3-v0-q4-seoul-park-r2: hwp_doc_replace_text 1,8,3 `unchanged` on the span, `right` here
+- b3-v0-q4-youth-region-r3: hwp_doc_replace_text 3,7,0 `empty` on the span, `partial` here
+
 ## Sentry against the event logs
 
-- b3-v0-q4-farm-story-r3 IFWCykUKHWWnsvX0M6W1OjvcpIK0h9j4: verdict refused span undefined
-- b3-v0-q4-seoul-park-r2 IQYrosOMA5pPB41tG5m36W3wBHTqDJvi: verdict refused span undefined
-- b3-v0-q4-seoul-park-r2 kYs9vjSLkmnpv5PV18PDkxtF80eyeSCX: verdict refused span undefined
+Model calls, tool calls, tool errors and tokens agree on all 50 runs.

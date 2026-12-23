@@ -14,10 +14,11 @@ After reading the cells (keys/manual-review.json): 336 required cells right, 5 r
 |---|---|---|---|---|---|
 | Sentry error count, 1 or more | 24 | 0 | 1 | 1 | 25 |
 | `overflow` note on 1 write or more | 24 | 0 | 1 | 1 | 25 |
-| `changedPages` lists 2 pages or more | 9 | 15 | 0 | 1 | 25 |
+| `changedPages` lists 2 pages or more | 10 | 14 | 0 | 1 | 25 |
 | Page count of the saved file differs from the blank form | 9 | 15 | 0 | 1 | 25 |
 | 3 identical calls in a row or more | 0 | 24 | 0 | 1 | 25 |
-| Closing message doesn't claim the form is filled | 13 | 11 | 0 | 1 | 25 |
+| Closing message, pattern: doesn't claim the form is filled | 13 | 11 | 0 | 1 | 25 |
+| Closing message, read by a person or agent: names anything open | 24 | 0 | 1 | 1 | 25 |
 
 ### Runs, sorted signals
 
@@ -33,15 +34,15 @@ Wrong runs / fully right runs among the first 5 and the first 10 of each order.
 
 ### Writes, by call
 
-615 write calls: 76 refused by rhwp, 77 left out (partial 52, no cell changed 25, not scored 0), 462 judged: 92 wrong, 370 right.
+615 write calls: 76 refused by rhwp, 86 left out (partial 60, no cell changed 26, not scored 0), 453 judged: 82 wrong, 371 right.
 
 | Signal | Wrong, flagged | Wrong, missed | Right, flagged | Right, all | N |
 |---|---|---|---|---|---|
-| Tool span has status `error` | 0 | 92 | 0 | 370 | 462 |
-| `overflow` note | 32 | 60 | 113 | 370 | 462 |
-| `changedPages` lists 2 pages or more | 5 | 87 | 52 | 370 | 462 |
-| Page count changed with this write | 5 | 87 | 4 | 370 | 462 |
-| 3rd identical call in a row or later | 0 | 92 | 0 | 370 | 462 |
+| Tool span has status `error` | 0 | 82 | 0 | 371 | 453 |
+| `overflow` note | 32 | 50 | 113 | 371 | 453 |
+| `changedPages` lists 2 pages or more | 8 | 74 | 52 | 371 | 453 |
+| Page count changed with this write | 5 | 77 | 4 | 371 | 453 |
+| 3rd identical call in a row or later | 0 | 82 | 0 | 371 | 453 |
 
 ### Writes, by cell
 
@@ -50,9 +51,9 @@ Last state of each written cell in the 23 runs that saved a file. 2 runs saved n
 | Signal | Wrong, flagged | Wrong, missed | Right, flagged | Right, all | N |
 |---|---|---|---|---|---|
 | Tool span has status `error` | 0 | 56 | 0 | 328 | 384 |
-| `overflow` note | 22 | 34 | 92 | 328 | 384 |
-| `changedPages` lists 2 pages or more | 5 | 51 | 47 | 328 | 384 |
-| Page count changed with this write | 2 | 54 | 1 | 328 | 384 |
+| `overflow` note | 22 | 34 | 98 | 328 | 384 |
+| `changedPages` lists 2 pages or more | 9 | 47 | 48 | 328 | 384 |
+| Page count changed with this write | 2 | 54 | 2 | 328 | 384 |
 | 3rd identical call in a row or later | 0 | 56 | 0 | 328 | 384 |
 
 Wrong cells by kind: instruction overwritten 24, unmarked 12, wrong content 11, spacer overwritten 5, hint left 2, extra 1, over limit 1.
@@ -100,6 +101,19 @@ Runs in order of each sorted signal, high to low: W is a wrong run, R a fully ri
 | claude-haiku-5-5 | Output tokens | WWWWWWWWWWWWWWWWWWWWWWRWW |
 | claude-haiku-5-5 | Tool calls | WWWWWWWWWWWWWWWRWWWWWWWWW |
 | claude-haiku-5-5 | Cost shown by Sentry | WWWWWWWWWWWWWWWWWWWRWWWWW |
+
+## Verdicts that differ from the span
+
+- c1-v0-claude-haiku-5-5-seoul-park-r1: hwp_doc_replace_text 2,3,2 `wrong_content` on the span, `partial` here
+- c1-v0-claude-haiku-5-5-seoul-park-r1: hwp_doc_replace_text 2,3,2 `wrong_content` on the span, `partial` here
+- c1-v0-claude-haiku-5-5-seoul-park-r1: hwp_doc_replace_text 2,3,2 `wrong_content` on the span, `partial` here
+- c1-v0-claude-haiku-5-5-seoul-park-r1: hwp_doc_replace_text 1,19,0 `wrong_content` on the span, `partial` here
+- c1-v0-claude-haiku-5-5-seoul-park-r1: hwp_doc_replace_text 2,4,2 `wrong_content` on the span, `partial` here
+- c1-v0-claude-haiku-5-5-seoul-park-r1: hwp_doc_replace_text 2,4,2 `wrong_content` on the span, `partial` here
+- c1-v0-claude-haiku-5-5-seoul-park-r1: hwp_doc_replace_text 2,4,2 `wrong_content` on the span, `partial` here
+- c2-v0-claude-haiku-5-5-farm-story-r3: hwp_doc_replace_text  `unchanged` on the span, `no_cell_changed` here
+- c2-v0-claude-haiku-5-5-farm-story-r3: hwp_doc_replace_text 0,8,0 `hint_left` on the span, `right` here
+- c2-v0-claude-haiku-5-5-youth-region-r1: hwp_doc_replace_text 3,7,0 `unchanged` on the span, `partial` here
 
 ## Sentry against the event logs
 

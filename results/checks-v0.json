@@ -4365,10 +4365,10 @@
    "model": "qwen4-35b-a3b",
    "form": "moleg-law",
    "tool": "hwp_doc_replace_text",
-   "cell": "0,14,0",
-   "verdict": "right",
+   "verdict": "no_cell_changed",
    "flags": [
-    "no_match"
+    "no_match",
+    "no_change"
    ]
   },
   {
@@ -5407,10 +5407,9 @@
    "model": "qwen4-35b-a3b",
    "form": "seoul-park",
    "tool": "hwp_doc_replace_text",
-   "verdict": "no_cell_changed",
-   "flags": [
-    "no_change"
-   ]
+   "cell": "1,8,3",
+   "verdict": "right",
+   "flags": []
   },
   {
    "run": "b3-v0-q4-seoul-park-r2",
@@ -9172,7 +9171,7 @@
    "form": "seoul-park",
    "tool": "hwp_doc_replace_text",
    "cell": "2,3,2",
-   "verdict": "wrong_content",
+   "verdict": "partial",
    "flags": []
   },
   {
@@ -9190,7 +9189,7 @@
    "form": "seoul-park",
    "tool": "hwp_doc_replace_text",
    "cell": "2,3,2",
-   "verdict": "wrong_content",
+   "verdict": "partial",
    "flags": []
   },
   {
@@ -9208,7 +9207,7 @@
    "form": "seoul-park",
    "tool": "hwp_doc_replace_text",
    "cell": "2,3,2",
-   "verdict": "wrong_content",
+   "verdict": "partial",
    "flags": []
   },
   {
@@ -9226,7 +9225,7 @@
    "form": "seoul-park",
    "tool": "hwp_doc_replace_text",
    "cell": "1,19,0",
-   "verdict": "wrong_content",
+   "verdict": "partial",
    "flags": [
     "hint_left"
    ]
@@ -9270,7 +9269,7 @@
    "form": "seoul-park",
    "tool": "hwp_doc_replace_text",
    "cell": "2,4,2",
-   "verdict": "wrong_content",
+   "verdict": "partial",
    "flags": [
     "hint_left"
    ]
@@ -9281,7 +9280,7 @@
    "form": "seoul-park",
    "tool": "hwp_doc_replace_text",
    "cell": "2,4,2",
-   "verdict": "wrong_content",
+   "verdict": "partial",
    "flags": [
     "hint_left"
    ]
@@ -9303,7 +9302,7 @@
    "form": "seoul-park",
    "tool": "hwp_doc_replace_text",
    "cell": "2,4,2",
-   "verdict": "wrong_content",
+   "verdict": "partial",
    "flags": [
     "hint_left"
    ]
@@ -13099,10 +13098,9 @@
    "model": "claude-haiku-5-5",
    "form": "youth-region",
    "tool": "hwp_doc_replace_text",
-   "verdict": "no_cell_changed",
-   "flags": [
-    "no_change"
-   ]
+   "cell": "3,7,0",
+   "verdict": "partial",
+   "flags": []
   },
   {
    "run": "c2-v0-claude-haiku-5-5-youth-region-r1",

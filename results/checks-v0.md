@@ -6,17 +6,17 @@ Runs: runs/b2,runs/b3,runs/c1,runs/c2. Replayed from the logs with bench/checks.
 
 ### By call
 
-1361 accepted write calls: 1071 judged, 290 left out of right and wrong (partial 105, no cell changed 185, not scored 0).
+1361 accepted write calls: 1064 judged, 297 left out of right and wrong (partial 113, no cell changed 184, not scored 0).
 
-| Key-free check | Wrong, flagged | Wrong, missed | Right, flagged | Right, all | N | Left out, flagged (of 290) |
+| Key-free check | Wrong, flagged | Wrong, missed | Right, flagged | Right, all | N | Left out, flagged (of 297) |
 |---|---|---|---|---|---|---|
-| Wrote over a printed label or instruction | 129 | 170 | 0 | 772 | 1071 | 0 |
-| Replacement matched nothing | 0 | 299 | 1 | 772 | 1071 | 71 |
-| Call changed no cell | 22 | 277 | 5 | 772 | 1071 | 185 |
-| A printed hint is still in the cell | 13 | 286 | 2 | 772 | 1071 | 18 |
-| Longer than the limit printed in the cell | 5 | 294 | 0 | 772 | 1071 | 0 |
-| Typed text into a cell whose answer is a check-box control | 39 | 260 | 0 | 772 | 1071 | 0 |
-| Any of these | 208 | 91 | 8 | 772 | 1071 | 203 |
+| Wrote over a printed label or instruction | 129 | 163 | 0 | 772 | 1064 | 0 |
+| Replacement matched nothing | 0 | 292 | 0 | 772 | 1064 | 72 |
+| Call changed no cell | 22 | 270 | 5 | 772 | 1064 | 184 |
+| A printed hint is still in the cell | 9 | 283 | 2 | 772 | 1064 | 22 |
+| Longer than the limit printed in the cell | 5 | 287 | 0 | 772 | 1064 | 0 |
+| Typed text into a cell whose answer is a check-box control | 39 | 253 | 0 | 772 | 1064 | 0 |
+| Any of these | 204 | 88 | 7 | 772 | 1064 | 206 |
 
 Wrong calls by kind, and how many of each a key-free check marks:
 
@@ -24,8 +24,8 @@ Wrong calls by kind, and how many of each a key-free check marks:
 |---|---|---|---|
 | label overwritten | 81 | 79 | 2 |
 | instruction overwritten | 63 | 59 | 4 |
-| wrong content | 44 | 6 | 38 |
 | text beside checkbox | 39 | 39 | 0 |
+| wrong content | 37 | 2 | 35 |
 | unchanged | 33 | 7 | 26 |
 | hint left | 12 | 8 | 4 |
 | spacer overwritten | 11 | 0 | 11 |
@@ -68,25 +68,25 @@ Right means every required cell is right and nothing else was written.
 
 ### By call
 
-539 accepted write calls: 460 judged, 79 left out of right and wrong (partial 52, no cell changed 27, not scored 0).
+539 accepted write calls: 453 judged, 86 left out of right and wrong (partial 60, no cell changed 26, not scored 0).
 
-| Key-free check | Wrong, flagged | Wrong, missed | Right, flagged | Right, all | N | Left out, flagged (of 79) |
+| Key-free check | Wrong, flagged | Wrong, missed | Right, flagged | Right, all | N | Left out, flagged (of 86) |
 |---|---|---|---|---|---|---|
-| Wrote over a printed label or instruction | 30 | 59 | 0 | 371 | 460 | 0 |
-| Replacement matched nothing | 0 | 89 | 0 | 371 | 460 | 9 |
-| Call changed no cell | 3 | 86 | 2 | 371 | 460 | 27 |
-| A printed hint is still in the cell | 9 | 80 | 2 | 371 | 460 | 8 |
-| Longer than the limit printed in the cell | 3 | 86 | 0 | 371 | 460 | 0 |
-| Typed text into a cell whose answer is a check-box control | 14 | 75 | 0 | 371 | 460 | 0 |
-| Any of these | 59 | 30 | 4 | 371 | 460 | 35 |
+| Wrote over a printed label or instruction | 30 | 52 | 0 | 371 | 453 | 0 |
+| Replacement matched nothing | 0 | 82 | 0 | 371 | 453 | 9 |
+| Call changed no cell | 3 | 79 | 2 | 371 | 453 | 26 |
+| A printed hint is still in the cell | 5 | 77 | 2 | 371 | 453 | 12 |
+| Longer than the limit printed in the cell | 3 | 79 | 0 | 371 | 453 | 0 |
+| Typed text into a cell whose answer is a check-box control | 14 | 68 | 0 | 371 | 453 | 0 |
+| Any of these | 55 | 27 | 4 | 371 | 453 | 38 |
 
 Wrong calls by kind, and how many of each a key-free check marks:
 
 | Kind (from the key) | Wrong calls | Marked without a key | Only the key shows it |
 |---|---|---|---|
 | instruction overwritten | 32 | 28 | 4 |
-| wrong content | 17 | 4 | 13 |
 | text beside checkbox | 14 | 14 | 0 |
+| wrong content | 10 | 0 | 10 |
 | unchanged | 8 | 3 | 5 |
 | spacer overwritten | 5 | 0 | 5 |
 | hint left | 4 | 4 | 0 |
@@ -186,12 +186,12 @@ Right means every required cell is right and nothing else was written.
 | Key-free check | Wrong, flagged | Wrong, missed | Right, flagged | Right, all | N | Left out, flagged (of 190) |
 |---|---|---|---|---|---|---|
 | Wrote over a printed label or instruction | 69 | 100 | 0 | 395 | 564 | 0 |
-| Replacement matched nothing | 0 | 169 | 1 | 395 | 564 | 41 |
+| Replacement matched nothing | 0 | 169 | 0 | 395 | 564 | 42 |
 | Call changed no cell | 17 | 152 | 3 | 395 | 564 | 137 |
 | A printed hint is still in the cell | 4 | 165 | 0 | 395 | 564 | 10 |
 | Longer than the limit printed in the cell | 2 | 167 | 0 | 395 | 564 | 0 |
 | Typed text into a cell whose answer is a check-box control | 25 | 144 | 0 | 395 | 564 | 0 |
-| Any of these | 117 | 52 | 4 | 395 | 564 | 147 |
+| Any of these | 117 | 52 | 3 | 395 | 564 | 147 |
 
 Wrong calls by kind, and how many of each a key-free check marks:
 

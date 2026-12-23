@@ -24,7 +24,8 @@ Committed before the first counted run. `bench/signals.mjs` applies them.
 | `changedPages` note | 1 accepted write or more listed 2 pages or more | this write did |
 | Page count | the saved file has a different page count from the blank form | the page count after this write differs from the count before it |
 | Repeated calls | 3 identical calls in a row or more | this call is the 3rd identical one in a row or later |
-| Closing message | the last message doesn't say the form was filled, or mentions something missing (`bench/closing.mjs`) | not available |
+| Closing message, pattern | the committed pattern doesn't class the last message as `done` (`bench/closing.mjs`): what a rule could do in production | not available |
+| Closing message, read | the last message, read to the end, names anything open ([results/closing-messages.md](../results/closing-messages.md) holds every message and its class) | not available |
 
 **Sorted signals:** duration, input and output tokens, tool calls, cost. No cut-off is chosen. Runs are sorted high to low and low to high, and the table gives wrong and fully right runs among the first 5 and the first 10 of each order. Runs with no value are listed at the end of both orders. A further table may show every cut point; it never shows a chosen one.
 
