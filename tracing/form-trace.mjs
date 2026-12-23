@@ -20,7 +20,7 @@ export default function formTrace(pi) {
   if (!run) return;
   const key = json(`${ROOT}keys/${run.form}.key.json`), original = gridMap(originalTables(run.form)), current = { ...original };
   const scope = getGlobalScope(), calls = new Map();
-  let live = [], last, repeat = 0, longest = 0, count = 0, refused = 0, scored = false;
+  let live = [], last, repeat = 0, longest = 0, count = 0, refused = 0, scored = false, lastStop;
   const verdicts = {};
 
   const clear = () => { for (const k of live) scope.removeAttribute(k); live = []; };
@@ -56,22 +56,25 @@ export default function formTrace(pi) {
     } else if (name === 'hwp_doc_replace_text' && !e.isError) { try { attrs['form.replace.count'] = JSON.parse(text).replacedCount; } catch {} }
     set(attrs);
   }));
-  for (const ev of ['message_end', 'agent_start']) pi.on(ev, safe(clear));
+  pi.on('agent_start', safe(clear));
+  pi.on('message_end', safe(e => { clear(); if (e.message?.role === 'assistant') lastStop = e.message.stopReason; }));
 
   // The run span ends right after this handler, so it carries the score of the file the agent saved.
-  const finish = stop => safe(() => {
+  // pi also settles when the runner's time limit ends it, and says so in `aborted`.
+  const STOPS = { error: 'model_error', length: 'output_limit' };
+  const finish = ended => safe(e => {
     if (scored) return clear();
     scored = true;
     const file = readdirSync(run.dir).find(f => f.startsWith('filled.hwp')), t0 = Date.now();
     const s = file ? scoreFile(run.form, `${run.dir}/${file}`) : { right: 0, wrong: {}, wrong_written: 0 };
     const v = Object.values(verdicts).reduce((a, b) => a + b, 0);
     set({
-      'form.outcome': !file ? 'no_file' : s.right === key.required && !s.wrong_written ? 'correct' : 'wrong', 'form.stop': stop, 'form.saved': yes(file),
+      'form.outcome': !file ? 'no_file' : s.right === key.required && !s.wrong_written ? 'correct' : 'wrong', 'form.stop': !ended || e?.aborted ? 'time_limit' : STOPS[lastStop] ?? 'finished', 'form.saved': yes(file),
       'form.score.right': s.right, 'form.score.pct': Math.round((1000 * s.right) / key.required) / 10, 'form.score.wrong_written': s.wrong_written,
       ...Object.fromEntries(Object.entries(s.wrong).map(([k, n]) => [`form.score.${k}`, n])),
       'form.calls': count, 'form.refused': refused, 'form.longest_repeat': longest, 'form.writes': v, 'form.writes.not_right': v - (verdicts.right ?? 0), 'form.score_ms': Date.now() - t0,
     });
   });
-  pi.on('agent_settled', finish('finished'));
-  pi.on('session_shutdown', finish('time_limit'));
+  pi.on('agent_settled', finish(true));
+  pi.on('session_shutdown', finish(false));
 }
