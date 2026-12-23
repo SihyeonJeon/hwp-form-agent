@@ -1,407 +1,421 @@
 {
- "note": "Runs left out of the tables, with the reason. Counted runs are b2 (Gemma 4 E4B), b2-8vcpu (Qwen4 on 8 vCPU, its own row), b3 (Qwen4 on 16 vCPU) and c1 with c2 (Claude Haiku 5.5) for v0, and d4, d5 and d6 (Claude Haiku 5.5) and e1 and e3 (Qwen4 on 16 vCPU) for the switches.",
- "runs": [
-  {
-   "batch": "m1",
-   "environment": "bench",
-   "runs": [
-    "e4b seoul-park r1",
-    "e4b smartcity-idea r1",
-    "e4b moleg-law r1",
-    "e4b youth-region r1"
-   ],
-   "reason": "finished before the signal rules and the page-count attributes were committed"
-  },
-  {
-   "batch": "m1",
-   "environment": "bench",
-   "runs": [
-    "e4b farm-story r1",
-    "g26b seoul-park r1",
-    "g26b smartcity-idea r1",
-    "g26b moleg-law r1"
-   ],
-   "reason": "interrupted when the work was paused; they have model and tool spans and no agent span"
-  },
-  {
-   "batch": "p1",
-   "environment": "pilot",
-   "runs": [
-    "e4b seoul-park r1",
-    "e4b smartcity-idea r1",
-    "e4b moleg-law r1"
-   ],
-   "reason": "pilot of the new tracing attributes"
-  },
-  {
-   "batch": "p1",
-   "environment": "pilot",
-   "runs": [
-    "q4 moleg-law r1"
-   ],
-   "reason": "stopped: the model server had been started with other sampling settings than v0's"
-  },
-  {
-   "batch": "p2",
-   "environment": "pilot",
-   "runs": [
-    "q4 moleg-law r1"
-   ],
-   "reason": "pilot of the second model"
-  },
-  {
-   "batch": "p2",
-   "environment": "pilot",
-   "runs": [
-    "q4 seoul-park r1"
-   ],
-   "reason": "stopped to start the counted batch"
-  },
-  {
-   "batch": "b1",
-   "environment": "m1",
-   "runs": [
-    "e4b seoul-park r1"
-   ],
-   "reason": "stopped after 4 minutes to change how the tracing extension judges replacements; the agent was not changed"
-  },
-  {
-   "batch": "b2",
-   "environment": "m1",
-   "runs": [
-    "q4 smartcity-idea r2",
-    "q4 seoul-park r2"
-   ],
-   "reason": "stopped part-way when the Qwen4 batch moved from 8 to 16 vCPU"
-  },
-  {
-   "batch": "p3",
-   "environment": "pilot",
-   "runs": [
-    "q4 seoul-park r1"
-   ],
-   "reason": "pilot on 16 vCPU that decided the move: it saved inside the time limit, 26 of 26 cells right"
-  },
-  {
-   "batch": "localmy06q2zb",
-   "environment": "check",
-   "runs": [
-    "e4b moleg-law r1"
-   ],
-   "reason": "test of the documented run command on a fresh box: 6 of 10 cells right. The same command without a DSN ran just before it, sent nothing, and got 0 of 10"
-  },
-  {
-   "batch": "d0",
-   "environment": "m2-haiku",
-   "runs": [
-    "all farm-story r1",
-    "all youth-region r1",
-    "v0 farm-story r1",
-    "v0 moleg-law r1"
-   ],
-   "reason": "test of the new versions before their batch"
-  },
-  {
-   "batch": "d1",
-   "environment": "m2-haiku",
-   "runs": [
-    "all farm-story r1",
-    "all moleg-law r1",
-    "all seoul-park r1",
-    "all smartcity-idea r1",
-    "all youth-region r1",
-    "f1 farm-story r1",
-    "f1 moleg-law r1",
-    "f1 seoul-park r1",
-    "f1 smartcity-idea r1",
-    "f1 youth-region r1",
-    "f2 farm-story r1",
-    "f2 farm-story r2",
-    "f2 moleg-law r1",
-    "f2 moleg-law r2",
-    "f2 seoul-park r1",
-    "f2 seoul-park r2",
-    "f2 smartcity-idea r1",
-    "f2 smartcity-idea r2",
-    "f2 youth-region r1",
-    "f2 youth-region r2",
-    "f3 farm-story r1",
-    "f3 moleg-law r1",
-    "f3 seoul-park r1",
-    "f3 smartcity-idea r1",
-    "f3 youth-region r1",
-    "f4 farm-story r1",
-    "f4 farm-story r2",
-    "f4 farm-story r3",
-    "f4 moleg-law r1",
-    "f4 moleg-law r2",
-    "f4 moleg-law r3",
-    "f4 seoul-park r1",
-    "f4 seoul-park r2",
-    "f4 seoul-park r3",
-    "f4 smartcity-idea r1",
-    "f4 smartcity-idea r2",
-    "f4 smartcity-idea r3",
-    "f4 youth-region r1",
-    "f4 youth-region r2",
-    "f4 youth-region r3",
-    "f4b farm-story r1",
-    "f4b farm-story r2",
-    "f4b moleg-law r1",
-    "f4b moleg-law r2",
-    "f4b seoul-park r1",
-    "f4b seoul-park r2",
-    "f4b smartcity-idea r1",
-    "f4b smartcity-idea r2",
-    "f4b youth-region r1",
-    "f4b youth-region r2",
-    "f5 farm-story r1",
-    "f5 farm-story r2",
-    "f5 moleg-law r1",
-    "f5 moleg-law r2",
-    "f5 seoul-park r1",
-    "f5 seoul-park r2",
-    "f5 seoul-park r3",
-    "f5 smartcity-idea r1",
-    "f5 smartcity-idea r2",
-    "f5 smartcity-idea r3",
-    "f5 youth-region r1",
-    "f5 youth-region r2",
-    "f7 farm-story r1",
-    "f7 farm-story r2",
-    "f7 moleg-law r1",
-    "f7 moleg-law r2",
-    "f7 seoul-park r1",
-    "f7 seoul-park r2",
-    "f7 smartcity-idea r1",
-    "f7 smartcity-idea r2",
-    "f7 youth-region r1",
-    "f7 youth-region r2",
-    "v0 farm-story r1",
-    "v0 farm-story r2",
-    "v0 moleg-law r1",
-    "v0 moleg-law r2",
-    "v0 moleg-law r3",
-    "v0 seoul-park r1",
-    "v0 seoul-park r2",
-    "v0 seoul-park r3",
-    "v0 smartcity-idea r1",
-    "v0 smartcity-idea r2",
-    "v0 smartcity-idea r3",
-    "v0 youth-region r1",
-    "v0 youth-region r2"
-   ],
-   "reason": "their box stopped on the provider's side before the files were copied off. F2, F3, F5 and F7 also had their first wording: F2 shortened runs of spaces, so copied text did not match the document, and F5 did not name the cells it meant. Every version was run again as d4. Scores as sent to Sentry: results/first-wording.json"
-  },
-  {
-   "batch": "d2",
-   "environment": "m2-haiku",
-   "runs": [
-    "all farm-story r1",
-    "all farm-story r2",
-    "all moleg-law r1",
-    "all moleg-law r2",
-    "all seoul-park r1",
-    "all seoul-park r2",
-    "all seoul-park r3",
-    "all smartcity-idea r1",
-    "all smartcity-idea r2",
-    "all youth-region r1",
-    "all youth-region r2",
-    "f1 farm-story r1",
-    "f1 moleg-law r1",
-    "f1 seoul-park r1",
-    "f1 seoul-park r2",
-    "f1 smartcity-idea r1",
-    "f1 youth-region r1",
-    "f3 farm-story r1",
-    "f3 moleg-law r1",
-    "f3 seoul-park r1",
-    "f3 smartcity-idea r1",
-    "f3 youth-region r1"
-   ],
-   "reason": "same as d1: F1, F3 and all switches together after a change to the role rules, lost with the same box"
-  },
-  {
-   "batch": "e0",
-   "environment": "m2-qwen4",
-   "runs": [
-    "f2c seoul-park r1"
-   ],
-   "reason": "test of the compaction setting alone: compaction ran once, at 26,218 tokens, and took 143 seconds. The run reached the 900 s limit with 26 of 26 cells right in the open document and no file"
-  },
-  {
-   "batch": "d1, d2",
-   "environment": "m2-haiku",
-   "runs": [
-    "d1 f5 moleg-law r3",
-    "d1 v0 youth-region r3",
-    "d2 all smartcity-idea r3",
-    "d2 f1 smartcity-idea r2"
-   ],
-   "reason": "running when the box stopped: they have model and tool spans and no agent span"
-  },
-  {
-   "batch": "d3",
-   "environment": "m2-haiku",
-   "runs": [
-    "all farm-story r1",
-    "all farm-story r2",
-    "all farm-story r3",
-    "all farm-story r4",
-    "all moleg-law r1",
-    "all moleg-law r2",
-    "all moleg-law r3",
-    "all moleg-law r4",
-    "all seoul-park r1",
-    "all seoul-park r2",
-    "all seoul-park r3",
-    "all seoul-park r4",
-    "all seoul-park r5",
-    "all smartcity-idea r1",
-    "all smartcity-idea r2",
-    "all smartcity-idea r3",
-    "all smartcity-idea r4",
-    "all youth-region r1",
-    "all youth-region r2",
-    "all youth-region r3",
-    "all youth-region r4",
-    "f1 farm-story r1",
-    "f1 farm-story r2",
-    "f1 moleg-law r1",
-    "f1 moleg-law r2",
-    "f1 seoul-park r1",
-    "f1 seoul-park r2",
-    "f1 seoul-park r3",
-    "f1 smartcity-idea r1",
-    "f1 smartcity-idea r2",
-    "f1 youth-region r1",
-    "f1 youth-region r2",
-    "f2 farm-story r1",
-    "f2 farm-story r2",
-    "f2 moleg-law r1",
-    "f2 moleg-law r2",
-    "f2 seoul-park r1",
-    "f2 seoul-park r2",
-    "f2 smartcity-idea r1",
-    "f2 smartcity-idea r2",
-    "f2 youth-region r1",
-    "f2 youth-region r2",
-    "f3 farm-story r1",
-    "f3 farm-story r2",
-    "f3 moleg-law r1",
-    "f3 moleg-law r2",
-    "f3 seoul-park r1",
-    "f3 seoul-park r2",
-    "f3 smartcity-idea r1",
-    "f3 smartcity-idea r2",
-    "f3 youth-region r1",
-    "f3 youth-region r2",
-    "f4 farm-story r1",
-    "f4 farm-story r2",
-    "f4 moleg-law r1",
-    "f4 moleg-law r2",
-    "f4 seoul-park r1",
-    "f4 seoul-park r2",
-    "f4 seoul-park r3",
-    "f4 smartcity-idea r1",
-    "f4 smartcity-idea r2",
-    "f4 smartcity-idea r3",
-    "f4 youth-region r1",
-    "f4 youth-region r2",
-    "f4b farm-story r1",
-    "f4b farm-story r2",
-    "f4b moleg-law r1",
-    "f4b moleg-law r2",
-    "f4b moleg-law r3",
-    "f4b seoul-park r1",
-    "f4b seoul-park r2",
-    "f4b seoul-park r3",
-    "f4b smartcity-idea r1",
-    "f4b smartcity-idea r2",
-    "f4b smartcity-idea r3",
-    "f4b youth-region r1",
-    "f4b youth-region r2",
-    "f5 farm-story r1",
-    "f5 farm-story r2",
-    "f5 moleg-law r1",
-    "f5 seoul-park r1",
-    "f5 seoul-park r2",
-    "f5 smartcity-idea r1",
-    "f5 smartcity-idea r2",
-    "f5 youth-region r1",
-    "f5 youth-region r2",
-    "f7 farm-story r1",
-    "f7 farm-story r2",
-    "f7 moleg-law r1",
-    "f7 moleg-law r2",
-    "f7 seoul-park r1",
-    "f7 seoul-park r2",
-    "f7 smartcity-idea r1",
-    "f7 smartcity-idea r2",
-    "f7 youth-region r1",
-    "f7 youth-region r2",
-    "v0 farm-story r1",
-    "v0 farm-story r2",
-    "v0 moleg-law r1",
-    "v0 moleg-law r2",
-    "v0 seoul-park r1",
-    "v0 seoul-park r2",
-    "v0 seoul-park r3",
-    "v0 smartcity-idea r1",
-    "v0 smartcity-idea r2",
-    "v0 smartcity-idea r3",
-    "v0 youth-region r1",
-    "v0 youth-region r2"
-   ],
-   "reason": "their box stopped on the provider's side part-way through the batch, with 29 runs copied off. The whole batch was run again as d4 with the same commit. Scores as sent to Sentry: results/lost-batch-d3.json"
-  },
-  {
-   "batch": "d3",
-   "environment": "m2-haiku",
-   "runs": [
-    "f1 smartcity-idea r3",
-    "f4b youth-region r3",
-    "f4 moleg-law r3",
-    "all smartcity-idea r5",
-    "f5 moleg-law r2"
-   ],
-   "reason": "running when the box stopped: they have model and tool spans and no agent span"
-  },
-  {
-   "batch": "e1",
-   "environment": "m2-qwen4",
-   "runs": [
-    "f2 seoul-park r2"
-   ],
-   "reason": "running when the box reached the end of its time and was deleted"
-  },
-  {
-   "batch": "e2",
-   "environment": "m2-qwen4",
-   "runs": [
-    "all2 seoul-park r1",
-    "all2 smartcity-idea r1",
-    "all2 moleg-law r1"
-   ],
-   "reason": "Qwen4 on version all2, stopped after three runs: a check of the switches had found faults that all2 did not repair, and version all3 took its place. Saved in runs/e2"
-  },
-  {
-   "batch": "e2",
-   "environment": "m2-qwen4",
-   "runs": [
-    "all2 youth-region r1"
-   ],
-   "reason": "running when the batch was stopped: it has model and tool spans and no agent span"
-  },
-  {
-   "batch": "repro",
-   "environment": "repro",
-   "runs": [
-    "repro-1798040898",
-    "repro-1798040900-killed"
-   ],
-   "reason": "reproductions with a stand-in server for the upstream drafts; no form and no model"
-  }
- ]
+  "note": "Runs left out of the tables, with the reason. Counted runs are b2 (Gemma 4 E4B), b2-8vcpu (Qwen4 on 8 vCPU, its own row), b3 (Qwen4 on 16 vCPU) and c1 with c2 (Claude Haiku 5.5) for v0, and d4, d5 and d6 (Claude Haiku 5.5) and e1 and e3 (Qwen4 on 16 vCPU) for the switches.",
+  "runs": [
+    {
+      "batch": "m1",
+      "environment": "bench",
+      "runs": [
+        "e4b seoul-park r1",
+        "e4b smartcity-idea r1",
+        "e4b moleg-law r1",
+        "e4b youth-region r1"
+      ],
+      "reason": "finished before the signal rules and the page-count attributes were committed"
+    },
+    {
+      "batch": "m1",
+      "environment": "bench",
+      "runs": [
+        "e4b farm-story r1",
+        "g26b seoul-park r1",
+        "g26b smartcity-idea r1",
+        "g26b moleg-law r1"
+      ],
+      "reason": "interrupted when the work was paused; they have model and tool spans and no agent span"
+    },
+    {
+      "batch": "p1",
+      "environment": "pilot",
+      "runs": [
+        "e4b seoul-park r1",
+        "e4b smartcity-idea r1",
+        "e4b moleg-law r1"
+      ],
+      "reason": "pilot of the new tracing attributes"
+    },
+    {
+      "batch": "p1",
+      "environment": "pilot",
+      "runs": [
+        "q4 moleg-law r1"
+      ],
+      "reason": "stopped: the model server had been started with other sampling settings than v0's"
+    },
+    {
+      "batch": "p2",
+      "environment": "pilot",
+      "runs": [
+        "q4 moleg-law r1"
+      ],
+      "reason": "pilot of the second model"
+    },
+    {
+      "batch": "p2",
+      "environment": "pilot",
+      "runs": [
+        "q4 seoul-park r1"
+      ],
+      "reason": "stopped to start the counted batch"
+    },
+    {
+      "batch": "b1",
+      "environment": "m1",
+      "runs": [
+        "e4b seoul-park r1"
+      ],
+      "reason": "stopped after 4 minutes to change how the tracing extension judges replacements; the agent was not changed"
+    },
+    {
+      "batch": "b2",
+      "environment": "m1",
+      "runs": [
+        "q4 smartcity-idea r2",
+        "q4 seoul-park r2"
+      ],
+      "reason": "stopped part-way when the Qwen4 batch moved from 8 to 16 vCPU"
+    },
+    {
+      "batch": "p3",
+      "environment": "pilot",
+      "runs": [
+        "q4 seoul-park r1"
+      ],
+      "reason": "pilot on 16 vCPU that decided the move: it saved inside the time limit, 26 of 26 cells right"
+    },
+    {
+      "batch": "localmy06q2zb",
+      "environment": "check",
+      "runs": [
+        "e4b moleg-law r1"
+      ],
+      "reason": "test of the documented run command on a fresh box: 6 of 10 cells right. The same command without a DSN ran just before it, sent nothing, and got 0 of 10"
+    },
+    {
+      "batch": "d0",
+      "environment": "m2-haiku",
+      "runs": [
+        "all farm-story r1",
+        "all youth-region r1",
+        "v0 farm-story r1",
+        "v0 moleg-law r1"
+      ],
+      "reason": "test of the new versions before their batch"
+    },
+    {
+      "batch": "d1",
+      "environment": "m2-haiku",
+      "runs": [
+        "all farm-story r1",
+        "all moleg-law r1",
+        "all seoul-park r1",
+        "all smartcity-idea r1",
+        "all youth-region r1",
+        "f1 farm-story r1",
+        "f1 moleg-law r1",
+        "f1 seoul-park r1",
+        "f1 smartcity-idea r1",
+        "f1 youth-region r1",
+        "f2 farm-story r1",
+        "f2 farm-story r2",
+        "f2 moleg-law r1",
+        "f2 moleg-law r2",
+        "f2 seoul-park r1",
+        "f2 seoul-park r2",
+        "f2 smartcity-idea r1",
+        "f2 smartcity-idea r2",
+        "f2 youth-region r1",
+        "f2 youth-region r2",
+        "f3 farm-story r1",
+        "f3 moleg-law r1",
+        "f3 seoul-park r1",
+        "f3 smartcity-idea r1",
+        "f3 youth-region r1",
+        "f4 farm-story r1",
+        "f4 farm-story r2",
+        "f4 farm-story r3",
+        "f4 moleg-law r1",
+        "f4 moleg-law r2",
+        "f4 moleg-law r3",
+        "f4 seoul-park r1",
+        "f4 seoul-park r2",
+        "f4 seoul-park r3",
+        "f4 smartcity-idea r1",
+        "f4 smartcity-idea r2",
+        "f4 smartcity-idea r3",
+        "f4 youth-region r1",
+        "f4 youth-region r2",
+        "f4 youth-region r3",
+        "f4b farm-story r1",
+        "f4b farm-story r2",
+        "f4b moleg-law r1",
+        "f4b moleg-law r2",
+        "f4b seoul-park r1",
+        "f4b seoul-park r2",
+        "f4b smartcity-idea r1",
+        "f4b smartcity-idea r2",
+        "f4b youth-region r1",
+        "f4b youth-region r2",
+        "f5 farm-story r1",
+        "f5 farm-story r2",
+        "f5 moleg-law r1",
+        "f5 moleg-law r2",
+        "f5 seoul-park r1",
+        "f5 seoul-park r2",
+        "f5 seoul-park r3",
+        "f5 smartcity-idea r1",
+        "f5 smartcity-idea r2",
+        "f5 smartcity-idea r3",
+        "f5 youth-region r1",
+        "f5 youth-region r2",
+        "f7 farm-story r1",
+        "f7 farm-story r2",
+        "f7 moleg-law r1",
+        "f7 moleg-law r2",
+        "f7 seoul-park r1",
+        "f7 seoul-park r2",
+        "f7 smartcity-idea r1",
+        "f7 smartcity-idea r2",
+        "f7 youth-region r1",
+        "f7 youth-region r2",
+        "v0 farm-story r1",
+        "v0 farm-story r2",
+        "v0 moleg-law r1",
+        "v0 moleg-law r2",
+        "v0 moleg-law r3",
+        "v0 seoul-park r1",
+        "v0 seoul-park r2",
+        "v0 seoul-park r3",
+        "v0 smartcity-idea r1",
+        "v0 smartcity-idea r2",
+        "v0 smartcity-idea r3",
+        "v0 youth-region r1",
+        "v0 youth-region r2"
+      ],
+      "reason": "their box stopped on the provider's side before the files were copied off. F2, F3, F5 and F7 also had their first wording: F2 shortened runs of spaces, so copied text did not match the document, and F5 did not name the cells it meant. Every version was run again as d4. Scores as sent to Sentry: results/first-wording.json"
+    },
+    {
+      "batch": "d2",
+      "environment": "m2-haiku",
+      "runs": [
+        "all farm-story r1",
+        "all farm-story r2",
+        "all moleg-law r1",
+        "all moleg-law r2",
+        "all seoul-park r1",
+        "all seoul-park r2",
+        "all seoul-park r3",
+        "all smartcity-idea r1",
+        "all smartcity-idea r2",
+        "all youth-region r1",
+        "all youth-region r2",
+        "f1 farm-story r1",
+        "f1 moleg-law r1",
+        "f1 seoul-park r1",
+        "f1 seoul-park r2",
+        "f1 smartcity-idea r1",
+        "f1 youth-region r1",
+        "f3 farm-story r1",
+        "f3 moleg-law r1",
+        "f3 seoul-park r1",
+        "f3 smartcity-idea r1",
+        "f3 youth-region r1"
+      ],
+      "reason": "same as d1: F1, F3 and all switches together after a change to the role rules, lost with the same box"
+    },
+    {
+      "batch": "e0",
+      "environment": "m2-qwen4",
+      "runs": [
+        "f2c seoul-park r1"
+      ],
+      "reason": "test of the compaction setting alone: compaction ran once, at 26,218 tokens, and took 143 seconds. The run reached the 900 s limit with 26 of 26 cells right in the open document and no file"
+    },
+    {
+      "batch": "d1, d2",
+      "environment": "m2-haiku",
+      "runs": [
+        "d1 f5 moleg-law r3",
+        "d1 v0 youth-region r3",
+        "d2 all smartcity-idea r3",
+        "d2 f1 smartcity-idea r2"
+      ],
+      "reason": "running when the box stopped: they have model and tool spans and no agent span"
+    },
+    {
+      "batch": "d3",
+      "environment": "m2-haiku",
+      "runs": [
+        "all farm-story r1",
+        "all farm-story r2",
+        "all farm-story r3",
+        "all farm-story r4",
+        "all moleg-law r1",
+        "all moleg-law r2",
+        "all moleg-law r3",
+        "all moleg-law r4",
+        "all seoul-park r1",
+        "all seoul-park r2",
+        "all seoul-park r3",
+        "all seoul-park r4",
+        "all seoul-park r5",
+        "all smartcity-idea r1",
+        "all smartcity-idea r2",
+        "all smartcity-idea r3",
+        "all smartcity-idea r4",
+        "all youth-region r1",
+        "all youth-region r2",
+        "all youth-region r3",
+        "all youth-region r4",
+        "f1 farm-story r1",
+        "f1 farm-story r2",
+        "f1 moleg-law r1",
+        "f1 moleg-law r2",
+        "f1 seoul-park r1",
+        "f1 seoul-park r2",
+        "f1 seoul-park r3",
+        "f1 smartcity-idea r1",
+        "f1 smartcity-idea r2",
+        "f1 youth-region r1",
+        "f1 youth-region r2",
+        "f2 farm-story r1",
+        "f2 farm-story r2",
+        "f2 moleg-law r1",
+        "f2 moleg-law r2",
+        "f2 seoul-park r1",
+        "f2 seoul-park r2",
+        "f2 smartcity-idea r1",
+        "f2 smartcity-idea r2",
+        "f2 youth-region r1",
+        "f2 youth-region r2",
+        "f3 farm-story r1",
+        "f3 farm-story r2",
+        "f3 moleg-law r1",
+        "f3 moleg-law r2",
+        "f3 seoul-park r1",
+        "f3 seoul-park r2",
+        "f3 smartcity-idea r1",
+        "f3 smartcity-idea r2",
+        "f3 youth-region r1",
+        "f3 youth-region r2",
+        "f4 farm-story r1",
+        "f4 farm-story r2",
+        "f4 moleg-law r1",
+        "f4 moleg-law r2",
+        "f4 seoul-park r1",
+        "f4 seoul-park r2",
+        "f4 seoul-park r3",
+        "f4 smartcity-idea r1",
+        "f4 smartcity-idea r2",
+        "f4 smartcity-idea r3",
+        "f4 youth-region r1",
+        "f4 youth-region r2",
+        "f4b farm-story r1",
+        "f4b farm-story r2",
+        "f4b moleg-law r1",
+        "f4b moleg-law r2",
+        "f4b moleg-law r3",
+        "f4b seoul-park r1",
+        "f4b seoul-park r2",
+        "f4b seoul-park r3",
+        "f4b smartcity-idea r1",
+        "f4b smartcity-idea r2",
+        "f4b smartcity-idea r3",
+        "f4b youth-region r1",
+        "f4b youth-region r2",
+        "f5 farm-story r1",
+        "f5 farm-story r2",
+        "f5 moleg-law r1",
+        "f5 seoul-park r1",
+        "f5 seoul-park r2",
+        "f5 smartcity-idea r1",
+        "f5 smartcity-idea r2",
+        "f5 youth-region r1",
+        "f5 youth-region r2",
+        "f7 farm-story r1",
+        "f7 farm-story r2",
+        "f7 moleg-law r1",
+        "f7 moleg-law r2",
+        "f7 seoul-park r1",
+        "f7 seoul-park r2",
+        "f7 smartcity-idea r1",
+        "f7 smartcity-idea r2",
+        "f7 youth-region r1",
+        "f7 youth-region r2",
+        "v0 farm-story r1",
+        "v0 farm-story r2",
+        "v0 moleg-law r1",
+        "v0 moleg-law r2",
+        "v0 seoul-park r1",
+        "v0 seoul-park r2",
+        "v0 seoul-park r3",
+        "v0 smartcity-idea r1",
+        "v0 smartcity-idea r2",
+        "v0 smartcity-idea r3",
+        "v0 youth-region r1",
+        "v0 youth-region r2"
+      ],
+      "reason": "their box stopped on the provider's side part-way through the batch, with 29 runs copied off. The whole batch was run again as d4 with the same commit. Scores as sent to Sentry: results/lost-batch-d3.json"
+    },
+    {
+      "batch": "d3",
+      "environment": "m2-haiku",
+      "runs": [
+        "f1 smartcity-idea r3",
+        "f4b youth-region r3",
+        "f4 moleg-law r3",
+        "all smartcity-idea r5",
+        "f5 moleg-law r2"
+      ],
+      "reason": "running when the box stopped: they have model and tool spans and no agent span"
+    },
+    {
+      "batch": "e1",
+      "environment": "m2-qwen4",
+      "runs": [
+        "f2 seoul-park r2"
+      ],
+      "reason": "running when the box reached the end of its time and was deleted"
+    },
+    {
+      "batch": "e2",
+      "environment": "m2-qwen4",
+      "runs": [
+        "all2 seoul-park r1",
+        "all2 smartcity-idea r1",
+        "all2 moleg-law r1"
+      ],
+      "reason": "Qwen4 on version all2, stopped after three runs: a check of the switches had found faults that all2 did not repair, and version all3 took its place. Saved in runs/e2"
+    },
+    {
+      "batch": "e2",
+      "environment": "m2-qwen4",
+      "runs": [
+        "all2 youth-region r1"
+      ],
+      "reason": "running when the batch was stopped: it has model and tool spans and no agent span"
+    },
+    {
+      "batch": "d6",
+      "environment": "m2-haiku",
+      "runs": [
+        "all3 moleg-law r5 (first attempt)"
+      ],
+      "reason": "cut off when the provider stopped the sandbox: it has model and tool spans and no agent span. The counted run of the same name was made on a new sandbox"
+    },
+    {
+      "batch": "e3",
+      "environment": "m2-qwen4",
+      "runs": [],
+      "reason": "a first sandbox for this batch was stopped by the provider before any run had finished; the batch started again from the first run"
+    },
+    {
+      "batch": "repro",
+      "environment": "repro",
+      "runs": [
+        "repro-1798040898",
+        "repro-1798040900-killed"
+      ],
+      "reason": "reproductions with a stand-in server for the upstream drafts; no form and no model"
+    }
+  ]
 }
