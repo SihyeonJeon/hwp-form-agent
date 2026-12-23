@@ -59,35 +59,49 @@ Code: `agent/form/roles.mjs`. Test on invented tables: `node bench/rolestest.mjs
 
 ## Known limits
 
-An independent check wrote 128 invented tables for this rule (`check of 57236d5` in `bench/rolestables.json`). Its first
-96 were written before the checker opened the tables used here, its last 32 after reading the code, aimed at lines in it.
+An independent check wrote invented tables for this rule. The last 28 are of form kinds that no other set has. They were
+written after reading the rule and were never used to change it, so they are the test of it.
+
+| 28 tables the rule was never fitted to | Commit `dfafefa` | Commit `57236d5` | This version |
+|---|---|---|---|
+| Cells a person fills in, refused | 21 of 139 | 16 of 139 | 15 of 139 |
+| Printed cells open to a write | 59 of 138 | 35 of 138 | 33 of 138 |
+
+No empty cell is refused in any set. 77 of the 139 cells print something, so 15 of 77 printed units, marks and texts to complete are refused.
+
+The 128 tables of the check before that showed three patterns, which this version repairs. The drop on them is a fit:
 
 | Tables | Harm | Commit `57236d5` | This version |
 |---|---|---|---|
-| First 96 | cells a person fills in, refused | 31 of 356 | 23 of 356 |
+| First 96, written before the checker opened the tables used here | cells a person fills in, refused | 31 of 356 | 23 of 356 |
 | | printed cells open to a write | 50 of 386 | 47 of 386 |
-| Last 32 | cells a person fills in, refused | 36 of 157 | 6 of 157 |
+| Last 32, aimed at lines in the code | cells a person fills in, refused | 36 of 157 | 6 of 157 |
 | | printed cells open to a write | 33 of 142 | 23 of 142 |
 
-The three patterns that this version repairs were found on these same tables. Cells that can be read either way are in neither
-harm; `bench/rolestest.mjs` counts them as printed, so its total for the first 96 is higher. What is left, over all 128:
+Cells that can be read either way are in neither harm. `bench/rolestest.mjs` counts them as printed, so its totals of printed cells are a little higher.
 
-| A cell a person fills in, but the write is refused | Cells | Example |
-|---|---|---|
-| One-row table with a text to complete that no list here knows | 10 | `졸업 예정 \| 2027년     월`, `[  ] 동의  [  ] 미동의`, the units `마리` and `박` |
-| Two or more printed columns, then a unit, then an empty cell | 8 | `체육관 \| 본관 \| ㎡ \| (empty)` |
-| Two cells under one merged head, one a unit, with an empty cell on its right | 7 | `인원` over `남 명 \| 여 명`, then an empty `비고` |
-| Name, unit, empty cell, no head | 2 | `참여 인원 \| 명 \| (empty)` |
-| A unit that is on no list, with an empty cell on its right | 2 | `마리` under `사육 규모`, then an empty `비고` |
+What is left, first over the 128 tables, then over the 28:
+
+| A cell a person fills in, but the write is refused | In 128 | In 28 | Example |
+|---|---|---|---|
+| One-row table with a text to complete that no list here knows | 10 | 0 | `졸업 예정 \| 2027년     월`, `[  ] 동의  [  ] 미동의`, the units `마리` and `박` |
+| Two or more printed columns, then a unit, then an empty cell | 8 | 4 | `체육관 \| 본관 \| ㎡ \| (empty)` |
+| Two cells under one merged head, one a unit, with an empty cell on its right | 7 | 0 | `인원` over `남 명 \| 여 명`, then an empty `비고` |
+| Name, unit, empty cell, no head | 2 | 0 | `참여 인원 \| 명 \| (empty)` |
+| A unit that is on no list, with an empty cell or another unit on its right, and the units beside it | 2 | 8 | `마리` under `사육 규모`, then an empty `비고`; `kWh \| ㎥`; `대 \| 일간` |
+| One-row table with an empty cell inside it and a unit at its end | 0 | 3 | `단체명 \| (empty) \| 인원 \| 명`: `명` is refused, though points 3 and 11 would have it filled in, and the empty cell is marked as space, so the final check doesn't count it as unfilled |
 
 In most of these the refusal names a wrong cell for the answer, often the remark column. In a one-row table it names none.
-No empty cell is refused.
+The list of units decides most of it: a unit that isn't on it reads as a name.
 
-| A printed cell, but a write goes through | Cells |
-|---|---|
-| Heads and printed values of a grid whose other columns are printed | 30 |
-| A table with nothing to fill in, or only boxes to mark | 15 |
-| Heads of a table with merged or two-level heads | 13 |
-| Unit and length notes in a cell of their own (`(단위: 천원)`, `(3쪽 이내)`) | 5 |
-| Heads over units that are on no list | 4 |
-| Example rows | 3 |
+| A printed cell, but a write goes through | In 128 | In 28 |
+|---|---|---|
+| Heads and printed values of a grid whose other columns are printed | 30 | 12 |
+| A table with nothing to fill in, or only boxes to mark | 15 | 0 |
+| Heads of a table with merged or two-level heads | 13 | 0 |
+| Unit and length notes in a cell of their own (`(단위: 천원)`, `(3쪽 이내)`) | 5 | 0 |
+| Heads and row names over or beside units that are on no list | 4 | 16 |
+| Example rows | 3 | 0 |
+| Heads over printed percentages and boxes | 0 | 2 |
+| A total row with a printed value | 0 | 2 |
+| A name beside a text to complete | 0 | 1 |

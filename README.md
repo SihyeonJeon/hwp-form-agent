@@ -78,7 +78,7 @@ F4 and F4b change the tool set, so each has its own row. "All" is F1, F2, F3, F4
 
 "All 3" is All 2 with repairs for faults that an independent check of the switches found with invented tables and a stand-in model:
 
-1. F1 reads a printed unit or placeholder that a field name or a column head names (`명`, `- -`, `@`, `~`) as a place to write (rule in `docs/roles.md`). A printed text that can be a default value is left undecided, and a write there goes through.
+1. F1 reads a printed unit or placeholder that a field name or a column head names (`명`, `- -`, `@`, `~`) as a place to write (rule in `docs/roles.md`). A printed text that can be a default value is left undecided, and a write there goes through. On 28 invented tables that the rule was never fitted to, it refuses 15 of 139 cells a person fills in and leaves 33 of 138 printed cells open.
 2. F1 knows the form before it judges a write, also when the model opens and writes in one message.
 3. F3 looks for the file under the name the task gives, and reports changes made after the last save.
 4. F7 ends a run at the sixth identical call with a file. If none was saved, the agent saves the document as the model's own calls left it, and the trace says so in `form.check.saved_by_agent`. When the form was opened more than once, the copy with the last change is saved. A run that never opened a form ends there too, without a file.
@@ -117,7 +117,7 @@ Fully right means every required cell is right and no other cell was written wro
 - With all switches, two Qwen4 runs still saved nothing. One repeated a search for a □ that is not text. The other reached the 900-second limit while it worked on the timetable. A third reached the limit after it had overwritten answers that were right.
 - With all switches, Haiku gets the plan cell of `seoul-park` wrong in 5 of 5 runs, more often than v0. It points to the timetable, and the timetable stays almost empty.
 
-Full tables, by form and by round: `results/switches-haiku.md` and `results/switches-qwen4.md`. The role rules were adjusted on these five forms, so the figures say nothing yet about a form the agent hasn't seen. The four held-out forms are for that.
+Full tables, by form and by round: `results/switches-haiku.md` and `results/switches-qwen4.md`. The role rules were adjusted on these five forms, so the figures say nothing yet about a form the agent hasn't seen. On invented tables the rules do make mistakes: `docs/roles.md` lists them with counts. The four held-out forms are for that.
 
 ## Wrong writes a trace can mark without a key
 
