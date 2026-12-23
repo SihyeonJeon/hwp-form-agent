@@ -11,7 +11,7 @@ import { gridMap, judgeWrite, norm, roleOf } from '../bench/judge.mjs';
 import { ROOT, json, originalTables } from '../bench/files.mjs';
 import { scoreFile } from '../bench/score.mjs';
 
-const REFUSALS = [[/줄바꿈|개행|line break/i, 'line_break'], [/병합|merged/i, 'merged_cell'], [/범위|없습니다|밖|out of/i, 'outside_table']];
+const REFUSALS = [[/줄바꿈/, 'line_break'], [/병합/, 'merged_cell'], [/격자를 벗어/, 'outside_table'], [/번이 없습니다/, 'no_such_table']];
 const PRINTED = { label: 'printed_label', instruction: 'printed_instruction', reserved: 'printed_label', choice_off: 'printed_choice', notice: 'printed_notice' };
 const yes = b => (b ? 'yes' : 'no');
 
