@@ -405,8 +405,10 @@
     {
       "batch": "e3",
       "environment": "m2-qwen4",
-      "runs": [],
-      "reason": "a first sandbox for this batch was stopped by the provider before any run had finished; the batch started again from the first run"
+      "runs": [
+        "all3 moleg-law r1 (first attempt)"
+      ],
+      "reason": "cut off when the provider stopped the sandbox: it has model and tool spans and no agent span. The counted run of the same name was made on a new sandbox. A sandbox before that was stopped before any run had finished, and one for round 5 before its first run"
     },
     {
       "batch": "repro",
