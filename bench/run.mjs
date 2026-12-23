@@ -1,6 +1,7 @@
 // node bench/run.mjs --version v0 --model gemma-4-E4B-it --form moleg-law --repeat 1 --batch NAME
 // For a hosted model set MODEL_URL, MODEL_KEY and, if the endpoint's name differs, MODEL_ID. RATE_PER_MINUTE and
 // RATE_PER_DAY hold requests back; every request and every 429 is written to runs/requests.jsonl.
+// MODEL_PROVIDER=anthropic uses pi's own Anthropic provider and ANTHROPIC_API_KEY instead.
 // One agent run on one form. Writes runs/BATCH/RUN_ID/ with the event log, the filled form, its pages and run.json.
 import { spawnSync, execFileSync } from 'node:child_process';
 import { cpSync, existsSync, mkdirSync, openSync, readFileSync, readdirSync, rmSync, writeFileSync } from 'node:fs';
@@ -17,7 +18,7 @@ export function runOne({ version, model, form, repeat, batch }) {
   cpSync(formPath(form), `${dir}/form.${ext}`); cpSync(`${ROOT}briefs/${form}.md`, `${dir}/brief.md`); originalTables(form);
   const provider = process.env.MODEL_PROVIDER ?? 'llamacpp', paced = Boolean(process.env.RATE_PER_MINUTE || process.env.RATE_PER_DAY || process.env.MODEL_KEY);
   const cfg = `/tmp/pi-${id}`; mkdirSync(cfg, { recursive: true });
-  writeFileSync(`${cfg}/models.json`, JSON.stringify({ providers: { [provider]: { baseUrl: process.env.MODEL_URL ?? 'http://127.0.0.1:8080/v1', api: 'openai-completions', apiKey: process.env.MODEL_KEY ? '$MODEL_KEY' : 'none', models: [{ id: process.env.MODEL_ID ?? model, contextWindow: m.contextWindow, maxTokens: m.maxTokens }] } } }));
+  if (provider !== 'anthropic') writeFileSync(`${cfg}/models.json`, JSON.stringify({ providers: { [provider]: { baseUrl: process.env.MODEL_URL ?? 'http://127.0.0.1:8080/v1', api: 'openai-completions', apiKey: process.env.MODEL_KEY ? '$MODEL_KEY' : 'none', models: [{ id: process.env.MODEL_ID ?? model, contextWindow: m.contextWindow, maxTokens: m.maxTokens }] } } }));
   writeFileSync(`${cfg}/mcp.json`, JSON.stringify({ autoEnableCodemode: false, mcpServers: { rhwp: { command: RHWP, args: ['mcp-serve'], exposure: 'hidden', toolExposure: Object.fromEntries(v.tools.map(t => [t, 'direct'])) } } }));
   const task = v.task.replaceAll('{ext}', ext), sha = p => createHash('sha256').update(readFileSync(p)).digest('hex');
   const run = { id, dir, batch, version, model, form, split: f.split, repeat, ext, serving: process.env.SERVING ?? 'llama.cpp-cpu', model_settings: m.serve ?? null, key_sha256: sha(`${ROOT}keys/${form}.key.json`), brief_sha256: sha(`${ROOT}briefs/${form}.md`), commit: process.env.COMMIT || null, started: new Date().toISOString() };

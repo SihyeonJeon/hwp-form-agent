@@ -22,7 +22,7 @@ const yes = b => (b ? 'yes' : 'no');
 
 // rhwp's own answer to a call, from a process that holds the same document. undefined when it does not answer.
 function mirror(cwd) {
-  const p = spawn(RHWP, ['mcp-serve'], { cwd, stdio: ['pipe', 'pipe', 'ignore'] }), waiting = new Map(); let n = 0;
+  const p = spawn(RHWP, ['mcp-serve'], { cwd, env: { PATH: process.env.PATH }, stdio: ['pipe', 'pipe', 'ignore'] }), waiting = new Map(); let n = 0;
   p.on('error', () => {}); p.stdin.on('error', () => {});
   createInterface({ input: p.stdout }).on('line', l => { try { const m = JSON.parse(l); waiting.get(m.id)?.(m.result); waiting.delete(m.id); } catch {} });
   const rpc = (method, params) => new Promise(done => { const id = ++n, t = setTimeout(() => done(undefined), 5000); waiting.set(id, r => { clearTimeout(t); done(r); }); p.stdin.write(JSON.stringify({ jsonrpc: '2.0', id, method, params }) + '\n'); });
