@@ -1,0 +1,7 @@
+{
+ "name": "form-trace",
+ "private": true,
+ "type": "module",
+ "license": "MIT",
+ "dependencies": { "@sentry/core": "11.1.0", "@sentry/pi": "0.1.0" }
+}
