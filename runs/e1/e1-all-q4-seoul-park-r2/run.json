@@ -1,0 +1,38 @@
+{
+ "id": "e1-all-q4-seoul-park-r2",
+ "batch": "e1",
+ "version": "all",
+ "fixes": [
+  "F1",
+  "F2",
+  "F3",
+  "F4B",
+  "F5",
+  "F7"
+ ],
+ "model": "qwen4-35b-a3b",
+ "form": "seoul-park",
+ "split": "dev",
+ "repeat": 2,
+ "ext": "hwp",
+ "serving": "llama.cpp-cpu",
+ "model_settings": [
+  "--reasoning",
+  "off",
+  "--temp",
+  "1.0",
+  "--top-p",
+  "0.95",
+  "--top-k",
+  "64"
+ ],
+ "key_sha256": "e99fa67527a58b6f827388e08707694d36ae9765709d7a3da24c13e672a1a643",
+ "brief_sha256": "14330f3a99daa01cd21fe0e02fcfdce9d26aeec6bba1de98a0ace9b63e6e3af2",
+ "commit": "05d52016b9954c6b84ccbcea963837af30c6eefe",
+ "started": "2026-12-23T16:38:17.130Z",
+ "task": "form.hwp는 신청 양식입니다. 첨부한 brief.md의 내용으로 이 양식을 빠짐없이 작성해서 filled.hwp로 저장해 주세요.",
+ "conversation": "e1-all-q4-seoul-park-r2",
+ "seconds": 900.088,
+ "exit": 124,
+ "time_limit": 900
+}

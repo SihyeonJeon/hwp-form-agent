@@ -1,0 +1,112 @@
+{
+ "run": "d4-f2-claude-haiku-5-5-moleg-law-r1",
+ "model_calls": 9,
+ "tool_calls": 25,
+ "refused": 4,
+ "longest_repeat": 1,
+ "tokens_in": 105073,
+ "tokens_in_uncached": 20,
+ "tokens_out": 5779,
+ "last_stop": "stop",
+ "closing": "I saved the filled form to `/work/runs/d4/d4-f2-claude-haiku-5-5-moleg-law-r1/filled.hwp`.\n\n**Filled in:**\n- 제목, 이름, 전화번호, 이메일, 정비 대상 법령, 법령 소관 부처 (from brief.md)\n- 현황 및 문제: the current 6-document, 15-day process and the problems it causes\n- 개선안: 50-item threshold, administrative data sharing, annual online list update, and the proposed 제7조 제3항 wording\n- 기대효과: 6 documents → 1, about 200,000 won saved, 15 → about 3 days\n- 참고자료: 시행규칙 제7조 and the March 2026 filing\n\n**Not completed:**\n- The \"예시\" sample boxes and the 현행/개선안 comparison sub-table are still the template text. The form's \"현행 / 개선안\" sub",
+ "saved": true,
+ "required": 10,
+ "right": 10,
+ "wrong": {},
+ "wrong_written": 0,
+ "cells": [
+  {
+   "cell": "0,1,0",
+   "role": "answer",
+   "field": "제목",
+   "verdict": "right",
+   "value": "* 제목: 생활물품 대여소 신고를 한 장으로 줄이기",
+   "changed": true,
+   "chars": 28
+  },
+  {
+   "cell": "0,3,1",
+   "role": "answer",
+   "field": "이름",
+   "verdict": "right",
+   "value": "김예시",
+   "changed": true,
+   "chars": 3
+  },
+  {
+   "cell": "0,4,1",
+   "role": "answer",
+   "field": "전화번호",
+   "verdict": "right",
+   "value": "010-0000-1111",
+   "changed": true,
+   "chars": 13
+  },
+  {
+   "cell": "0,4,3",
+   "role": "answer",
+   "field": "이메일",
+   "verdict": "right",
+   "value": "example@example.org",
+   "changed": true,
+   "chars": 19
+  },
+  {
+   "cell": "0,5,1",
+   "role": "answer",
+   "field": "정비 대상 법령",
+   "verdict": "right",
+   "value": "생활물품 공유 촉진법 시행규칙",
+   "changed": true,
+   "chars": 16
+  },
+  {
+   "cell": "0,6,1",
+   "role": "answer",
+   "field": "법령 소관 부처",
+   "verdict": "right",
+   "value": "행정안전부",
+   "changed": true,
+   "chars": 5
+  },
+  {
+   "cell": "0,10,0",
+   "role": "answer",
+   "field": "현황 및 문제",
+   "verdict": "right",
+   "value": "◦ 현행: 생활물품 공유 촉진법 시행규칙 제7조에 따라 공구·캠핑 용품 대여소를 열려면 구청에 신고하며, 신고서·시설 도면·물품 목록·보험 증서·신분증 사본·건물 사용 승낙서 등 서류 6종을 종이로 제출하고 처리 기간은 15일입니다. ◦ 문제: 물품 30개 미만의 주민 모임도 대형 업체와 같은 서류를 내야 하며, 도면 작성에 약 20만 원이 들고 물품이 바뀔 때마다 목록을 다시 내야 합니다. 우리 모임은 서류를 세 번 고쳐 내느라 문을 두 달 늦게 열었습니다.",
+   "changed": true,
+   "chars": 259
+  },
+  {
+   "cell": "0,12,0",
+   "role": "answer",
+   "field": "개선안",
+   "verdict": "right",
+   "value": "◦ 개선: 물품 50개 이하 대여소는 신고서 한 장만 제출하고, 건물 정보와 신분은 구청이 행정정보 공동이용으로 확인하며, 물품 목록은 연 1회 온라인으로 수정합니다. ◦ 법령 개선안(제7조 제3항 신설): \"대여 물품이 50개 이하인 경우에는 제1항의 첨부서류를 내지 아니할 수 있다.\"",
+   "changed": true,
+   "chars": 161
+  },
+  {
+   "cell": "0,14,0",
+   "role": "answer",
+   "field": "기대효과",
+   "verdict": "right",
+   "value": "제출 서류가 6종에서 신고서 1종으로 줄어 도면 비용 약 20만 원이 들지 않고, 처리 기간은 15일에서 약 3일로 단축될 것으로 예상합니다. 공무원의 종이 서류 확인 업무도 줄어듭니다.",
+   "changed": true,
+   "chars": 104
+  },
+  {
+   "cell": "0,16,0",
+   "role": "answer",
+   "field": "참고자료",
+   "verdict": "right",
+   "value": "생활물품 공유 촉진법 시행규칙 제7조; 우리 모임이 2026년 3월에 제출한 신고 서류",
+   "changed": true,
+   "chars": 48
+  }
+ ],
+ "right_after_reading": 10,
+ "literal_line_breaks": 0,
+ "same_grid": true
+}

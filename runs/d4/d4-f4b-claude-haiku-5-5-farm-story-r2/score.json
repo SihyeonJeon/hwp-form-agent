@@ -1,0 +1,134 @@
+{
+ "run": "d4-f4b-claude-haiku-5-5-farm-story-r2",
+ "model_calls": 12,
+ "tool_calls": 37,
+ "refused": 5,
+ "longest_repeat": 1,
+ "tokens_in": 224691,
+ "tokens_in_uncached": 26,
+ "tokens_out": 8071,
+ "last_stop": "stop",
+ "closing": "I saved the filled form to `/work/runs/d4/d4-f4b-claude-haiku-5-5-farm-story-r2/filled.hwpx`, but it is not fully complete.\n\n**Filled:**\n- 공모 분야: 이야기 부문 ☒\n- 성명: 김예시 / 생년월일: 1988년 2월 3일\n- 주소, 연락처(010-0000-1111), E-mail(example@example.org)\n- AI 사용: 일부 사용 ☒\n- 사진: 본인 촬영 ☒, 초상권 확보 ☒\n- 제목: 할머니의 감자 창고\n- 본문: brief의 이야기 전문 (약 400자, 1,900자 이내)\n- 날짜: 2026년 5월 11일, 서명란에 김예시\n\n**Not done:**\n- **개인정보 동의 (붙임2):** 동의함 ☐ 칸은 체크하지 않았습니다. 이 칸은 체크 상자 컨트롤이 아니라 일반 텍스트라서 표시 도구가 받지 않았고, 텍스트로 바꾸려다 칸이 깨져서 되돌렸습니다. 브리프에 동의한다고 되어 있으니, 한글에서 직접 ☐를 ☒로 바꿔 주세요.\n- **붙임2·붙임3 날짜와 서명란:** 본인 서명이 필요한 칸이라 비워 두었습니다. 날짜는 쓴 날(2026년 5월 11",
+ "saved": true,
+ "required": 12,
+ "right": 10,
+ "wrong": {
+  "hint_left": 1,
+  "unmarked": 1
+ },
+ "wrong_written": 1,
+ "cells": [
+  {
+   "cell": "0,0,1",
+   "role": "answer",
+   "field": "공모 분야",
+   "verdict": "right",
+   "value": "",
+   "changed": false,
+   "chars": 0
+  },
+  {
+   "cell": "0,1,1",
+   "role": "answer",
+   "field": "성명",
+   "verdict": "right",
+   "value": "김예시",
+   "changed": true,
+   "chars": 3
+  },
+  {
+   "cell": "0,1,3",
+   "role": "answer",
+   "field": "생년월일",
+   "verdict": "right",
+   "value": "1988년 2월 3일",
+   "changed": true,
+   "chars": 11
+  },
+  {
+   "cell": "0,2,1",
+   "role": "answer",
+   "field": "주소",
+   "verdict": "right",
+   "value": "강원특별자치도 예시군 보기면 예시길 7",
+   "changed": true,
+   "chars": 21
+  },
+  {
+   "cell": "0,3,1",
+   "role": "answer",
+   "field": "연락처",
+   "verdict": "right",
+   "value": "010-0000-1111",
+   "changed": true,
+   "chars": 13
+  },
+  {
+   "cell": "0,3,3",
+   "role": "answer",
+   "field": "E-mail",
+   "verdict": "right",
+   "value": "example@example.org",
+   "changed": true,
+   "chars": 19
+  },
+  {
+   "cell": "0,4,1",
+   "role": "answer",
+   "field": "AI 사용 공개",
+   "verdict": "right",
+   "value": "",
+   "changed": false,
+   "chars": 0
+  },
+  {
+   "cell": "0,5,1",
+   "role": "answer",
+   "field": "사진 저작권",
+   "verdict": "right",
+   "value": "",
+   "changed": false,
+   "chars": 0
+  },
+  {
+   "cell": "0,6,1",
+   "role": "answer",
+   "field": "제목",
+   "verdict": "right",
+   "value": "할머니의 감자 창고",
+   "changed": true,
+   "chars": 10
+  },
+  {
+   "cell": "0,7,0",
+   "role": "answer",
+   "field": "본문",
+   "verdict": "hint_left",
+   "value": "본문 작성 * 1,900자 이내 (공백 포함) 봄이 오면 할머니는 창고 문을 열고 감자를 세셨다. 상한 것은 왼쪽, 심을 것은 오른쪽이었다. 나는 서울에서 회사를 그만두고 내려온 첫해에 그 창고를 물려받았다. 감자를 나누는 법을 몰라 전부 심었고, 6월에 밭의 절반이 비었다. 이듬해에는 할머니 옆에 앉아 싹의 길이를 재고 적었다. 손가락 한 마디보다 길면 왼쪽, 짧고 단단하면 오른쪽. 할머니가 평생 손으로 하던 일을 나는 공책 두 권에 옮겼다. 그해 여름 밭은 빈자리가 거의 없었다. 지금은 마을 사람 여덟 집이 그 공책을 돌려 본다. 할머니는 글을 읽지 못하지만, 공책을 펴면 어느 해 감자인지 그림만 보고 안다. 창고에는 여전히 왼쪽과 오른쪽이 있다.",
+   "changed": true,
+   "chars": 368,
+   "limit": 1900
+  },
+  {
+   "cell": "0,8,0",
+   "role": "answer",
+   "field": "신청 문구와 서명",
+   "verdict": "right",
+   "value": "위 본인 및 참여자는 『2026 농업·농촌 스토리텔링 콘텐츠 공모전』에 참가하고자 본 신청서 및 첨부서류를 작성하여 제출합니다. 2026년 5월 11일 ※ (인)에 서명한 후 제출 성명 김예시 (서명 또는 인) 농촌진흥청장 귀하",
+   "changed": true,
+   "chars": 127
+  },
+  {
+   "cell": "2,0,1",
+   "role": "answer",
+   "field": "개인정보 동의",
+   "verdict": "unmarked",
+   "value": "동의함 ☐  \n동의하지 않음 ☐",
+   "changed": false,
+   "chars": 17
+  }
+ ],
+ "right_after_reading": 10,
+ "literal_line_breaks": 0,
+ "same_grid": true
+}

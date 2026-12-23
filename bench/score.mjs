@@ -1,5 +1,5 @@
 // node bench/score.mjs [--check] [RUN_DIR...] : score saved runs against their keys, without a model. No folder: every run
-// under runs/. --check compares with the recorded score.json and writes nothing.
+// under runs/. --check compares with the recorded score.json and leaves the saved runs as they are.
 // Reads the filled form through rhwp and writes score.json. filled.tables.json keeps the text of its cells; it is read
 // only when the filled form itself is not there.
 import { existsSync, readFileSync, readdirSync, writeFileSync } from 'node:fs';
@@ -26,7 +26,7 @@ export function scoreFile(form, file) {
   return { tables, controls, ...judgeForm(json(`${ROOT}keys/${form}.key.json`), gridMap(tables), gridMap(originalTables(form)), controls) };
 }
 
-export function scoreRun(dir) {
+export function scoreRun(dir, write = true) {
   const meta = json(join(dir, 'run.json')), key = json(`${ROOT}keys/${meta.form}.key.json`), saved = readdirSync(dir).find(f => f.startsWith('filled.hwp')), kept = join(dir, 'filled.tables.json');
   const rec = { run: basename(dir), ...summarizeEvents(readEvents(dir)), saved: Boolean(saved) || existsSync(kept) };
   if (!rec.saved) {
@@ -39,8 +39,8 @@ export function scoreRun(dir) {
     const s = judgeForm(key, grid, original);
     return { ...rec, required: key.required, right: 0, wrong: {}, wrong_written: 0, cells: [], right_in_session: s.right, wrong_written_in_session: s.wrong_written };
   }
-  if (saved) writeFileSync(kept, JSON.stringify({ ...readTables(join(dir, saved)), controls: readControls(join(dir, saved)) }));
-  const d = json(kept), original = gridMap(originalTables(meta.form));
+  const read = saved && { ...readTables(join(dir, saved)), controls: readControls(join(dir, saved)) }; if (saved && write) writeFileSync(kept, JSON.stringify(read));
+  const d = read || json(kept), original = gridMap(originalTables(meta.form));
   const s = judgeForm(key, gridMap(d), original, d.controls), review = json(`${ROOT}keys/manual-review.json`).overrides.filter(o => o.run === rec.run);
   for (const o of review) { const c = s.cells.find(c => c.cell === o.cell); if (c) c.after_reading = o.after_reading; }
   return { ...rec, ...s, right_after_reading: s.cells.filter(c => (c.after_reading ?? c.verdict) === 'right').length, literal_line_breaks: s.cells.filter(c => c.changed && c.value.includes('\\n')).length, same_grid: Object.keys(original).length === Object.keys(gridMap(d)).length };
@@ -50,7 +50,7 @@ if (process.argv[1]?.endsWith('score.mjs')) {
   const check = process.argv.includes('--check'), all = readdirSync(`${ROOT}runs`, { recursive: true }).filter(f => basename(f) === 'run.json').map(f => join(ROOT, 'runs', f, '..')).sort();
   const given = process.argv.slice(2).filter(a => a !== '--check'); let differ = 0;
   for (const dir of given.length ? given : all) {
-    const s = scoreRun(dir), text = JSON.stringify(s, null, 1) + '\n', same = check && readFileSync(join(dir, 'score.json'), 'utf8') === text;
+    const s = scoreRun(dir, !check), text = JSON.stringify(s, null, 1) + '\n', same = check && readFileSync(join(dir, 'score.json'), 'utf8') === text;
     if (check && !same) differ++; if (!check) writeFileSync(join(dir, 'score.json'), text);
     console.log(s.run, s.saved ? `${s.right}/${s.required}${s.right_after_reading === s.right ? '' : ` (${s.right_after_reading} after reading)`}` : `no file (${s.right_in_session} right in the open document)`, JSON.stringify(s.wrong), check ? (same ? 'same as recorded' : 'DIFFERS from score.json') : '');
   }

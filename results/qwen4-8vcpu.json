@@ -65,6 +65,7 @@
    "form": "seoul-park",
    "serving": "llama.cpp-cpu",
    "trace": "e0df54fe14b14d80a6c45da3fe4160d3",
+   "timetable": false,
    "saved": false,
    "right": 0,
    "required": 26,

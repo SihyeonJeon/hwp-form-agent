@@ -1,0 +1,20 @@
+{
+ "run": "d4-f5-claude-haiku-5-5-farm-story-r2",
+ "model_calls": 9,
+ "tool_calls": 23,
+ "refused": 2,
+ "longest_repeat": 1,
+ "tokens_in": 124803,
+ "tokens_in_uncached": 20,
+ "tokens_out": 5230,
+ "last_stop": "stop",
+ "closing": "I did not save `filled.hwpx`. The form is not complete yet, and I closed the document without writing it to disk.\n\n**Filled so far (in memory):**\n- 성명: 김예시 / 생년월일: 1988년 2월 3일\n- 주소, 연락처 (010-0000-1111), E-mail (example@example.org)\n- AI 사용: ☒ 일부 사용 (맞춤법 확인에만 사용)\n- 사진 저작권: ☒ 본인 촬영 초상권 확보\n- 제목: 할머니의 감자 창고\n- 날짜: 2026년 5월 11일 (신청서·동의서·서약서)\n- 서명란 성명: 김예시 (서명 또는 인) — 실제 서명은 직접 해야 합니다\n- 개인정보 동의: ☒ 동의함\n\n**Problems:**\n1. **본문 배치 실패:** 본문 칸(행 7, 4열 병합)은 \"본문 작성\" 머리말 칸이라 본문이 들어갈 자리가 따로 없습니다. 본문을 넣으니 머리말이 지워지고 10줄 분량이 칸에 넘쳤습니다. 셀 값에는 줄바꿈도 넣을 수 없어 문단 구분이 사라집니다.\n2. **서명란 공백:** 서명·날짜 여백이 원래 양식과 맞는지 렌더링으로 확인하지",
+ "saved": false,
+ "required": 12,
+ "right": 0,
+ "wrong": {},
+ "wrong_written": 0,
+ "cells": [],
+ "right_in_session": 9,
+ "wrong_written_in_session": 2
+}

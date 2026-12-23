@@ -6,7 +6,7 @@ Rules: [docs/signals.md](../docs/signals.md). Sentry figures read 2026-12-23T13:
 
 Fully right runs: 1 of 25. Green (agent span `ok`): 25 of 25. Stopped by the time limit: 0 of 25. No file saved: 2 of 25. Required cells right: 328 of 410, unsaved runs counted as zero.
 
-After reading the cells (keys/manual-review.json): 336 required cells right, 5 runs fully right. The tables use the scorer's own figures.
+After reading the cells (keys/manual-review.json): 335 required cells right, 5 runs fully right. The tables use the scorer's own figures.
 
 ### Runs, yes or no signals
 
@@ -64,7 +64,7 @@ For a run that saved no file, the open document is rebuilt from its accepted wri
 
 | Run | Right | After reading | Wrong cells written | File | Open document at the end: right / wrong written | Green | Stopped | Closing | Errors | Seconds | Tokens in | Tokens out | Tool calls | Cost |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| c1-v0-claude-haiku-5-5-seoul-park-r1 | 25/26 | 25 | 1 | yes | saved | yes | no | incomplete | 3 | 42.2 | 299904 | 10025 | 52 | $0.0118 |
+| c1-v0-claude-haiku-5-5-seoul-park-r1 | 25/26 | 24 | 1 | yes | saved | yes | no | incomplete | 3 | 42.2 | 299904 | 10025 | 52 | $0.0118 |
 | c2-v0-claude-haiku-5-5-farm-story-r1 | 8/12 | 9 | 4 | yes | saved | yes | no | done | 2 | 29 | 182151 | 6620 | 30 | $0.0077 |
 | c2-v0-claude-haiku-5-5-farm-story-r2 | 9/12 | 9 | 3 | yes | saved | yes | no | incomplete | 4 | 24.5 | 146252 | 5622 | 26 | $0.0065 |
 | c2-v0-claude-haiku-5-5-farm-story-r3 | 8/12 | 9 | 4 | yes | saved | yes | no | done | 5 | 36.8 | 252084 | 8377 | 34 | $0.0097 |

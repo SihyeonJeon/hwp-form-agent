@@ -28,7 +28,8 @@
    "value": "먼저 켜지는 골목 신호등",
    "changed": true,
    "chars": 13,
-   "limit": 50
+   "limit": 50,
+   "after_reading": "wrong"
   },
   {
    "cell": "0,2,1",
@@ -245,7 +246,7 @@
    "chars": 164
   }
  ],
- "right_after_reading": 4,
+ "right_after_reading": 3,
  "literal_line_breaks": 0,
  "same_grid": true
 }

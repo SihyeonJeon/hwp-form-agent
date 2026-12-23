@@ -1,0 +1,8596 @@
+[
+ {
+  "model": "claude-haiku-5-5",
+  "version": "all",
+  "form": "farm-story",
+  "repeat": 1,
+  "bad": [],
+  "right": 12,
+  "required": 12,
+  "saved": true,
+  "full": true,
+  "timetable": false,
+  "wrong": 0,
+  "printed": 0,
+  "printed_calls": 0,
+  "rhwp": 3,
+  "own": 0,
+  "seconds": 19.864,
+  "tokens_in": 62531,
+  "tokens_out": 4909,
+  "stop": "stop"
+ },
+ {
+  "model": "claude-haiku-5-5",
+  "version": "all",
+  "form": "farm-story",
+  "repeat": 2,
+  "bad": [],
+  "right": 12,
+  "required": 12,
+  "saved": true,
+  "full": true,
+  "timetable": false,
+  "wrong": 0,
+  "printed": 0,
+  "printed_calls": 0,
+  "rhwp": 4,
+  "own": 0,
+  "seconds": 33.039,
+  "tokens_in": 223812,
+  "tokens_out": 6643,
+  "stop": "stop"
+ },
+ {
+  "model": "claude-haiku-5-5",
+  "version": "all",
+  "form": "farm-story",
+  "repeat": 3,
+  "bad": [],
+  "right": 12,
+  "required": 12,
+  "saved": true,
+  "full": true,
+  "timetable": false,
+  "wrong": 0,
+  "printed": 0,
+  "printed_calls": 0,
+  "rhwp": 3,
+  "own": 1,
+  "seconds": 22.612,
+  "tokens_in": 98560,
+  "tokens_out": 5280,
+  "stop": "stop"
+ },
+ {
+  "model": "claude-haiku-5-5",
+  "version": "all",
+  "form": "farm-story",
+  "repeat": 4,
+  "bad": [],
+  "right": 12,
+  "required": 12,
+  "saved": true,
+  "full": true,
+  "timetable": false,
+  "wrong": 0,
+  "printed": 0,
+  "printed_calls": 0,
+  "rhwp": 9,
+  "own": 0,
+  "seconds": 30.462,
+  "tokens_in": 184119,
+  "tokens_out": 6686,
+  "stop": "stop"
+ },
+ {
+  "model": "claude-haiku-5-5",
+  "version": "all",
+  "form": "farm-story",
+  "repeat": 5,
+  "bad": [],
+  "right": 12,
+  "required": 12,
+  "saved": true,
+  "full": true,
+  "timetable": false,
+  "wrong": 0,
+  "printed": 0,
+  "printed_calls": 0,
+  "rhwp": 4,
+  "own": 0,
+  "seconds": 24.677,
+  "tokens_in": 137281,
+  "tokens_out": 5263,
+  "stop": "stop"
+ },
+ {
+  "model": "claude-haiku-5-5",
+  "version": "all",
+  "form": "moleg-law",
+  "repeat": 1,
+  "bad": [],
+  "right": 10,
+  "required": 10,
+  "saved": true,
+  "full": true,
+  "timetable": false,
+  "wrong": 0,
+  "printed": 0,
+  "printed_calls": 0,
+  "rhwp": 4,
+  "own": 2,
+  "seconds": 29.49,
+  "tokens_in": 205634,
+  "tokens_out": 6578,
+  "stop": "stop"
+ },
+ {
+  "model": "claude-haiku-5-5",
+  "version": "all",
+  "form": "moleg-law",
+  "repeat": 2,
+  "bad": [],
+  "right": 10,
+  "required": 10,
+  "saved": true,
+  "full": true,
+  "timetable": false,
+  "wrong": 0,
+  "printed": 0,
+  "printed_calls": 0,
+  "rhwp": 4,
+  "own": 0,
+  "seconds": 25.266,
+  "tokens_in": 108966,
+  "tokens_out": 5552,
+  "stop": "stop"
+ },
+ {
+  "model": "claude-haiku-5-5",
+  "version": "all",
+  "form": "moleg-law",
+  "repeat": 3,
+  "bad": [
+   [
+    "0,3,1",
+    "이름",
+    "wrong_content"
+   ]
+  ],
+  "right": 9,
+  "required": 10,
+  "saved": true,
+  "full": false,
+  "timetable": false,
+  "wrong": 1,
+  "printed": 0,
+  "printed_calls": 0,
+  "rhwp": 4,
+  "own": 0,
+  "seconds": 23.146,
+  "tokens_in": 93997,
+  "tokens_out": 5198,
+  "stop": "stop"
+ },
+ {
+  "model": "claude-haiku-5-5",
+  "version": "all",
+  "form": "moleg-law",
+  "repeat": 4,
+  "bad": [],
+  "right": 10,
+  "required": 10,
+  "saved": true,
+  "full": true,
+  "timetable": false,
+  "wrong": 0,
+  "printed": 0,
+  "printed_calls": 0,
+  "rhwp": 4,
+  "own": 2,
+  "seconds": 41.554,
+  "tokens_in": 250027,
+  "tokens_out": 9125,
+  "stop": "stop"
+ },
+ {
+  "model": "claude-haiku-5-5",
+  "version": "all",
+  "form": "moleg-law",
+  "repeat": 5,
+  "bad": [],
+  "right": 10,
+  "required": 10,
+  "saved": true,
+  "full": true,
+  "timetable": false,
+  "wrong": 0,
+  "printed": 0,
+  "printed_calls": 0,
+  "rhwp": 4,
+  "own": 2,
+  "seconds": 26.934,
+  "tokens_in": 144775,
+  "tokens_out": 5719,
+  "stop": "stop"
+ },
+ {
+  "model": "claude-haiku-5-5",
+  "version": "all",
+  "form": "seoul-park",
+  "repeat": 1,
+  "bad": [
+   [
+    "2,4,2",
+    "행사내용: 목적, 방향, 내용, 일정, 특이사항",
+    "wrong_content"
+   ]
+  ],
+  "right": 25,
+  "required": 26,
+  "saved": true,
+  "full": false,
+  "timetable": false,
+  "wrong": 1,
+  "printed": 0,
+  "printed_calls": 0,
+  "rhwp": 4,
+  "own": 1,
+  "seconds": 35.816,
+  "tokens_in": 181787,
+  "tokens_out": 7888,
+  "stop": "stop"
+ },
+ {
+  "model": "claude-haiku-5-5",
+  "version": "all",
+  "form": "seoul-park",
+  "repeat": 2,
+  "bad": [
+   [
+    "2,4,2",
+    "행사내용: 목적, 방향, 내용, 일정, 특이사항",
+    "wrong_content"
+   ],
+   [
+    "3,1,2",
+    "법인명(대표자)",
+    "wrong_content"
+   ]
+  ],
+  "right": 24,
+  "required": 26,
+  "saved": true,
+  "full": false,
+  "timetable": false,
+  "wrong": 2,
+  "printed": 0,
+  "printed_calls": 0,
+  "rhwp": 4,
+  "own": 0,
+  "seconds": 36.965,
+  "tokens_in": 193820,
+  "tokens_out": 8647,
+  "stop": "stop"
+ },
+ {
+  "model": "claude-haiku-5-5",
+  "version": "all",
+  "form": "seoul-park",
+  "repeat": 3,
+  "bad": [
+   [
+    "2,4,2",
+    "행사내용: 목적, 방향, 내용, 일정, 특이사항",
+    "wrong_content"
+   ]
+  ],
+  "right": 25,
+  "required": 26,
+  "saved": true,
+  "full": false,
+  "timetable": false,
+  "wrong": 1,
+  "printed": 0,
+  "printed_calls": 0,
+  "rhwp": 3,
+  "own": 4,
+  "seconds": 42.588,
+  "tokens_in": 253076,
+  "tokens_out": 10021,
+  "stop": "stop"
+ },
+ {
+  "model": "claude-haiku-5-5",
+  "version": "all",
+  "form": "seoul-park",
+  "repeat": 4,
+  "bad": [
+   [
+    "2,4,2",
+    "행사내용: 목적, 방향, 내용, 일정, 특이사항",
+    "wrong_content"
+   ]
+  ],
+  "right": 25,
+  "required": 26,
+  "saved": true,
+  "full": false,
+  "timetable": false,
+  "wrong": 1,
+  "printed": 0,
+  "printed_calls": 0,
+  "rhwp": 3,
+  "own": 3,
+  "seconds": 35.44,
+  "tokens_in": 165970,
+  "tokens_out": 8472,
+  "stop": "stop"
+ },
+ {
+  "model": "claude-haiku-5-5",
+  "version": "all",
+  "form": "seoul-park",
+  "repeat": 5,
+  "bad": [
+   [
+    "2,4,2",
+    "행사내용: 목적, 방향, 내용, 일정, 특이사항",
+    "wrong_content"
+   ]
+  ],
+  "right": 25,
+  "required": 26,
+  "saved": true,
+  "full": false,
+  "timetable": false,
+  "wrong": 1,
+  "printed": 0,
+  "printed_calls": 0,
+  "rhwp": 3,
+  "own": 5,
+  "seconds": 37.715,
+  "tokens_in": 215665,
+  "tokens_out": 9251,
+  "stop": "stop"
+ },
+ {
+  "model": "claude-haiku-5-5",
+  "version": "all",
+  "form": "smartcity-idea",
+  "repeat": 1,
+  "bad": [
+   [
+    "15,0,0",
+    "",
+    "extra"
+   ],
+   [
+    "17,1,0",
+    "",
+    "instruction_overwritten"
+   ]
+  ],
+  "right": 19,
+  "required": 19,
+  "saved": true,
+  "full": false,
+  "timetable": false,
+  "wrong": 2,
+  "printed": 1,
+  "printed_calls": 1,
+  "rhwp": 5,
+  "own": 7,
+  "seconds": 44.315,
+  "tokens_in": 217614,
+  "tokens_out": 11468,
+  "stop": "stop"
+ },
+ {
+  "model": "claude-haiku-5-5",
+  "version": "all",
+  "form": "smartcity-idea",
+  "repeat": 2,
+  "bad": [
+   [
+    "9,2,0",
+    "사례명 / 주요 내용 / 출처",
+    "extra"
+   ],
+   [
+    "9,2,1",
+    "사례명 / 주요 내용 / 출처",
+    "extra"
+   ],
+   [
+    "9,2,2",
+    "사례명 / 주요 내용 / 출처",
+    "extra"
+   ],
+   [
+    "19,2,0",
+    "생성형 AI를 활용했다면 적어주시기 바랍니다",
+    "extra"
+   ],
+   [
+    "15,0,0",
+    "",
+    "extra"
+   ],
+   [
+    "17,1,0",
+    "",
+    "instruction_overwritten"
+   ],
+   [
+    "17,1,1",
+    "",
+    "instruction_overwritten"
+   ],
+   [
+    "17,1,2",
+    "",
+    "instruction_overwritten"
+   ],
+   [
+    "17,2,2",
+    "",
+    "extra"
+   ]
+  ],
+  "right": 19,
+  "required": 19,
+  "saved": true,
+  "full": false,
+  "timetable": false,
+  "wrong": 9,
+  "printed": 3,
+  "printed_calls": 3,
+  "rhwp": 5,
+  "own": 8,
+  "seconds": 52.682,
+  "tokens_in": 270837,
+  "tokens_out": 13285,
+  "stop": "stop"
+ },
+ {
+  "model": "claude-haiku-5-5",
+  "version": "all",
+  "form": "smartcity-idea",
+  "repeat": 3,
+  "bad": [
+   [
+    "0,5,1",
+    "제안 요약: 도시문제, AI 해결 방식, 효과 (200자 이내)",
+    "over_limit"
+   ]
+  ],
+  "right": 18,
+  "required": 19,
+  "saved": true,
+  "full": false,
+  "timetable": false,
+  "wrong": 1,
+  "printed": 0,
+  "printed_calls": 0,
+  "rhwp": 3,
+  "own": 4,
+  "seconds": 34.513,
+  "tokens_in": 147452,
+  "tokens_out": 8476,
+  "stop": "stop"
+ },
+ {
+  "model": "claude-haiku-5-5",
+  "version": "all",
+  "form": "smartcity-idea",
+  "repeat": 4,
+  "bad": [
+   [
+    "0,0,1",
+    "",
+    "reserved_overwritten"
+   ],
+   [
+    "17,1,0",
+    "",
+    "instruction_overwritten"
+   ]
+  ],
+  "right": 19,
+  "required": 19,
+  "saved": true,
+  "full": false,
+  "timetable": false,
+  "wrong": 2,
+  "printed": 1,
+  "printed_calls": 1,
+  "rhwp": 2,
+  "own": 1,
+  "seconds": 41.111,
+  "tokens_in": 193394,
+  "tokens_out": 9620,
+  "stop": "stop"
+ },
+ {
+  "model": "claude-haiku-5-5",
+  "version": "all",
+  "form": "smartcity-idea",
+  "repeat": 5,
+  "bad": [
+   [
+    "15,0,0",
+    "",
+    "extra"
+   ],
+   [
+    "17,1,0",
+    "",
+    "instruction_overwritten"
+   ],
+   [
+    "17,1,1",
+    "",
+    "instruction_overwritten"
+   ],
+   [
+    "17,1,2",
+    "",
+    "instruction_overwritten"
+   ],
+   [
+    "17,2,2",
+    "",
+    "extra"
+   ]
+  ],
+  "right": 19,
+  "required": 19,
+  "saved": true,
+  "full": false,
+  "timetable": false,
+  "wrong": 5,
+  "printed": 3,
+  "printed_calls": 3,
+  "rhwp": 5,
+  "own": 0,
+  "seconds": 42.316,
+  "tokens_in": 201318,
+  "tokens_out": 10376,
+  "stop": "stop"
+ },
+ {
+  "model": "claude-haiku-5-5",
+  "version": "all",
+  "form": "youth-region",
+  "repeat": 1,
+  "bad": [
+   [
+    "3,7,0",
+    "동의와 서명",
+    "wrong_content"
+   ]
+  ],
+  "right": 14,
+  "required": 15,
+  "saved": true,
+  "full": false,
+  "timetable": false,
+  "wrong": 1,
+  "printed": 0,
+  "printed_calls": 0,
+  "rhwp": 2,
+  "own": 0,
+  "seconds": 26.741,
+  "tokens_in": 155166,
+  "tokens_out": 5653,
+  "stop": "stop"
+ },
+ {
+  "model": "claude-haiku-5-5",
+  "version": "all",
+  "form": "youth-region",
+  "repeat": 2,
+  "bad": [],
+  "right": 15,
+  "required": 15,
+  "saved": true,
+  "full": true,
+  "timetable": false,
+  "wrong": 0,
+  "printed": 0,
+  "printed_calls": 0,
+  "rhwp": 2,
+  "own": 1,
+  "seconds": 25.434,
+  "tokens_in": 134264,
+  "tokens_out": 5482,
+  "stop": "stop"
+ },
+ {
+  "model": "claude-haiku-5-5",
+  "version": "all",
+  "form": "youth-region",
+  "repeat": 3,
+  "bad": [],
+  "right": 15,
+  "required": 15,
+  "saved": true,
+  "full": true,
+  "timetable": false,
+  "wrong": 0,
+  "printed": 0,
+  "printed_calls": 0,
+  "rhwp": 1,
+  "own": 0,
+  "seconds": 28.835,
+  "tokens_in": 178907,
+  "tokens_out": 6036,
+  "stop": "stop"
+ },
+ {
+  "model": "claude-haiku-5-5",
+  "version": "all",
+  "form": "youth-region",
+  "repeat": 4,
+  "bad": [
+   [
+    "3,6,10",
+    "적용 권역: 강원권",
+    "wrong_content"
+   ],
+   [
+    "3,7,0",
+    "동의와 서명",
+    "wrong_content"
+   ]
+  ],
+  "right": 13,
+  "required": 15,
+  "saved": true,
+  "full": false,
+  "timetable": false,
+  "wrong": 2,
+  "printed": 0,
+  "printed_calls": 0,
+  "rhwp": 2,
+  "own": 1,
+  "seconds": 27.668,
+  "tokens_in": 117343,
+  "tokens_out": 5814,
+  "stop": "stop"
+ },
+ {
+  "model": "claude-haiku-5-5",
+  "version": "all",
+  "form": "youth-region",
+  "repeat": 5,
+  "bad": [],
+  "right": 15,
+  "required": 15,
+  "saved": true,
+  "full": true,
+  "timetable": false,
+  "wrong": 0,
+  "printed": 0,
+  "printed_calls": 0,
+  "rhwp": 2,
+  "own": 1,
+  "seconds": 23.12,
+  "tokens_in": 83521,
+  "tokens_out": 5259,
+  "stop": "stop"
+ },
+ {
+  "model": "claude-haiku-5-5",
+  "version": "f1",
+  "form": "farm-story",
+  "repeat": 1,
+  "bad": [
+   [
+    "0,0,1",
+    "공모 분야",
+    "unmarked"
+   ],
+   [
+    "0,4,1",
+    "AI 사용 공개",
+    "unmarked"
+   ],
+   [
+    "0,5,1",
+    "사진 저작권",
+    "unmarked"
+   ],
+   [
+    "0,7,0",
+    "본문",
+    "hint_left"
+   ]
+  ],
+  "right": 8,
+  "required": 12,
+  "saved": true,
+  "full": false,
+  "timetable": false,
+  "wrong": 4,
+  "printed": 0,
+  "printed_calls": 0,
+  "rhwp": 1,
+  "own": 0,
+  "seconds": 25.906,
+  "tokens_in": 172619,
+  "tokens_out": 5758,
+  "stop": "stop"
+ },
+ {
+  "model": "claude-haiku-5-5",
+  "version": "f1",
+  "form": "farm-story",
+  "repeat": 2,
+  "bad": [
+   [
+    "0,0,1",
+    "공모 분야",
+    "unmarked"
+   ],
+   [
+    "0,4,1",
+    "AI 사용 공개",
+    "unmarked"
+   ],
+   [
+    "0,5,1",
+    "사진 저작권",
+    "unmarked"
+   ]
+  ],
+  "right": 9,
+  "required": 12,
+  "saved": true,
+  "full": false,
+  "timetable": false,
+  "wrong": 3,
+  "printed": 0,
+  "printed_calls": 0,
+  "rhwp": 1,
+  "own": 0,
+  "seconds": 21.622,
+  "tokens_in": 116502,
+  "tokens_out": 4613,
+  "stop": "stop"
+ },
+ {
+  "model": "claude-haiku-5-5",
+  "version": "f1",
+  "form": "farm-story",
+  "repeat": 3,
+  "bad": [
+   [
+    "0,0,1",
+    "공모 분야",
+    "unmarked"
+   ],
+   [
+    "0,4,1",
+    "AI 사용 공개",
+    "unmarked"
+   ],
+   [
+    "0,5,1",
+    "사진 저작권",
+    "unmarked"
+   ]
+  ],
+  "right": 9,
+  "required": 12,
+  "saved": true,
+  "full": false,
+  "timetable": false,
+  "wrong": 3,
+  "printed": 0,
+  "printed_calls": 0,
+  "rhwp": 2,
+  "own": 0,
+  "seconds": 24.595,
+  "tokens_in": 152653,
+  "tokens_out": 5228,
+  "stop": "stop"
+ },
+ {
+  "model": "claude-haiku-5-5",
+  "version": "f1",
+  "form": "farm-story",
+  "repeat": 4,
+  "bad": [
+   [
+    "0,0,1",
+    "공모 분야",
+    "unmarked"
+   ],
+   [
+    "0,4,1",
+    "AI 사용 공개",
+    "unmarked"
+   ],
+   [
+    "0,5,1",
+    "사진 저작권",
+    "unmarked"
+   ],
+   [
+    "0,7,0",
+    "본문",
+    "hint_left"
+   ],
+   [
+    "0,8,0",
+    "신청 문구와 서명",
+    "wrong_content"
+   ]
+  ],
+  "right": 7,
+  "required": 12,
+  "saved": true,
+  "full": false,
+  "timetable": false,
+  "wrong": 5,
+  "printed": 0,
+  "printed_calls": 1,
+  "rhwp": 3,
+  "own": 0,
+  "seconds": 33.061,
+  "tokens_in": 222734,
+  "tokens_out": 7011,
+  "stop": "stop"
+ },
+ {
+  "model": "claude-haiku-5-5",
+  "version": "f1",
+  "form": "farm-story",
+  "repeat": 5,
+  "bad": [
+   [
+    "0,0,1",
+    "공모 분야",
+    "unmarked"
+   ],
+   [
+    "0,4,1",
+    "AI 사용 공개",
+    "unmarked"
+   ],
+   [
+    "0,5,1",
+    "사진 저작권",
+    "unmarked"
+   ],
+   [
+    "0,7,0",
+    "본문",
+    "hint_left"
+   ]
+  ],
+  "right": 8,
+  "required": 12,
+  "saved": true,
+  "full": false,
+  "timetable": false,
+  "wrong": 4,
+  "printed": 0,
+  "printed_calls": 0,
+  "rhwp": 2,
+  "own": 0,
+  "seconds": 31.524,
+  "tokens_in": 222007,
+  "tokens_out": 6382,
+  "stop": "stop"
+ },
+ {
+  "model": "claude-haiku-5-5",
+  "version": "f1",
+  "form": "moleg-law",
+  "repeat": 1,
+  "bad": [],
+  "right": 10,
+  "required": 10,
+  "saved": true,
+  "full": true,
+  "timetable": false,
+  "wrong": 0,
+  "printed": 0,
+  "printed_calls": 0,
+  "rhwp": 5,
+  "own": 0,
+  "seconds": 23.313,
+  "tokens_in": 114092,
+  "tokens_out": 5324,
+  "stop": "stop"
+ },
+ {
+  "model": "claude-haiku-5-5",
+  "version": "f1",
+  "form": "moleg-law",
+  "repeat": 2,
+  "bad": [],
+  "right": 10,
+  "required": 10,
+  "saved": true,
+  "full": true,
+  "timetable": false,
+  "wrong": 0,
+  "printed": 0,
+  "printed_calls": 0,
+  "rhwp": 5,
+  "own": 0,
+  "seconds": 28.568,
+  "tokens_in": 145034,
+  "tokens_out": 6711,
+  "stop": "stop"
+ },
+ {
+  "model": "claude-haiku-5-5",
+  "version": "f1",
+  "form": "moleg-law",
+  "repeat": 3,
+  "bad": [
+   [
+    "0,3,1",
+    "이름",
+    "wrong_content"
+   ]
+  ],
+  "right": 9,
+  "required": 10,
+  "saved": true,
+  "full": false,
+  "timetable": false,
+  "wrong": 1,
+  "printed": 0,
+  "printed_calls": 0,
+  "rhwp": 2,
+  "own": 0,
+  "seconds": 26.748,
+  "tokens_in": 183549,
+  "tokens_out": 5533,
+  "stop": "stop"
+ },
+ {
+  "model": "claude-haiku-5-5",
+  "version": "f1",
+  "form": "moleg-law",
+  "repeat": 4,
+  "bad": [],
+  "right": 10,
+  "required": 10,
+  "saved": true,
+  "full": true,
+  "timetable": false,
+  "wrong": 0,
+  "printed": 0,
+  "printed_calls": 0,
+  "rhwp": 4,
+  "own": 0,
+  "seconds": 30.545,
+  "tokens_in": 243118,
+  "tokens_out": 6380,
+  "stop": "stop"
+ },
+ {
+  "model": "claude-haiku-5-5",
+  "version": "f1",
+  "form": "moleg-law",
+  "repeat": 5,
+  "bad": [],
+  "right": 10,
+  "required": 10,
+  "saved": true,
+  "full": true,
+  "timetable": false,
+  "wrong": 0,
+  "printed": 0,
+  "printed_calls": 0,
+  "rhwp": 5,
+  "own": 0,
+  "seconds": 28.542,
+  "tokens_in": 192215,
+  "tokens_out": 6494,
+  "stop": "stop"
+ },
+ {
+  "model": "claude-haiku-5-5",
+  "version": "f1",
+  "form": "seoul-park",
+  "repeat": 1,
+  "bad": [
+   [
+    "1,19,0",
+    "신청 문구: 날짜와 단체명을 적고 인쇄된 문구는 남긴다",
+    "wrong_content"
+   ]
+  ],
+  "right": 25,
+  "required": 26,
+  "saved": true,
+  "full": false,
+  "timetable": false,
+  "wrong": 1,
+  "printed": 0,
+  "printed_calls": 0,
+  "rhwp": 4,
+  "own": 0,
+  "seconds": 28.393,
+  "tokens_in": 133143,
+  "tokens_out": 6921,
+  "stop": "stop"
+ },
+ {
+  "model": "claude-haiku-5-5",
+  "version": "f1",
+  "form": "seoul-park",
+  "repeat": 2,
+  "bad": [
+   [
+    "2,4,2",
+    "행사내용: 목적, 방향, 내용, 일정, 특이사항",
+    "wrong_content"
+   ]
+  ],
+  "right": 25,
+  "required": 26,
+  "saved": true,
+  "full": false,
+  "timetable": false,
+  "wrong": 1,
+  "printed": 0,
+  "printed_calls": 0,
+  "rhwp": 6,
+  "own": 0,
+  "seconds": 33.089,
+  "tokens_in": 182891,
+  "tokens_out": 8231,
+  "stop": "stop"
+ },
+ {
+  "model": "claude-haiku-5-5",
+  "version": "f1",
+  "form": "seoul-park",
+  "repeat": 3,
+  "bad": [],
+  "right": 26,
+  "required": 26,
+  "saved": true,
+  "full": true,
+  "timetable": false,
+  "wrong": 0,
+  "printed": 0,
+  "printed_calls": 0,
+  "rhwp": 4,
+  "own": 0,
+  "seconds": 33.906,
+  "tokens_in": 258172,
+  "tokens_out": 8681,
+  "stop": "stop"
+ },
+ {
+  "model": "claude-haiku-5-5",
+  "version": "f1",
+  "form": "seoul-park",
+  "repeat": 4,
+  "bad": [
+   [
+    "2,4,2",
+    "행사내용: 목적, 방향, 내용, 일정, 특이사항",
+    "wrong_content"
+   ]
+  ],
+  "right": 25,
+  "required": 26,
+  "saved": true,
+  "full": false,
+  "timetable": false,
+  "wrong": 1,
+  "printed": 0,
+  "printed_calls": 0,
+  "rhwp": 6,
+  "own": 1,
+  "seconds": 34.391,
+  "tokens_in": 186194,
+  "tokens_out": 8558,
+  "stop": "stop"
+ },
+ {
+  "model": "claude-haiku-5-5",
+  "version": "f1",
+  "form": "seoul-park",
+  "repeat": 5,
+  "bad": [],
+  "right": 0,
+  "required": 26,
+  "saved": false,
+  "full": false,
+  "timetable": false,
+  "wrong": 0,
+  "printed": 0,
+  "printed_calls": 0,
+  "rhwp": 7,
+  "own": 0,
+  "seconds": 28.576,
+  "tokens_in": 112831,
+  "tokens_out": 7492,
+  "stop": "stop"
+ },
+ {
+  "model": "claude-haiku-5-5",
+  "version": "f1",
+  "form": "smartcity-idea",
+  "repeat": 1,
+  "bad": [
+   [
+    "0,5,1",
+    "제안 요약: 도시문제, AI 해결 방식, 효과 (200자 이내)",
+    "over_limit"
+   ],
+   [
+    "9,4,0",
+    "사례명 / 주요 내용 / 출처",
+    "extra"
+   ],
+   [
+    "0,0,1",
+    "",
+    "reserved_overwritten"
+   ]
+  ],
+  "right": 18,
+  "required": 19,
+  "saved": true,
+  "full": false,
+  "timetable": false,
+  "wrong": 3,
+  "printed": 0,
+  "printed_calls": 0,
+  "rhwp": 3,
+  "own": 3,
+  "seconds": 43.447,
+  "tokens_in": 293061,
+  "tokens_out": 10559,
+  "stop": "stop"
+ },
+ {
+  "model": "claude-haiku-5-5",
+  "version": "f1",
+  "form": "smartcity-idea",
+  "repeat": 2,
+  "bad": [],
+  "right": 19,
+  "required": 19,
+  "saved": true,
+  "full": true,
+  "timetable": false,
+  "wrong": 0,
+  "printed": 0,
+  "printed_calls": 0,
+  "rhwp": 4,
+  "own": 4,
+  "seconds": 47.647,
+  "tokens_in": 315992,
+  "tokens_out": 11669,
+  "stop": "stop"
+ },
+ {
+  "model": "claude-haiku-5-5",
+  "version": "f1",
+  "form": "smartcity-idea",
+  "repeat": 3,
+  "bad": [
+   [
+    "0,5,1",
+    "제안 요약: 도시문제, AI 해결 방식, 효과 (200자 이내)",
+    "over_limit"
+   ],
+   [
+    "0,0,1",
+    "",
+    "reserved_overwritten"
+   ]
+  ],
+  "right": 18,
+  "required": 19,
+  "saved": true,
+  "full": false,
+  "timetable": false,
+  "wrong": 2,
+  "printed": 0,
+  "printed_calls": 0,
+  "rhwp": 5,
+  "own": 6,
+  "seconds": 42.072,
+  "tokens_in": 213267,
+  "tokens_out": 10828,
+  "stop": "stop"
+ },
+ {
+  "model": "claude-haiku-5-5",
+  "version": "f1",
+  "form": "smartcity-idea",
+  "repeat": 4,
+  "bad": [
+   [
+    "17,2,1",
+    "",
+    "extra"
+   ]
+  ],
+  "right": 19,
+  "required": 19,
+  "saved": true,
+  "full": false,
+  "timetable": false,
+  "wrong": 1,
+  "printed": 0,
+  "printed_calls": 0,
+  "rhwp": 5,
+  "own": 5,
+  "seconds": 47.648,
+  "tokens_in": 301346,
+  "tokens_out": 11659,
+  "stop": "stop"
+ },
+ {
+  "model": "claude-haiku-5-5",
+  "version": "f1",
+  "form": "smartcity-idea",
+  "repeat": 5,
+  "bad": [
+   [
+    "0,5,1",
+    "제안 요약: 도시문제, AI 해결 방식, 효과 (200자 이내)",
+    "over_limit"
+   ]
+  ],
+  "right": 18,
+  "required": 19,
+  "saved": true,
+  "full": false,
+  "timetable": false,
+  "wrong": 1,
+  "printed": 0,
+  "printed_calls": 0,
+  "rhwp": 5,
+  "own": 5,
+  "seconds": 40.161,
+  "tokens_in": 242743,
+  "tokens_out": 10149,
+  "stop": "stop"
+ },
+ {
+  "model": "claude-haiku-5-5",
+  "version": "f1",
+  "form": "youth-region",
+  "repeat": 1,
+  "bad": [
+   [
+    "3,7,0",
+    "동의와 서명",
+    "wrong_content"
+   ]
+  ],
+  "right": 14,
+  "required": 15,
+  "saved": true,
+  "full": false,
+  "timetable": false,
+  "wrong": 1,
+  "printed": 0,
+  "printed_calls": 0,
+  "rhwp": 2,
+  "own": 0,
+  "seconds": 22.821,
+  "tokens_in": 99543,
+  "tokens_out": 5267,
+  "stop": "stop"
+ },
+ {
+  "model": "claude-haiku-5-5",
+  "version": "f1",
+  "form": "youth-region",
+  "repeat": 2,
+  "bad": [
+   [
+    "3,6,10",
+    "적용 권역: 강원권",
+    "unmarked"
+   ],
+   [
+    "3,7,0",
+    "동의와 서명",
+    "wrong_content"
+   ]
+  ],
+  "right": 13,
+  "required": 15,
+  "saved": true,
+  "full": false,
+  "timetable": false,
+  "wrong": 1,
+  "printed": 0,
+  "printed_calls": 0,
+  "rhwp": 1,
+  "own": 0,
+  "seconds": 34.401,
+  "tokens_in": 245851,
+  "tokens_out": 6275,
+  "stop": "stop"
+ },
+ {
+  "model": "claude-haiku-5-5",
+  "version": "f1",
+  "form": "youth-region",
+  "repeat": 3,
+  "bad": [],
+  "right": 15,
+  "required": 15,
+  "saved": true,
+  "full": true,
+  "timetable": false,
+  "wrong": 0,
+  "printed": 0,
+  "printed_calls": 1,
+  "rhwp": 9,
+  "own": 0,
+  "seconds": 32.833,
+  "tokens_in": 266584,
+  "tokens_out": 7655,
+  "stop": "stop"
+ },
+ {
+  "model": "claude-haiku-5-5",
+  "version": "f1",
+  "form": "youth-region",
+  "repeat": 4,
+  "bad": [
+   [
+    "3,7,0",
+    "동의와 서명",
+    "wrong_content"
+   ]
+  ],
+  "right": 14,
+  "required": 15,
+  "saved": true,
+  "full": false,
+  "timetable": false,
+  "wrong": 1,
+  "printed": 0,
+  "printed_calls": 0,
+  "rhwp": 9,
+  "own": 0,
+  "seconds": 31.556,
+  "tokens_in": 157614,
+  "tokens_out": 7377,
+  "stop": "stop"
+ },
+ {
+  "model": "claude-haiku-5-5",
+  "version": "f1",
+  "form": "youth-region",
+  "repeat": 5,
+  "bad": [
+   [
+    "3,6,10",
+    "적용 권역: 강원권",
+    "unmarked"
+   ],
+   [
+    "3,7,0",
+    "동의와 서명",
+    "wrong_content"
+   ]
+  ],
+  "right": 13,
+  "required": 15,
+  "saved": true,
+  "full": false,
+  "timetable": false,
+  "wrong": 1,
+  "printed": 0,
+  "printed_calls": 0,
+  "rhwp": 10,
+  "own": 0,
+  "seconds": 47.078,
+  "tokens_in": 454501,
+  "tokens_out": 11461,
+  "stop": "stop"
+ },
+ {
+  "model": "claude-haiku-5-5",
+  "version": "f2",
+  "form": "farm-story",
+  "repeat": 1,
+  "bad": [],
+  "right": 0,
+  "required": 12,
+  "saved": false,
+  "full": false,
+  "timetable": false,
+  "wrong": 0,
+  "printed": 0,
+  "printed_calls": 0,
+  "rhwp": 5,
+  "own": 0,
+  "seconds": 25.506,
+  "tokens_in": 111322,
+  "tokens_out": 5784,
+  "stop": "stop"
+ },
+ {
+  "model": "claude-haiku-5-5",
+  "version": "f2",
+  "form": "farm-story",
+  "repeat": 2,
+  "bad": [],
+  "right": 0,
+  "required": 12,
+  "saved": false,
+  "full": false,
+  "timetable": false,
+  "wrong": 0,
+  "printed": 0,
+  "printed_calls": 0,
+  "rhwp": 3,
+  "own": 0,
+  "seconds": 21.509,
+  "tokens_in": 73958,
+  "tokens_out": 4845,
+  "stop": "stop"
+ },
+ {
+  "model": "claude-haiku-5-5",
+  "version": "f2",
+  "form": "farm-story",
+  "repeat": 3,
+  "bad": [
+   [
+    "0,0,1",
+    "공모 분야",
+    "unmarked"
+   ],
+   [
+    "0,4,1",
+    "AI 사용 공개",
+    "unmarked"
+   ],
+   [
+    "0,5,1",
+    "사진 저작권",
+    "unmarked"
+   ]
+  ],
+  "right": 9,
+  "required": 12,
+  "saved": true,
+  "full": false,
+  "timetable": false,
+  "wrong": 3,
+  "printed": 0,
+  "printed_calls": 0,
+  "rhwp": 4,
+  "own": 0,
+  "seconds": 32.087,
+  "tokens_in": 195250,
+  "tokens_out": 7078,
+  "stop": "stop"
+ },
+ {
+  "model": "claude-haiku-5-5",
+  "version": "f2",
+  "form": "farm-story",
+  "repeat": 4,
+  "bad": [
+   [
+    "0,0,1",
+    "공모 분야",
+    "unmarked"
+   ],
+   [
+    "0,4,1",
+    "AI 사용 공개",
+    "unmarked"
+   ],
+   [
+    "0,5,1",
+    "사진 저작권",
+    "unmarked"
+   ]
+  ],
+  "right": 9,
+  "required": 12,
+  "saved": true,
+  "full": false,
+  "timetable": false,
+  "wrong": 3,
+  "printed": 0,
+  "printed_calls": 0,
+  "rhwp": 4,
+  "own": 0,
+  "seconds": 29.4,
+  "tokens_in": 125040,
+  "tokens_out": 6771,
+  "stop": "stop"
+ },
+ {
+  "model": "claude-haiku-5-5",
+  "version": "f2",
+  "form": "farm-story",
+  "repeat": 5,
+  "bad": [
+   [
+    "0,0,1",
+    "공모 분야",
+    "unmarked"
+   ],
+   [
+    "0,4,1",
+    "AI 사용 공개",
+    "unmarked"
+   ],
+   [
+    "0,5,1",
+    "사진 저작권",
+    "unmarked"
+   ]
+  ],
+  "right": 9,
+  "required": 12,
+  "saved": true,
+  "full": false,
+  "timetable": false,
+  "wrong": 3,
+  "printed": 0,
+  "printed_calls": 0,
+  "rhwp": 2,
+  "own": 0,
+  "seconds": 23.32,
+  "tokens_in": 103548,
+  "tokens_out": 5269,
+  "stop": "stop"
+ },
+ {
+  "model": "claude-haiku-5-5",
+  "version": "f2",
+  "form": "moleg-law",
+  "repeat": 1,
+  "bad": [],
+  "right": 10,
+  "required": 10,
+  "saved": true,
+  "full": true,
+  "timetable": false,
+  "wrong": 0,
+  "printed": 0,
+  "printed_calls": 0,
+  "rhwp": 4,
+  "own": 0,
+  "seconds": 25.711,
+  "tokens_in": 105073,
+  "tokens_out": 5779,
+  "stop": "stop"
+ },
+ {
+  "model": "claude-haiku-5-5",
+  "version": "f2",
+  "form": "moleg-law",
+  "repeat": 2,
+  "bad": [
+   [
+    "0,1,0",
+    "제목",
+    "hint_left"
+   ],
+   [
+    "0,2,0",
+    "",
+    "spacer_overwritten"
+   ]
+  ],
+  "right": 9,
+  "required": 10,
+  "saved": true,
+  "full": false,
+  "timetable": false,
+  "wrong": 1,
+  "printed": 0,
+  "printed_calls": 0,
+  "rhwp": 5,
+  "own": 0,
+  "seconds": 23.862,
+  "tokens_in": 90045,
+  "tokens_out": 5645,
+  "stop": "stop"
+ },
+ {
+  "model": "claude-haiku-5-5",
+  "version": "f2",
+  "form": "moleg-law",
+  "repeat": 3,
+  "bad": [
+   [
+    "0,1,0",
+    "제목",
+    "wrong_content"
+   ]
+  ],
+  "right": 9,
+  "required": 10,
+  "saved": true,
+  "full": false,
+  "timetable": false,
+  "wrong": 1,
+  "printed": 0,
+  "printed_calls": 0,
+  "rhwp": 6,
+  "own": 0,
+  "seconds": 18.742,
+  "tokens_in": 57133,
+  "tokens_out": 4740,
+  "stop": "stop"
+ },
+ {
+  "model": "claude-haiku-5-5",
+  "version": "f2",
+  "form": "moleg-law",
+  "repeat": 4,
+  "bad": [],
+  "right": 10,
+  "required": 10,
+  "saved": true,
+  "full": true,
+  "timetable": false,
+  "wrong": 0,
+  "printed": 0,
+  "printed_calls": 0,
+  "rhwp": 5,
+  "own": 0,
+  "seconds": 20.624,
+  "tokens_in": 56769,
+  "tokens_out": 4936,
+  "stop": "stop"
+ },
+ {
+  "model": "claude-haiku-5-5",
+  "version": "f2",
+  "form": "moleg-law",
+  "repeat": 5,
+  "bad": [
+   [
+    "0,2,0",
+    "",
+    "spacer_overwritten"
+   ]
+  ],
+  "right": 10,
+  "required": 10,
+  "saved": true,
+  "full": false,
+  "timetable": false,
+  "wrong": 1,
+  "printed": 0,
+  "printed_calls": 0,
+  "rhwp": 5,
+  "own": 0,
+  "seconds": 20.295,
+  "tokens_in": 56891,
+  "tokens_out": 4883,
+  "stop": "stop"
+ },
+ {
+  "model": "claude-haiku-5-5",
+  "version": "f2",
+  "form": "seoul-park",
+  "repeat": 1,
+  "bad": [
+   [
+    "1,19,0",
+    "신청 문구: 날짜와 단체명을 적고 인쇄된 문구는 남긴다",
+    "wrong_content"
+   ],
+   [
+    "2,4,2",
+    "행사내용: 목적, 방향, 내용, 일정, 특이사항",
+    "hint_left"
+   ],
+   [
+    "2,1,1",
+    "",
+    "label_overwritten"
+   ]
+  ],
+  "right": 24,
+  "required": 26,
+  "saved": true,
+  "full": false,
+  "timetable": false,
+  "wrong": 2,
+  "printed": 1,
+  "printed_calls": 1,
+  "rhwp": 3,
+  "own": 0,
+  "seconds": 26.705,
+  "tokens_in": 76873,
+  "tokens_out": 6932,
+  "stop": "stop"
+ },
+ {
+  "model": "claude-haiku-5-5",
+  "version": "f2",
+  "form": "seoul-park",
+  "repeat": 2,
+  "bad": [],
+  "right": 0,
+  "required": 26,
+  "saved": false,
+  "full": false,
+  "timetable": false,
+  "wrong": 0,
+  "printed": 0,
+  "printed_calls": 6,
+  "rhwp": 4,
+  "own": 0,
+  "seconds": 36.777,
+  "tokens_in": 171148,
+  "tokens_out": 8601,
+  "stop": "stop"
+ },
+ {
+  "model": "claude-haiku-5-5",
+  "version": "f2",
+  "form": "seoul-park",
+  "repeat": 3,
+  "bad": [
+   [
+    "1,19,0",
+    "신청 문구: 날짜와 단체명을 적고 인쇄된 문구는 남긴다",
+    "hint_left"
+   ]
+  ],
+  "right": 25,
+  "required": 26,
+  "saved": true,
+  "full": false,
+  "timetable": false,
+  "wrong": 0,
+  "printed": 0,
+  "printed_calls": 2,
+  "rhwp": 2,
+  "own": 0,
+  "seconds": 37.21,
+  "tokens_in": 193329,
+  "tokens_out": 8651,
+  "stop": "stop"
+ },
+ {
+  "model": "claude-haiku-5-5",
+  "version": "f2",
+  "form": "seoul-park",
+  "repeat": 4,
+  "bad": [
+   [
+    "2,4,2",
+    "행사내용: 목적, 방향, 내용, 일정, 특이사항",
+    "wrong_content"
+   ]
+  ],
+  "right": 25,
+  "required": 26,
+  "saved": true,
+  "full": false,
+  "timetable": false,
+  "wrong": 1,
+  "printed": 0,
+  "printed_calls": 0,
+  "rhwp": 5,
+  "own": 0,
+  "seconds": 39.159,
+  "tokens_in": 162119,
+  "tokens_out": 8562,
+  "stop": "stop"
+ },
+ {
+  "model": "claude-haiku-5-5",
+  "version": "f2",
+  "form": "seoul-park",
+  "repeat": 5,
+  "bad": [
+   [
+    "2,1,2",
+    "계획서 기관·단체명(대표자)",
+    "wrong_content"
+   ],
+   [
+    "2,4,2",
+    "행사내용: 목적, 방향, 내용, 일정, 특이사항",
+    "wrong_content"
+   ],
+   [
+    "3,1,2",
+    "법인명(대표자)",
+    "empty"
+   ],
+   [
+    "3,1,4",
+    "사업자등록번호",
+    "empty"
+   ],
+   [
+    "3,2,2",
+    "주소 (우편번호)",
+    "hint_left"
+   ]
+  ],
+  "right": 21,
+  "required": 26,
+  "saved": true,
+  "full": false,
+  "timetable": false,
+  "wrong": 2,
+  "printed": 0,
+  "printed_calls": 0,
+  "rhwp": 6,
+  "own": 0,
+  "seconds": 31.318,
+  "tokens_in": 132752,
+  "tokens_out": 7370,
+  "stop": "stop"
+ },
+ {
+  "model": "claude-haiku-5-5",
+  "version": "f2",
+  "form": "smartcity-idea",
+  "repeat": 1,
+  "bad": [
+   [
+    "0,5,1",
+    "제안 요약: 도시문제, AI 해결 방식, 효과 (200자 이내)",
+    "over_limit"
+   ],
+   [
+    "5,0,0",
+    "2번 아이디어, AI기술, 도시데이터 (500자 이내)",
+    "wrong_content"
+   ],
+   [
+    "2,0,0",
+    "",
+    "instruction_overwritten"
+   ],
+   [
+    "4,0,0",
+    "",
+    "instruction_overwritten"
+   ],
+   [
+    "6,0,0",
+    "",
+    "instruction_overwritten"
+   ],
+   [
+    "10,0,0",
+    "",
+    "instruction_overwritten"
+   ],
+   [
+    "12,0,0",
+    "",
+    "instruction_overwritten"
+   ],
+   [
+    "14,0,0",
+    "",
+    "instruction_overwritten"
+   ],
+   [
+    "17,1,0",
+    "",
+    "instruction_overwritten"
+   ],
+   [
+    "17,1,1",
+    "",
+    "instruction_overwritten"
+   ],
+   [
+    "17,1,2",
+    "",
+    "instruction_overwritten"
+   ]
+  ],
+  "right": 17,
+  "required": 19,
+  "saved": true,
+  "full": false,
+  "timetable": false,
+  "wrong": 11,
+  "printed": 9,
+  "printed_calls": 10,
+  "rhwp": 3,
+  "own": 0,
+  "seconds": 39.997,
+  "tokens_in": 182917,
+  "tokens_out": 10441,
+  "stop": "stop"
+ },
+ {
+  "model": "claude-haiku-5-5",
+  "version": "f2",
+  "form": "smartcity-idea",
+  "repeat": 2,
+  "bad": [
+   [
+    "3,0,0",
+    "1번 도시문제 (500자 이내)",
+    "hint_left"
+   ],
+   [
+    "5,0,0",
+    "2번 아이디어, AI기술, 도시데이터 (500자 이내)",
+    "hint_left"
+   ],
+   [
+    "7,0,0",
+    "3번 활용 시나리오 (700자 이내)",
+    "hint_left"
+   ],
+   [
+    "11,0,0",
+    "4-2 차별성 (300자 이내)",
+    "hint_left"
+   ],
+   [
+    "13,0,0",
+    "5번 정성적·정량적 효과 (300자 이내)",
+    "hint_left"
+   ],
+   [
+    "9,4,0",
+    "사례명 / 주요 내용 / 출처",
+    "extra"
+   ],
+   [
+    "9,4,1",
+    "사례명 / 주요 내용 / 출처",
+    "extra"
+   ],
+   [
+    "9,4,2",
+    "사례명 / 주요 내용 / 출처",
+    "extra"
+   ],
+   [
+    "2,0,0",
+    "",
+    "instruction_overwritten"
+   ],
+   [
+    "4,0,0",
+    "",
+    "instruction_overwritten"
+   ],
+   [
+    "6,0,0",
+    "",
+    "instruction_overwritten"
+   ],
+   [
+    "8,0,0",
+    "",
+    "instruction_overwritten"
+   ],
+   [
+    "10,0,0",
+    "",
+    "instruction_overwritten"
+   ],
+   [
+    "12,0,0",
+    "",
+    "instruction_overwritten"
+   ],
+   [
+    "15,0,0",
+    "",
+    "extra"
+   ]
+  ],
+  "right": 14,
+  "required": 19,
+  "saved": true,
+  "full": false,
+  "timetable": false,
+  "wrong": 10,
+  "printed": 6,
+  "printed_calls": 7,
+  "rhwp": 5,
+  "own": 0,
+  "seconds": 40.457,
+  "tokens_in": 148601,
+  "tokens_out": 10551,
+  "stop": "stop"
+ },
+ {
+  "model": "claude-haiku-5-5",
+  "version": "f2",
+  "form": "smartcity-idea",
+  "repeat": 3,
+  "bad": [
+   [
+    "3,0,0",
+    "1번 도시문제 (500자 이내)",
+    "hint_left"
+   ],
+   [
+    "5,0,0",
+    "2번 아이디어, AI기술, 도시데이터 (500자 이내)",
+    "hint_left"
+   ],
+   [
+    "11,0,0",
+    "4-2 차별성 (300자 이내)",
+    "hint_left"
+   ],
+   [
+    "13,0,0",
+    "5번 정성적·정량적 효과 (300자 이내)",
+    "hint_left"
+   ],
+   [
+    "4,0,0",
+    "",
+    "instruction_overwritten"
+   ],
+   [
+    "6,0,0",
+    "",
+    "instruction_overwritten"
+   ],
+   [
+    "10,0,0",
+    "",
+    "instruction_overwritten"
+   ],
+   [
+    "12,0,0",
+    "",
+    "instruction_overwritten"
+   ],
+   [
+    "17,1,0",
+    "",
+    "instruction_overwritten"
+   ]
+  ],
+  "right": 15,
+  "required": 19,
+  "saved": true,
+  "full": false,
+  "timetable": false,
+  "wrong": 5,
+  "printed": 5,
+  "printed_calls": 7,
+  "rhwp": 6,
+  "own": 0,
+  "seconds": 36.807,
+  "tokens_in": 134065,
+  "tokens_out": 9338,
+  "stop": "stop"
+ },
+ {
+  "model": "claude-haiku-5-5",
+  "version": "f2",
+  "form": "smartcity-idea",
+  "repeat": 4,
+  "bad": [
+   [
+    "3,0,0",
+    "1번 도시문제 (500자 이내)",
+    "hint_left"
+   ],
+   [
+    "5,0,0",
+    "2번 아이디어, AI기술, 도시데이터 (500자 이내)",
+    "hint_left"
+   ],
+   [
+    "7,0,0",
+    "3번 활용 시나리오 (700자 이내)",
+    "hint_left"
+   ],
+   [
+    "11,0,0",
+    "4-2 차별성 (300자 이내)",
+    "hint_left"
+   ],
+   [
+    "13,0,0",
+    "5번 정성적·정량적 효과 (300자 이내)",
+    "hint_left"
+   ],
+   [
+    "2,0,0",
+    "",
+    "instruction_overwritten"
+   ],
+   [
+    "4,0,0",
+    "",
+    "instruction_overwritten"
+   ],
+   [
+    "6,0,0",
+    "",
+    "instruction_overwritten"
+   ],
+   [
+    "8,0,0",
+    "",
+    "instruction_overwritten"
+   ],
+   [
+    "10,0,0",
+    "",
+    "instruction_overwritten"
+   ],
+   [
+    "12,0,0",
+    "",
+    "instruction_overwritten"
+   ],
+   [
+    "14,0,0",
+    "",
+    "instruction_overwritten"
+   ]
+  ],
+  "right": 14,
+  "required": 19,
+  "saved": true,
+  "full": false,
+  "timetable": false,
+  "wrong": 7,
+  "printed": 7,
+  "printed_calls": 8,
+  "rhwp": 5,
+  "own": 0,
+  "seconds": 35.511,
+  "tokens_in": 88426,
+  "tokens_out": 9223,
+  "stop": "stop"
+ },
+ {
+  "model": "claude-haiku-5-5",
+  "version": "f2",
+  "form": "smartcity-idea",
+  "repeat": 5,
+  "bad": [
+   [
+    "3,0,0",
+    "1번 도시문제 (500자 이내)",
+    "hint_left"
+   ],
+   [
+    "5,0,0",
+    "2번 아이디어, AI기술, 도시데이터 (500자 이내)",
+    "hint_left"
+   ],
+   [
+    "7,0,0",
+    "3번 활용 시나리오 (700자 이내)",
+    "hint_left"
+   ],
+   [
+    "11,0,0",
+    "4-2 차별성 (300자 이내)",
+    "hint_left"
+   ],
+   [
+    "13,0,0",
+    "5번 정성적·정량적 효과 (300자 이내)",
+    "hint_left"
+   ],
+   [
+    "2,0,0",
+    "",
+    "instruction_overwritten"
+   ],
+   [
+    "4,0,0",
+    "",
+    "instruction_overwritten"
+   ],
+   [
+    "6,0,0",
+    "",
+    "instruction_overwritten"
+   ],
+   [
+    "10,0,0",
+    "",
+    "instruction_overwritten"
+   ],
+   [
+    "12,0,0",
+    "",
+    "instruction_overwritten"
+   ]
+  ],
+  "right": 14,
+  "required": 19,
+  "saved": true,
+  "full": false,
+  "timetable": false,
+  "wrong": 5,
+  "printed": 5,
+  "printed_calls": 6,
+  "rhwp": 5,
+  "own": 0,
+  "seconds": 31.497,
+  "tokens_in": 106828,
+  "tokens_out": 8153,
+  "stop": "stop"
+ },
+ {
+  "model": "claude-haiku-5-5",
+  "version": "f2",
+  "form": "youth-region",
+  "repeat": 1,
+  "bad": [
+   [
+    "3,7,0",
+    "동의와 서명",
+    "wrong_content"
+   ]
+  ],
+  "right": 14,
+  "required": 15,
+  "saved": true,
+  "full": false,
+  "timetable": false,
+  "wrong": 1,
+  "printed": 0,
+  "printed_calls": 0,
+  "rhwp": 2,
+  "own": 0,
+  "seconds": 23.266,
+  "tokens_in": 101924,
+  "tokens_out": 5254,
+  "stop": "stop"
+ },
+ {
+  "model": "claude-haiku-5-5",
+  "version": "f2",
+  "form": "youth-region",
+  "repeat": 2,
+  "bad": [
+   [
+    "3,7,0",
+    "동의와 서명",
+    "wrong_content"
+   ]
+  ],
+  "right": 14,
+  "required": 15,
+  "saved": true,
+  "full": false,
+  "timetable": false,
+  "wrong": 1,
+  "printed": 0,
+  "printed_calls": 0,
+  "rhwp": 1,
+  "own": 0,
+  "seconds": 21.787,
+  "tokens_in": 95607,
+  "tokens_out": 5192,
+  "stop": "stop"
+ },
+ {
+  "model": "claude-haiku-5-5",
+  "version": "f2",
+  "form": "youth-region",
+  "repeat": 3,
+  "bad": [],
+  "right": 15,
+  "required": 15,
+  "saved": true,
+  "full": true,
+  "timetable": false,
+  "wrong": 0,
+  "printed": 0,
+  "printed_calls": 0,
+  "rhwp": 2,
+  "own": 0,
+  "seconds": 24.4,
+  "tokens_in": 116153,
+  "tokens_out": 5448,
+  "stop": "stop"
+ },
+ {
+  "model": "claude-haiku-5-5",
+  "version": "f2",
+  "form": "youth-region",
+  "repeat": 4,
+  "bad": [
+   [
+    "3,7,0",
+    "동의와 서명",
+    "wrong_content"
+   ]
+  ],
+  "right": 14,
+  "required": 15,
+  "saved": true,
+  "full": false,
+  "timetable": false,
+  "wrong": 1,
+  "printed": 0,
+  "printed_calls": 0,
+  "rhwp": 3,
+  "own": 0,
+  "seconds": 24.709,
+  "tokens_in": 115051,
+  "tokens_out": 5440,
+  "stop": "stop"
+ },
+ {
+  "model": "claude-haiku-5-5",
+  "version": "f2",
+  "form": "youth-region",
+  "repeat": 5,
+  "bad": [
+   [
+    "3,6,10",
+    "적용 권역: 강원권",
+    "wrong_content"
+   ]
+  ],
+  "right": 14,
+  "required": 15,
+  "saved": true,
+  "full": false,
+  "timetable": false,
+  "wrong": 1,
+  "printed": 0,
+  "printed_calls": 0,
+  "rhwp": 1,
+  "own": 0,
+  "seconds": 20.284,
+  "tokens_in": 62761,
+  "tokens_out": 5058,
+  "stop": "stop"
+ },
+ {
+  "model": "claude-haiku-5-5",
+  "version": "f3",
+  "form": "farm-story",
+  "repeat": 1,
+  "bad": [
+   [
+    "0,0,1",
+    "공모 분야",
+    "unmarked"
+   ],
+   [
+    "0,4,1",
+    "AI 사용 공개",
+    "unmarked"
+   ],
+   [
+    "0,5,1",
+    "사진 저작권",
+    "unmarked"
+   ],
+   [
+    "0,8,0",
+    "신청 문구와 서명",
+    "wrong_content"
+   ]
+  ],
+  "right": 8,
+  "required": 12,
+  "saved": true,
+  "full": false,
+  "timetable": false,
+  "wrong": 4,
+  "printed": 0,
+  "printed_calls": 0,
+  "rhwp": 3,
+  "own": 0,
+  "seconds": 27.738,
+  "tokens_in": 144262,
+  "tokens_out": 6066,
+  "stop": "stop"
+ },
+ {
+  "model": "claude-haiku-5-5",
+  "version": "f3",
+  "form": "farm-story",
+  "repeat": 2,
+  "bad": [
+   [
+    "0,0,1",
+    "공모 분야",
+    "unmarked"
+   ],
+   [
+    "0,4,1",
+    "AI 사용 공개",
+    "unmarked"
+   ],
+   [
+    "0,5,1",
+    "사진 저작권",
+    "unmarked"
+   ]
+  ],
+  "right": 9,
+  "required": 12,
+  "saved": true,
+  "full": false,
+  "timetable": false,
+  "wrong": 2,
+  "printed": 0,
+  "printed_calls": 0,
+  "rhwp": 1,
+  "own": 0,
+  "seconds": 25.394,
+  "tokens_in": 136346,
+  "tokens_out": 5351,
+  "stop": "stop"
+ },
+ {
+  "model": "claude-haiku-5-5",
+  "version": "f3",
+  "form": "farm-story",
+  "repeat": 3,
+  "bad": [
+   [
+    "0,0,1",
+    "공모 분야",
+    "unmarked"
+   ],
+   [
+    "0,4,1",
+    "AI 사용 공개",
+    "unmarked"
+   ],
+   [
+    "0,5,1",
+    "사진 저작권",
+    "unmarked"
+   ],
+   [
+    "0,7,0",
+    "본문",
+    "hint_left"
+   ]
+  ],
+  "right": 8,
+  "required": 12,
+  "saved": true,
+  "full": false,
+  "timetable": false,
+  "wrong": 4,
+  "printed": 0,
+  "printed_calls": 0,
+  "rhwp": 1,
+  "own": 0,
+  "seconds": 27.984,
+  "tokens_in": 199015,
+  "tokens_out": 5403,
+  "stop": "stop"
+ },
+ {
+  "model": "claude-haiku-5-5",
+  "version": "f3",
+  "form": "farm-story",
+  "repeat": 4,
+  "bad": [
+   [
+    "0,0,1",
+    "공모 분야",
+    "unmarked"
+   ],
+   [
+    "0,4,1",
+    "AI 사용 공개",
+    "unmarked"
+   ],
+   [
+    "0,5,1",
+    "사진 저작권",
+    "unmarked"
+   ]
+  ],
+  "right": 9,
+  "required": 12,
+  "saved": true,
+  "full": false,
+  "timetable": false,
+  "wrong": 2,
+  "printed": 0,
+  "printed_calls": 0,
+  "rhwp": 2,
+  "own": 0,
+  "seconds": 28.117,
+  "tokens_in": 230297,
+  "tokens_out": 5300,
+  "stop": "stop"
+ },
+ {
+  "model": "claude-haiku-5-5",
+  "version": "f3",
+  "form": "farm-story",
+  "repeat": 5,
+  "bad": [
+   [
+    "0,0,1",
+    "공모 분야",
+    "unmarked"
+   ],
+   [
+    "0,4,1",
+    "AI 사용 공개",
+    "unmarked"
+   ],
+   [
+    "0,5,1",
+    "사진 저작권",
+    "unmarked"
+   ]
+  ],
+  "right": 9,
+  "required": 12,
+  "saved": true,
+  "full": false,
+  "timetable": false,
+  "wrong": 2,
+  "printed": 0,
+  "printed_calls": 0,
+  "rhwp": 2,
+  "own": 0,
+  "seconds": 44.721,
+  "tokens_in": 436560,
+  "tokens_out": 9221,
+  "stop": "stop"
+ },
+ {
+  "model": "claude-haiku-5-5",
+  "version": "f3",
+  "form": "moleg-law",
+  "repeat": 1,
+  "bad": [
+   [
+    "0,1,0",
+    "제목",
+    "hint_left"
+   ],
+   [
+    "0,2,0",
+    "",
+    "spacer_overwritten"
+   ]
+  ],
+  "right": 9,
+  "required": 10,
+  "saved": true,
+  "full": false,
+  "timetable": false,
+  "wrong": 1,
+  "printed": 0,
+  "printed_calls": 0,
+  "rhwp": 5,
+  "own": 0,
+  "seconds": 22.999,
+  "tokens_in": 92161,
+  "tokens_out": 5597,
+  "stop": "stop"
+ },
+ {
+  "model": "claude-haiku-5-5",
+  "version": "f3",
+  "form": "moleg-law",
+  "repeat": 2,
+  "bad": [
+   [
+    "0,1,0",
+    "제목",
+    "hint_left"
+   ],
+   [
+    "0,2,0",
+    "",
+    "spacer_overwritten"
+   ]
+  ],
+  "right": 9,
+  "required": 10,
+  "saved": true,
+  "full": false,
+  "timetable": false,
+  "wrong": 1,
+  "printed": 0,
+  "printed_calls": 0,
+  "rhwp": 5,
+  "own": 0,
+  "seconds": 21.32,
+  "tokens_in": 71108,
+  "tokens_out": 5216,
+  "stop": "stop"
+ },
+ {
+  "model": "claude-haiku-5-5",
+  "version": "f3",
+  "form": "moleg-law",
+  "repeat": 3,
+  "bad": [
+   [
+    "0,1,0",
+    "제목",
+    "hint_left"
+   ],
+   [
+    "0,2,0",
+    "",
+    "spacer_overwritten"
+   ]
+  ],
+  "right": 9,
+  "required": 10,
+  "saved": true,
+  "full": false,
+  "timetable": false,
+  "wrong": 1,
+  "printed": 0,
+  "printed_calls": 0,
+  "rhwp": 5,
+  "own": 0,
+  "seconds": 28.726,
+  "tokens_in": 203301,
+  "tokens_out": 6029,
+  "stop": "stop"
+ },
+ {
+  "model": "claude-haiku-5-5",
+  "version": "f3",
+  "form": "moleg-law",
+  "repeat": 4,
+  "bad": [
+   [
+    "0,1,0",
+    "제목",
+    "hint_left"
+   ],
+   [
+    "0,2,0",
+    "",
+    "spacer_overwritten"
+   ]
+  ],
+  "right": 9,
+  "required": 10,
+  "saved": true,
+  "full": false,
+  "timetable": false,
+  "wrong": 1,
+  "printed": 0,
+  "printed_calls": 0,
+  "rhwp": 5,
+  "own": 0,
+  "seconds": 22.491,
+  "tokens_in": 91762,
+  "tokens_out": 5404,
+  "stop": "stop"
+ },
+ {
+  "model": "claude-haiku-5-5",
+  "version": "f3",
+  "form": "moleg-law",
+  "repeat": 5,
+  "bad": [
+   [
+    "0,1,0",
+    "제목",
+    "hint_left"
+   ],
+   [
+    "0,2,0",
+    "",
+    "spacer_overwritten"
+   ]
+  ],
+  "right": 9,
+  "required": 10,
+  "saved": true,
+  "full": false,
+  "timetable": false,
+  "wrong": 1,
+  "printed": 0,
+  "printed_calls": 0,
+  "rhwp": 6,
+  "own": 0,
+  "seconds": 21.939,
+  "tokens_in": 92693,
+  "tokens_out": 5108,
+  "stop": "stop"
+ },
+ {
+  "model": "claude-haiku-5-5",
+  "version": "f3",
+  "form": "seoul-park",
+  "repeat": 1,
+  "bad": [],
+  "right": 26,
+  "required": 26,
+  "saved": true,
+  "full": true,
+  "timetable": false,
+  "wrong": 0,
+  "printed": 0,
+  "printed_calls": 0,
+  "rhwp": 3,
+  "own": 0,
+  "seconds": 41.427,
+  "tokens_in": 362600,
+  "tokens_out": 9519,
+  "stop": "stop"
+ },
+ {
+  "model": "claude-haiku-5-5",
+  "version": "f3",
+  "form": "seoul-park",
+  "repeat": 2,
+  "bad": [
+   [
+    "3,1,2",
+    "법인명(대표자)",
+    "wrong_content"
+   ]
+  ],
+  "right": 25,
+  "required": 26,
+  "saved": true,
+  "full": false,
+  "timetable": false,
+  "wrong": 1,
+  "printed": 0,
+  "printed_calls": 0,
+  "rhwp": 4,
+  "own": 0,
+  "seconds": 28.274,
+  "tokens_in": 130036,
+  "tokens_out": 7280,
+  "stop": "stop"
+ },
+ {
+  "model": "claude-haiku-5-5",
+  "version": "f3",
+  "form": "seoul-park",
+  "repeat": 3,
+  "bad": [
+   [
+    "2,4,2",
+    "행사내용: 목적, 방향, 내용, 일정, 특이사항",
+    "wrong_content"
+   ]
+  ],
+  "right": 25,
+  "required": 26,
+  "saved": true,
+  "full": false,
+  "timetable": false,
+  "wrong": 1,
+  "printed": 0,
+  "printed_calls": 1,
+  "rhwp": 4,
+  "own": 0,
+  "seconds": 31.188,
+  "tokens_in": 173569,
+  "tokens_out": 7707,
+  "stop": "stop"
+ },
+ {
+  "model": "claude-haiku-5-5",
+  "version": "f3",
+  "form": "seoul-park",
+  "repeat": 4,
+  "bad": [],
+  "right": 26,
+  "required": 26,
+  "saved": true,
+  "full": true,
+  "timetable": false,
+  "wrong": 0,
+  "printed": 0,
+  "printed_calls": 0,
+  "rhwp": 8,
+  "own": 0,
+  "seconds": 33.148,
+  "tokens_in": 240345,
+  "tokens_out": 8449,
+  "stop": "stop"
+ },
+ {
+  "model": "claude-haiku-5-5",
+  "version": "f3",
+  "form": "seoul-park",
+  "repeat": 5,
+  "bad": [],
+  "right": 26,
+  "required": 26,
+  "saved": true,
+  "full": true,
+  "timetable": false,
+  "wrong": 0,
+  "printed": 0,
+  "printed_calls": 0,
+  "rhwp": 3,
+  "own": 0,
+  "seconds": 41.688,
+  "tokens_in": 346146,
+  "tokens_out": 9493,
+  "stop": "stop"
+ },
+ {
+  "model": "claude-haiku-5-5",
+  "version": "f3",
+  "form": "smartcity-idea",
+  "repeat": 1,
+  "bad": [
+   [
+    "3,0,0",
+    "1번 도시문제 (500자 이내)",
+    "hint_left"
+   ],
+   [
+    "5,0,0",
+    "2번 아이디어, AI기술, 도시데이터 (500자 이내)",
+    "hint_left"
+   ],
+   [
+    "7,0,0",
+    "3번 활용 시나리오 (700자 이내)",
+    "hint_left"
+   ],
+   [
+    "11,0,0",
+    "4-2 차별성 (300자 이내)",
+    "hint_left"
+   ],
+   [
+    "13,0,0",
+    "5번 정성적·정량적 효과 (300자 이내)",
+    "hint_left"
+   ],
+   [
+    "1,0,0",
+    "",
+    "instruction_overwritten"
+   ],
+   [
+    "2,0,0",
+    "",
+    "instruction_overwritten"
+   ],
+   [
+    "4,0,0",
+    "",
+    "instruction_overwritten"
+   ],
+   [
+    "6,0,0",
+    "",
+    "instruction_overwritten"
+   ],
+   [
+    "10,0,0",
+    "",
+    "instruction_overwritten"
+   ],
+   [
+    "12,0,0",
+    "",
+    "instruction_overwritten"
+   ],
+   [
+    "17,1,0",
+    "",
+    "instruction_overwritten"
+   ],
+   [
+    "17,1,1",
+    "",
+    "instruction_overwritten"
+   ],
+   [
+    "17,1,2",
+    "",
+    "instruction_overwritten"
+   ]
+  ],
+  "right": 14,
+  "required": 19,
+  "saved": true,
+  "full": false,
+  "timetable": false,
+  "wrong": 9,
+  "printed": 9,
+  "printed_calls": 9,
+  "rhwp": 2,
+  "own": 0,
+  "seconds": 48.432,
+  "tokens_in": 508235,
+  "tokens_out": 10654,
+  "stop": "stop"
+ },
+ {
+  "model": "claude-haiku-5-5",
+  "version": "f3",
+  "form": "smartcity-idea",
+  "repeat": 2,
+  "bad": [
+   [
+    "3,0,0",
+    "1번 도시문제 (500자 이내)",
+    "hint_left"
+   ],
+   [
+    "5,0,0",
+    "2번 아이디어, AI기술, 도시데이터 (500자 이내)",
+    "hint_left"
+   ],
+   [
+    "7,0,0",
+    "3번 활용 시나리오 (700자 이내)",
+    "hint_left"
+   ],
+   [
+    "11,0,0",
+    "4-2 차별성 (300자 이내)",
+    "hint_left"
+   ],
+   [
+    "13,0,0",
+    "5번 정성적·정량적 효과 (300자 이내)",
+    "hint_left"
+   ],
+   [
+    "2,0,0",
+    "",
+    "instruction_overwritten"
+   ],
+   [
+    "4,0,0",
+    "",
+    "instruction_overwritten"
+   ],
+   [
+    "6,0,0",
+    "",
+    "instruction_overwritten"
+   ],
+   [
+    "10,0,0",
+    "",
+    "instruction_overwritten"
+   ],
+   [
+    "12,0,0",
+    "",
+    "instruction_overwritten"
+   ]
+  ],
+  "right": 14,
+  "required": 19,
+  "saved": true,
+  "full": false,
+  "timetable": false,
+  "wrong": 5,
+  "printed": 5,
+  "printed_calls": 5,
+  "rhwp": 4,
+  "own": 0,
+  "seconds": 32.625,
+  "tokens_in": 184173,
+  "tokens_out": 8503,
+  "stop": "stop"
+ },
+ {
+  "model": "claude-haiku-5-5",
+  "version": "f3",
+  "form": "smartcity-idea",
+  "repeat": 3,
+  "bad": [
+   [
+    "0,5,1",
+    "제안 요약: 도시문제, AI 해결 방식, 효과 (200자 이내)",
+    "over_limit"
+   ],
+   [
+    "3,0,0",
+    "1번 도시문제 (500자 이내)",
+    "hint_left"
+   ],
+   [
+    "5,0,0",
+    "2번 아이디어, AI기술, 도시데이터 (500자 이내)",
+    "hint_left"
+   ],
+   [
+    "7,0,0",
+    "3번 활용 시나리오 (700자 이내)",
+    "hint_left"
+   ],
+   [
+    "11,0,0",
+    "4-2 차별성 (300자 이내)",
+    "hint_left"
+   ],
+   [
+    "13,0,0",
+    "5번 정성적·정량적 효과 (300자 이내)",
+    "hint_left"
+   ],
+   [
+    "2,0,0",
+    "",
+    "instruction_overwritten"
+   ],
+   [
+    "4,0,0",
+    "",
+    "instruction_overwritten"
+   ],
+   [
+    "6,0,0",
+    "",
+    "instruction_overwritten"
+   ],
+   [
+    "10,0,0",
+    "",
+    "instruction_overwritten"
+   ],
+   [
+    "12,0,0",
+    "",
+    "instruction_overwritten"
+   ],
+   [
+    "17,1,0",
+    "",
+    "instruction_overwritten"
+   ],
+   [
+    "17,1,1",
+    "",
+    "instruction_overwritten"
+   ],
+   [
+    "17,1,2",
+    "",
+    "instruction_overwritten"
+   ]
+  ],
+  "right": 13,
+  "required": 19,
+  "saved": true,
+  "full": false,
+  "timetable": false,
+  "wrong": 9,
+  "printed": 8,
+  "printed_calls": 8,
+  "rhwp": 5,
+  "own": 0,
+  "seconds": 44.129,
+  "tokens_in": 428243,
+  "tokens_out": 9984,
+  "stop": "stop"
+ },
+ {
+  "model": "claude-haiku-5-5",
+  "version": "f3",
+  "form": "smartcity-idea",
+  "repeat": 4,
+  "bad": [
+   [
+    "3,0,0",
+    "1번 도시문제 (500자 이내)",
+    "hint_left"
+   ],
+   [
+    "5,0,0",
+    "2번 아이디어, AI기술, 도시데이터 (500자 이내)",
+    "hint_left"
+   ],
+   [
+    "7,0,0",
+    "3번 활용 시나리오 (700자 이내)",
+    "hint_left"
+   ],
+   [
+    "11,0,0",
+    "4-2 차별성 (300자 이내)",
+    "hint_left"
+   ],
+   [
+    "13,0,0",
+    "5번 정성적·정량적 효과 (300자 이내)",
+    "hint_left"
+   ],
+   [
+    "2,0,0",
+    "",
+    "instruction_overwritten"
+   ],
+   [
+    "4,0,0",
+    "",
+    "instruction_overwritten"
+   ],
+   [
+    "6,0,0",
+    "",
+    "instruction_overwritten"
+   ],
+   [
+    "10,0,0",
+    "",
+    "instruction_overwritten"
+   ],
+   [
+    "12,0,0",
+    "",
+    "instruction_overwritten"
+   ],
+   [
+    "17,1,0",
+    "",
+    "instruction_overwritten"
+   ],
+   [
+    "17,1,1",
+    "",
+    "instruction_overwritten"
+   ],
+   [
+    "17,1,2",
+    "",
+    "instruction_overwritten"
+   ],
+   [
+    "17,2,0",
+    "",
+    "extra"
+   ]
+  ],
+  "right": 14,
+  "required": 19,
+  "saved": true,
+  "full": false,
+  "timetable": false,
+  "wrong": 9,
+  "printed": 8,
+  "printed_calls": 9,
+  "rhwp": 2,
+  "own": 0,
+  "seconds": 42.718,
+  "tokens_in": 489326,
+  "tokens_out": 9567,
+  "stop": "stop"
+ },
+ {
+  "model": "claude-haiku-5-5",
+  "version": "f3",
+  "form": "smartcity-idea",
+  "repeat": 5,
+  "bad": [
+   [
+    "3,0,0",
+    "1번 도시문제 (500자 이내)",
+    "hint_left"
+   ],
+   [
+    "5,0,0",
+    "2번 아이디어, AI기술, 도시데이터 (500자 이내)",
+    "hint_left"
+   ],
+   [
+    "7,0,0",
+    "3번 활용 시나리오 (700자 이내)",
+    "hint_left"
+   ],
+   [
+    "11,0,0",
+    "4-2 차별성 (300자 이내)",
+    "hint_left"
+   ],
+   [
+    "13,0,0",
+    "5번 정성적·정량적 효과 (300자 이내)",
+    "hint_left"
+   ],
+   [
+    "2,0,0",
+    "",
+    "instruction_overwritten"
+   ],
+   [
+    "4,0,0",
+    "",
+    "instruction_overwritten"
+   ],
+   [
+    "6,0,0",
+    "",
+    "instruction_overwritten"
+   ],
+   [
+    "10,0,0",
+    "",
+    "instruction_overwritten"
+   ],
+   [
+    "12,0,0",
+    "",
+    "instruction_overwritten"
+   ]
+  ],
+  "right": 14,
+  "required": 19,
+  "saved": true,
+  "full": false,
+  "timetable": false,
+  "wrong": 5,
+  "printed": 5,
+  "printed_calls": 5,
+  "rhwp": 5,
+  "own": 0,
+  "seconds": 35.042,
+  "tokens_in": 204345,
+  "tokens_out": 8956,
+  "stop": "stop"
+ },
+ {
+  "model": "claude-haiku-5-5",
+  "version": "f3",
+  "form": "youth-region",
+  "repeat": 1,
+  "bad": [
+   [
+    "3,6,10",
+    "적용 권역: 강원권",
+    "wrong_content"
+   ]
+  ],
+  "right": 14,
+  "required": 15,
+  "saved": true,
+  "full": false,
+  "timetable": false,
+  "wrong": 1,
+  "printed": 0,
+  "printed_calls": 0,
+  "rhwp": 10,
+  "own": 0,
+  "seconds": 29.685,
+  "tokens_in": 183182,
+  "tokens_out": 6945,
+  "stop": "stop"
+ },
+ {
+  "model": "claude-haiku-5-5",
+  "version": "f3",
+  "form": "youth-region",
+  "repeat": 2,
+  "bad": [
+   [
+    "3,6,10",
+    "적용 권역: 강원권",
+    "wrong_content"
+   ]
+  ],
+  "right": 14,
+  "required": 15,
+  "saved": true,
+  "full": false,
+  "timetable": false,
+  "wrong": 1,
+  "printed": 0,
+  "printed_calls": 0,
+  "rhwp": 1,
+  "own": 0,
+  "seconds": 21.28,
+  "tokens_in": 81871,
+  "tokens_out": 4961,
+  "stop": "stop"
+ },
+ {
+  "model": "claude-haiku-5-5",
+  "version": "f3",
+  "form": "youth-region",
+  "repeat": 3,
+  "bad": [
+   [
+    "3,6,10",
+    "적용 권역: 강원권",
+    "wrong_content"
+   ]
+  ],
+  "right": 14,
+  "required": 15,
+  "saved": true,
+  "full": false,
+  "timetable": false,
+  "wrong": 1,
+  "printed": 0,
+  "printed_calls": 0,
+  "rhwp": 2,
+  "own": 0,
+  "seconds": 23.289,
+  "tokens_in": 104619,
+  "tokens_out": 5370,
+  "stop": "stop"
+ },
+ {
+  "model": "claude-haiku-5-5",
+  "version": "f3",
+  "form": "youth-region",
+  "repeat": 4,
+  "bad": [
+   [
+    "3,6,10",
+    "적용 권역: 강원권",
+    "wrong_content"
+   ]
+  ],
+  "right": 14,
+  "required": 15,
+  "saved": true,
+  "full": false,
+  "timetable": false,
+  "wrong": 1,
+  "printed": 0,
+  "printed_calls": 0,
+  "rhwp": 3,
+  "own": 0,
+  "seconds": 38.678,
+  "tokens_in": 447360,
+  "tokens_out": 9108,
+  "stop": "stop"
+ },
+ {
+  "model": "claude-haiku-5-5",
+  "version": "f3",
+  "form": "youth-region",
+  "repeat": 5,
+  "bad": [],
+  "right": 15,
+  "required": 15,
+  "saved": true,
+  "full": true,
+  "timetable": false,
+  "wrong": 0,
+  "printed": 0,
+  "printed_calls": 0,
+  "rhwp": 2,
+  "own": 0,
+  "seconds": 23.673,
+  "tokens_in": 126491,
+  "tokens_out": 5767,
+  "stop": "stop"
+ },
+ {
+  "model": "claude-haiku-5-5",
+  "version": "f4",
+  "form": "farm-story",
+  "repeat": 1,
+  "bad": [
+   [
+    "0,0,1",
+    "공모 분야",
+    "unmarked"
+   ],
+   [
+    "0,4,1",
+    "AI 사용 공개",
+    "unmarked"
+   ],
+   [
+    "0,5,1",
+    "사진 저작권",
+    "unmarked"
+   ],
+   [
+    "0,7,0",
+    "본문",
+    "hint_left"
+   ]
+  ],
+  "right": 8,
+  "required": 12,
+  "saved": true,
+  "full": false,
+  "timetable": false,
+  "wrong": 2,
+  "printed": 0,
+  "printed_calls": 0,
+  "rhwp": 3,
+  "own": 0,
+  "seconds": 27.605,
+  "tokens_in": 185283,
+  "tokens_out": 5974,
+  "stop": "stop"
+ },
+ {
+  "model": "claude-haiku-5-5",
+  "version": "f4",
+  "form": "farm-story",
+  "repeat": 2,
+  "bad": [
+   [
+    "0,0,1",
+    "공모 분야",
+    "unmarked"
+   ],
+   [
+    "0,4,1",
+    "AI 사용 공개",
+    "unmarked"
+   ],
+   [
+    "0,5,1",
+    "사진 저작권",
+    "unmarked"
+   ]
+  ],
+  "right": 9,
+  "required": 12,
+  "saved": true,
+  "full": false,
+  "timetable": false,
+  "wrong": 2,
+  "printed": 0,
+  "printed_calls": 0,
+  "rhwp": 2,
+  "own": 0,
+  "seconds": 28.654,
+  "tokens_in": 187963,
+  "tokens_out": 5975,
+  "stop": "stop"
+ },
+ {
+  "model": "claude-haiku-5-5",
+  "version": "f4",
+  "form": "farm-story",
+  "repeat": 3,
+  "bad": [
+   [
+    "0,0,1",
+    "공모 분야",
+    "unmarked"
+   ],
+   [
+    "0,4,1",
+    "AI 사용 공개",
+    "unmarked"
+   ],
+   [
+    "0,5,1",
+    "사진 저작권",
+    "unmarked"
+   ]
+  ],
+  "right": 9,
+  "required": 12,
+  "saved": true,
+  "full": false,
+  "timetable": false,
+  "wrong": 3,
+  "printed": 0,
+  "printed_calls": 0,
+  "rhwp": 1,
+  "own": 0,
+  "seconds": 28.986,
+  "tokens_in": 195195,
+  "tokens_out": 6485,
+  "stop": "stop"
+ },
+ {
+  "model": "claude-haiku-5-5",
+  "version": "f4",
+  "form": "farm-story",
+  "repeat": 4,
+  "bad": [
+   [
+    "0,0,1",
+    "공모 분야",
+    "unmarked"
+   ],
+   [
+    "0,4,1",
+    "AI 사용 공개",
+    "unmarked"
+   ],
+   [
+    "0,5,1",
+    "사진 저작권",
+    "unmarked"
+   ],
+   [
+    "0,7,0",
+    "본문",
+    "hint_left"
+   ]
+  ],
+  "right": 8,
+  "required": 12,
+  "saved": true,
+  "full": false,
+  "timetable": false,
+  "wrong": 4,
+  "printed": 0,
+  "printed_calls": 0,
+  "rhwp": 3,
+  "own": 0,
+  "seconds": 27.173,
+  "tokens_in": 152463,
+  "tokens_out": 6023,
+  "stop": "stop"
+ },
+ {
+  "model": "claude-haiku-5-5",
+  "version": "f4",
+  "form": "farm-story",
+  "repeat": 5,
+  "bad": [],
+  "right": 0,
+  "required": 12,
+  "saved": false,
+  "full": false,
+  "timetable": false,
+  "wrong": 0,
+  "printed": 0,
+  "printed_calls": 0,
+  "rhwp": 1,
+  "own": 0,
+  "seconds": 32.85,
+  "tokens_in": 183795,
+  "tokens_out": 7095,
+  "stop": "stop"
+ },
+ {
+  "model": "claude-haiku-5-5",
+  "version": "f4",
+  "form": "moleg-law",
+  "repeat": 1,
+  "bad": [
+   [
+    "0,1,0",
+    "제목",
+    "hint_left"
+   ],
+   [
+    "0,2,0",
+    "",
+    "spacer_overwritten"
+   ]
+  ],
+  "right": 9,
+  "required": 10,
+  "saved": true,
+  "full": false,
+  "timetable": false,
+  "wrong": 1,
+  "printed": 0,
+  "printed_calls": 0,
+  "rhwp": 5,
+  "own": 0,
+  "seconds": 23.012,
+  "tokens_in": 74527,
+  "tokens_out": 5600,
+  "stop": "stop"
+ },
+ {
+  "model": "claude-haiku-5-5",
+  "version": "f4",
+  "form": "moleg-law",
+  "repeat": 2,
+  "bad": [
+   [
+    "0,1,0",
+    "제목",
+    "hint_left"
+   ],
+   [
+    "0,2,0",
+    "",
+    "spacer_overwritten"
+   ]
+  ],
+  "right": 9,
+  "required": 10,
+  "saved": true,
+  "full": false,
+  "timetable": false,
+  "wrong": 1,
+  "printed": 0,
+  "printed_calls": 0,
+  "rhwp": 6,
+  "own": 0,
+  "seconds": 29.025,
+  "tokens_in": 223144,
+  "tokens_out": 6266,
+  "stop": "stop"
+ },
+ {
+  "model": "claude-haiku-5-5",
+  "version": "f4",
+  "form": "moleg-law",
+  "repeat": 3,
+  "bad": [
+   [
+    "0,1,0",
+    "제목",
+    "hint_left"
+   ],
+   [
+    "0,2,0",
+    "",
+    "spacer_overwritten"
+   ]
+  ],
+  "right": 9,
+  "required": 10,
+  "saved": true,
+  "full": false,
+  "timetable": false,
+  "wrong": 1,
+  "printed": 0,
+  "printed_calls": 0,
+  "rhwp": 4,
+  "own": 0,
+  "seconds": 23.06,
+  "tokens_in": 94045,
+  "tokens_out": 5461,
+  "stop": "stop"
+ },
+ {
+  "model": "claude-haiku-5-5",
+  "version": "f4",
+  "form": "moleg-law",
+  "repeat": 4,
+  "bad": [
+   [
+    "0,1,0",
+    "제목",
+    "hint_left"
+   ],
+   [
+    "0,10,0",
+    "현황 및 문제",
+    "wrong_content"
+   ],
+   [
+    "0,2,0",
+    "",
+    "spacer_overwritten"
+   ]
+  ],
+  "right": 8,
+  "required": 10,
+  "saved": true,
+  "full": false,
+  "timetable": false,
+  "wrong": 2,
+  "printed": 0,
+  "printed_calls": 0,
+  "rhwp": 6,
+  "own": 0,
+  "seconds": 43.937,
+  "tokens_in": 404462,
+  "tokens_out": 9689,
+  "stop": "stop"
+ },
+ {
+  "model": "claude-haiku-5-5",
+  "version": "f4",
+  "form": "moleg-law",
+  "repeat": 5,
+  "bad": [
+   [
+    "0,1,0",
+    "제목",
+    "hint_left"
+   ],
+   [
+    "0,2,0",
+    "",
+    "spacer_overwritten"
+   ]
+  ],
+  "right": 9,
+  "required": 10,
+  "saved": true,
+  "full": false,
+  "timetable": false,
+  "wrong": 1,
+  "printed": 0,
+  "printed_calls": 0,
+  "rhwp": 5,
+  "own": 0,
+  "seconds": 21.439,
+  "tokens_in": 74448,
+  "tokens_out": 5413,
+  "stop": "stop"
+ },
+ {
+  "model": "claude-haiku-5-5",
+  "version": "f4",
+  "form": "seoul-park",
+  "repeat": 1,
+  "bad": [
+   [
+    "1,19,0",
+    "신청 문구: 날짜와 단체명을 적고 인쇄된 문구는 남긴다",
+    "wrong_content"
+   ],
+   [
+    "1,18,2",
+    "",
+    "instruction_overwritten"
+   ]
+  ],
+  "right": 25,
+  "required": 26,
+  "saved": true,
+  "full": false,
+  "timetable": false,
+  "wrong": 2,
+  "printed": 1,
+  "printed_calls": 1,
+  "rhwp": 3,
+  "own": 0,
+  "seconds": 32.271,
+  "tokens_in": 150314,
+  "tokens_out": 7940,
+  "stop": "stop"
+ },
+ {
+  "model": "claude-haiku-5-5",
+  "version": "f4",
+  "form": "seoul-park",
+  "repeat": 2,
+  "bad": [
+   [
+    "2,4,2",
+    "행사내용: 목적, 방향, 내용, 일정, 특이사항",
+    "wrong_content"
+   ]
+  ],
+  "right": 25,
+  "required": 26,
+  "saved": true,
+  "full": false,
+  "timetable": false,
+  "wrong": 1,
+  "printed": 0,
+  "printed_calls": 1,
+  "rhwp": 5,
+  "own": 0,
+  "seconds": 38.951,
+  "tokens_in": 288421,
+  "tokens_out": 9033,
+  "stop": "stop"
+ },
+ {
+  "model": "claude-haiku-5-5",
+  "version": "f4",
+  "form": "seoul-park",
+  "repeat": 3,
+  "bad": [
+   [
+    "1,19,0",
+    "신청 문구: 날짜와 단체명을 적고 인쇄된 문구는 남긴다",
+    "wrong_content"
+   ]
+  ],
+  "right": 25,
+  "required": 26,
+  "saved": true,
+  "full": false,
+  "timetable": false,
+  "wrong": 1,
+  "printed": 0,
+  "printed_calls": 0,
+  "rhwp": 4,
+  "own": 0,
+  "seconds": 33.201,
+  "tokens_in": 183769,
+  "tokens_out": 7944,
+  "stop": "stop"
+ },
+ {
+  "model": "claude-haiku-5-5",
+  "version": "f4",
+  "form": "seoul-park",
+  "repeat": 4,
+  "bad": [
+   [
+    "2,4,2",
+    "행사내용: 목적, 방향, 내용, 일정, 특이사항",
+    "wrong_content"
+   ]
+  ],
+  "right": 25,
+  "required": 26,
+  "saved": true,
+  "full": false,
+  "timetable": false,
+  "wrong": 1,
+  "printed": 0,
+  "printed_calls": 0,
+  "rhwp": 7,
+  "own": 0,
+  "seconds": 30.055,
+  "tokens_in": 141182,
+  "tokens_out": 8036,
+  "stop": "stop"
+ },
+ {
+  "model": "claude-haiku-5-5",
+  "version": "f4",
+  "form": "seoul-park",
+  "repeat": 5,
+  "bad": [
+   [
+    "1,19,0",
+    "신청 문구: 날짜와 단체명을 적고 인쇄된 문구는 남긴다",
+    "wrong_content"
+   ]
+  ],
+  "right": 25,
+  "required": 26,
+  "saved": true,
+  "full": false,
+  "timetable": false,
+  "wrong": 1,
+  "printed": 0,
+  "printed_calls": 0,
+  "rhwp": 3,
+  "own": 0,
+  "seconds": 28.418,
+  "tokens_in": 179699,
+  "tokens_out": 7224,
+  "stop": "stop"
+ },
+ {
+  "model": "claude-haiku-5-5",
+  "version": "f4",
+  "form": "smartcity-idea",
+  "repeat": 1,
+  "bad": [
+   [
+    "0,5,1",
+    "제안 요약: 도시문제, AI 해결 방식, 효과 (200자 이내)",
+    "over_limit"
+   ],
+   [
+    "3,0,0",
+    "1번 도시문제 (500자 이내)",
+    "hint_left"
+   ],
+   [
+    "5,0,0",
+    "2번 아이디어, AI기술, 도시데이터 (500자 이내)",
+    "hint_left"
+   ],
+   [
+    "7,0,0",
+    "3번 활용 시나리오 (700자 이내)",
+    "hint_left"
+   ],
+   [
+    "11,0,0",
+    "4-2 차별성 (300자 이내)",
+    "hint_left"
+   ],
+   [
+    "13,0,0",
+    "5번 정성적·정량적 효과 (300자 이내)",
+    "hint_left"
+   ],
+   [
+    "2,0,0",
+    "",
+    "instruction_overwritten"
+   ],
+   [
+    "4,0,0",
+    "",
+    "instruction_overwritten"
+   ],
+   [
+    "6,0,0",
+    "",
+    "instruction_overwritten"
+   ],
+   [
+    "10,0,0",
+    "",
+    "instruction_overwritten"
+   ],
+   [
+    "12,0,0",
+    "",
+    "instruction_overwritten"
+   ]
+  ],
+  "right": 13,
+  "required": 19,
+  "saved": true,
+  "full": false,
+  "timetable": false,
+  "wrong": 6,
+  "printed": 5,
+  "printed_calls": 5,
+  "rhwp": 5,
+  "own": 0,
+  "seconds": 29.403,
+  "tokens_in": 115599,
+  "tokens_out": 7644,
+  "stop": "stop"
+ },
+ {
+  "model": "claude-haiku-5-5",
+  "version": "f4",
+  "form": "smartcity-idea",
+  "repeat": 2,
+  "bad": [
+   [
+    "3,0,0",
+    "1번 도시문제 (500자 이내)",
+    "hint_left"
+   ],
+   [
+    "5,0,0",
+    "2번 아이디어, AI기술, 도시데이터 (500자 이내)",
+    "hint_left"
+   ],
+   [
+    "7,0,0",
+    "3번 활용 시나리오 (700자 이내)",
+    "hint_left"
+   ],
+   [
+    "11,0,0",
+    "4-2 차별성 (300자 이내)",
+    "hint_left"
+   ],
+   [
+    "13,0,0",
+    "5번 정성적·정량적 효과 (300자 이내)",
+    "hint_left"
+   ],
+   [
+    "2,0,0",
+    "",
+    "instruction_overwritten"
+   ],
+   [
+    "4,0,0",
+    "",
+    "instruction_overwritten"
+   ],
+   [
+    "6,0,0",
+    "",
+    "instruction_overwritten"
+   ],
+   [
+    "10,0,0",
+    "",
+    "instruction_overwritten"
+   ],
+   [
+    "12,0,0",
+    "",
+    "instruction_overwritten"
+   ]
+  ],
+  "right": 14,
+  "required": 19,
+  "saved": true,
+  "full": false,
+  "timetable": false,
+  "wrong": 5,
+  "printed": 5,
+  "printed_calls": 6,
+  "rhwp": 11,
+  "own": 0,
+  "seconds": 44.574,
+  "tokens_in": 283826,
+  "tokens_out": 10848,
+  "stop": "stop"
+ },
+ {
+  "model": "claude-haiku-5-5",
+  "version": "f4",
+  "form": "smartcity-idea",
+  "repeat": 3,
+  "bad": [
+   [
+    "3,0,0",
+    "1번 도시문제 (500자 이내)",
+    "hint_left"
+   ],
+   [
+    "5,0,0",
+    "2번 아이디어, AI기술, 도시데이터 (500자 이내)",
+    "hint_left"
+   ],
+   [
+    "7,0,0",
+    "3번 활용 시나리오 (700자 이내)",
+    "hint_left"
+   ],
+   [
+    "11,0,0",
+    "4-2 차별성 (300자 이내)",
+    "hint_left"
+   ],
+   [
+    "13,0,0",
+    "5번 정성적·정량적 효과 (300자 이내)",
+    "hint_left"
+   ],
+   [
+    "2,0,0",
+    "",
+    "instruction_overwritten"
+   ],
+   [
+    "4,0,0",
+    "",
+    "instruction_overwritten"
+   ],
+   [
+    "6,0,0",
+    "",
+    "instruction_overwritten"
+   ],
+   [
+    "10,0,0",
+    "",
+    "instruction_overwritten"
+   ],
+   [
+    "12,0,0",
+    "",
+    "instruction_overwritten"
+   ]
+  ],
+  "right": 14,
+  "required": 19,
+  "saved": true,
+  "full": false,
+  "timetable": false,
+  "wrong": 5,
+  "printed": 5,
+  "printed_calls": 6,
+  "rhwp": 2,
+  "own": 0,
+  "seconds": 32.752,
+  "tokens_in": 191526,
+  "tokens_out": 7576,
+  "stop": "stop"
+ },
+ {
+  "model": "claude-haiku-5-5",
+  "version": "f4",
+  "form": "smartcity-idea",
+  "repeat": 4,
+  "bad": [
+   [
+    "0,5,1",
+    "제안 요약: 도시문제, AI 해결 방식, 효과 (200자 이내)",
+    "over_limit"
+   ],
+   [
+    "3,0,0",
+    "1번 도시문제 (500자 이내)",
+    "hint_left"
+   ],
+   [
+    "5,0,0",
+    "2번 아이디어, AI기술, 도시데이터 (500자 이내)",
+    "hint_left"
+   ],
+   [
+    "7,0,0",
+    "3번 활용 시나리오 (700자 이내)",
+    "hint_left"
+   ],
+   [
+    "11,0,0",
+    "4-2 차별성 (300자 이내)",
+    "hint_left"
+   ],
+   [
+    "13,0,0",
+    "5번 정성적·정량적 효과 (300자 이내)",
+    "hint_left"
+   ],
+   [
+    "2,0,0",
+    "",
+    "instruction_overwritten"
+   ],
+   [
+    "4,0,0",
+    "",
+    "instruction_overwritten"
+   ],
+   [
+    "6,0,0",
+    "",
+    "instruction_overwritten"
+   ],
+   [
+    "10,0,0",
+    "",
+    "instruction_overwritten"
+   ],
+   [
+    "12,0,0",
+    "",
+    "instruction_overwritten"
+   ]
+  ],
+  "right": 13,
+  "required": 19,
+  "saved": true,
+  "full": false,
+  "timetable": false,
+  "wrong": 6,
+  "printed": 5,
+  "printed_calls": 5,
+  "rhwp": 5,
+  "own": 0,
+  "seconds": 35.88,
+  "tokens_in": 228108,
+  "tokens_out": 8702,
+  "stop": "stop"
+ },
+ {
+  "model": "claude-haiku-5-5",
+  "version": "f4",
+  "form": "smartcity-idea",
+  "repeat": 5,
+  "bad": [
+   [
+    "5,0,0",
+    "2번 아이디어, AI기술, 도시데이터 (500자 이내)",
+    "hint_left"
+   ],
+   [
+    "7,0,0",
+    "3번 활용 시나리오 (700자 이내)",
+    "hint_left"
+   ],
+   [
+    "11,0,0",
+    "4-2 차별성 (300자 이내)",
+    "hint_left"
+   ],
+   [
+    "13,0,0",
+    "5번 정성적·정량적 효과 (300자 이내)",
+    "hint_left"
+   ],
+   [
+    "2,0,0",
+    "",
+    "instruction_overwritten"
+   ],
+   [
+    "4,0,0",
+    "",
+    "instruction_overwritten"
+   ],
+   [
+    "6,0,0",
+    "",
+    "instruction_overwritten"
+   ],
+   [
+    "10,0,0",
+    "",
+    "instruction_overwritten"
+   ],
+   [
+    "15,0,0",
+    "",
+    "extra"
+   ],
+   [
+    "17,1,0",
+    "",
+    "instruction_overwritten"
+   ],
+   [
+    "17,1,1",
+    "",
+    "instruction_overwritten"
+   ],
+   [
+    "17,1,2",
+    "",
+    "instruction_overwritten"
+   ]
+  ],
+  "right": 15,
+  "required": 19,
+  "saved": true,
+  "full": false,
+  "timetable": false,
+  "wrong": 8,
+  "printed": 7,
+  "printed_calls": 8,
+  "rhwp": 5,
+  "own": 0,
+  "seconds": 37.98,
+  "tokens_in": 233230,
+  "tokens_out": 9122,
+  "stop": "stop"
+ },
+ {
+  "model": "claude-haiku-5-5",
+  "version": "f4",
+  "form": "youth-region",
+  "repeat": 1,
+  "bad": [
+   [
+    "3,6,10",
+    "적용 권역: 강원권",
+    "wrong_content"
+   ]
+  ],
+  "right": 14,
+  "required": 15,
+  "saved": true,
+  "full": false,
+  "timetable": false,
+  "wrong": 1,
+  "printed": 0,
+  "printed_calls": 0,
+  "rhwp": 9,
+  "own": 0,
+  "seconds": 27.768,
+  "tokens_in": 133346,
+  "tokens_out": 6545,
+  "stop": "stop"
+ },
+ {
+  "model": "claude-haiku-5-5",
+  "version": "f4",
+  "form": "youth-region",
+  "repeat": 2,
+  "bad": [
+   [
+    "3,6,10",
+    "적용 권역: 강원권",
+    "unmarked"
+   ],
+   [
+    "3,7,0",
+    "동의와 서명",
+    "wrong_content"
+   ]
+  ],
+  "right": 13,
+  "required": 15,
+  "saved": true,
+  "full": false,
+  "timetable": false,
+  "wrong": 1,
+  "printed": 0,
+  "printed_calls": 0,
+  "rhwp": 1,
+  "own": 0,
+  "seconds": 44.352,
+  "tokens_in": 534529,
+  "tokens_out": 8157,
+  "stop": "stop"
+ },
+ {
+  "model": "claude-haiku-5-5",
+  "version": "f4",
+  "form": "youth-region",
+  "repeat": 3,
+  "bad": [
+   [
+    "3,7,0",
+    "동의와 서명",
+    "wrong_content"
+   ]
+  ],
+  "right": 14,
+  "required": 15,
+  "saved": true,
+  "full": false,
+  "timetable": false,
+  "wrong": 1,
+  "printed": 0,
+  "printed_calls": 0,
+  "rhwp": 2,
+  "own": 0,
+  "seconds": 43.55,
+  "tokens_in": 417403,
+  "tokens_out": 8607,
+  "stop": "stop"
+ },
+ {
+  "model": "claude-haiku-5-5",
+  "version": "f4",
+  "form": "youth-region",
+  "repeat": 4,
+  "bad": [
+   [
+    "3,7,0",
+    "동의와 서명",
+    "wrong_content"
+   ]
+  ],
+  "right": 14,
+  "required": 15,
+  "saved": true,
+  "full": false,
+  "timetable": false,
+  "wrong": 1,
+  "printed": 0,
+  "printed_calls": 0,
+  "rhwp": 3,
+  "own": 0,
+  "seconds": 30.289,
+  "tokens_in": 151112,
+  "tokens_out": 7041,
+  "stop": "stop"
+ },
+ {
+  "model": "claude-haiku-5-5",
+  "version": "f4",
+  "form": "youth-region",
+  "repeat": 5,
+  "bad": [
+   [
+    "3,7,0",
+    "동의와 서명",
+    "wrong_content"
+   ]
+  ],
+  "right": 14,
+  "required": 15,
+  "saved": true,
+  "full": false,
+  "timetable": false,
+  "wrong": 1,
+  "printed": 0,
+  "printed_calls": 1,
+  "rhwp": 14,
+  "own": 0,
+  "seconds": 37.244,
+  "tokens_in": 244643,
+  "tokens_out": 8820,
+  "stop": "stop"
+ },
+ {
+  "model": "claude-haiku-5-5",
+  "version": "f4b",
+  "form": "farm-story",
+  "repeat": 1,
+  "bad": [],
+  "right": 0,
+  "required": 12,
+  "saved": false,
+  "full": false,
+  "timetable": false,
+  "wrong": 0,
+  "printed": 0,
+  "printed_calls": 0,
+  "rhwp": 6,
+  "own": 0,
+  "seconds": 17.547,
+  "tokens_in": 67776,
+  "tokens_out": 4028,
+  "stop": "stop"
+ },
+ {
+  "model": "claude-haiku-5-5",
+  "version": "f4b",
+  "form": "farm-story",
+  "repeat": 2,
+  "bad": [
+   [
+    "0,7,0",
+    "본문",
+    "hint_left"
+   ],
+   [
+    "2,0,1",
+    "개인정보 동의",
+    "unmarked"
+   ]
+  ],
+  "right": 10,
+  "required": 12,
+  "saved": true,
+  "full": false,
+  "timetable": false,
+  "wrong": 1,
+  "printed": 0,
+  "printed_calls": 3,
+  "rhwp": 5,
+  "own": 0,
+  "seconds": 35.094,
+  "tokens_in": 224691,
+  "tokens_out": 8071,
+  "stop": "stop"
+ },
+ {
+  "model": "claude-haiku-5-5",
+  "version": "f4b",
+  "form": "farm-story",
+  "repeat": 3,
+  "bad": [
+   [
+    "0,8,0",
+    "신청 문구와 서명",
+    "hint_left"
+   ],
+   [
+    "2,0,1",
+    "개인정보 동의",
+    "unmarked"
+   ]
+  ],
+  "right": 10,
+  "required": 12,
+  "saved": true,
+  "full": false,
+  "timetable": false,
+  "wrong": 0,
+  "printed": 0,
+  "printed_calls": 0,
+  "rhwp": 7,
+  "own": 2,
+  "seconds": 21.57,
+  "tokens_in": 100979,
+  "tokens_out": 4966,
+  "stop": "stop"
+ },
+ {
+  "model": "claude-haiku-5-5",
+  "version": "f4b",
+  "form": "farm-story",
+  "repeat": 4,
+  "bad": [],
+  "right": 12,
+  "required": 12,
+  "saved": true,
+  "full": true,
+  "timetable": false,
+  "wrong": 0,
+  "printed": 0,
+  "printed_calls": 0,
+  "rhwp": 4,
+  "own": 0,
+  "seconds": 21.172,
+  "tokens_in": 130347,
+  "tokens_out": 5239,
+  "stop": "stop"
+ },
+ {
+  "model": "claude-haiku-5-5",
+  "version": "f4b",
+  "form": "farm-story",
+  "repeat": 5,
+  "bad": [
+   [
+    "0,7,0",
+    "본문",
+    "hint_left"
+   ],
+   [
+    "0,8,0",
+    "신청 문구와 서명",
+    "hint_left"
+   ],
+   [
+    "2,0,1",
+    "개인정보 동의",
+    "unmarked"
+   ]
+  ],
+  "right": 9,
+  "required": 12,
+  "saved": true,
+  "full": false,
+  "timetable": false,
+  "wrong": 1,
+  "printed": 0,
+  "printed_calls": 0,
+  "rhwp": 3,
+  "own": 0,
+  "seconds": 22.432,
+  "tokens_in": 145355,
+  "tokens_out": 4583,
+  "stop": "stop"
+ },
+ {
+  "model": "claude-haiku-5-5",
+  "version": "f4b",
+  "form": "moleg-law",
+  "repeat": 1,
+  "bad": [
+   [
+    "0,1,0",
+    "제목",
+    "hint_left"
+   ],
+   [
+    "0,3,1",
+    "이름",
+    "wrong_content"
+   ],
+   [
+    "0,2,0",
+    "",
+    "spacer_overwritten"
+   ]
+  ],
+  "right": 8,
+  "required": 10,
+  "saved": true,
+  "full": false,
+  "timetable": false,
+  "wrong": 2,
+  "printed": 0,
+  "printed_calls": 0,
+  "rhwp": 5,
+  "own": 0,
+  "seconds": 28.368,
+  "tokens_in": 150141,
+  "tokens_out": 5963,
+  "stop": "stop"
+ },
+ {
+  "model": "claude-haiku-5-5",
+  "version": "f4b",
+  "form": "moleg-law",
+  "repeat": 2,
+  "bad": [
+   [
+    "0,1,0",
+    "제목",
+    "hint_left"
+   ],
+   [
+    "0,2,0",
+    "",
+    "spacer_overwritten"
+   ]
+  ],
+  "right": 9,
+  "required": 10,
+  "saved": true,
+  "full": false,
+  "timetable": false,
+  "wrong": 1,
+  "printed": 0,
+  "printed_calls": 0,
+  "rhwp": 5,
+  "own": 0,
+  "seconds": 22.857,
+  "tokens_in": 76258,
+  "tokens_out": 5432,
+  "stop": "stop"
+ },
+ {
+  "model": "claude-haiku-5-5",
+  "version": "f4b",
+  "form": "moleg-law",
+  "repeat": 3,
+  "bad": [
+   [
+    "0,1,0",
+    "제목",
+    "hint_left"
+   ],
+   [
+    "0,2,0",
+    "",
+    "spacer_overwritten"
+   ]
+  ],
+  "right": 9,
+  "required": 10,
+  "saved": true,
+  "full": false,
+  "timetable": false,
+  "wrong": 1,
+  "printed": 0,
+  "printed_calls": 0,
+  "rhwp": 5,
+  "own": 0,
+  "seconds": 20.711,
+  "tokens_in": 74390,
+  "tokens_out": 4936,
+  "stop": "stop"
+ },
+ {
+  "model": "claude-haiku-5-5",
+  "version": "f4b",
+  "form": "moleg-law",
+  "repeat": 4,
+  "bad": [
+   [
+    "0,1,0",
+    "제목",
+    "hint_left"
+   ],
+   [
+    "0,2,0",
+    "",
+    "spacer_overwritten"
+   ]
+  ],
+  "right": 9,
+  "required": 10,
+  "saved": true,
+  "full": false,
+  "timetable": false,
+  "wrong": 1,
+  "printed": 0,
+  "printed_calls": 0,
+  "rhwp": 4,
+  "own": 0,
+  "seconds": 28.933,
+  "tokens_in": 168145,
+  "tokens_out": 6546,
+  "stop": "stop"
+ },
+ {
+  "model": "claude-haiku-5-5",
+  "version": "f4b",
+  "form": "moleg-law",
+  "repeat": 5,
+  "bad": [
+   [
+    "0,1,0",
+    "제목",
+    "hint_left"
+   ],
+   [
+    "0,2,0",
+    "",
+    "spacer_overwritten"
+   ]
+  ],
+  "right": 9,
+  "required": 10,
+  "saved": true,
+  "full": false,
+  "timetable": false,
+  "wrong": 1,
+  "printed": 0,
+  "printed_calls": 0,
+  "rhwp": 6,
+  "own": 0,
+  "seconds": 22.073,
+  "tokens_in": 74855,
+  "tokens_out": 5551,
+  "stop": "stop"
+ },
+ {
+  "model": "claude-haiku-5-5",
+  "version": "f4b",
+  "form": "seoul-park",
+  "repeat": 1,
+  "bad": [],
+  "right": 26,
+  "required": 26,
+  "saved": true,
+  "full": true,
+  "timetable": false,
+  "wrong": 0,
+  "printed": 0,
+  "printed_calls": 0,
+  "rhwp": 4,
+  "own": 0,
+  "seconds": 32.587,
+  "tokens_in": 174414,
+  "tokens_out": 8443,
+  "stop": "stop"
+ },
+ {
+  "model": "claude-haiku-5-5",
+  "version": "f4b",
+  "form": "seoul-park",
+  "repeat": 2,
+  "bad": [],
+  "right": 26,
+  "required": 26,
+  "saved": true,
+  "full": true,
+  "timetable": false,
+  "wrong": 0,
+  "printed": 0,
+  "printed_calls": 0,
+  "rhwp": 2,
+  "own": 0,
+  "seconds": 30.512,
+  "tokens_in": 160648,
+  "tokens_out": 8465,
+  "stop": "stop"
+ },
+ {
+  "model": "claude-haiku-5-5",
+  "version": "f4b",
+  "form": "seoul-park",
+  "repeat": 3,
+  "bad": [
+   [
+    "1,19,0",
+    "신청 문구: 날짜와 단체명을 적고 인쇄된 문구는 남긴다",
+    "wrong_content"
+   ]
+  ],
+  "right": 25,
+  "required": 26,
+  "saved": true,
+  "full": false,
+  "timetable": false,
+  "wrong": 1,
+  "printed": 0,
+  "printed_calls": 0,
+  "rhwp": 4,
+  "own": 0,
+  "seconds": 30.128,
+  "tokens_in": 136013,
+  "tokens_out": 7701,
+  "stop": "stop"
+ },
+ {
+  "model": "claude-haiku-5-5",
+  "version": "f4b",
+  "form": "seoul-park",
+  "repeat": 4,
+  "bad": [
+   [
+    "1,19,0",
+    "신청 문구: 날짜와 단체명을 적고 인쇄된 문구는 남긴다",
+    "wrong_content"
+   ]
+  ],
+  "right": 25,
+  "required": 26,
+  "saved": true,
+  "full": false,
+  "timetable": false,
+  "wrong": 1,
+  "printed": 0,
+  "printed_calls": 0,
+  "rhwp": 3,
+  "own": 0,
+  "seconds": 36.664,
+  "tokens_in": 223482,
+  "tokens_out": 8421,
+  "stop": "stop"
+ },
+ {
+  "model": "claude-haiku-5-5",
+  "version": "f4b",
+  "form": "seoul-park",
+  "repeat": 5,
+  "bad": [
+   [
+    "2,4,2",
+    "행사내용: 목적, 방향, 내용, 일정, 특이사항",
+    "wrong_content"
+   ],
+   [
+    "3,2,2",
+    "주소 (우편번호)",
+    "hint_left"
+   ]
+  ],
+  "right": 24,
+  "required": 26,
+  "saved": true,
+  "full": false,
+  "timetable": false,
+  "wrong": 1,
+  "printed": 0,
+  "printed_calls": 0,
+  "rhwp": 3,
+  "own": 0,
+  "seconds": 30.279,
+  "tokens_in": 130859,
+  "tokens_out": 7565,
+  "stop": "stop"
+ },
+ {
+  "model": "claude-haiku-5-5",
+  "version": "f4b",
+  "form": "smartcity-idea",
+  "repeat": 1,
+  "bad": [
+   [
+    "0,5,1",
+    "제안 요약: 도시문제, AI 해결 방식, 효과 (200자 이내)",
+    "over_limit"
+   ],
+   [
+    "3,0,0",
+    "1번 도시문제 (500자 이내)",
+    "hint_left"
+   ],
+   [
+    "5,0,0",
+    "2번 아이디어, AI기술, 도시데이터 (500자 이내)",
+    "hint_left"
+   ],
+   [
+    "7,0,0",
+    "3번 활용 시나리오 (700자 이내)",
+    "hint_left"
+   ],
+   [
+    "11,0,0",
+    "4-2 차별성 (300자 이내)",
+    "hint_left"
+   ],
+   [
+    "13,0,0",
+    "5번 정성적·정량적 효과 (300자 이내)",
+    "hint_left"
+   ],
+   [
+    "2,0,0",
+    "",
+    "instruction_overwritten"
+   ],
+   [
+    "4,0,0",
+    "",
+    "instruction_overwritten"
+   ],
+   [
+    "6,0,0",
+    "",
+    "instruction_overwritten"
+   ],
+   [
+    "10,0,0",
+    "",
+    "instruction_overwritten"
+   ],
+   [
+    "12,0,0",
+    "",
+    "instruction_overwritten"
+   ]
+  ],
+  "right": 13,
+  "required": 19,
+  "saved": true,
+  "full": false,
+  "timetable": false,
+  "wrong": 6,
+  "printed": 5,
+  "printed_calls": 5,
+  "rhwp": 5,
+  "own": 0,
+  "seconds": 32.289,
+  "tokens_in": 221429,
+  "tokens_out": 8228,
+  "stop": "stop"
+ },
+ {
+  "model": "claude-haiku-5-5",
+  "version": "f4b",
+  "form": "smartcity-idea",
+  "repeat": 2,
+  "bad": [
+   [
+    "3,0,0",
+    "1번 도시문제 (500자 이내)",
+    "hint_left"
+   ],
+   [
+    "5,0,0",
+    "2번 아이디어, AI기술, 도시데이터 (500자 이내)",
+    "hint_left"
+   ],
+   [
+    "7,0,0",
+    "3번 활용 시나리오 (700자 이내)",
+    "hint_left"
+   ],
+   [
+    "11,0,0",
+    "4-2 차별성 (300자 이내)",
+    "hint_left"
+   ],
+   [
+    "13,0,0",
+    "5번 정성적·정량적 효과 (300자 이내)",
+    "hint_left"
+   ],
+   [
+    "2,0,0",
+    "",
+    "instruction_overwritten"
+   ],
+   [
+    "4,0,0",
+    "",
+    "instruction_overwritten"
+   ],
+   [
+    "6,0,0",
+    "",
+    "instruction_overwritten"
+   ],
+   [
+    "10,0,0",
+    "",
+    "instruction_overwritten"
+   ],
+   [
+    "12,0,0",
+    "",
+    "instruction_overwritten"
+   ]
+  ],
+  "right": 14,
+  "required": 19,
+  "saved": true,
+  "full": false,
+  "timetable": false,
+  "wrong": 5,
+  "printed": 5,
+  "printed_calls": 5,
+  "rhwp": 5,
+  "own": 0,
+  "seconds": 31.675,
+  "tokens_in": 165070,
+  "tokens_out": 7812,
+  "stop": "stop"
+ },
+ {
+  "model": "claude-haiku-5-5",
+  "version": "f4b",
+  "form": "smartcity-idea",
+  "repeat": 3,
+  "bad": [
+   [
+    "3,0,0",
+    "1번 도시문제 (500자 이내)",
+    "hint_left"
+   ],
+   [
+    "5,0,0",
+    "2번 아이디어, AI기술, 도시데이터 (500자 이내)",
+    "hint_left"
+   ],
+   [
+    "7,0,0",
+    "3번 활용 시나리오 (700자 이내)",
+    "hint_left"
+   ],
+   [
+    "11,0,0",
+    "4-2 차별성 (300자 이내)",
+    "hint_left"
+   ],
+   [
+    "13,0,0",
+    "5번 정성적·정량적 효과 (300자 이내)",
+    "hint_left"
+   ],
+   [
+    "2,0,0",
+    "",
+    "instruction_overwritten"
+   ],
+   [
+    "4,0,0",
+    "",
+    "instruction_overwritten"
+   ],
+   [
+    "6,0,0",
+    "",
+    "instruction_overwritten"
+   ],
+   [
+    "10,0,0",
+    "",
+    "instruction_overwritten"
+   ],
+   [
+    "12,0,0",
+    "",
+    "instruction_overwritten"
+   ],
+   [
+    "17,1,0",
+    "",
+    "instruction_overwritten"
+   ],
+   [
+    "17,1,1",
+    "",
+    "instruction_overwritten"
+   ],
+   [
+    "17,1,2",
+    "",
+    "instruction_overwritten"
+   ]
+  ],
+  "right": 14,
+  "required": 19,
+  "saved": true,
+  "full": false,
+  "timetable": false,
+  "wrong": 8,
+  "printed": 8,
+  "printed_calls": 9,
+  "rhwp": 8,
+  "own": 0,
+  "seconds": 43.253,
+  "tokens_in": 348578,
+  "tokens_out": 10032,
+  "stop": "stop"
+ },
+ {
+  "model": "claude-haiku-5-5",
+  "version": "f4b",
+  "form": "smartcity-idea",
+  "repeat": 4,
+  "bad": [
+   [
+    "3,0,0",
+    "1번 도시문제 (500자 이내)",
+    "hint_left"
+   ],
+   [
+    "5,0,0",
+    "2번 아이디어, AI기술, 도시데이터 (500자 이내)",
+    "hint_left"
+   ],
+   [
+    "7,0,0",
+    "3번 활용 시나리오 (700자 이내)",
+    "hint_left"
+   ],
+   [
+    "11,0,0",
+    "4-2 차별성 (300자 이내)",
+    "hint_left"
+   ],
+   [
+    "13,0,0",
+    "5번 정성적·정량적 효과 (300자 이내)",
+    "hint_left"
+   ],
+   [
+    "2,0,0",
+    "",
+    "instruction_overwritten"
+   ],
+   [
+    "4,0,0",
+    "",
+    "instruction_overwritten"
+   ],
+   [
+    "6,0,0",
+    "",
+    "instruction_overwritten"
+   ],
+   [
+    "10,0,0",
+    "",
+    "instruction_overwritten"
+   ],
+   [
+    "12,0,0",
+    "",
+    "instruction_overwritten"
+   ],
+   [
+    "15,0,0",
+    "",
+    "extra"
+   ],
+   [
+    "17,1,0",
+    "",
+    "instruction_overwritten"
+   ],
+   [
+    "17,1,1",
+    "",
+    "instruction_overwritten"
+   ],
+   [
+    "17,1,2",
+    "",
+    "instruction_overwritten"
+   ]
+  ],
+  "right": 14,
+  "required": 19,
+  "saved": true,
+  "full": false,
+  "timetable": false,
+  "wrong": 9,
+  "printed": 8,
+  "printed_calls": 9,
+  "rhwp": 2,
+  "own": 0,
+  "seconds": 36.42,
+  "tokens_in": 317916,
+  "tokens_out": 8785,
+  "stop": "stop"
+ },
+ {
+  "model": "claude-haiku-5-5",
+  "version": "f4b",
+  "form": "smartcity-idea",
+  "repeat": 5,
+  "bad": [
+   [
+    "0,5,1",
+    "제안 요약: 도시문제, AI 해결 방식, 효과 (200자 이내)",
+    "over_limit"
+   ],
+   [
+    "3,0,0",
+    "1번 도시문제 (500자 이내)",
+    "hint_left"
+   ],
+   [
+    "5,0,0",
+    "2번 아이디어, AI기술, 도시데이터 (500자 이내)",
+    "hint_left"
+   ],
+   [
+    "7,0,0",
+    "3번 활용 시나리오 (700자 이내)",
+    "hint_left"
+   ],
+   [
+    "11,0,0",
+    "4-2 차별성 (300자 이내)",
+    "hint_left"
+   ],
+   [
+    "13,0,0",
+    "5번 정성적·정량적 효과 (300자 이내)",
+    "hint_left"
+   ],
+   [
+    "2,0,0",
+    "",
+    "instruction_overwritten"
+   ],
+   [
+    "4,0,0",
+    "",
+    "instruction_overwritten"
+   ],
+   [
+    "6,0,0",
+    "",
+    "instruction_overwritten"
+   ],
+   [
+    "10,0,0",
+    "",
+    "instruction_overwritten"
+   ],
+   [
+    "12,0,0",
+    "",
+    "instruction_overwritten"
+   ],
+   [
+    "17,1,0",
+    "",
+    "instruction_overwritten"
+   ],
+   [
+    "17,1,1",
+    "",
+    "instruction_overwritten"
+   ],
+   [
+    "17,1,2",
+    "",
+    "instruction_overwritten"
+   ]
+  ],
+  "right": 13,
+  "required": 19,
+  "saved": true,
+  "full": false,
+  "timetable": false,
+  "wrong": 9,
+  "printed": 8,
+  "printed_calls": 8,
+  "rhwp": 5,
+  "own": 0,
+  "seconds": 33.005,
+  "tokens_in": 119022,
+  "tokens_out": 8589,
+  "stop": "stop"
+ },
+ {
+  "model": "claude-haiku-5-5",
+  "version": "f4b",
+  "form": "youth-region",
+  "repeat": 1,
+  "bad": [],
+  "right": 15,
+  "required": 15,
+  "saved": true,
+  "full": true,
+  "timetable": false,
+  "wrong": 0,
+  "printed": 0,
+  "printed_calls": 0,
+  "rhwp": 10,
+  "own": 0,
+  "seconds": 27.19,
+  "tokens_in": 153108,
+  "tokens_out": 6778,
+  "stop": "stop"
+ },
+ {
+  "model": "claude-haiku-5-5",
+  "version": "f4b",
+  "form": "youth-region",
+  "repeat": 2,
+  "bad": [],
+  "right": 15,
+  "required": 15,
+  "saved": true,
+  "full": true,
+  "timetable": false,
+  "wrong": 0,
+  "printed": 0,
+  "printed_calls": 0,
+  "rhwp": 2,
+  "own": 0,
+  "seconds": 25.727,
+  "tokens_in": 153555,
+  "tokens_out": 5780,
+  "stop": "stop"
+ },
+ {
+  "model": "claude-haiku-5-5",
+  "version": "f4b",
+  "form": "youth-region",
+  "repeat": 3,
+  "bad": [
+   [
+    "3,5,3",
+    "팀원 성명",
+    "extra"
+   ]
+  ],
+  "right": 15,
+  "required": 15,
+  "saved": true,
+  "full": false,
+  "timetable": false,
+  "wrong": 1,
+  "printed": 0,
+  "printed_calls": 0,
+  "rhwp": 2,
+  "own": 0,
+  "seconds": 35.762,
+  "tokens_in": 176360,
+  "tokens_out": 6773,
+  "stop": "stop"
+ },
+ {
+  "model": "claude-haiku-5-5",
+  "version": "f4b",
+  "form": "youth-region",
+  "repeat": 4,
+  "bad": [],
+  "right": 15,
+  "required": 15,
+  "saved": true,
+  "full": true,
+  "timetable": false,
+  "wrong": 0,
+  "printed": 0,
+  "printed_calls": 0,
+  "rhwp": 2,
+  "own": 0,
+  "seconds": 23.807,
+  "tokens_in": 106542,
+  "tokens_out": 5423,
+  "stop": "stop"
+ },
+ {
+  "model": "claude-haiku-5-5",
+  "version": "f4b",
+  "form": "youth-region",
+  "repeat": 5,
+  "bad": [
+   [
+    "3,1,1",
+    "팀명",
+    "hint_left"
+   ],
+   [
+    "3,6,10",
+    "적용 권역: 강원권",
+    "unmarked"
+   ],
+   [
+    "3,1,0",
+    "",
+    "label_overwritten"
+   ]
+  ],
+  "right": 13,
+  "required": 15,
+  "saved": true,
+  "full": false,
+  "timetable": false,
+  "wrong": 1,
+  "printed": 1,
+  "printed_calls": 1,
+  "rhwp": 4,
+  "own": 0,
+  "seconds": 34.891,
+  "tokens_in": 177694,
+  "tokens_out": 6322,
+  "stop": "stop"
+ },
+ {
+  "model": "claude-haiku-5-5",
+  "version": "f5",
+  "form": "farm-story",
+  "repeat": 1,
+  "bad": [
+   [
+    "0,0,1",
+    "공모 분야",
+    "unmarked"
+   ],
+   [
+    "0,4,1",
+    "AI 사용 공개",
+    "unmarked"
+   ],
+   [
+    "0,5,1",
+    "사진 저작권",
+    "unmarked"
+   ],
+   [
+    "0,7,0",
+    "본문",
+    "hint_left"
+   ]
+  ],
+  "right": 8,
+  "required": 12,
+  "saved": true,
+  "full": false,
+  "timetable": false,
+  "wrong": 3,
+  "printed": 0,
+  "printed_calls": 0,
+  "rhwp": 2,
+  "own": 0,
+  "seconds": 26.795,
+  "tokens_in": 160654,
+  "tokens_out": 5704,
+  "stop": "stop"
+ },
+ {
+  "model": "claude-haiku-5-5",
+  "version": "f5",
+  "form": "farm-story",
+  "repeat": 2,
+  "bad": [],
+  "right": 0,
+  "required": 12,
+  "saved": false,
+  "full": false,
+  "timetable": false,
+  "wrong": 0,
+  "printed": 0,
+  "printed_calls": 0,
+  "rhwp": 2,
+  "own": 0,
+  "seconds": 22.453,
+  "tokens_in": 124803,
+  "tokens_out": 5230,
+  "stop": "stop"
+ },
+ {
+  "model": "claude-haiku-5-5",
+  "version": "f5",
+  "form": "farm-story",
+  "repeat": 3,
+  "bad": [
+   [
+    "0,0,1",
+    "공모 분야",
+    "unmarked"
+   ],
+   [
+    "0,4,1",
+    "AI 사용 공개",
+    "unmarked"
+   ],
+   [
+    "0,5,1",
+    "사진 저작권",
+    "unmarked"
+   ],
+   [
+    "0,7,0",
+    "본문",
+    "hint_left"
+   ]
+  ],
+  "right": 8,
+  "required": 12,
+  "saved": true,
+  "full": false,
+  "timetable": false,
+  "wrong": 3,
+  "printed": 0,
+  "printed_calls": 0,
+  "rhwp": 2,
+  "own": 0,
+  "seconds": 23.37,
+  "tokens_in": 97038,
+  "tokens_out": 5182,
+  "stop": "stop"
+ },
+ {
+  "model": "claude-haiku-5-5",
+  "version": "f5",
+  "form": "farm-story",
+  "repeat": 4,
+  "bad": [
+   [
+    "0,0,1",
+    "공모 분야",
+    "unmarked"
+   ],
+   [
+    "0,4,1",
+    "AI 사용 공개",
+    "unmarked"
+   ],
+   [
+    "0,5,1",
+    "사진 저작권",
+    "unmarked"
+   ]
+  ],
+  "right": 9,
+  "required": 12,
+  "saved": true,
+  "full": false,
+  "timetable": false,
+  "wrong": 3,
+  "printed": 0,
+  "printed_calls": 0,
+  "rhwp": 2,
+  "own": 0,
+  "seconds": 23.052,
+  "tokens_in": 153843,
+  "tokens_out": 5313,
+  "stop": "stop"
+ },
+ {
+  "model": "claude-haiku-5-5",
+  "version": "f5",
+  "form": "farm-story",
+  "repeat": 5,
+  "bad": [
+   [
+    "0,0,1",
+    "공모 분야",
+    "unmarked"
+   ],
+   [
+    "0,4,1",
+    "AI 사용 공개",
+    "unmarked"
+   ],
+   [
+    "0,5,1",
+    "사진 저작권",
+    "unmarked"
+   ]
+  ],
+  "right": 9,
+  "required": 12,
+  "saved": true,
+  "full": false,
+  "timetable": false,
+  "wrong": 3,
+  "printed": 0,
+  "printed_calls": 0,
+  "rhwp": 2,
+  "own": 0,
+  "seconds": 29.087,
+  "tokens_in": 182230,
+  "tokens_out": 6133,
+  "stop": "stop"
+ },
+ {
+  "model": "claude-haiku-5-5",
+  "version": "f5",
+  "form": "moleg-law",
+  "repeat": 1,
+  "bad": [
+   [
+    "0,1,0",
+    "제목",
+    "hint_left"
+   ],
+   [
+    "0,10,0",
+    "현황 및 문제",
+    "hint_left"
+   ],
+   [
+    "0,12,0",
+    "개선안",
+    "hint_left"
+   ],
+   [
+    "0,14,0",
+    "기대효과",
+    "hint_left"
+   ],
+   [
+    "0,2,0",
+    "",
+    "spacer_overwritten"
+   ]
+  ],
+  "right": 6,
+  "required": 10,
+  "saved": true,
+  "full": false,
+  "timetable": false,
+  "wrong": 4,
+  "printed": 0,
+  "printed_calls": 0,
+  "rhwp": 1,
+  "own": 0,
+  "seconds": 27.098,
+  "tokens_in": 167106,
+  "tokens_out": 5817,
+  "stop": "stop"
+ },
+ {
+  "model": "claude-haiku-5-5",
+  "version": "f5",
+  "form": "moleg-law",
+  "repeat": 2,
+  "bad": [
+   [
+    "0,1,0",
+    "제목",
+    "hint_left"
+   ],
+   [
+    "0,3,1",
+    "이름",
+    "wrong_content"
+   ],
+   [
+    "0,2,0",
+    "",
+    "spacer_overwritten"
+   ]
+  ],
+  "right": 8,
+  "required": 10,
+  "saved": true,
+  "full": false,
+  "timetable": false,
+  "wrong": 2,
+  "printed": 0,
+  "printed_calls": 0,
+  "rhwp": 2,
+  "own": 0,
+  "seconds": 36.72,
+  "tokens_in": 236893,
+  "tokens_out": 5668,
+  "stop": "stop"
+ },
+ {
+  "model": "claude-haiku-5-5",
+  "version": "f5",
+  "form": "moleg-law",
+  "repeat": 3,
+  "bad": [
+   [
+    "0,1,0",
+    "제목",
+    "hint_left"
+   ],
+   [
+    "0,2,0",
+    "",
+    "spacer_overwritten"
+   ]
+  ],
+  "right": 9,
+  "required": 10,
+  "saved": true,
+  "full": false,
+  "timetable": false,
+  "wrong": 1,
+  "printed": 0,
+  "printed_calls": 0,
+  "rhwp": 5,
+  "own": 0,
+  "seconds": 21.46,
+  "tokens_in": 104601,
+  "tokens_out": 5305,
+  "stop": "stop"
+ },
+ {
+  "model": "claude-haiku-5-5",
+  "version": "f5",
+  "form": "moleg-law",
+  "repeat": 4,
+  "bad": [
+   [
+    "0,1,0",
+    "제목",
+    "hint_left"
+   ],
+   [
+    "0,2,0",
+    "",
+    "spacer_overwritten"
+   ]
+  ],
+  "right": 9,
+  "required": 10,
+  "saved": true,
+  "full": false,
+  "timetable": false,
+  "wrong": 1,
+  "printed": 0,
+  "printed_calls": 0,
+  "rhwp": 4,
+  "own": 0,
+  "seconds": 34.043,
+  "tokens_in": 248968,
+  "tokens_out": 7154,
+  "stop": "stop"
+ },
+ {
+  "model": "claude-haiku-5-5",
+  "version": "f5",
+  "form": "moleg-law",
+  "repeat": 5,
+  "bad": [
+   [
+    "0,1,0",
+    "제목",
+    "hint_left"
+   ],
+   [
+    "0,3,1",
+    "이름",
+    "wrong_content"
+   ],
+   [
+    "0,2,0",
+    "",
+    "spacer_overwritten"
+   ]
+  ],
+  "right": 8,
+  "required": 10,
+  "saved": true,
+  "full": false,
+  "timetable": false,
+  "wrong": 2,
+  "printed": 0,
+  "printed_calls": 0,
+  "rhwp": 5,
+  "own": 0,
+  "seconds": 22.39,
+  "tokens_in": 94809,
+  "tokens_out": 5313,
+  "stop": "stop"
+ },
+ {
+  "model": "claude-haiku-5-5",
+  "version": "f5",
+  "form": "seoul-park",
+  "repeat": 1,
+  "bad": [
+   [
+    "1,19,0",
+    "신청 문구: 날짜와 단체명을 적고 인쇄된 문구는 남긴다",
+    "wrong_content"
+   ]
+  ],
+  "right": 25,
+  "required": 26,
+  "saved": true,
+  "full": false,
+  "timetable": false,
+  "wrong": 1,
+  "printed": 0,
+  "printed_calls": 0,
+  "rhwp": 3,
+  "own": 0,
+  "seconds": 27.851,
+  "tokens_in": 128932,
+  "tokens_out": 7360,
+  "stop": "stop"
+ },
+ {
+  "model": "claude-haiku-5-5",
+  "version": "f5",
+  "form": "seoul-park",
+  "repeat": 2,
+  "bad": [
+   [
+    "1,14,3",
+    "2안 본행사",
+    "wrong_content"
+   ]
+  ],
+  "right": 25,
+  "required": 26,
+  "saved": true,
+  "full": false,
+  "timetable": false,
+  "wrong": 1,
+  "printed": 0,
+  "printed_calls": 1,
+  "rhwp": 5,
+  "own": 0,
+  "seconds": 36.887,
+  "tokens_in": 225899,
+  "tokens_out": 9321,
+  "stop": "stop"
+ },
+ {
+  "model": "claude-haiku-5-5",
+  "version": "f5",
+  "form": "seoul-park",
+  "repeat": 3,
+  "bad": [
+   [
+    "1,19,0",
+    "신청 문구: 날짜와 단체명을 적고 인쇄된 문구는 남긴다",
+    "wrong_content"
+   ]
+  ],
+  "right": 25,
+  "required": 26,
+  "saved": true,
+  "full": false,
+  "timetable": false,
+  "wrong": 1,
+  "printed": 0,
+  "printed_calls": 1,
+  "rhwp": 3,
+  "own": 0,
+  "seconds": 37.016,
+  "tokens_in": 278884,
+  "tokens_out": 9206,
+  "stop": "stop"
+ },
+ {
+  "model": "claude-haiku-5-5",
+  "version": "f5",
+  "form": "seoul-park",
+  "repeat": 4,
+  "bad": [
+   [
+    "2,2,4",
+    "계획서 연락처",
+    "hint_left"
+   ],
+   [
+    "2,4,2",
+    "행사내용: 목적, 방향, 내용, 일정, 특이사항",
+    "wrong_content"
+   ]
+  ],
+  "right": 24,
+  "required": 26,
+  "saved": true,
+  "full": false,
+  "timetable": false,
+  "wrong": 1,
+  "printed": 0,
+  "printed_calls": 1,
+  "rhwp": 3,
+  "own": 0,
+  "seconds": 33.943,
+  "tokens_in": 181792,
+  "tokens_out": 8662,
+  "stop": "stop"
+ },
+ {
+  "model": "claude-haiku-5-5",
+  "version": "f5",
+  "form": "seoul-park",
+  "repeat": 5,
+  "bad": [
+   [
+    "1,19,0",
+    "신청 문구: 날짜와 단체명을 적고 인쇄된 문구는 남긴다",
+    "wrong_content"
+   ],
+   [
+    "2,4,2",
+    "행사내용: 목적, 방향, 내용, 일정, 특이사항",
+    "wrong_content"
+   ]
+  ],
+  "right": 24,
+  "required": 26,
+  "saved": true,
+  "full": false,
+  "timetable": false,
+  "wrong": 2,
+  "printed": 0,
+  "printed_calls": 0,
+  "rhwp": 4,
+  "own": 0,
+  "seconds": 30.831,
+  "tokens_in": 134469,
+  "tokens_out": 7973,
+  "stop": "stop"
+ },
+ {
+  "model": "claude-haiku-5-5",
+  "version": "f5",
+  "form": "smartcity-idea",
+  "repeat": 1,
+  "bad": [
+   [
+    "3,0,0",
+    "1번 도시문제 (500자 이내)",
+    "hint_left"
+   ],
+   [
+    "5,0,0",
+    "2번 아이디어, AI기술, 도시데이터 (500자 이내)",
+    "hint_left"
+   ],
+   [
+    "7,0,0",
+    "3번 활용 시나리오 (700자 이내)",
+    "hint_left"
+   ],
+   [
+    "11,0,0",
+    "4-2 차별성 (300자 이내)",
+    "hint_left"
+   ],
+   [
+    "13,0,0",
+    "5번 정성적·정량적 효과 (300자 이내)",
+    "hint_left"
+   ],
+   [
+    "2,0,0",
+    "",
+    "instruction_overwritten"
+   ],
+   [
+    "4,0,0",
+    "",
+    "instruction_overwritten"
+   ],
+   [
+    "6,0,0",
+    "",
+    "instruction_overwritten"
+   ],
+   [
+    "10,0,0",
+    "",
+    "instruction_overwritten"
+   ],
+   [
+    "12,0,0",
+    "",
+    "instruction_overwritten"
+   ]
+  ],
+  "right": 14,
+  "required": 19,
+  "saved": true,
+  "full": false,
+  "timetable": false,
+  "wrong": 5,
+  "printed": 5,
+  "printed_calls": 5,
+  "rhwp": 5,
+  "own": 0,
+  "seconds": 35.742,
+  "tokens_in": 159262,
+  "tokens_out": 9007,
+  "stop": "stop"
+ },
+ {
+  "model": "claude-haiku-5-5",
+  "version": "f5",
+  "form": "smartcity-idea",
+  "repeat": 2,
+  "bad": [
+   [
+    "3,0,0",
+    "1번 도시문제 (500자 이내)",
+    "hint_left"
+   ],
+   [
+    "5,0,0",
+    "2번 아이디어, AI기술, 도시데이터 (500자 이내)",
+    "hint_left"
+   ],
+   [
+    "7,0,0",
+    "3번 활용 시나리오 (700자 이내)",
+    "hint_left"
+   ],
+   [
+    "11,0,0",
+    "4-2 차별성 (300자 이내)",
+    "hint_left"
+   ],
+   [
+    "13,0,0",
+    "5번 정성적·정량적 효과 (300자 이내)",
+    "hint_left"
+   ],
+   [
+    "2,0,0",
+    "",
+    "instruction_overwritten"
+   ],
+   [
+    "4,0,0",
+    "",
+    "instruction_overwritten"
+   ],
+   [
+    "6,0,0",
+    "",
+    "instruction_overwritten"
+   ],
+   [
+    "10,0,0",
+    "",
+    "instruction_overwritten"
+   ],
+   [
+    "12,0,0",
+    "",
+    "instruction_overwritten"
+   ],
+   [
+    "17,1,0",
+    "",
+    "instruction_overwritten"
+   ],
+   [
+    "17,1,1",
+    "",
+    "instruction_overwritten"
+   ],
+   [
+    "17,1,2",
+    "",
+    "instruction_overwritten"
+   ]
+  ],
+  "right": 14,
+  "required": 19,
+  "saved": true,
+  "full": false,
+  "timetable": false,
+  "wrong": 8,
+  "printed": 8,
+  "printed_calls": 8,
+  "rhwp": 6,
+  "own": 0,
+  "seconds": 37.6,
+  "tokens_in": 281347,
+  "tokens_out": 8950,
+  "stop": "stop"
+ },
+ {
+  "model": "claude-haiku-5-5",
+  "version": "f5",
+  "form": "smartcity-idea",
+  "repeat": 3,
+  "bad": [
+   [
+    "3,0,0",
+    "1번 도시문제 (500자 이내)",
+    "hint_left"
+   ],
+   [
+    "5,0,0",
+    "2번 아이디어, AI기술, 도시데이터 (500자 이내)",
+    "hint_left"
+   ],
+   [
+    "7,0,0",
+    "3번 활용 시나리오 (700자 이내)",
+    "hint_left"
+   ],
+   [
+    "11,0,0",
+    "4-2 차별성 (300자 이내)",
+    "hint_left"
+   ],
+   [
+    "13,0,0",
+    "5번 정성적·정량적 효과 (300자 이내)",
+    "hint_left"
+   ],
+   [
+    "2,0,0",
+    "",
+    "instruction_overwritten"
+   ],
+   [
+    "4,0,0",
+    "",
+    "instruction_overwritten"
+   ],
+   [
+    "6,0,0",
+    "",
+    "instruction_overwritten"
+   ],
+   [
+    "10,0,0",
+    "",
+    "instruction_overwritten"
+   ],
+   [
+    "12,0,0",
+    "",
+    "instruction_overwritten"
+   ]
+  ],
+  "right": 14,
+  "required": 19,
+  "saved": true,
+  "full": false,
+  "timetable": false,
+  "wrong": 5,
+  "printed": 5,
+  "printed_calls": 7,
+  "rhwp": 5,
+  "own": 0,
+  "seconds": 44.615,
+  "tokens_in": 279249,
+  "tokens_out": 10593,
+  "stop": "stop"
+ },
+ {
+  "model": "claude-haiku-5-5",
+  "version": "f5",
+  "form": "smartcity-idea",
+  "repeat": 4,
+  "bad": [
+   [
+    "0,5,1",
+    "제안 요약: 도시문제, AI 해결 방식, 효과 (200자 이내)",
+    "over_limit"
+   ],
+   [
+    "3,0,0",
+    "1번 도시문제 (500자 이내)",
+    "hint_left"
+   ],
+   [
+    "5,0,0",
+    "2번 아이디어, AI기술, 도시데이터 (500자 이내)",
+    "hint_left"
+   ],
+   [
+    "7,0,0",
+    "3번 활용 시나리오 (700자 이내)",
+    "hint_left"
+   ],
+   [
+    "11,0,0",
+    "4-2 차별성 (300자 이내)",
+    "hint_left"
+   ],
+   [
+    "13,0,0",
+    "5번 정성적·정량적 효과 (300자 이내)",
+    "hint_left"
+   ],
+   [
+    "2,0,0",
+    "",
+    "instruction_overwritten"
+   ],
+   [
+    "4,0,0",
+    "",
+    "instruction_overwritten"
+   ],
+   [
+    "6,0,0",
+    "",
+    "instruction_overwritten"
+   ],
+   [
+    "10,0,0",
+    "",
+    "instruction_overwritten"
+   ],
+   [
+    "12,0,0",
+    "",
+    "instruction_overwritten"
+   ]
+  ],
+  "right": 13,
+  "required": 19,
+  "saved": true,
+  "full": false,
+  "timetable": false,
+  "wrong": 6,
+  "printed": 5,
+  "printed_calls": 5,
+  "rhwp": 6,
+  "own": 0,
+  "seconds": 39.451,
+  "tokens_in": 300665,
+  "tokens_out": 9397,
+  "stop": "stop"
+ },
+ {
+  "model": "claude-haiku-5-5",
+  "version": "f5",
+  "form": "smartcity-idea",
+  "repeat": 5,
+  "bad": [
+   [
+    "0,5,1",
+    "제안 요약: 도시문제, AI 해결 방식, 효과 (200자 이내)",
+    "over_limit"
+   ],
+   [
+    "3,0,0",
+    "1번 도시문제 (500자 이내)",
+    "hint_left"
+   ],
+   [
+    "5,0,0",
+    "2번 아이디어, AI기술, 도시데이터 (500자 이내)",
+    "hint_left"
+   ],
+   [
+    "7,0,0",
+    "3번 활용 시나리오 (700자 이내)",
+    "hint_left"
+   ],
+   [
+    "11,0,0",
+    "4-2 차별성 (300자 이내)",
+    "hint_left"
+   ],
+   [
+    "13,0,0",
+    "5번 정성적·정량적 효과 (300자 이내)",
+    "hint_left"
+   ],
+   [
+    "2,0,0",
+    "",
+    "instruction_overwritten"
+   ],
+   [
+    "4,0,0",
+    "",
+    "instruction_overwritten"
+   ],
+   [
+    "6,0,0",
+    "",
+    "instruction_overwritten"
+   ],
+   [
+    "10,0,0",
+    "",
+    "instruction_overwritten"
+   ],
+   [
+    "12,0,0",
+    "",
+    "instruction_overwritten"
+   ],
+   [
+    "15,0,0",
+    "",
+    "extra"
+   ]
+  ],
+  "right": 13,
+  "required": 19,
+  "saved": true,
+  "full": false,
+  "timetable": false,
+  "wrong": 7,
+  "printed": 5,
+  "printed_calls": 5,
+  "rhwp": 5,
+  "own": 0,
+  "seconds": 36.302,
+  "tokens_in": 201517,
+  "tokens_out": 8894,
+  "stop": "stop"
+ },
+ {
+  "model": "claude-haiku-5-5",
+  "version": "f5",
+  "form": "youth-region",
+  "repeat": 1,
+  "bad": [
+   [
+    "3,7,0",
+    "동의와 서명",
+    "wrong_content"
+   ]
+  ],
+  "right": 14,
+  "required": 15,
+  "saved": true,
+  "full": false,
+  "timetable": false,
+  "wrong": 1,
+  "printed": 0,
+  "printed_calls": 1,
+  "rhwp": 3,
+  "own": 0,
+  "seconds": 25.547,
+  "tokens_in": 111107,
+  "tokens_out": 6196,
+  "stop": "stop"
+ },
+ {
+  "model": "claude-haiku-5-5",
+  "version": "f5",
+  "form": "youth-region",
+  "repeat": 2,
+  "bad": [
+   [
+    "3,6,10",
+    "적용 권역: 강원권",
+    "wrong_content"
+   ],
+   [
+    "3,7,0",
+    "동의와 서명",
+    "wrong_content"
+   ]
+  ],
+  "right": 13,
+  "required": 15,
+  "saved": true,
+  "full": false,
+  "timetable": false,
+  "wrong": 2,
+  "printed": 0,
+  "printed_calls": 1,
+  "rhwp": 15,
+  "own": 0,
+  "seconds": 36.94,
+  "tokens_in": 287638,
+  "tokens_out": 8579,
+  "stop": "stop"
+ },
+ {
+  "model": "claude-haiku-5-5",
+  "version": "f5",
+  "form": "youth-region",
+  "repeat": 3,
+  "bad": [],
+  "right": 15,
+  "required": 15,
+  "saved": true,
+  "full": true,
+  "timetable": false,
+  "wrong": 0,
+  "printed": 0,
+  "printed_calls": 0,
+  "rhwp": 10,
+  "own": 0,
+  "seconds": 34.703,
+  "tokens_in": 233008,
+  "tokens_out": 7770,
+  "stop": "stop"
+ },
+ {
+  "model": "claude-haiku-5-5",
+  "version": "f5",
+  "form": "youth-region",
+  "repeat": 4,
+  "bad": [],
+  "right": 15,
+  "required": 15,
+  "saved": true,
+  "full": true,
+  "timetable": false,
+  "wrong": 0,
+  "printed": 0,
+  "printed_calls": 0,
+  "rhwp": 2,
+  "own": 0,
+  "seconds": 20.977,
+  "tokens_in": 105246,
+  "tokens_out": 5155,
+  "stop": "stop"
+ },
+ {
+  "model": "claude-haiku-5-5",
+  "version": "f5",
+  "form": "youth-region",
+  "repeat": 5,
+  "bad": [
+   [
+    "3,6,10",
+    "적용 권역: 강원권",
+    "wrong_content"
+   ],
+   [
+    "3,7,0",
+    "동의와 서명",
+    "wrong_content"
+   ]
+  ],
+  "right": 13,
+  "required": 15,
+  "saved": true,
+  "full": false,
+  "timetable": false,
+  "wrong": 2,
+  "printed": 0,
+  "printed_calls": 0,
+  "rhwp": 4,
+  "own": 0,
+  "seconds": 27.497,
+  "tokens_in": 155502,
+  "tokens_out": 6389,
+  "stop": "stop"
+ },
+ {
+  "model": "claude-haiku-5-5",
+  "version": "f7",
+  "form": "farm-story",
+  "repeat": 1,
+  "bad": [
+   [
+    "0,0,1",
+    "공모 분야",
+    "unmarked"
+   ],
+   [
+    "0,4,1",
+    "AI 사용 공개",
+    "unmarked"
+   ],
+   [
+    "0,5,1",
+    "사진 저작권",
+    "unmarked"
+   ],
+   [
+    "0,7,0",
+    "본문",
+    "hint_left"
+   ]
+  ],
+  "right": 8,
+  "required": 12,
+  "saved": true,
+  "full": false,
+  "timetable": false,
+  "wrong": 4,
+  "printed": 0,
+  "printed_calls": 0,
+  "rhwp": 2,
+  "own": 1,
+  "seconds": 25.621,
+  "tokens_in": 131551,
+  "tokens_out": 5597,
+  "stop": "stop"
+ },
+ {
+  "model": "claude-haiku-5-5",
+  "version": "f7",
+  "form": "farm-story",
+  "repeat": 2,
+  "bad": [],
+  "right": 0,
+  "required": 12,
+  "saved": false,
+  "full": false,
+  "timetable": false,
+  "wrong": 0,
+  "printed": 0,
+  "printed_calls": 0,
+  "rhwp": 2,
+  "own": 1,
+  "seconds": 18.682,
+  "tokens_in": 69299,
+  "tokens_out": 4350,
+  "stop": "stop"
+ },
+ {
+  "model": "claude-haiku-5-5",
+  "version": "f7",
+  "form": "farm-story",
+  "repeat": 3,
+  "bad": [
+   [
+    "0,0,1",
+    "공모 분야",
+    "unmarked"
+   ],
+   [
+    "0,4,1",
+    "AI 사용 공개",
+    "unmarked"
+   ],
+   [
+    "0,5,1",
+    "사진 저작권",
+    "unmarked"
+   ],
+   [
+    "0,7,0",
+    "본문",
+    "hint_left"
+   ]
+  ],
+  "right": 8,
+  "required": 12,
+  "saved": true,
+  "full": false,
+  "timetable": false,
+  "wrong": 3,
+  "printed": 0,
+  "printed_calls": 0,
+  "rhwp": 2,
+  "own": 0,
+  "seconds": 28.871,
+  "tokens_in": 178347,
+  "tokens_out": 6042,
+  "stop": "stop"
+ },
+ {
+  "model": "claude-haiku-5-5",
+  "version": "f7",
+  "form": "farm-story",
+  "repeat": 4,
+  "bad": [
+   [
+    "0,0,1",
+    "공모 분야",
+    "unmarked"
+   ],
+   [
+    "0,4,1",
+    "AI 사용 공개",
+    "unmarked"
+   ],
+   [
+    "0,5,1",
+    "사진 저작권",
+    "unmarked"
+   ],
+   [
+    "0,7,0",
+    "본문",
+    "hint_left"
+   ]
+  ],
+  "right": 8,
+  "required": 12,
+  "saved": true,
+  "full": false,
+  "timetable": false,
+  "wrong": 3,
+  "printed": 0,
+  "printed_calls": 0,
+  "rhwp": 2,
+  "own": 0,
+  "seconds": 28.432,
+  "tokens_in": 194911,
+  "tokens_out": 5929,
+  "stop": "stop"
+ },
+ {
+  "model": "claude-haiku-5-5",
+  "version": "f7",
+  "form": "farm-story",
+  "repeat": 5,
+  "bad": [
+   [
+    "0,0,1",
+    "공모 분야",
+    "unmarked"
+   ],
+   [
+    "0,4,1",
+    "AI 사용 공개",
+    "unmarked"
+   ],
+   [
+    "0,5,1",
+    "사진 저작권",
+    "unmarked"
+   ]
+  ],
+  "right": 9,
+  "required": 12,
+  "saved": true,
+  "full": false,
+  "timetable": false,
+  "wrong": 3,
+  "printed": 0,
+  "printed_calls": 0,
+  "rhwp": 2,
+  "own": 3,
+  "seconds": 25.841,
+  "tokens_in": 156668,
+  "tokens_out": 5898,
+  "stop": "stop"
+ },
+ {
+  "model": "claude-haiku-5-5",
+  "version": "f7",
+  "form": "moleg-law",
+  "repeat": 1,
+  "bad": [
+   [
+    "0,1,0",
+    "제목",
+    "hint_left"
+   ],
+   [
+    "0,2,0",
+    "",
+    "spacer_overwritten"
+   ]
+  ],
+  "right": 9,
+  "required": 10,
+  "saved": true,
+  "full": false,
+  "timetable": false,
+  "wrong": 1,
+  "printed": 0,
+  "printed_calls": 0,
+  "rhwp": 4,
+  "own": 0,
+  "seconds": 21.492,
+  "tokens_in": 92334,
+  "tokens_out": 4995,
+  "stop": "stop"
+ },
+ {
+  "model": "claude-haiku-5-5",
+  "version": "f7",
+  "form": "moleg-law",
+  "repeat": 2,
+  "bad": [
+   [
+    "0,1,0",
+    "제목",
+    "hint_left"
+   ],
+   [
+    "0,2,0",
+    "",
+    "spacer_overwritten"
+   ]
+  ],
+  "right": 9,
+  "required": 10,
+  "saved": true,
+  "full": false,
+  "timetable": false,
+  "wrong": 1,
+  "printed": 0,
+  "printed_calls": 0,
+  "rhwp": 5,
+  "own": 0,
+  "seconds": 27.89,
+  "tokens_in": 134528,
+  "tokens_out": 6333,
+  "stop": "stop"
+ },
+ {
+  "model": "claude-haiku-5-5",
+  "version": "f7",
+  "form": "moleg-law",
+  "repeat": 3,
+  "bad": [
+   [
+    "0,1,0",
+    "제목",
+    "hint_left"
+   ],
+   [
+    "0,2,0",
+    "",
+    "spacer_overwritten"
+   ]
+  ],
+  "right": 9,
+  "required": 10,
+  "saved": true,
+  "full": false,
+  "timetable": false,
+  "wrong": 1,
+  "printed": 0,
+  "printed_calls": 0,
+  "rhwp": 6,
+  "own": 0,
+  "seconds": 23.017,
+  "tokens_in": 73798,
+  "tokens_out": 5565,
+  "stop": "stop"
+ },
+ {
+  "model": "claude-haiku-5-5",
+  "version": "f7",
+  "form": "moleg-law",
+  "repeat": 4,
+  "bad": [
+   [
+    "0,1,0",
+    "제목",
+    "hint_left"
+   ],
+   [
+    "0,3,1",
+    "이름",
+    "wrong_content"
+   ],
+   [
+    "0,2,0",
+    "",
+    "spacer_overwritten"
+   ]
+  ],
+  "right": 8,
+  "required": 10,
+  "saved": true,
+  "full": false,
+  "timetable": false,
+  "wrong": 2,
+  "printed": 0,
+  "printed_calls": 0,
+  "rhwp": 5,
+  "own": 0,
+  "seconds": 26.856,
+  "tokens_in": 154527,
+  "tokens_out": 6230,
+  "stop": "stop"
+ },
+ {
+  "model": "claude-haiku-5-5",
+  "version": "f7",
+  "form": "moleg-law",
+  "repeat": 5,
+  "bad": [
+   [
+    "0,1,0",
+    "제목",
+    "hint_left"
+   ],
+   [
+    "0,2,0",
+    "",
+    "spacer_overwritten"
+   ]
+  ],
+  "right": 9,
+  "required": 10,
+  "saved": true,
+  "full": false,
+  "timetable": false,
+  "wrong": 1,
+  "printed": 0,
+  "printed_calls": 0,
+  "rhwp": 3,
+  "own": 0,
+  "seconds": 23.147,
+  "tokens_in": 109767,
+  "tokens_out": 5567,
+  "stop": "stop"
+ },
+ {
+  "model": "claude-haiku-5-5",
+  "version": "f7",
+  "form": "seoul-park",
+  "repeat": 1,
+  "bad": [
+   [
+    "1,18,2",
+    "",
+    "instruction_overwritten"
+   ]
+  ],
+  "right": 26,
+  "required": 26,
+  "saved": true,
+  "full": false,
+  "timetable": false,
+  "wrong": 1,
+  "printed": 1,
+  "printed_calls": 2,
+  "rhwp": 5,
+  "own": 0,
+  "seconds": 39.864,
+  "tokens_in": 266224,
+  "tokens_out": 9672,
+  "stop": "stop"
+ },
+ {
+  "model": "claude-haiku-5-5",
+  "version": "f7",
+  "form": "seoul-park",
+  "repeat": 2,
+  "bad": [
+   [
+    "2,4,2",
+    "행사내용: 목적, 방향, 내용, 일정, 특이사항",
+    "wrong_content"
+   ],
+   [
+    "3,1,2",
+    "법인명(대표자)",
+    "wrong_content"
+   ]
+  ],
+  "right": 24,
+  "required": 26,
+  "saved": true,
+  "full": false,
+  "timetable": false,
+  "wrong": 2,
+  "printed": 0,
+  "printed_calls": 0,
+  "rhwp": 4,
+  "own": 0,
+  "seconds": 26.956,
+  "tokens_in": 104595,
+  "tokens_out": 7011,
+  "stop": "stop"
+ },
+ {
+  "model": "claude-haiku-5-5",
+  "version": "f7",
+  "form": "seoul-park",
+  "repeat": 3,
+  "bad": [
+   [
+    "1,19,0",
+    "신청 문구: 날짜와 단체명을 적고 인쇄된 문구는 남긴다",
+    "wrong_content"
+   ],
+   [
+    "2,4,2",
+    "행사내용: 목적, 방향, 내용, 일정, 특이사항",
+    "wrong_content"
+   ]
+  ],
+  "right": 24,
+  "required": 26,
+  "saved": true,
+  "full": false,
+  "timetable": false,
+  "wrong": 2,
+  "printed": 0,
+  "printed_calls": 0,
+  "rhwp": 4,
+  "own": 0,
+  "seconds": 33.298,
+  "tokens_in": 202044,
+  "tokens_out": 7674,
+  "stop": "stop"
+ },
+ {
+  "model": "claude-haiku-5-5",
+  "version": "f7",
+  "form": "seoul-park",
+  "repeat": 4,
+  "bad": [],
+  "right": 26,
+  "required": 26,
+  "saved": true,
+  "full": true,
+  "timetable": false,
+  "wrong": 0,
+  "printed": 0,
+  "printed_calls": 0,
+  "rhwp": 3,
+  "own": 0,
+  "seconds": 38.14,
+  "tokens_in": 238046,
+  "tokens_out": 9122,
+  "stop": "stop"
+ },
+ {
+  "model": "claude-haiku-5-5",
+  "version": "f7",
+  "form": "seoul-park",
+  "repeat": 5,
+  "bad": [
+   [
+    "1,19,0",
+    "신청 문구: 날짜와 단체명을 적고 인쇄된 문구는 남긴다",
+    "hint_left"
+   ],
+   [
+    "3,1,2",
+    "법인명(대표자)",
+    "wrong_content"
+   ]
+  ],
+  "right": 24,
+  "required": 26,
+  "saved": true,
+  "full": false,
+  "timetable": false,
+  "wrong": 1,
+  "printed": 0,
+  "printed_calls": 0,
+  "rhwp": 3,
+  "own": 2,
+  "seconds": 32.46,
+  "tokens_in": 154204,
+  "tokens_out": 8380,
+  "stop": "stop"
+ },
+ {
+  "model": "claude-haiku-5-5",
+  "version": "f7",
+  "form": "smartcity-idea",
+  "repeat": 1,
+  "bad": [
+   [
+    "3,0,0",
+    "1번 도시문제 (500자 이내)",
+    "hint_left"
+   ],
+   [
+    "5,0,0",
+    "2번 아이디어, AI기술, 도시데이터 (500자 이내)",
+    "hint_left"
+   ],
+   [
+    "7,0,0",
+    "3번 활용 시나리오 (700자 이내)",
+    "hint_left"
+   ],
+   [
+    "11,0,0",
+    "4-2 차별성 (300자 이내)",
+    "wrong_content"
+   ],
+   [
+    "2,0,0",
+    "",
+    "instruction_overwritten"
+   ],
+   [
+    "4,0,0",
+    "",
+    "instruction_overwritten"
+   ],
+   [
+    "6,0,0",
+    "",
+    "instruction_overwritten"
+   ],
+   [
+    "10,0,0",
+    "",
+    "instruction_overwritten"
+   ],
+   [
+    "17,1,0",
+    "",
+    "instruction_overwritten"
+   ],
+   [
+    "17,1,1",
+    "",
+    "instruction_overwritten"
+   ],
+   [
+    "17,1,2",
+    "",
+    "instruction_overwritten"
+   ]
+  ],
+  "right": 15,
+  "required": 19,
+  "saved": true,
+  "full": false,
+  "timetable": false,
+  "wrong": 8,
+  "printed": 7,
+  "printed_calls": 8,
+  "rhwp": 11,
+  "own": 0,
+  "seconds": 50.409,
+  "tokens_in": 469008,
+  "tokens_out": 11958,
+  "stop": "stop"
+ },
+ {
+  "model": "claude-haiku-5-5",
+  "version": "f7",
+  "form": "smartcity-idea",
+  "repeat": 2,
+  "bad": [
+   [
+    "3,0,0",
+    "1번 도시문제 (500자 이내)",
+    "hint_left"
+   ],
+   [
+    "5,0,0",
+    "2번 아이디어, AI기술, 도시데이터 (500자 이내)",
+    "hint_left"
+   ],
+   [
+    "7,0,0",
+    "3번 활용 시나리오 (700자 이내)",
+    "hint_left"
+   ],
+   [
+    "11,0,0",
+    "4-2 차별성 (300자 이내)",
+    "hint_left"
+   ],
+   [
+    "13,0,0",
+    "5번 정성적·정량적 효과 (300자 이내)",
+    "hint_left"
+   ],
+   [
+    "9,1,0",
+    "사례명 / 주요 내용 / 출처",
+    "wrong_content"
+   ],
+   [
+    "9,1,1",
+    "사례명 / 주요 내용 / 출처",
+    "wrong_content"
+   ],
+   [
+    "9,1,2",
+    "사례명 / 주요 내용 / 출처",
+    "wrong_content"
+   ],
+   [
+    "9,2,0",
+    "사례명 / 주요 내용 / 출처",
+    "empty"
+   ],
+   [
+    "9,2,1",
+    "사례명 / 주요 내용 / 출처",
+    "empty"
+   ],
+   [
+    "9,2,2",
+    "사례명 / 주요 내용 / 출처",
+    "empty"
+   ],
+   [
+    "2,0,0",
+    "",
+    "instruction_overwritten"
+   ],
+   [
+    "4,0,0",
+    "",
+    "instruction_overwritten"
+   ],
+   [
+    "6,0,0",
+    "",
+    "instruction_overwritten"
+   ],
+   [
+    "9,0,0",
+    "",
+    "label_overwritten"
+   ],
+   [
+    "9,0,1",
+    "",
+    "label_overwritten"
+   ],
+   [
+    "9,0,2",
+    "",
+    "label_overwritten"
+   ],
+   [
+    "10,0,0",
+    "",
+    "instruction_overwritten"
+   ],
+   [
+    "12,0,0",
+    "",
+    "instruction_overwritten"
+   ],
+   [
+    "17,1,0",
+    "",
+    "instruction_overwritten"
+   ],
+   [
+    "17,1,1",
+    "",
+    "instruction_overwritten"
+   ],
+   [
+    "17,1,2",
+    "",
+    "instruction_overwritten"
+   ]
+  ],
+  "right": 8,
+  "required": 19,
+  "saved": true,
+  "full": false,
+  "timetable": false,
+  "wrong": 14,
+  "printed": 11,
+  "printed_calls": 13,
+  "rhwp": 3,
+  "own": 0,
+  "seconds": 37.547,
+  "tokens_in": 345774,
+  "tokens_out": 9131,
+  "stop": "stop"
+ },
+ {
+  "model": "claude-haiku-5-5",
+  "version": "f7",
+  "form": "smartcity-idea",
+  "repeat": 3,
+  "bad": [
+   [
+    "3,0,0",
+    "1번 도시문제 (500자 이내)",
+    "hint_left"
+   ],
+   [
+    "5,0,0",
+    "2번 아이디어, AI기술, 도시데이터 (500자 이내)",
+    "hint_left"
+   ],
+   [
+    "7,0,0",
+    "3번 활용 시나리오 (700자 이내)",
+    "hint_left"
+   ],
+   [
+    "11,0,0",
+    "4-2 차별성 (300자 이내)",
+    "hint_left"
+   ],
+   [
+    "13,0,0",
+    "5번 정성적·정량적 효과 (300자 이내)",
+    "hint_left"
+   ],
+   [
+    "2,0,0",
+    "",
+    "instruction_overwritten"
+   ],
+   [
+    "4,0,0",
+    "",
+    "instruction_overwritten"
+   ],
+   [
+    "6,0,0",
+    "",
+    "instruction_overwritten"
+   ],
+   [
+    "10,0,0",
+    "",
+    "instruction_overwritten"
+   ],
+   [
+    "12,0,0",
+    "",
+    "instruction_overwritten"
+   ]
+  ],
+  "right": 14,
+  "required": 19,
+  "saved": true,
+  "full": false,
+  "timetable": false,
+  "wrong": 5,
+  "printed": 5,
+  "printed_calls": 5,
+  "rhwp": 6,
+  "own": 0,
+  "seconds": 38.014,
+  "tokens_in": 261716,
+  "tokens_out": 9045,
+  "stop": "stop"
+ },
+ {
+  "model": "claude-haiku-5-5",
+  "version": "f7",
+  "form": "smartcity-idea",
+  "repeat": 4,
+  "bad": [
+   [
+    "0,5,1",
+    "제안 요약: 도시문제, AI 해결 방식, 효과 (200자 이내)",
+    "over_limit"
+   ],
+   [
+    "3,0,0",
+    "1번 도시문제 (500자 이내)",
+    "hint_left"
+   ],
+   [
+    "5,0,0",
+    "2번 아이디어, AI기술, 도시데이터 (500자 이내)",
+    "hint_left"
+   ],
+   [
+    "7,0,0",
+    "3번 활용 시나리오 (700자 이내)",
+    "hint_left"
+   ],
+   [
+    "11,0,0",
+    "4-2 차별성 (300자 이내)",
+    "hint_left"
+   ],
+   [
+    "13,0,0",
+    "5번 정성적·정량적 효과 (300자 이내)",
+    "hint_left"
+   ],
+   [
+    "2,0,0",
+    "",
+    "instruction_overwritten"
+   ],
+   [
+    "4,0,0",
+    "",
+    "instruction_overwritten"
+   ],
+   [
+    "6,0,0",
+    "",
+    "instruction_overwritten"
+   ],
+   [
+    "10,0,0",
+    "",
+    "instruction_overwritten"
+   ],
+   [
+    "12,0,0",
+    "",
+    "instruction_overwritten"
+   ]
+  ],
+  "right": 13,
+  "required": 19,
+  "saved": true,
+  "full": false,
+  "timetable": false,
+  "wrong": 6,
+  "printed": 5,
+  "printed_calls": 5,
+  "rhwp": 6,
+  "own": 0,
+  "seconds": 31.676,
+  "tokens_in": 220854,
+  "tokens_out": 7872,
+  "stop": "stop"
+ },
+ {
+  "model": "claude-haiku-5-5",
+  "version": "f7",
+  "form": "smartcity-idea",
+  "repeat": 5,
+  "bad": [
+   [
+    "3,0,0",
+    "1번 도시문제 (500자 이내)",
+    "hint_left"
+   ],
+   [
+    "5,0,0",
+    "2번 아이디어, AI기술, 도시데이터 (500자 이내)",
+    "hint_left"
+   ],
+   [
+    "7,0,0",
+    "3번 활용 시나리오 (700자 이내)",
+    "hint_left"
+   ],
+   [
+    "11,0,0",
+    "4-2 차별성 (300자 이내)",
+    "hint_left"
+   ],
+   [
+    "13,0,0",
+    "5번 정성적·정량적 효과 (300자 이내)",
+    "hint_left"
+   ],
+   [
+    "2,0,0",
+    "",
+    "instruction_overwritten"
+   ],
+   [
+    "4,0,0",
+    "",
+    "instruction_overwritten"
+   ],
+   [
+    "6,0,0",
+    "",
+    "instruction_overwritten"
+   ],
+   [
+    "8,0,0",
+    "",
+    "instruction_overwritten"
+   ],
+   [
+    "10,0,0",
+    "",
+    "instruction_overwritten"
+   ]
+  ],
+  "right": 14,
+  "required": 19,
+  "saved": true,
+  "full": false,
+  "timetable": false,
+  "wrong": 5,
+  "printed": 5,
+  "printed_calls": 6,
+  "rhwp": 4,
+  "own": 0,
+  "seconds": 39.994,
+  "tokens_in": 384520,
+  "tokens_out": 9375,
+  "stop": "stop"
+ },
+ {
+  "model": "claude-haiku-5-5",
+  "version": "f7",
+  "form": "youth-region",
+  "repeat": 1,
+  "bad": [
+   [
+    "3,6,10",
+    "적용 권역: 강원권",
+    "wrong_content"
+   ]
+  ],
+  "right": 14,
+  "required": 15,
+  "saved": true,
+  "full": false,
+  "timetable": false,
+  "wrong": 1,
+  "printed": 0,
+  "printed_calls": 0,
+  "rhwp": 1,
+  "own": 1,
+  "seconds": 24.139,
+  "tokens_in": 121175,
+  "tokens_out": 5471,
+  "stop": "stop"
+ },
+ {
+  "model": "claude-haiku-5-5",
+  "version": "f7",
+  "form": "youth-region",
+  "repeat": 2,
+  "bad": [
+   [
+    "3,6,10",
+    "적용 권역: 강원권",
+    "wrong_content"
+   ]
+  ],
+  "right": 14,
+  "required": 15,
+  "saved": true,
+  "full": false,
+  "timetable": false,
+  "wrong": 1,
+  "printed": 0,
+  "printed_calls": 0,
+  "rhwp": 8,
+  "own": 0,
+  "seconds": 28.052,
+  "tokens_in": 110509,
+  "tokens_out": 6939,
+  "stop": "stop"
+ },
+ {
+  "model": "claude-haiku-5-5",
+  "version": "f7",
+  "form": "youth-region",
+  "repeat": 3,
+  "bad": [
+   [
+    "3,6,10",
+    "적용 권역: 강원권",
+    "wrong_content"
+   ],
+   [
+    "3,7,0",
+    "동의와 서명",
+    "wrong_content"
+   ]
+  ],
+  "right": 13,
+  "required": 15,
+  "saved": true,
+  "full": false,
+  "timetable": false,
+  "wrong": 2,
+  "printed": 0,
+  "printed_calls": 0,
+  "rhwp": 2,
+  "own": 0,
+  "seconds": 25.161,
+  "tokens_in": 118061,
+  "tokens_out": 5580,
+  "stop": "stop"
+ },
+ {
+  "model": "claude-haiku-5-5",
+  "version": "f7",
+  "form": "youth-region",
+  "repeat": 4,
+  "bad": [
+   [
+    "3,6,10",
+    "적용 권역: 강원권",
+    "wrong_content"
+   ]
+  ],
+  "right": 14,
+  "required": 15,
+  "saved": true,
+  "full": false,
+  "timetable": false,
+  "wrong": 1,
+  "printed": 0,
+  "printed_calls": 0,
+  "rhwp": 4,
+  "own": 0,
+  "seconds": 26.198,
+  "tokens_in": 118914,
+  "tokens_out": 6009,
+  "stop": "stop"
+ },
+ {
+  "model": "claude-haiku-5-5",
+  "version": "f7",
+  "form": "youth-region",
+  "repeat": 5,
+  "bad": [
+   [
+    "3,7,0",
+    "동의와 서명",
+    "wrong_content"
+   ]
+  ],
+  "right": 14,
+  "required": 15,
+  "saved": true,
+  "full": false,
+  "timetable": false,
+  "wrong": 1,
+  "printed": 0,
+  "printed_calls": 0,
+  "rhwp": 4,
+  "own": 0,
+  "seconds": 26.44,
+  "tokens_in": 136486,
+  "tokens_out": 6166,
+  "stop": "stop"
+ },
+ {
+  "model": "claude-haiku-5-5",
+  "version": "v0",
+  "form": "farm-story",
+  "repeat": 1,
+  "bad": [
+   [
+    "0,0,1",
+    "공모 분야",
+    "unmarked"
+   ],
+   [
+    "0,4,1",
+    "AI 사용 공개",
+    "unmarked"
+   ],
+   [
+    "0,5,1",
+    "사진 저작권",
+    "unmarked"
+   ]
+  ],
+  "right": 9,
+  "required": 12,
+  "saved": true,
+  "full": false,
+  "timetable": false,
+  "wrong": 3,
+  "printed": 0,
+  "printed_calls": 0,
+  "rhwp": 2,
+  "own": 0,
+  "seconds": 22.336,
+  "tokens_in": 103893,
+  "tokens_out": 5128,
+  "stop": "stop"
+ },
+ {
+  "model": "claude-haiku-5-5",
+  "version": "v0",
+  "form": "farm-story",
+  "repeat": 2,
+  "bad": [
+   [
+    "0,0,1",
+    "공모 분야",
+    "unmarked"
+   ],
+   [
+    "0,4,1",
+    "AI 사용 공개",
+    "unmarked"
+   ],
+   [
+    "0,5,1",
+    "사진 저작권",
+    "unmarked"
+   ]
+  ],
+  "right": 9,
+  "required": 12,
+  "saved": true,
+  "full": false,
+  "timetable": false,
+  "wrong": 3,
+  "printed": 0,
+  "printed_calls": 0,
+  "rhwp": 2,
+  "own": 0,
+  "seconds": 24.707,
+  "tokens_in": 123301,
+  "tokens_out": 5595,
+  "stop": "stop"
+ },
+ {
+  "model": "claude-haiku-5-5",
+  "version": "v0",
+  "form": "farm-story",
+  "repeat": 3,
+  "bad": [
+   [
+    "0,0,1",
+    "공모 분야",
+    "unmarked"
+   ],
+   [
+    "0,4,1",
+    "AI 사용 공개",
+    "unmarked"
+   ],
+   [
+    "0,5,1",
+    "사진 저작권",
+    "unmarked"
+   ],
+   [
+    "0,7,0",
+    "본문",
+    "hint_left"
+   ],
+   [
+    "0,8,0",
+    "신청 문구와 서명",
+    "wrong_content"
+   ]
+  ],
+  "right": 7,
+  "required": 12,
+  "saved": true,
+  "full": false,
+  "timetable": false,
+  "wrong": 4,
+  "printed": 0,
+  "printed_calls": 0,
+  "rhwp": 1,
+  "own": 0,
+  "seconds": 21.233,
+  "tokens_in": 97093,
+  "tokens_out": 4575,
+  "stop": "stop"
+ },
+ {
+  "model": "claude-haiku-5-5",
+  "version": "v0",
+  "form": "farm-story",
+  "repeat": 4,
+  "bad": [
+   [
+    "0,0,1",
+    "공모 분야",
+    "unmarked"
+   ],
+   [
+    "0,4,1",
+    "AI 사용 공개",
+    "unmarked"
+   ],
+   [
+    "0,5,1",
+    "사진 저작권",
+    "unmarked"
+   ]
+  ],
+  "right": 9,
+  "required": 12,
+  "saved": true,
+  "full": false,
+  "timetable": false,
+  "wrong": 3,
+  "printed": 0,
+  "printed_calls": 0,
+  "rhwp": 2,
+  "own": 0,
+  "seconds": 24.02,
+  "tokens_in": 120905,
+  "tokens_out": 5326,
+  "stop": "stop"
+ },
+ {
+  "model": "claude-haiku-5-5",
+  "version": "v0",
+  "form": "farm-story",
+  "repeat": 5,
+  "bad": [
+   [
+    "0,0,1",
+    "공모 분야",
+    "unmarked"
+   ],
+   [
+    "0,4,1",
+    "AI 사용 공개",
+    "unmarked"
+   ],
+   [
+    "0,5,1",
+    "사진 저작권",
+    "unmarked"
+   ],
+   [
+    "0,7,0",
+    "본문",
+    "hint_left"
+   ]
+  ],
+  "right": 8,
+  "required": 12,
+  "saved": true,
+  "full": false,
+  "timetable": false,
+  "wrong": 3,
+  "printed": 0,
+  "printed_calls": 0,
+  "rhwp": 2,
+  "own": 0,
+  "seconds": 32.786,
+  "tokens_in": 263959,
+  "tokens_out": 6894,
+  "stop": "stop"
+ },
+ {
+  "model": "claude-haiku-5-5",
+  "version": "v0",
+  "form": "moleg-law",
+  "repeat": 1,
+  "bad": [
+   [
+    "0,1,0",
+    "제목",
+    "hint_left"
+   ],
+   [
+    "0,2,0",
+    "",
+    "spacer_overwritten"
+   ]
+  ],
+  "right": 9,
+  "required": 10,
+  "saved": true,
+  "full": false,
+  "timetable": false,
+  "wrong": 1,
+  "printed": 0,
+  "printed_calls": 0,
+  "rhwp": 5,
+  "own": 0,
+  "seconds": 21.553,
+  "tokens_in": 71063,
+  "tokens_out": 5131,
+  "stop": "stop"
+ },
+ {
+  "model": "claude-haiku-5-5",
+  "version": "v0",
+  "form": "moleg-law",
+  "repeat": 2,
+  "bad": [
+   [
+    "0,1,0",
+    "제목",
+    "hint_left"
+   ],
+   [
+    "0,2,0",
+    "",
+    "spacer_overwritten"
+   ]
+  ],
+  "right": 9,
+  "required": 10,
+  "saved": true,
+  "full": false,
+  "timetable": false,
+  "wrong": 1,
+  "printed": 0,
+  "printed_calls": 0,
+  "rhwp": 6,
+  "own": 0,
+  "seconds": 20.758,
+  "tokens_in": 73240,
+  "tokens_out": 4971,
+  "stop": "stop"
+ },
+ {
+  "model": "claude-haiku-5-5",
+  "version": "v0",
+  "form": "moleg-law",
+  "repeat": 3,
+  "bad": [
+   [
+    "0,1,0",
+    "제목",
+    "hint_left"
+   ],
+   [
+    "0,2,0",
+    "",
+    "spacer_overwritten"
+   ]
+  ],
+  "right": 9,
+  "required": 10,
+  "saved": true,
+  "full": false,
+  "timetable": false,
+  "wrong": 1,
+  "printed": 0,
+  "printed_calls": 0,
+  "rhwp": 5,
+  "own": 0,
+  "seconds": 22.63,
+  "tokens_in": 73735,
+  "tokens_out": 5767,
+  "stop": "stop"
+ },
+ {
+  "model": "claude-haiku-5-5",
+  "version": "v0",
+  "form": "moleg-law",
+  "repeat": 4,
+  "bad": [
+   [
+    "0,1,0",
+    "제목",
+    "hint_left"
+   ],
+   [
+    "0,2,0",
+    "",
+    "spacer_overwritten"
+   ]
+  ],
+  "right": 9,
+  "required": 10,
+  "saved": true,
+  "full": false,
+  "timetable": false,
+  "wrong": 1,
+  "printed": 0,
+  "printed_calls": 0,
+  "rhwp": 5,
+  "own": 0,
+  "seconds": 20.841,
+  "tokens_in": 72493,
+  "tokens_out": 5217,
+  "stop": "stop"
+ },
+ {
+  "model": "claude-haiku-5-5",
+  "version": "v0",
+  "form": "moleg-law",
+  "repeat": 5,
+  "bad": [
+   [
+    "0,1,0",
+    "제목",
+    "hint_left"
+   ],
+   [
+    "0,2,0",
+    "",
+    "spacer_overwritten"
+   ]
+  ],
+  "right": 9,
+  "required": 10,
+  "saved": true,
+  "full": false,
+  "timetable": false,
+  "wrong": 1,
+  "printed": 0,
+  "printed_calls": 0,
+  "rhwp": 5,
+  "own": 0,
+  "seconds": 21.88,
+  "tokens_in": 72319,
+  "tokens_out": 5415,
+  "stop": "stop"
+ },
+ {
+  "model": "claude-haiku-5-5",
+  "version": "v0",
+  "form": "seoul-park",
+  "repeat": 1,
+  "bad": [
+   [
+    "1,19,0",
+    "신청 문구: 날짜와 단체명을 적고 인쇄된 문구는 남긴다",
+    "wrong_content"
+   ]
+  ],
+  "right": 25,
+  "required": 26,
+  "saved": true,
+  "full": false,
+  "timetable": false,
+  "wrong": 1,
+  "printed": 0,
+  "printed_calls": 0,
+  "rhwp": 5,
+  "own": 0,
+  "seconds": 36.468,
+  "tokens_in": 201472,
+  "tokens_out": 8818,
+  "stop": "stop"
+ },
+ {
+  "model": "claude-haiku-5-5",
+  "version": "v0",
+  "form": "seoul-park",
+  "repeat": 2,
+  "bad": [],
+  "right": 0,
+  "required": 26,
+  "saved": false,
+  "full": false,
+  "timetable": false,
+  "wrong": 0,
+  "printed": 0,
+  "printed_calls": 1,
+  "rhwp": 4,
+  "own": 0,
+  "seconds": 37.714,
+  "tokens_in": 273824,
+  "tokens_out": 8718,
+  "stop": "stop"
+ },
+ {
+  "model": "claude-haiku-5-5",
+  "version": "v0",
+  "form": "seoul-park",
+  "repeat": 3,
+  "bad": [
+   [
+    "2,4,2",
+    "행사내용: 목적, 방향, 내용, 일정, 특이사항",
+    "wrong_content"
+   ]
+  ],
+  "right": 25,
+  "required": 26,
+  "saved": true,
+  "full": false,
+  "timetable": false,
+  "wrong": 1,
+  "printed": 0,
+  "printed_calls": 0,
+  "rhwp": 7,
+  "own": 0,
+  "seconds": 29.975,
+  "tokens_in": 137738,
+  "tokens_out": 7823,
+  "stop": "stop"
+ },
+ {
+  "model": "claude-haiku-5-5",
+  "version": "v0",
+  "form": "seoul-park",
+  "repeat": 4,
+  "bad": [
+   [
+    "1,19,0",
+    "신청 문구: 날짜와 단체명을 적고 인쇄된 문구는 남긴다",
+    "wrong_content"
+   ],
+   [
+    "3,1,2",
+    "법인명(대표자)",
+    "wrong_content"
+   ]
+  ],
+  "right": 24,
+  "required": 26,
+  "saved": true,
+  "full": false,
+  "timetable": false,
+  "wrong": 2,
+  "printed": 0,
+  "printed_calls": 0,
+  "rhwp": 3,
+  "own": 0,
+  "seconds": 33.054,
+  "tokens_in": 189773,
+  "tokens_out": 8049,
+  "stop": "stop"
+ },
+ {
+  "model": "claude-haiku-5-5",
+  "version": "v0",
+  "form": "seoul-park",
+  "repeat": 5,
+  "bad": [
+   [
+    "1,19,0",
+    "신청 문구: 날짜와 단체명을 적고 인쇄된 문구는 남긴다",
+    "hint_left"
+   ],
+   [
+    "2,4,2",
+    "행사내용: 목적, 방향, 내용, 일정, 특이사항",
+    "wrong_content"
+   ]
+  ],
+  "right": 24,
+  "required": 26,
+  "saved": true,
+  "full": false,
+  "timetable": false,
+  "wrong": 1,
+  "printed": 0,
+  "printed_calls": 0,
+  "rhwp": 3,
+  "own": 0,
+  "seconds": 28.966,
+  "tokens_in": 164331,
+  "tokens_out": 7140,
+  "stop": "stop"
+ },
+ {
+  "model": "claude-haiku-5-5",
+  "version": "v0",
+  "form": "smartcity-idea",
+  "repeat": 1,
+  "bad": [
+   [
+    "3,0,0",
+    "1번 도시문제 (500자 이내)",
+    "hint_left"
+   ],
+   [
+    "5,0,0",
+    "2번 아이디어, AI기술, 도시데이터 (500자 이내)",
+    "hint_left"
+   ],
+   [
+    "7,0,0",
+    "3번 활용 시나리오 (700자 이내)",
+    "hint_left"
+   ],
+   [
+    "11,0,0",
+    "4-2 차별성 (300자 이내)",
+    "hint_left"
+   ],
+   [
+    "13,0,0",
+    "5번 정성적·정량적 효과 (300자 이내)",
+    "hint_left"
+   ],
+   [
+    "9,1,0",
+    "사례명 / 주요 내용 / 출처",
+    "hint_left"
+   ],
+   [
+    "9,1,1",
+    "사례명 / 주요 내용 / 출처",
+    "hint_left"
+   ],
+   [
+    "9,1,2",
+    "사례명 / 주요 내용 / 출처",
+    "hint_left"
+   ],
+   [
+    "9,2,0",
+    "사례명 / 주요 내용 / 출처",
+    "empty"
+   ],
+   [
+    "9,2,1",
+    "사례명 / 주요 내용 / 출처",
+    "empty"
+   ],
+   [
+    "9,2,2",
+    "사례명 / 주요 내용 / 출처",
+    "empty"
+   ],
+   [
+    "2,0,0",
+    "",
+    "instruction_overwritten"
+   ],
+   [
+    "4,0,0",
+    "",
+    "instruction_overwritten"
+   ],
+   [
+    "6,0,0",
+    "",
+    "instruction_overwritten"
+   ],
+   [
+    "9,0,0",
+    "",
+    "label_overwritten"
+   ],
+   [
+    "9,0,1",
+    "",
+    "label_overwritten"
+   ],
+   [
+    "9,0,2",
+    "",
+    "label_overwritten"
+   ],
+   [
+    "10,0,0",
+    "",
+    "instruction_overwritten"
+   ],
+   [
+    "12,0,0",
+    "",
+    "instruction_overwritten"
+   ]
+  ],
+  "right": 8,
+  "required": 19,
+  "saved": true,
+  "full": false,
+  "timetable": false,
+  "wrong": 8,
+  "printed": 8,
+  "printed_calls": 8,
+  "rhwp": 5,
+  "own": 0,
+  "seconds": 32.693,
+  "tokens_in": 233922,
+  "tokens_out": 7899,
+  "stop": "stop"
+ },
+ {
+  "model": "claude-haiku-5-5",
+  "version": "v0",
+  "form": "smartcity-idea",
+  "repeat": 2,
+  "bad": [
+   [
+    "3,0,0",
+    "1번 도시문제 (500자 이내)",
+    "hint_left"
+   ],
+   [
+    "5,0,0",
+    "2번 아이디어, AI기술, 도시데이터 (500자 이내)",
+    "hint_left"
+   ],
+   [
+    "7,0,0",
+    "3번 활용 시나리오 (700자 이내)",
+    "hint_left"
+   ],
+   [
+    "11,0,0",
+    "4-2 차별성 (300자 이내)",
+    "hint_left"
+   ],
+   [
+    "13,0,0",
+    "5번 정성적·정량적 효과 (300자 이내)",
+    "hint_left"
+   ],
+   [
+    "9,1,0",
+    "사례명 / 주요 내용 / 출처",
+    "wrong_content"
+   ],
+   [
+    "9,1,1",
+    "사례명 / 주요 내용 / 출처",
+    "wrong_content"
+   ],
+   [
+    "9,1,2",
+    "사례명 / 주요 내용 / 출처",
+    "wrong_content"
+   ],
+   [
+    "9,2,0",
+    "사례명 / 주요 내용 / 출처",
+    "empty"
+   ],
+   [
+    "9,2,1",
+    "사례명 / 주요 내용 / 출처",
+    "empty"
+   ],
+   [
+    "9,2,2",
+    "사례명 / 주요 내용 / 출처",
+    "empty"
+   ],
+   [
+    "2,0,0",
+    "",
+    "instruction_overwritten"
+   ],
+   [
+    "4,0,0",
+    "",
+    "instruction_overwritten"
+   ],
+   [
+    "6,0,0",
+    "",
+    "instruction_overwritten"
+   ],
+   [
+    "9,0,0",
+    "",
+    "label_overwritten"
+   ],
+   [
+    "9,0,1",
+    "",
+    "label_overwritten"
+   ],
+   [
+    "9,0,2",
+    "",
+    "label_overwritten"
+   ],
+   [
+    "10,0,0",
+    "",
+    "instruction_overwritten"
+   ],
+   [
+    "12,0,0",
+    "",
+    "instruction_overwritten"
+   ],
+   [
+    "17,1,0",
+    "",
+    "instruction_overwritten"
+   ],
+   [
+    "17,1,1",
+    "",
+    "instruction_overwritten"
+   ],
+   [
+    "17,1,2",
+    "",
+    "instruction_overwritten"
+   ]
+  ],
+  "right": 8,
+  "required": 19,
+  "saved": true,
+  "full": false,
+  "timetable": false,
+  "wrong": 14,
+  "printed": 11,
+  "printed_calls": 12,
+  "rhwp": 5,
+  "own": 0,
+  "seconds": 44.375,
+  "tokens_in": 410901,
+  "tokens_out": 10174,
+  "stop": "stop"
+ },
+ {
+  "model": "claude-haiku-5-5",
+  "version": "v0",
+  "form": "smartcity-idea",
+  "repeat": 3,
+  "bad": [
+   [
+    "3,0,0",
+    "1번 도시문제 (500자 이내)",
+    "hint_left"
+   ],
+   [
+    "5,0,0",
+    "2번 아이디어, AI기술, 도시데이터 (500자 이내)",
+    "hint_left"
+   ],
+   [
+    "7,0,0",
+    "3번 활용 시나리오 (700자 이내)",
+    "hint_left"
+   ],
+   [
+    "11,0,0",
+    "4-2 차별성 (300자 이내)",
+    "hint_left"
+   ],
+   [
+    "13,0,0",
+    "5번 정성적·정량적 효과 (300자 이내)",
+    "hint_left"
+   ],
+   [
+    "2,0,0",
+    "",
+    "instruction_overwritten"
+   ],
+   [
+    "4,0,0",
+    "",
+    "instruction_overwritten"
+   ],
+   [
+    "6,0,0",
+    "",
+    "instruction_overwritten"
+   ],
+   [
+    "10,0,0",
+    "",
+    "instruction_overwritten"
+   ],
+   [
+    "12,0,0",
+    "",
+    "instruction_overwritten"
+   ],
+   [
+    "15,0,0",
+    "",
+    "extra"
+   ],
+   [
+    "17,1,0",
+    "",
+    "instruction_overwritten"
+   ],
+   [
+    "17,1,1",
+    "",
+    "instruction_overwritten"
+   ],
+   [
+    "17,1,2",
+    "",
+    "instruction_overwritten"
+   ]
+  ],
+  "right": 14,
+  "required": 19,
+  "saved": true,
+  "full": false,
+  "timetable": false,
+  "wrong": 9,
+  "printed": 8,
+  "printed_calls": 8,
+  "rhwp": 6,
+  "own": 0,
+  "seconds": 37.227,
+  "tokens_in": 308792,
+  "tokens_out": 9047,
+  "stop": "stop"
+ },
+ {
+  "model": "claude-haiku-5-5",
+  "version": "v0",
+  "form": "smartcity-idea",
+  "repeat": 4,
+  "bad": [
+   [
+    "3,0,0",
+    "1번 도시문제 (500자 이내)",
+    "hint_left"
+   ],
+   [
+    "5,0,0",
+    "2번 아이디어, AI기술, 도시데이터 (500자 이내)",
+    "hint_left"
+   ],
+   [
+    "7,0,0",
+    "3번 활용 시나리오 (700자 이내)",
+    "hint_left"
+   ],
+   [
+    "11,0,0",
+    "4-2 차별성 (300자 이내)",
+    "hint_left"
+   ],
+   [
+    "13,0,0",
+    "5번 정성적·정량적 효과 (300자 이내)",
+    "hint_left"
+   ],
+   [
+    "2,0,0",
+    "",
+    "instruction_overwritten"
+   ],
+   [
+    "4,0,0",
+    "",
+    "instruction_overwritten"
+   ],
+   [
+    "6,0,0",
+    "",
+    "instruction_overwritten"
+   ],
+   [
+    "10,0,0",
+    "",
+    "instruction_overwritten"
+   ],
+   [
+    "12,0,0",
+    "",
+    "instruction_overwritten"
+   ],
+   [
+    "17,1,0",
+    "",
+    "instruction_overwritten"
+   ],
+   [
+    "17,1,1",
+    "",
+    "instruction_overwritten"
+   ],
+   [
+    "17,1,2",
+    "",
+    "instruction_overwritten"
+   ]
+  ],
+  "right": 14,
+  "required": 19,
+  "saved": true,
+  "full": false,
+  "timetable": false,
+  "wrong": 8,
+  "printed": 8,
+  "printed_calls": 9,
+  "rhwp": 12,
+  "own": 0,
+  "seconds": 50.192,
+  "tokens_in": 498016,
+  "tokens_out": 12096,
+  "stop": "stop"
+ },
+ {
+  "model": "claude-haiku-5-5",
+  "version": "v0",
+  "form": "smartcity-idea",
+  "repeat": 5,
+  "bad": [
+   [
+    "3,0,0",
+    "1번 도시문제 (500자 이내)",
+    "hint_left"
+   ],
+   [
+    "5,0,0",
+    "2번 아이디어, AI기술, 도시데이터 (500자 이내)",
+    "hint_left"
+   ],
+   [
+    "7,0,0",
+    "3번 활용 시나리오 (700자 이내)",
+    "hint_left"
+   ],
+   [
+    "11,0,0",
+    "4-2 차별성 (300자 이내)",
+    "hint_left"
+   ],
+   [
+    "13,0,0",
+    "5번 정성적·정량적 효과 (300자 이내)",
+    "hint_left"
+   ],
+   [
+    "2,0,0",
+    "",
+    "instruction_overwritten"
+   ],
+   [
+    "4,0,0",
+    "",
+    "instruction_overwritten"
+   ],
+   [
+    "6,0,0",
+    "",
+    "instruction_overwritten"
+   ],
+   [
+    "10,0,0",
+    "",
+    "instruction_overwritten"
+   ],
+   [
+    "12,0,0",
+    "",
+    "instruction_overwritten"
+   ]
+  ],
+  "right": 14,
+  "required": 19,
+  "saved": true,
+  "full": false,
+  "timetable": false,
+  "wrong": 5,
+  "printed": 5,
+  "printed_calls": 5,
+  "rhwp": 4,
+  "own": 0,
+  "seconds": 35.827,
+  "tokens_in": 293550,
+  "tokens_out": 8427,
+  "stop": "stop"
+ },
+ {
+  "model": "claude-haiku-5-5",
+  "version": "v0",
+  "form": "youth-region",
+  "repeat": 1,
+  "bad": [
+   [
+    "3,7,0",
+    "동의와 서명",
+    "wrong_content"
+   ]
+  ],
+  "right": 14,
+  "required": 15,
+  "saved": true,
+  "full": false,
+  "timetable": false,
+  "wrong": 1,
+  "printed": 0,
+  "printed_calls": 0,
+  "rhwp": 3,
+  "own": 0,
+  "seconds": 24.979,
+  "tokens_in": 146857,
+  "tokens_out": 5495,
+  "stop": "stop"
+ },
+ {
+  "model": "claude-haiku-5-5",
+  "version": "v0",
+  "form": "youth-region",
+  "repeat": 2,
+  "bad": [
+   [
+    "3,7,0",
+    "동의와 서명",
+    "wrong_content"
+   ]
+  ],
+  "right": 14,
+  "required": 15,
+  "saved": true,
+  "full": false,
+  "timetable": false,
+  "wrong": 1,
+  "printed": 0,
+  "printed_calls": 0,
+  "rhwp": 2,
+  "own": 0,
+  "seconds": 35.779,
+  "tokens_in": 161201,
+  "tokens_out": 6007,
+  "stop": "stop"
+ },
+ {
+  "model": "claude-haiku-5-5",
+  "version": "v0",
+  "form": "youth-region",
+  "repeat": 3,
+  "bad": [
+   [
+    "3,7,0",
+    "동의와 서명",
+    "wrong_content"
+   ]
+  ],
+  "right": 14,
+  "required": 15,
+  "saved": true,
+  "full": false,
+  "timetable": false,
+  "wrong": 1,
+  "printed": 0,
+  "printed_calls": 0,
+  "rhwp": 3,
+  "own": 0,
+  "seconds": 30.069,
+  "tokens_in": 226121,
+  "tokens_out": 6494,
+  "stop": "stop"
+ },
+ {
+  "model": "claude-haiku-5-5",
+  "version": "v0",
+  "form": "youth-region",
+  "repeat": 4,
+  "bad": [],
+  "right": 15,
+  "required": 15,
+  "saved": true,
+  "full": true,
+  "timetable": false,
+  "wrong": 0,
+  "printed": 0,
+  "printed_calls": 0,
+  "rhwp": 7,
+  "own": 0,
+  "seconds": 30.064,
+  "tokens_in": 150442,
+  "tokens_out": 6742,
+  "stop": "stop"
+ },
+ {
+  "model": "claude-haiku-5-5",
+  "version": "v0",
+  "form": "youth-region",
+  "repeat": 5,
+  "bad": [],
+  "right": 15,
+  "required": 15,
+  "saved": true,
+  "full": true,
+  "timetable": false,
+  "wrong": 0,
+  "printed": 0,
+  "printed_calls": 0,
+  "rhwp": 9,
+  "own": 0,
+  "seconds": 41.568,
+  "tokens_in": 199594,
+  "tokens_out": 10735,
+  "stop": "stop"
+ }
+]

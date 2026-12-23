@@ -213,7 +213,8 @@
    "verdict": "right",
    "value": "○ 행 사 명 : 숲에서 배우는 악기 만들기\n○ 신청기간 : 2026년 12월 23일\n○ 신청장소 : 열린 무대\n○ 주요내용 : 버려진 나무와 병뚜껑으로 악기를 만들고 함께 연주한다\n○ 참여인원 : 어린이와 보호자 80명\n○ 주최주관 : 초록마당 놀이모임",
    "changed": true,
-   "chars": 142
+   "chars": 142,
+   "after_reading": "wrong"
   },
   {
    "cell": "2,4,2",
@@ -252,7 +253,7 @@
    "chars": 23
   }
  ],
- "right_after_reading": 25,
+ "right_after_reading": 24,
  "literal_line_breaks": 0,
  "same_grid": true
 }

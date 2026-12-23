@@ -1,0 +1,20 @@
+{
+ "run": "d4-f2-claude-haiku-5-5-farm-story-r1",
+ "model_calls": 9,
+ "tool_calls": 23,
+ "refused": 5,
+ "longest_repeat": 1,
+ "tokens_in": 111322,
+ "tokens_in_uncached": 20,
+ "tokens_out": 5784,
+ "last_stop": "stop",
+ "closing": "I did not save `filled.hwpx`. The form is only partly completed, and the tool output showed errors I can't fix with the available tools.\n\n**What was filled correctly:**\n- 공모 분야: 이야기 부문 ☑\n- 성명 김예시, 생년월일 1988년 2월 3일\n- 주소, 연락처 010-0000-1111, E-mail example@example.org\n- AI 사용: 일부 사용 ☑ (맞춤법 확인에만 사용)\n- 사진: 본인 촬영, 초상권 확보 ☑\n- 제목: 할머니의 감자 창고\n- 본문: 전체 이야기 (약 400자, 1,900자 한도 이내)\n\n**What's wrong:**\n- **Duplicated text:** In the merged 1x3 cells (공모 분야, AI 사용, 사진 저작권), the values appear twice on the rendered page.\n- **Consent not checked:** The 개인정보 동의 ☑ box is in a nested table, which the tool can't reac",
+ "saved": false,
+ "required": 12,
+ "right": 0,
+ "wrong": {},
+ "wrong_written": 0,
+ "cells": [],
+ "right_in_session": 8,
+ "wrong_written_in_session": 3
+}

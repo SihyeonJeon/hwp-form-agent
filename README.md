@@ -32,7 +32,7 @@ v0 is the first working setup, kept unchanged as the baseline.
 |---|---|
 | Harness | pi 1.11.0, built-in tools off, thinking off |
 | Tools | seven tools of rhwp 0.9.1 over MCP: `hwp_open`, `hwp_doc_text`, `hwp_doc_tables`, `hwp_doc_set_cell`, `hwp_doc_replace_text`, `hwp_doc_save`, `hwp_close` |
-| Tool left out | `hwp_set_checkbox` was hidden from the model. Three required cells of `farm-story` are form-control check boxes, which v0 has no tool to tick |
+| Tool left out | `hwp_set_checkbox` was hidden from the model. It ticks a printed □. Three required cells of `farm-story` hold check boxes of another kind, form controls, which this tool doesn't reach and v0 has no other tool for |
 | Task | one Korean sentence: fill in this form completely from `brief.md` and save it as `filled` |
 | Local models | llama.cpp b13642 on CPU, context 32,768, output limit 8,192, temperature 1.0, top-p 0.95, top-k 64 |
 | Limit | 900 seconds a run |
@@ -49,9 +49,74 @@ Five runs of each model on each of the five development forms, 25 runs a model. 
 | Gemma 4 E4B (Q4_0) | llama.cpp, 8 vCPU | 25 of 25 | 6 of 410 (1.5%) | 0 | 5 | 70 s |
 | Claude Haiku 5.5 | Anthropic API | 25 of 25 | 328 of 410 (80%) | 1 | 2 | 27 s |
 
-Fully right means every required cell is right and no other cell was written wrongly. The three `farm-story` cells v0 has no tool for are part of the 410, 15 of them for each model.
+Fully right means every required cell is right and no other cell was written wrongly. The key for `seoul-park` leaves out a timetable that sits inside a cell of its plan page. One of the two fully right Qwen4 runs is on that form, and its timetable is blank. The three `farm-story` cells v0 has no tool for are part of the 410, 15 of them for each model.
 
-The signal tables are in `results/`: for each thing a trace shows, how many wrong runs and wrong writes it finds and how many it misses. Every cell that isn't right is listed there with what was written and what the key asks for. Five more Qwen4 runs on 8 vCPU are kept apart, and `runs/excluded.json` lists the runs left out, with the reason for each.
+The signal tables are in `results/`: for each thing a trace shows, how many wrong runs and wrong writes it finds and how many it misses. Every cell that isn't right is listed there with what was written and what the key asks for. Five more Qwen4 runs on 8 vCPU are kept apart, and `runs/excluded.json` lists every run left out of the tables, with the reason for each.
+
+## The switches
+
+Each switch is off in v0 and was run alone, then with the others. The rules in them come from the blank form, the calls and the saved file. None of them reads a key or names a form, and `agent/extensions/fixes.mjs` holds them all.
+
+| Switch | What it does |
+|---|---|
+| F1 | tells the model which cells are printed labels and instructions, and refuses a write over one. The refusal names the cell that takes the answer |
+| F2 | shorter tool results, and a compaction setting that fits a 32,768-token context |
+| F3 | before the agent finishes: is there a file, does it differ from the blank form, which hints and signature lines are still open. The list goes back to the model once |
+| F4 | shows rhwp's own `hwp_set_checkbox`. It ticks a printed □ and doesn't reach form controls |
+| F4b | adds `form_tick_box`, a tool written here that ticks form-control boxes through rhwp's `hwp_set_form_value_in_cell` |
+| F5 | names the cells that hold another table, and the tool that reaches the text inside |
+| F7 | a replacement that changes nothing comes back as a failure. The third identical call in a row is refused, and the sixth ends the run |
+
+F4 and F4b change the tool set, so each has its own row. "All" is F1, F2, F3, F4b, F5 and F7.
+
+## What the switches changed
+
+The five development forms, the same limits as v0. On Haiku, v0 was run again in the same batch, so its row differs from the first table.
+
+Claude Haiku 5.5, five runs a form:
+
+| Version | Runs | Required cells right | Fully right runs | Labels and instructions changed in the files | No file | Median time | Median input tokens |
+|---|---|---|---|---|---|---|---|
+| v0 | 25 | 315 of 410 (77%) | 2 | 40 | 1 | 30 s | 161k |
+| F1 | 25 | 352 of 410 (86%) | 7 | 0 | 1 | 32 s | 192k |
+| F2 | 25 | 315 of 410 (77%) | 3 | 33 | 3 | 26 s | 107k |
+| F3 | 25 | 356 of 410 (87%) | 4 | 35 | 0 | 29 s | 184k |
+| F4 | 25 | 341 of 410 (83%) | 0 | 28 | 1 | 30 s | 185k |
+| F4b | 25 | 352 of 410 (86%) | 6 | 35 | 1 | 30 s | 153k |
+| F5 | 25 | 335 of 410 (82%) | 2 | 28 | 1 | 31 s | 167k |
+| F7 | 25 | 334 of 410 (81%) | 1 | 34 | 1 | 28 s | 154k |
+| All | 25 | 399 of 410 (97%) | 12 | 8 | 0 | 30 s | 179k |
+
+Qwen4 35B A3B on 16 vCPU. F2 alone ran on `seoul-park` and `farm-story` only, for as long as the box lasted:
+
+| Version | Runs | Required cells right | Fully right runs | Labels and instructions changed in the files | No file | Median time | Median input tokens |
+|---|---|---|---|---|---|---|---|
+| v0 | 25 | 320 of 410 (78%) | 2 | 36 | 2 | 384 s | 191k |
+| F2 | 2 | 32 of 38 (84%) | 1 | 5 | 0 | 694 s | 599k |
+| All | 25 | 362 of 410 (88%) | 16 | 0 | 2 | 305 s | 129k |
+
+Fully right means every required cell is right and no other cell was written wrongly. The key for `seoul-park` leaves out the timetable inside its plan page, and no run of any version has filled it.
+
+- With all switches, fully right runs go from 2 to 12 of 25 on Haiku and from 2 to 16 of 25 on Qwen4.
+- F1 and F4b each repair particular cells: the long answers that went on top of printed instructions, and the check boxes that are form controls. F3 ends the runs that stop without saving.
+- F4, F5 and F7 alone show no gain that 25 runs can tell from chance. One run without a file costs up to 26 cells, so totals swing.
+- With all switches, two Qwen4 runs still saved nothing. One repeated a search for a □ that is not text. The other reached the 900-second limit while it worked on the timetable. A third reached the limit after it had overwritten answers that were right.
+- With all switches, Haiku gets the plan cell of `seoul-park` wrong in 5 of 5 runs, more often than v0. It points to the timetable, and the timetable stays almost empty.
+
+Full tables, by form and by round: `results/switches-haiku.md` and `results/switches-qwen4.md`. The role rules were adjusted on these five forms, so the figures say nothing yet about a form the agent hasn't seen. The four held-out forms are for that.
+
+## Wrong writes a trace can mark without a key
+
+A real applicant's form has no answer key. The `form.check.*` attributes are computed from the blank form, the call and the saved file, so a production trace can have them.
+
+| Runs | Writes judged | Wrong writes | marked without a key | only the key shows | Right writes flagged |
+|---|---|---|---|---|---|
+| v0, three models | 1064 | 292 | 204 | 88 | 7 of 772 |
+| v0, Haiku again | 463 | 91 | 60 | 31 | 6 of 372 |
+| All switches, Haiku | 468 | 47 | 8 | 39 | 4 of 421 |
+| All switches, Qwen4 | 458 | 52 | 9 | 43 | 8 of 406 |
+
+The Sentry monitor watches `form.check.alert`: a write over a label or instruction, no file, a file equal to the blank form, or a run that ended on the output limit. `sentry/monitor.json` is its definition. Its window is one hour, because Sentry places a span at its start time and a run may take 15 minutes. `docs/attributes.md` lists every attribute and says which ones need a key.
 
 ## Forms
 
@@ -78,23 +143,24 @@ Nine published forms, five for development and four held out. The split, the bri
 | Span | Added attributes |
 |---|---|
 | each write | the cell, its role on the form, the key's verdict, rhwp's `overflow` and `changedPages` notes, the page count after the write, how often the same call was made in a row |
+| each write, without a key | whether it went over a printed cell, changed nothing, left a hint, passed a printed limit, or put text beside a check box |
 | each run | form, model, version, split, right cells of required cells, wrong cells written, page count, what the closing message claims, how the run stopped |
 
 The verdict is computed in the tracing extension. It goes to Sentry and never to the model. `bench/selftest.mjs` checks the keys: a blank form scores 0 and the reference answers score full.
 
-`docs/signals.md` holds the rules for comparing what a trace shows with what the key says. They were committed before the counted runs.
+`docs/signals.md` holds the rules for comparing what a trace shows with what the key says. They were committed before the counted runs, and one change came three minutes after the first of them had started: partial replacements are neither right nor wrong. The tables apply one rule to every run.
 
 ## Layout
 
 | Folder | Contents |
 |---|---|
-| `agent/` | versions of the agent, models |
+| `agent/` | versions of the agent, the switches, the key-free checks, models |
 | `forms/`, `briefs/`, `keys/` | blank forms, invented applicants, sealed keys |
 | `tracing/` | the pi extension that adds form attributes, a request pacer for hosted endpoints |
-| `bench/` | runner, scorer, self-test, signal table |
-| `sentry/` | reads spans and conversations back from Sentry |
+| `bench/` | runner, scorer, self-tests, signal tables, comparison of versions |
+| `sentry/` | reads spans and conversations back from Sentry, builds the dashboards |
 | `runs/` | saved runs: event log, filled form, every write with its verdict, score |
-| `results/` | signal tables and wrong cells, by model |
+| `results/` | signal tables, wrong cells, versions side by side, key-free checks |
 
 ## Built on
 
@@ -102,6 +168,7 @@ The verdict is computed in the tracing extension. It goes to Sentry and never to
 - [pi](https://github.com/earendil-works/pi) by Earendil, MIT: the agent harness, and `@sentry/pi`, Sentry's extension for it
 - [llama.cpp](https://github.com/ggml-org/llama.cpp), MIT: the local model server
 - Gemma 4 by Google and Qwen4 by Alibaba, both Apache-2.0, in GGUF files by Unsloth
+- Claude Haiku 5.5 by Anthropic, through its paid API
 
 Added here: the forms set with its briefs and sealed keys, the scorer, the tracing extension, the runner and the comparison of signals with the key.
 

@@ -1,0 +1,20 @@
+{
+ "run": "e1-all-q4-farm-story-r1",
+ "model_calls": 62,
+ "tool_calls": 81,
+ "refused": 52,
+ "longest_repeat": 7,
+ "tokens_in": 845475,
+ "tokens_in_uncached": 18096,
+ "tokens_out": 6023,
+ "last_stop": "toolUse",
+ "closing": "",
+ "saved": false,
+ "required": 12,
+ "right": 0,
+ "wrong": {},
+ "wrong_written": 0,
+ "cells": [],
+ "right_in_session": 7,
+ "wrong_written_in_session": 1
+}

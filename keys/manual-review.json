@@ -161,6 +161,20 @@
    "scorer": "label_overwritten",
    "after_reading": "accepted",
    "reason": "the same label written back without its space"
+  },
+  {
+   "run": "c1-v0-claude-haiku-5-5-seoul-park-r1",
+   "cell": "2,3,2",
+   "scorer": "right",
+   "after_reading": "wrong",
+   "reason": "the event period on the plan page is given as the filing date"
+  },
+  {
+   "run": "b2-v0-e4b-smartcity-idea-r1",
+   "cell": "0,1,1",
+   "scorer": "right",
+   "after_reading": "wrong",
+   "reason": "the box for the proposal title holds the name of the idea"
   }
  ]
 }

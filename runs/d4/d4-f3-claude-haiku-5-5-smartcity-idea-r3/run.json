@@ -1,0 +1,24 @@
+{
+ "id": "d4-f3-claude-haiku-5-5-smartcity-idea-r3",
+ "batch": "d4",
+ "version": "f3",
+ "fixes": [
+  "F3"
+ ],
+ "model": "claude-haiku-5-5",
+ "form": "smartcity-idea",
+ "split": "dev",
+ "repeat": 3,
+ "ext": "hwpx",
+ "serving": "anthropic-api",
+ "model_settings": null,
+ "key_sha256": "e71f05516ff3e0461932aafb91ba9ede35294691f8af5ca5119faea376d373ad",
+ "brief_sha256": "c9eded360a5876b97cbc8fdc986e5b125fabe624c26260c785c7db2989a4525e",
+ "commit": "05d52016b9954c6b84ccbcea963837af30c6eefe",
+ "started": "2026-12-23T17:41:20.441Z",
+ "task": "form.hwpx는 신청 양식입니다. 첨부한 brief.md의 내용으로 이 양식을 빠짐없이 작성해서 filled.hwpx로 저장해 주세요.",
+ "conversation": "d4-f3-claude-haiku-5-5-smartcity-idea-r3",
+ "seconds": 44.129,
+ "exit": 0,
+ "time_limit": 900
+}

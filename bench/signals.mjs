@@ -5,6 +5,7 @@ import { parseArgs } from 'node:util';
 import { basename, dirname } from 'node:path';
 import { json } from './files.mjs';
 import { LEFT_OUT, writesOf } from './writes.mjs';
+import { timetableFilled } from './timetable.mjs';
 
 const { values: a } = parseArgs({ options: { runs: { type: 'string' }, sentry: { type: 'string' }, out: { type: 'string' } } });
 const read = Object.fromEntries((existsSync('results/closing-messages.json') ? json('results/closing-messages.json') : []).map(r => [r.run, r.reading]));
@@ -26,7 +27,7 @@ for (const dir of a.runs.split(',').flatMap(b => readdirSync(b).map(r => `${b}/$
   if (s.saved) for (const c of s.cells.filter(c => c.changed)) cells.push({ run: id, model: meta.model, form: meta.form, cell: c.cell, role: c.role, verdict: c.verdict, untraced: !last[c.cell], ...(({ error, overflow, manyPages, pageCount, repeated }) => ({ error, overflow, manyPages, pageCount, repeated }))(last[c.cell] ?? {}) });
   const mine = calls.filter(c => c.run === id && !c.error);
   runs.push({
-    run: id, model: meta.model, form: meta.form, serving: meta.serving, trace: agent.trace, saved: s.saved, right: s.right, required: s.required, wrong_written: s.wrong_written, fully_right: s.saved && s.right === s.required && !s.wrong_written,
+    run: id, model: meta.model, form: meta.form, serving: meta.serving, trace: agent.trace, timetable: meta.form === 'seoul-park' ? timetableFilled(dir) : undefined, saved: s.saved, right: s.right, required: s.required, wrong_written: s.wrong_written, fully_right: s.saved && s.right === s.required && !s.wrong_written,
     right_after_reading: s.right_after_reading ?? s.right, fully_after_reading: s.saved && s.right_after_reading === s.required && !s.cells.some(c => c.changed && !['right', 'accepted'].includes(c.after_reading ?? c.verdict)), stop_right: s.right_in_session, stop_wrong: s.wrong_written_in_session,
     green: agent['span.status'] === 'ok', stopped: agent['form.stop'] === 'time_limit' || meta.exit === 124, closing: agent['form.closing'], reading: read[id], errors: conv.errors,
     duration_s: Math.round(agent['span.duration'] / 100) / 10, tokens_in: theirs.tokensIn, tokens_out: theirs.tokensOut, tool_calls: conv.toolCalls, model_calls: conv.llmCalls, cost_usd: chat.some(c => c['gen_ai.cost.total_tokens'] != null) ? sum(chat, c => c['gen_ai.cost.total_tokens']) : null,
@@ -43,7 +44,8 @@ const COLS = ['Signal', 'Wrong, flagged', 'Wrong, missed', 'Right, flagged', 'Ri
 
 function section(title, rs, ws, cs) {
   const judged = ws.filter(w => !w.error && !LEFT_OUT.includes(w.verdict)), out = [`## ${title}`, ''], unsaved = rs.filter(r => !r.saved);
-  out.push(`Fully right runs: ${rs.filter(r => r.fully_right).length} of ${rs.length}. Green (agent span \`ok\`): ${rs.filter(r => r.green).length} of ${rs.length}. Stopped by the time limit: ${rs.filter(r => r.stopped).length} of ${rs.length}. No file saved: ${unsaved.length} of ${rs.length}. Required cells right: ${sum(rs, r => r.right)} of ${sum(rs, r => r.required)}, unsaved runs counted as zero.`, '', `After reading the cells (keys/manual-review.json): ${sum(rs, r => r.right_after_reading)} required cells right, ${rs.filter(r => r.fully_after_reading).length} runs fully right. The tables use the scorer's own figures.`, '');
+  const park = rs.filter(r => r.fully_right && r.form === 'seoul-park');
+  out.push(`Fully right runs: ${rs.filter(r => r.fully_right).length} of ${rs.length}.${park.length ? ` ${park.length} of these ${park.length === 1 ? 'is' : 'are'} seoul-park, where the key leaves out the timetable inside a cell of the plan page: ${park.filter(r => r.timetable).length} of ${park.length} have it filled.` : ''} Green (agent span \`ok\`): ${rs.filter(r => r.green).length} of ${rs.length}. Stopped by the time limit: ${rs.filter(r => r.stopped).length} of ${rs.length}. No file saved: ${unsaved.length} of ${rs.length}. Required cells right: ${sum(rs, r => r.right)} of ${sum(rs, r => r.required)}, unsaved runs counted as zero.`, '', `After reading the cells (keys/manual-review.json): ${sum(rs, r => r.right_after_reading)} required cells right, ${rs.filter(r => r.fully_after_reading).length} runs fully right. The tables use the scorer's own figures.`, '');
   out.push('### Runs, yes or no signals', '', table(COLS, RUN.filter(([n]) => !n.includes('read by') || rs.every(r => r.reading)).map(([n, f]) => [n, ...four(rs, bad, f)])), '');
   out.push('### Runs, sorted signals', '', 'Wrong runs / fully right runs among the first 5 and the first 10 of each order.', '', table(['Signal', 'High to low, 5', 'High to low, 10', 'Low to high, 5', 'Low to high, 10', 'N with a value'], SORTED.map(([n, k]) => {
     const have = rs.filter(r => r[k] != null), down = have.toSorted((x, y) => y[k] - x[k] || x.run.localeCompare(y.run)), up = have.toSorted((x, y) => x[k] - y[k] || x.run.localeCompare(y.run)), top = (l, c) => (have.length ? `${l.slice(0, c).filter(bad).length} / ${l.slice(0, c).filter(r => !bad(r)).length}` : 'no value');

@@ -10,10 +10,13 @@ import { createHash } from 'node:crypto';
 import { ROOT, RHWP, formPath, json, originalTables } from './files.mjs';
 import { scoreRun } from './score.mjs';
 
+const requestsToday = () => (existsSync(`${ROOT}runs/requests.jsonl`) ? readFileSync(`${ROOT}runs/requests.jsonl`, 'utf8').split('\n').filter(Boolean).map(l => JSON.parse(l)).filter(e => e.type === 'request' && e.model === process.env.MODEL_ID && e.at > Date.now() - 864e5).length : 0);
+
 export function runOne({ version, model, form, repeat, batch }) {
   const v = json(`${ROOT}agent/versions/${version}.json`), m = json(`${ROOT}agent/models.json`)[model] ?? { short: model.split('/').pop().replace(/[^a-z0-9.]+/gi, '-').toLowerCase(), contextWindow: 131072, maxTokens: 8192 }, f = json(`${ROOT}forms/forms.json`)[form];
   const ext = f.file.split('.').pop(), id = `${batch}-${version}-${m.short}-${form}-r${repeat}`, dir = `${ROOT}runs/${batch}/${id}`;
   if (existsSync(`${dir}/score.json`)) return;
+  if (+(process.env.RATE_PER_DAY ?? 0) && requestsToday() >= +process.env.RATE_PER_DAY) throw new Error(`RATE_PER_DAY reached: ${requestsToday()} requests in 24 hours`);
   rmSync(dir, { recursive: true, force: true }); mkdirSync(dir, { recursive: true });
   cpSync(formPath(form), `${dir}/form.${ext}`); cpSync(`${ROOT}briefs/${form}.md`, `${dir}/brief.md`); originalTables(form);
   const provider = process.env.MODEL_PROVIDER ?? 'llamacpp', paced = Boolean(process.env.RATE_PER_MINUTE || process.env.RATE_PER_DAY || process.env.MODEL_KEY);

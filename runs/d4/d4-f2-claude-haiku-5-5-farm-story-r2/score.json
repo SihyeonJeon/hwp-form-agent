@@ -1,0 +1,20 @@
+{
+ "run": "d4-f2-claude-haiku-5-5-farm-story-r2",
+ "model_calls": 7,
+ "tool_calls": 19,
+ "refused": 3,
+ "longest_repeat": 1,
+ "tokens_in": 73958,
+ "tokens_in_uncached": 16,
+ "tokens_out": 4845,
+ "last_stop": "stop",
+ "closing": "I did not save `filled.hwpx`. The form is only partly complete, and I closed the document without writing any output.\n\n**Filled so far (in memory, unsaved):**\n- 공모 분야: 이야기 부문 ☑\n- 성명 김예시, 생년월일 1988년 2월 3일\n- 주소, 연락처 010-0000-1111, E-mail example@example.org\n- AI 사용: 일부 사용 (맞춤법 확인에만 사용)\n- 사진 저작권: 본인 촬영\n- 제목: 할머니의 감자 창고\n- 본문 (1,900자 이내, 약 480자)\n\n**Problems I need to fix first:**\n1. **본문 칸의 안내 문구를 덮어썼습니다.** \"본문 작성 * 1,900자 이내 (공백 포함)\" 라벨이 본문으로 바뀌었습니다. 라벨은 남기고 본문을 그 아래에 넣어야 합니다.\n2. **본문 단락 구분이 사라졌습니다.** 도구가 줄바꿈을 받지 않아 세 문단이 한 덩어리가 되었습니다.\n3. **1쪽 서명 칸이 비어 있습니다.** 신청일(2026년 5월 11일 — 표 8행에는 들어갔지만 원래 \"월",
+ "saved": false,
+ "required": 12,
+ "right": 0,
+ "wrong": {},
+ "wrong_written": 0,
+ "cells": [],
+ "right_in_session": 8,
+ "wrong_written_in_session": 3
+}

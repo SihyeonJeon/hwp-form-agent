@@ -1,8 +1,8 @@
 // node sentry/versions.mjs TITLE : one dashboard over every version and model of the agent, as JSON for
-// POST /api/0/organizations/ORG/dashboards/. Versions are Sentry releases. The runs behind it are the counted ones: test
+// POST /api/0/organizations/ORG/dashboards/. Versions are Sentry releases. The runs behind it are the counted ones of the version comparison: test
 // runs are left out by batch. v0's first runs were sent before form.model existed, so models are told apart by batch.
 const [title] = process.argv.slice(2), num = n => `tags[${n},number]`;
-const HAIKU = 'form.batch:[c1,c2,d1]', QWEN = 'form.batch:[b3,e1]', RUN = 'gen_ai.operation.name:invoke_agent', FIRST = 'form.batch:[d1,e1]';
+const HAIKU = 'form.batch:d4', QWEN = 'form.batch:[b3,e1]', RUN = 'gen_ai.operation.name:invoke_agent', FIRST = 'form.batch:[d4,e1]';
 const widget = (title, description, conditions, columns, orderby, [x, y, w, h], displayType = 'table') => {
   const names = columns.map(c => c[0]), aggregates = names.filter(n => /\(.*\)$/.test(n));
   return { title, description, displayType, widgetType: 'spans', interval: '1h', layout: { x, y, w, h, minH: 1 }, queries: [{ name: '', conditions, columns: names.filter(n => !aggregates.includes(n)), aggregates, fields: names, fieldAliases: columns.map(c => c[1] ?? ''), orderby }] };

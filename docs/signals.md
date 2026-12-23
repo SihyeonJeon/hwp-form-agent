@@ -1,6 +1,6 @@
 # Rules for the signal table
 
-Committed before the first counted run. `bench/signals.mjs` applies them.
+Committed before the first counted run. Three minutes after that run had started, one rule was added: partial replacements are left out. `bench/writes.mjs` applies the rules to rhwp's own answers in the event logs, the same way for every run, and `bench/signals.mjs` builds the tables.
 
 **Truth** comes from the key and the saved file, through `bench/score.mjs`.
 

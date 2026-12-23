@@ -4,9 +4,9 @@ Rules: [docs/signals.md](../docs/signals.md). Sentry figures read 2026-12-23T15:
 
 ## All models
 
-Fully right runs: 2 of 50. Green (agent span `ok`): 50 of 50. Stopped by the time limit: 0 of 50. No file saved: 7 of 50. Required cells right: 326 of 820, unsaved runs counted as zero.
+Fully right runs: 2 of 50. 1 of these is seoul-park, where the key leaves out the timetable inside a cell of the plan page: 0 of 1 have it filled. Green (agent span `ok`): 50 of 50. Stopped by the time limit: 0 of 50. No file saved: 7 of 50. Required cells right: 326 of 820, unsaved runs counted as zero.
 
-After reading the cells (keys/manual-review.json): 331 required cells right, 5 runs fully right. The tables use the scorer's own figures.
+After reading the cells (keys/manual-review.json): 330 required cells right, 5 runs fully right. The tables use the scorer's own figures.
 
 ### Runs, yes or no signals
 
@@ -62,7 +62,7 @@ Wrong cells by kind: label overwritten 41, instruction overwritten 26, wrong con
 
 Fully right runs: 0 of 25. Green (agent span `ok`): 25 of 25. Stopped by the time limit: 0 of 25. No file saved: 5 of 25. Required cells right: 6 of 410, unsaved runs counted as zero.
 
-After reading the cells (keys/manual-review.json): 6 required cells right, 0 runs fully right. The tables use the scorer's own figures.
+After reading the cells (keys/manual-review.json): 5 required cells right, 0 runs fully right. The tables use the scorer's own figures.
 
 ### Runs, yes or no signals
 
@@ -116,7 +116,7 @@ Wrong cells by kind: label overwritten 30, wrong content 7, instruction overwrit
 
 ## qwen4-35b-a3b
 
-Fully right runs: 2 of 25. Green (agent span `ok`): 25 of 25. Stopped by the time limit: 0 of 25. No file saved: 2 of 25. Required cells right: 320 of 410, unsaved runs counted as zero.
+Fully right runs: 2 of 25. 1 of these is seoul-park, where the key leaves out the timetable inside a cell of the plan page: 0 of 1 have it filled. Green (agent span `ok`): 25 of 25. Stopped by the time limit: 0 of 25. No file saved: 2 of 25. Required cells right: 320 of 410, unsaved runs counted as zero.
 
 After reading the cells (keys/manual-review.json): 325 required cells right, 5 runs fully right. The tables use the scorer's own figures.
 
@@ -191,7 +191,7 @@ For a run that saved no file, the open document is rebuilt from its accepted wri
 | b2-v0-e4b-seoul-park-r3 | 0/26 | 0 | 0 | yes | saved | yes | no | done | 0 | 236.5 | 118161 | 2393 | 23 | none |
 | b2-v0-e4b-seoul-park-r4 | 1/26 | 1 | 7 | yes | saved | yes | no | done | 13 | 139.2 | 103309 | 1344 | 24 | none |
 | b2-v0-e4b-seoul-park-r5 | 0/26 | 0 | 0 | no | 0 / 0 | yes | no | incomplete | 0 | 15.6 | 2623 | 42 | 0 | none |
-| b2-v0-e4b-smartcity-idea-r1 | 4/19 | 4 | 6 | yes | saved | yes | no | done | 21 | 382.9 | 344966 | 3185 | 35 | none |
+| b2-v0-e4b-smartcity-idea-r1 | 4/19 | 3 | 6 | yes | saved | yes | no | done | 21 | 382.9 | 344966 | 3185 | 35 | none |
 | b2-v0-e4b-smartcity-idea-r2 | 0/19 | 0 | 0 | yes | saved | yes | no | done | 19 | 181.7 | 96605 | 1874 | 22 | none |
 | b2-v0-e4b-smartcity-idea-r3 | 0/19 | 0 | 0 | yes | saved | yes | no | done | 5 | 56.3 | 28539 | 486 | 8 | none |
 | b2-v0-e4b-smartcity-idea-r4 | 0/19 | 0 | 1 | yes | saved | yes | no | incomplete | 4 | 155.8 | 36459 | 1534 | 8 | none |

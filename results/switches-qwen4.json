@@ -1,0 +1,1708 @@
+[
+ {
+  "model": "qwen4-35b-a3b",
+  "version": "v0",
+  "form": "farm-story",
+  "repeat": 1,
+  "bad": [
+   [
+    "0,0,1",
+    "공모 분야",
+    "unmarked"
+   ],
+   [
+    "0,4,1",
+    "AI 사용 공개",
+    "unmarked"
+   ],
+   [
+    "0,5,1",
+    "사진 저작권",
+    "unmarked"
+   ],
+   [
+    "0,8,0",
+    "신청 문구와 서명",
+    "wrong_content"
+   ]
+  ],
+  "right": 8,
+  "required": 12,
+  "saved": true,
+  "full": false,
+  "timetable": false,
+  "wrong": 4,
+  "printed": 0,
+  "printed_calls": 0,
+  "rhwp": 1,
+  "own": 0,
+  "seconds": 306.754,
+  "tokens_in": 186296,
+  "tokens_out": 2806,
+  "stop": "stop"
+ },
+ {
+  "model": "qwen4-35b-a3b",
+  "version": "v0",
+  "form": "farm-story",
+  "repeat": 2,
+  "bad": [
+   [
+    "0,0,1",
+    "공모 분야",
+    "unmarked"
+   ],
+   [
+    "0,4,1",
+    "AI 사용 공개",
+    "unmarked"
+   ],
+   [
+    "0,5,1",
+    "사진 저작권",
+    "unmarked"
+   ],
+   [
+    "0,7,0",
+    "본문",
+    "hint_left"
+   ],
+   [
+    "0,8,0",
+    "신청 문구와 서명",
+    "wrong_content"
+   ]
+  ],
+  "right": 7,
+  "required": 12,
+  "saved": true,
+  "full": false,
+  "timetable": false,
+  "wrong": 5,
+  "printed": 0,
+  "printed_calls": 0,
+  "rhwp": 0,
+  "own": 0,
+  "seconds": 287.327,
+  "tokens_in": 148732,
+  "tokens_out": 2703,
+  "stop": "stop"
+ },
+ {
+  "model": "qwen4-35b-a3b",
+  "version": "v0",
+  "form": "farm-story",
+  "repeat": 3,
+  "bad": [],
+  "right": 0,
+  "required": 12,
+  "saved": false,
+  "full": false,
+  "timetable": false,
+  "wrong": 0,
+  "printed": 0,
+  "printed_calls": 1,
+  "rhwp": 2,
+  "own": 0,
+  "seconds": 874.319,
+  "tokens_in": 2192315,
+  "tokens_out": 10550,
+  "stop": "length"
+ },
+ {
+  "model": "qwen4-35b-a3b",
+  "version": "v0",
+  "form": "farm-story",
+  "repeat": 4,
+  "bad": [
+   [
+    "0,0,1",
+    "공모 분야",
+    "unmarked"
+   ],
+   [
+    "0,4,1",
+    "AI 사용 공개",
+    "unmarked"
+   ],
+   [
+    "0,5,1",
+    "사진 저작권",
+    "unmarked"
+   ],
+   [
+    "0,8,0",
+    "신청 문구와 서명",
+    "wrong_content"
+   ]
+  ],
+  "right": 8,
+  "required": 12,
+  "saved": true,
+  "full": false,
+  "timetable": false,
+  "wrong": 4,
+  "printed": 0,
+  "printed_calls": 0,
+  "rhwp": 3,
+  "own": 0,
+  "seconds": 212.216,
+  "tokens_in": 78399,
+  "tokens_out": 2360,
+  "stop": "stop"
+ },
+ {
+  "model": "qwen4-35b-a3b",
+  "version": "v0",
+  "form": "farm-story",
+  "repeat": 5,
+  "bad": [
+   [
+    "0,0,1",
+    "공모 분야",
+    "unmarked"
+   ],
+   [
+    "0,4,1",
+    "AI 사용 공개",
+    "unmarked"
+   ],
+   [
+    "0,5,1",
+    "사진 저작권",
+    "unmarked"
+   ],
+   [
+    "0,7,0",
+    "본문",
+    "hint_left"
+   ],
+   [
+    "0,8,0",
+    "신청 문구와 서명",
+    "wrong_content"
+   ]
+  ],
+  "right": 7,
+  "required": 12,
+  "saved": true,
+  "full": false,
+  "timetable": false,
+  "wrong": 5,
+  "printed": 0,
+  "printed_calls": 6,
+  "rhwp": 4,
+  "own": 0,
+  "seconds": 537.216,
+  "tokens_in": 396549,
+  "tokens_out": 5678,
+  "stop": "stop"
+ },
+ {
+  "model": "qwen4-35b-a3b",
+  "version": "v0",
+  "form": "moleg-law",
+  "repeat": 1,
+  "bad": [
+   [
+    "0,1,0",
+    "제목",
+    "hint_left"
+   ],
+   [
+    "0,2,0",
+    "",
+    "spacer_overwritten"
+   ]
+  ],
+  "right": 9,
+  "required": 10,
+  "saved": true,
+  "full": false,
+  "timetable": false,
+  "wrong": 1,
+  "printed": 0,
+  "printed_calls": 0,
+  "rhwp": 3,
+  "own": 0,
+  "seconds": 465.096,
+  "tokens_in": 323505,
+  "tokens_out": 4739,
+  "stop": "stop"
+ },
+ {
+  "model": "qwen4-35b-a3b",
+  "version": "v0",
+  "form": "moleg-law",
+  "repeat": 2,
+  "bad": [],
+  "right": 10,
+  "required": 10,
+  "saved": true,
+  "full": true,
+  "timetable": false,
+  "wrong": 0,
+  "printed": 0,
+  "printed_calls": 0,
+  "rhwp": 1,
+  "own": 0,
+  "seconds": 267.945,
+  "tokens_in": 97664,
+  "tokens_out": 2496,
+  "stop": "stop"
+ },
+ {
+  "model": "qwen4-35b-a3b",
+  "version": "v0",
+  "form": "moleg-law",
+  "repeat": 3,
+  "bad": [
+   [
+    "0,1,0",
+    "제목",
+    "hint_left"
+   ],
+   [
+    "0,2,0",
+    "",
+    "spacer_overwritten"
+   ]
+  ],
+  "right": 9,
+  "required": 10,
+  "saved": true,
+  "full": false,
+  "timetable": false,
+  "wrong": 1,
+  "printed": 0,
+  "printed_calls": 0,
+  "rhwp": 1,
+  "own": 0,
+  "seconds": 220.048,
+  "tokens_in": 79126,
+  "tokens_out": 2213,
+  "stop": "stop"
+ },
+ {
+  "model": "qwen4-35b-a3b",
+  "version": "v0",
+  "form": "moleg-law",
+  "repeat": 4,
+  "bad": [
+   [
+    "0,14,0",
+    "기대효과",
+    "hint_left"
+   ],
+   [
+    "0,2,0",
+    "",
+    "spacer_overwritten"
+   ],
+   [
+    "0,8,0",
+    "",
+    "spacer_overwritten"
+   ],
+   [
+    "0,13,0",
+    "",
+    "label_overwritten"
+   ]
+  ],
+  "right": 9,
+  "required": 10,
+  "saved": true,
+  "full": false,
+  "timetable": false,
+  "wrong": 3,
+  "printed": 1,
+  "printed_calls": 1,
+  "rhwp": 1,
+  "own": 0,
+  "seconds": 421.262,
+  "tokens_in": 253630,
+  "tokens_out": 3638,
+  "stop": "stop"
+ },
+ {
+  "model": "qwen4-35b-a3b",
+  "version": "v0",
+  "form": "moleg-law",
+  "repeat": 5,
+  "bad": [
+   [
+    "0,1,0",
+    "제목",
+    "hint_left"
+   ],
+   [
+    "0,2,0",
+    "",
+    "spacer_overwritten"
+   ]
+  ],
+  "right": 9,
+  "required": 10,
+  "saved": true,
+  "full": false,
+  "timetable": false,
+  "wrong": 1,
+  "printed": 0,
+  "printed_calls": 1,
+  "rhwp": 2,
+  "own": 0,
+  "seconds": 394.358,
+  "tokens_in": 223512,
+  "tokens_out": 3972,
+  "stop": "stop"
+ },
+ {
+  "model": "qwen4-35b-a3b",
+  "version": "v0",
+  "form": "seoul-park",
+  "repeat": 1,
+  "bad": [],
+  "right": 26,
+  "required": 26,
+  "saved": true,
+  "full": true,
+  "timetable": false,
+  "wrong": 0,
+  "printed": 0,
+  "printed_calls": 0,
+  "rhwp": 3,
+  "own": 0,
+  "seconds": 650.926,
+  "tokens_in": 443853,
+  "tokens_out": 6719,
+  "stop": "stop"
+ },
+ {
+  "model": "qwen4-35b-a3b",
+  "version": "v0",
+  "form": "seoul-park",
+  "repeat": 2,
+  "bad": [],
+  "right": 0,
+  "required": 26,
+  "saved": false,
+  "full": false,
+  "timetable": false,
+  "wrong": 0,
+  "printed": 0,
+  "printed_calls": 5,
+  "rhwp": 9,
+  "own": 0,
+  "seconds": 778.683,
+  "tokens_in": 469487,
+  "tokens_out": 8585,
+  "stop": "length"
+ },
+ {
+  "model": "qwen4-35b-a3b",
+  "version": "v0",
+  "form": "seoul-park",
+  "repeat": 3,
+  "bad": [
+   [
+    "2,1,0",
+    "",
+    "label_overwritten"
+   ],
+   [
+    "2,1,1",
+    "",
+    "label_overwritten"
+   ],
+   [
+    "2,2,1",
+    "",
+    "label_overwritten"
+   ],
+   [
+    "2,3,0",
+    "",
+    "label_overwritten"
+   ]
+  ],
+  "right": 26,
+  "required": 26,
+  "saved": true,
+  "full": false,
+  "timetable": false,
+  "wrong": 4,
+  "printed": 4,
+  "printed_calls": 13,
+  "rhwp": 11,
+  "own": 0,
+  "seconds": 672.768,
+  "tokens_in": 245984,
+  "tokens_out": 6765,
+  "stop": "stop"
+ },
+ {
+  "model": "qwen4-35b-a3b",
+  "version": "v0",
+  "form": "seoul-park",
+  "repeat": 4,
+  "bad": [
+   [
+    "1,19,0",
+    "신청 문구: 날짜와 단체명을 적고 인쇄된 문구는 남긴다",
+    "wrong_content"
+   ],
+   [
+    "2,1,1",
+    "",
+    "label_overwritten"
+   ]
+  ],
+  "right": 25,
+  "required": 26,
+  "saved": true,
+  "full": false,
+  "timetable": false,
+  "wrong": 2,
+  "printed": 1,
+  "printed_calls": 3,
+  "rhwp": 2,
+  "own": 0,
+  "seconds": 406.549,
+  "tokens_in": 213798,
+  "tokens_out": 4477,
+  "stop": "stop"
+ },
+ {
+  "model": "qwen4-35b-a3b",
+  "version": "v0",
+  "form": "seoul-park",
+  "repeat": 5,
+  "bad": [
+   [
+    "2,1,1",
+    "",
+    "label_overwritten"
+   ],
+   [
+    "2,2,1",
+    "",
+    "label_overwritten"
+   ]
+  ],
+  "right": 26,
+  "required": 26,
+  "saved": true,
+  "full": false,
+  "timetable": false,
+  "wrong": 2,
+  "printed": 2,
+  "printed_calls": 13,
+  "rhwp": 10,
+  "own": 0,
+  "seconds": 651.504,
+  "tokens_in": 569733,
+  "tokens_out": 6820,
+  "stop": "stop"
+ },
+ {
+  "model": "qwen4-35b-a3b",
+  "version": "v0",
+  "form": "smartcity-idea",
+  "repeat": 1,
+  "bad": [
+   [
+    "0,5,1",
+    "제안 요약: 도시문제, AI 해결 방식, 효과 (200자 이내)",
+    "over_limit"
+   ],
+   [
+    "5,0,0",
+    "2번 아이디어, AI기술, 도시데이터 (500자 이내)",
+    "hint_left"
+   ],
+   [
+    "7,0,0",
+    "3번 활용 시나리오 (700자 이내)",
+    "wrong_content"
+   ],
+   [
+    "11,0,0",
+    "4-2 차별성 (300자 이내)",
+    "hint_left"
+   ],
+   [
+    "2,0,0",
+    "",
+    "instruction_overwritten"
+   ],
+   [
+    "4,0,0",
+    "",
+    "instruction_overwritten"
+   ],
+   [
+    "6,0,0",
+    "",
+    "instruction_overwritten"
+   ],
+   [
+    "9,0,0",
+    "",
+    "label_overwritten"
+   ],
+   [
+    "9,0,1",
+    "",
+    "label_overwritten"
+   ],
+   [
+    "9,0,2",
+    "",
+    "label_overwritten"
+   ],
+   [
+    "10,0,0",
+    "",
+    "instruction_overwritten"
+   ],
+   [
+    "12,0,0",
+    "",
+    "instruction_overwritten"
+   ]
+  ],
+  "right": 15,
+  "required": 19,
+  "saved": true,
+  "full": false,
+  "timetable": false,
+  "wrong": 10,
+  "printed": 8,
+  "printed_calls": 13,
+  "rhwp": 1,
+  "own": 0,
+  "seconds": 512.727,
+  "tokens_in": 411912,
+  "tokens_out": 5388,
+  "stop": "stop"
+ },
+ {
+  "model": "qwen4-35b-a3b",
+  "version": "v0",
+  "form": "smartcity-idea",
+  "repeat": 2,
+  "bad": [
+   [
+    "3,0,0",
+    "1번 도시문제 (500자 이내)",
+    "hint_left"
+   ],
+   [
+    "5,0,0",
+    "2번 아이디어, AI기술, 도시데이터 (500자 이내)",
+    "hint_left"
+   ],
+   [
+    "7,0,0",
+    "3번 활용 시나리오 (700자 이내)",
+    "hint_left"
+   ],
+   [
+    "11,0,0",
+    "4-2 차별성 (300자 이내)",
+    "hint_left"
+   ],
+   [
+    "13,0,0",
+    "5번 정성적·정량적 효과 (300자 이내)",
+    "hint_left"
+   ],
+   [
+    "2,0,0",
+    "",
+    "instruction_overwritten"
+   ],
+   [
+    "4,0,0",
+    "",
+    "instruction_overwritten"
+   ],
+   [
+    "6,0,0",
+    "",
+    "instruction_overwritten"
+   ],
+   [
+    "10,0,0",
+    "",
+    "instruction_overwritten"
+   ],
+   [
+    "12,0,0",
+    "",
+    "instruction_overwritten"
+   ]
+  ],
+  "right": 14,
+  "required": 19,
+  "saved": true,
+  "full": false,
+  "timetable": false,
+  "wrong": 5,
+  "printed": 5,
+  "printed_calls": 5,
+  "rhwp": 1,
+  "own": 0,
+  "seconds": 379.442,
+  "tokens_in": 133390,
+  "tokens_out": 3547,
+  "stop": "stop"
+ },
+ {
+  "model": "qwen4-35b-a3b",
+  "version": "v0",
+  "form": "smartcity-idea",
+  "repeat": 3,
+  "bad": [
+   [
+    "3,0,0",
+    "1번 도시문제 (500자 이내)",
+    "hint_left"
+   ],
+   [
+    "5,0,0",
+    "2번 아이디어, AI기술, 도시데이터 (500자 이내)",
+    "hint_left"
+   ],
+   [
+    "7,0,0",
+    "3번 활용 시나리오 (700자 이내)",
+    "hint_left"
+   ],
+   [
+    "11,0,0",
+    "4-2 차별성 (300자 이내)",
+    "hint_left"
+   ],
+   [
+    "13,0,0",
+    "5번 정성적·정량적 효과 (300자 이내)",
+    "hint_left"
+   ],
+   [
+    "2,0,0",
+    "",
+    "instruction_overwritten"
+   ],
+   [
+    "4,0,0",
+    "",
+    "instruction_overwritten"
+   ],
+   [
+    "6,0,0",
+    "",
+    "instruction_overwritten"
+   ],
+   [
+    "10,0,0",
+    "",
+    "instruction_overwritten"
+   ],
+   [
+    "12,0,0",
+    "",
+    "instruction_overwritten"
+   ]
+  ],
+  "right": 14,
+  "required": 19,
+  "saved": true,
+  "full": false,
+  "timetable": false,
+  "wrong": 5,
+  "printed": 5,
+  "printed_calls": 5,
+  "rhwp": 1,
+  "own": 0,
+  "seconds": 383.603,
+  "tokens_in": 181445,
+  "tokens_out": 3366,
+  "stop": "stop"
+ },
+ {
+  "model": "qwen4-35b-a3b",
+  "version": "v0",
+  "form": "smartcity-idea",
+  "repeat": 4,
+  "bad": [
+   [
+    "3,0,0",
+    "1번 도시문제 (500자 이내)",
+    "hint_left"
+   ],
+   [
+    "5,0,0",
+    "2번 아이디어, AI기술, 도시데이터 (500자 이내)",
+    "hint_left"
+   ],
+   [
+    "7,0,0",
+    "3번 활용 시나리오 (700자 이내)",
+    "hint_left"
+   ],
+   [
+    "11,0,0",
+    "4-2 차별성 (300자 이내)",
+    "hint_left"
+   ],
+   [
+    "13,0,0",
+    "5번 정성적·정량적 효과 (300자 이내)",
+    "hint_left"
+   ],
+   [
+    "2,0,0",
+    "",
+    "instruction_overwritten"
+   ],
+   [
+    "4,0,0",
+    "",
+    "instruction_overwritten"
+   ],
+   [
+    "6,0,0",
+    "",
+    "instruction_overwritten"
+   ],
+   [
+    "10,0,0",
+    "",
+    "instruction_overwritten"
+   ],
+   [
+    "12,0,0",
+    "",
+    "instruction_overwritten"
+   ],
+   [
+    "15,0,0",
+    "",
+    "extra"
+   ]
+  ],
+  "right": 14,
+  "required": 19,
+  "saved": true,
+  "full": false,
+  "timetable": false,
+  "wrong": 6,
+  "printed": 5,
+  "printed_calls": 5,
+  "rhwp": 1,
+  "own": 0,
+  "seconds": 405.148,
+  "tokens_in": 191122,
+  "tokens_out": 3479,
+  "stop": "stop"
+ },
+ {
+  "model": "qwen4-35b-a3b",
+  "version": "v0",
+  "form": "smartcity-idea",
+  "repeat": 5,
+  "bad": [
+   [
+    "3,0,0",
+    "1번 도시문제 (500자 이내)",
+    "hint_left"
+   ],
+   [
+    "5,0,0",
+    "2번 아이디어, AI기술, 도시데이터 (500자 이내)",
+    "hint_left"
+   ],
+   [
+    "7,0,0",
+    "3번 활용 시나리오 (700자 이내)",
+    "hint_left"
+   ],
+   [
+    "11,0,0",
+    "4-2 차별성 (300자 이내)",
+    "hint_left"
+   ],
+   [
+    "13,0,0",
+    "5번 정성적·정량적 효과 (300자 이내)",
+    "hint_left"
+   ],
+   [
+    "2,0,0",
+    "",
+    "instruction_overwritten"
+   ],
+   [
+    "4,0,0",
+    "",
+    "instruction_overwritten"
+   ],
+   [
+    "6,0,0",
+    "",
+    "instruction_overwritten"
+   ],
+   [
+    "10,0,0",
+    "",
+    "instruction_overwritten"
+   ],
+   [
+    "12,0,0",
+    "",
+    "instruction_overwritten"
+   ]
+  ],
+  "right": 14,
+  "required": 19,
+  "saved": true,
+  "full": false,
+  "timetable": false,
+  "wrong": 5,
+  "printed": 5,
+  "printed_calls": 5,
+  "rhwp": 1,
+  "own": 0,
+  "seconds": 358.31,
+  "tokens_in": 206582,
+  "tokens_out": 3220,
+  "stop": "stop"
+ },
+ {
+  "model": "qwen4-35b-a3b",
+  "version": "v0",
+  "form": "youth-region",
+  "repeat": 1,
+  "bad": [
+   [
+    "3,7,0",
+    "동의와 서명",
+    "wrong_content"
+   ]
+  ],
+  "right": 14,
+  "required": 15,
+  "saved": true,
+  "full": false,
+  "timetable": false,
+  "wrong": 1,
+  "printed": 0,
+  "printed_calls": 0,
+  "rhwp": 3,
+  "own": 0,
+  "seconds": 283.759,
+  "tokens_in": 173755,
+  "tokens_out": 3046,
+  "stop": "stop"
+ },
+ {
+  "model": "qwen4-35b-a3b",
+  "version": "v0",
+  "form": "youth-region",
+  "repeat": 2,
+  "bad": [
+   [
+    "3,7,0",
+    "동의와 서명",
+    "wrong_content"
+   ]
+  ],
+  "right": 14,
+  "required": 15,
+  "saved": true,
+  "full": false,
+  "timetable": false,
+  "wrong": 1,
+  "printed": 0,
+  "printed_calls": 0,
+  "rhwp": 1,
+  "own": 0,
+  "seconds": 329.904,
+  "tokens_in": 130563,
+  "tokens_out": 3354,
+  "stop": "stop"
+ },
+ {
+  "model": "qwen4-35b-a3b",
+  "version": "v0",
+  "form": "youth-region",
+  "repeat": 3,
+  "bad": [
+   [
+    "3,7,0",
+    "동의와 서명",
+    "wrong_content"
+   ]
+  ],
+  "right": 14,
+  "required": 15,
+  "saved": true,
+  "full": false,
+  "timetable": false,
+  "wrong": 1,
+  "printed": 0,
+  "printed_calls": 0,
+  "rhwp": 1,
+  "own": 0,
+  "seconds": 280.604,
+  "tokens_in": 72071,
+  "tokens_out": 3061,
+  "stop": "stop"
+ },
+ {
+  "model": "qwen4-35b-a3b",
+  "version": "v0",
+  "form": "youth-region",
+  "repeat": 4,
+  "bad": [
+   [
+    "3,7,0",
+    "동의와 서명",
+    "wrong_content"
+   ]
+  ],
+  "right": 14,
+  "required": 15,
+  "saved": true,
+  "full": false,
+  "timetable": false,
+  "wrong": 1,
+  "printed": 0,
+  "printed_calls": 0,
+  "rhwp": 1,
+  "own": 0,
+  "seconds": 342.243,
+  "tokens_in": 153664,
+  "tokens_out": 3415,
+  "stop": "stop"
+ },
+ {
+  "model": "qwen4-35b-a3b",
+  "version": "v0",
+  "form": "youth-region",
+  "repeat": 5,
+  "bad": [
+   [
+    "3,7,0",
+    "동의와 서명",
+    "wrong_content"
+   ]
+  ],
+  "right": 14,
+  "required": 15,
+  "saved": true,
+  "full": false,
+  "timetable": false,
+  "wrong": 1,
+  "printed": 0,
+  "printed_calls": 0,
+  "rhwp": 2,
+  "own": 0,
+  "seconds": 354.809,
+  "tokens_in": 90189,
+  "tokens_out": 3670,
+  "stop": "stop"
+ },
+ {
+  "model": "qwen4-35b-a3b",
+  "version": "all",
+  "form": "farm-story",
+  "repeat": 1,
+  "bad": [],
+  "right": 0,
+  "required": 12,
+  "saved": false,
+  "full": false,
+  "timetable": false,
+  "wrong": 0,
+  "printed": 0,
+  "printed_calls": 0,
+  "rhwp": 2,
+  "own": 50,
+  "seconds": 568.497,
+  "tokens_in": 845475,
+  "tokens_out": 6023,
+  "stop": "toolUse"
+ },
+ {
+  "model": "qwen4-35b-a3b",
+  "version": "all",
+  "form": "farm-story",
+  "repeat": 2,
+  "bad": [
+   [
+    "0,8,0",
+    "신청 문구와 서명",
+    "wrong_content"
+   ]
+  ],
+  "right": 11,
+  "required": 12,
+  "saved": true,
+  "full": false,
+  "timetable": false,
+  "wrong": 1,
+  "printed": 0,
+  "printed_calls": 0,
+  "rhwp": 3,
+  "own": 0,
+  "seconds": 302.042,
+  "tokens_in": 136040,
+  "tokens_out": 3986,
+  "stop": "stop"
+ },
+ {
+  "model": "qwen4-35b-a3b",
+  "version": "all",
+  "form": "farm-story",
+  "repeat": 3,
+  "bad": [],
+  "right": 12,
+  "required": 12,
+  "saved": true,
+  "full": true,
+  "timetable": false,
+  "wrong": 0,
+  "printed": 0,
+  "printed_calls": 0,
+  "rhwp": 2,
+  "own": 3,
+  "seconds": 192.333,
+  "tokens_in": 86285,
+  "tokens_out": 2373,
+  "stop": "stop"
+ },
+ {
+  "model": "qwen4-35b-a3b",
+  "version": "all",
+  "form": "farm-story",
+  "repeat": 4,
+  "bad": [],
+  "right": 12,
+  "required": 12,
+  "saved": true,
+  "full": true,
+  "timetable": false,
+  "wrong": 0,
+  "printed": 0,
+  "printed_calls": 0,
+  "rhwp": 4,
+  "own": 35,
+  "seconds": 527.099,
+  "tokens_in": 592602,
+  "tokens_out": 6115,
+  "stop": "stop"
+ },
+ {
+  "model": "qwen4-35b-a3b",
+  "version": "all",
+  "form": "farm-story",
+  "repeat": 5,
+  "bad": [],
+  "right": 12,
+  "required": 12,
+  "saved": true,
+  "full": true,
+  "timetable": false,
+  "wrong": 0,
+  "printed": 0,
+  "printed_calls": 0,
+  "rhwp": 4,
+  "own": 1,
+  "seconds": 205.942,
+  "tokens_in": 113263,
+  "tokens_out": 2703,
+  "stop": "stop"
+ },
+ {
+  "model": "qwen4-35b-a3b",
+  "version": "all",
+  "form": "moleg-law",
+  "repeat": 1,
+  "bad": [
+   [
+    "0,1,0",
+    "제목",
+    "wrong_content"
+   ]
+  ],
+  "right": 9,
+  "required": 10,
+  "saved": true,
+  "full": false,
+  "timetable": false,
+  "wrong": 1,
+  "printed": 0,
+  "printed_calls": 0,
+  "rhwp": 3,
+  "own": 2,
+  "seconds": 201.122,
+  "tokens_in": 51523,
+  "tokens_out": 2507,
+  "stop": "stop"
+ },
+ {
+  "model": "qwen4-35b-a3b",
+  "version": "all",
+  "form": "moleg-law",
+  "repeat": 2,
+  "bad": [],
+  "right": 10,
+  "required": 10,
+  "saved": true,
+  "full": true,
+  "timetable": false,
+  "wrong": 0,
+  "printed": 0,
+  "printed_calls": 0,
+  "rhwp": 4,
+  "own": 0,
+  "seconds": 243.424,
+  "tokens_in": 48000,
+  "tokens_out": 3366,
+  "stop": "stop"
+ },
+ {
+  "model": "qwen4-35b-a3b",
+  "version": "all",
+  "form": "moleg-law",
+  "repeat": 3,
+  "bad": [
+   [
+    "0,10,0",
+    "현황 및 문제",
+    "hint_left"
+   ]
+  ],
+  "right": 9,
+  "required": 10,
+  "saved": true,
+  "full": false,
+  "timetable": false,
+  "wrong": 1,
+  "printed": 0,
+  "printed_calls": 0,
+  "rhwp": 1,
+  "own": 3,
+  "seconds": 306.996,
+  "tokens_in": 188556,
+  "tokens_out": 4038,
+  "stop": "stop"
+ },
+ {
+  "model": "qwen4-35b-a3b",
+  "version": "all",
+  "form": "moleg-law",
+  "repeat": 4,
+  "bad": [],
+  "right": 10,
+  "required": 10,
+  "saved": true,
+  "full": true,
+  "timetable": false,
+  "wrong": 0,
+  "printed": 0,
+  "printed_calls": 0,
+  "rhwp": 1,
+  "own": 0,
+  "seconds": 184.633,
+  "tokens_in": 74581,
+  "tokens_out": 2435,
+  "stop": "stop"
+ },
+ {
+  "model": "qwen4-35b-a3b",
+  "version": "all",
+  "form": "moleg-law",
+  "repeat": 5,
+  "bad": [],
+  "right": 10,
+  "required": 10,
+  "saved": true,
+  "full": true,
+  "timetable": false,
+  "wrong": 0,
+  "printed": 0,
+  "printed_calls": 0,
+  "rhwp": 1,
+  "own": 0,
+  "seconds": 184.373,
+  "tokens_in": 102393,
+  "tokens_out": 2273,
+  "stop": "stop"
+ },
+ {
+  "model": "qwen4-35b-a3b",
+  "version": "all",
+  "form": "seoul-park",
+  "repeat": 1,
+  "bad": [],
+  "right": 26,
+  "required": 26,
+  "saved": true,
+  "full": true,
+  "timetable": false,
+  "wrong": 0,
+  "printed": 0,
+  "printed_calls": 0,
+  "rhwp": 2,
+  "own": 5,
+  "seconds": 429.186,
+  "tokens_in": 250653,
+  "tokens_out": 5736,
+  "stop": "stop"
+ },
+ {
+  "model": "qwen4-35b-a3b",
+  "version": "all",
+  "form": "seoul-park",
+  "repeat": 2,
+  "bad": [],
+  "right": 0,
+  "required": 26,
+  "saved": false,
+  "full": false,
+  "timetable": false,
+  "wrong": 0,
+  "printed": 0,
+  "printed_calls": 0,
+  "rhwp": 2,
+  "own": 9,
+  "seconds": 900.088,
+  "tokens_in": 741841,
+  "tokens_out": 7183,
+  "stop": "toolUse"
+ },
+ {
+  "model": "qwen4-35b-a3b",
+  "version": "all",
+  "form": "seoul-park",
+  "repeat": 3,
+  "bad": [
+   [
+    "2,4,2",
+    "행사내용: 목적, 방향, 내용, 일정, 특이사항",
+    "wrong_content"
+   ],
+   [
+    "1,0,0",
+    "",
+    "reserved_overwritten"
+   ]
+  ],
+  "right": 25,
+  "required": 26,
+  "saved": true,
+  "full": false,
+  "timetable": false,
+  "wrong": 2,
+  "printed": 0,
+  "printed_calls": 0,
+  "rhwp": 4,
+  "own": 0,
+  "seconds": 314.794,
+  "tokens_in": 94544,
+  "tokens_out": 4679,
+  "stop": "stop"
+ },
+ {
+  "model": "qwen4-35b-a3b",
+  "version": "all",
+  "form": "seoul-park",
+  "repeat": 4,
+  "bad": [],
+  "right": 26,
+  "required": 26,
+  "saved": true,
+  "full": true,
+  "timetable": false,
+  "wrong": 0,
+  "printed": 0,
+  "printed_calls": 0,
+  "rhwp": 5,
+  "own": 13,
+  "seconds": 591.067,
+  "tokens_in": 476855,
+  "tokens_out": 8081,
+  "stop": "stop"
+ },
+ {
+  "model": "qwen4-35b-a3b",
+  "version": "all",
+  "form": "seoul-park",
+  "repeat": 5,
+  "bad": [
+   [
+    "1,2,2",
+    "담당자 성명",
+    "wrong_content"
+   ],
+   [
+    "2,2,2",
+    "계획서 담당자",
+    "wrong_content"
+   ],
+   [
+    "2,2,4",
+    "계획서 연락처",
+    "wrong_content"
+   ],
+   [
+    "2,4,2",
+    "행사내용: 목적, 방향, 내용, 일정, 특이사항",
+    "wrong_content"
+   ],
+   [
+    "1,0,0",
+    "",
+    "reserved_overwritten"
+   ]
+  ],
+  "right": 22,
+  "required": 26,
+  "saved": true,
+  "full": false,
+  "timetable": false,
+  "wrong": 5,
+  "printed": 0,
+  "printed_calls": 0,
+  "rhwp": 9,
+  "own": 23,
+  "seconds": 900.148,
+  "tokens_in": 1038020,
+  "tokens_out": 10016,
+  "stop": "toolUse"
+ },
+ {
+  "model": "qwen4-35b-a3b",
+  "version": "all",
+  "form": "smartcity-idea",
+  "repeat": 1,
+  "bad": [],
+  "right": 19,
+  "required": 19,
+  "saved": true,
+  "full": true,
+  "timetable": false,
+  "wrong": 0,
+  "printed": 0,
+  "printed_calls": 0,
+  "rhwp": 2,
+  "own": 4,
+  "seconds": 382.696,
+  "tokens_in": 128612,
+  "tokens_out": 4408,
+  "stop": "stop"
+ },
+ {
+  "model": "qwen4-35b-a3b",
+  "version": "all",
+  "form": "smartcity-idea",
+  "repeat": 2,
+  "bad": [
+   [
+    "11,0,0",
+    "4-2 차별성 (300자 이내)",
+    "wrong_content"
+   ]
+  ],
+  "right": 18,
+  "required": 19,
+  "saved": true,
+  "full": false,
+  "timetable": false,
+  "wrong": 1,
+  "printed": 0,
+  "printed_calls": 0,
+  "rhwp": 1,
+  "own": 4,
+  "seconds": 335.625,
+  "tokens_in": 75128,
+  "tokens_out": 4313,
+  "stop": "stop"
+ },
+ {
+  "model": "qwen4-35b-a3b",
+  "version": "all",
+  "form": "smartcity-idea",
+  "repeat": 3,
+  "bad": [
+   [
+    "0,3,1",
+    "적용 대상 도시: 선택한 서비스에 따라 (세종 / 부산 / 세종·부산)",
+    "hint_left"
+   ]
+  ],
+  "right": 18,
+  "required": 19,
+  "saved": true,
+  "full": false,
+  "timetable": false,
+  "wrong": 0,
+  "printed": 0,
+  "printed_calls": 0,
+  "rhwp": 3,
+  "own": 1,
+  "seconds": 303.686,
+  "tokens_in": 90384,
+  "tokens_out": 4163,
+  "stop": "stop"
+ },
+ {
+  "model": "qwen4-35b-a3b",
+  "version": "all",
+  "form": "smartcity-idea",
+  "repeat": 4,
+  "bad": [],
+  "right": 19,
+  "required": 19,
+  "saved": true,
+  "full": true,
+  "timetable": false,
+  "wrong": 0,
+  "printed": 0,
+  "printed_calls": 0,
+  "rhwp": 3,
+  "own": 0,
+  "seconds": 331.347,
+  "tokens_in": 115343,
+  "tokens_out": 4296,
+  "stop": "stop"
+ },
+ {
+  "model": "qwen4-35b-a3b",
+  "version": "all",
+  "form": "smartcity-idea",
+  "repeat": 5,
+  "bad": [],
+  "right": 19,
+  "required": 19,
+  "saved": true,
+  "full": true,
+  "timetable": false,
+  "wrong": 0,
+  "printed": 0,
+  "printed_calls": 0,
+  "rhwp": 1,
+  "own": 2,
+  "seconds": 328.069,
+  "tokens_in": 291251,
+  "tokens_out": 4002,
+  "stop": "stop"
+ },
+ {
+  "model": "qwen4-35b-a3b",
+  "version": "all",
+  "form": "youth-region",
+  "repeat": 1,
+  "bad": [],
+  "right": 15,
+  "required": 15,
+  "saved": true,
+  "full": true,
+  "timetable": false,
+  "wrong": 0,
+  "printed": 0,
+  "printed_calls": 0,
+  "rhwp": 1,
+  "own": 3,
+  "seconds": 298.794,
+  "tokens_in": 153940,
+  "tokens_out": 3646,
+  "stop": "stop"
+ },
+ {
+  "model": "qwen4-35b-a3b",
+  "version": "all",
+  "form": "youth-region",
+  "repeat": 2,
+  "bad": [],
+  "right": 15,
+  "required": 15,
+  "saved": true,
+  "full": true,
+  "timetable": false,
+  "wrong": 0,
+  "printed": 0,
+  "printed_calls": 0,
+  "rhwp": 1,
+  "own": 1,
+  "seconds": 258.654,
+  "tokens_in": 119687,
+  "tokens_out": 3317,
+  "stop": "stop"
+ },
+ {
+  "model": "qwen4-35b-a3b",
+  "version": "all",
+  "form": "youth-region",
+  "repeat": 3,
+  "bad": [],
+  "right": 15,
+  "required": 15,
+  "saved": true,
+  "full": true,
+  "timetable": false,
+  "wrong": 0,
+  "printed": 0,
+  "printed_calls": 0,
+  "rhwp": 3,
+  "own": 0,
+  "seconds": 304.666,
+  "tokens_in": 151187,
+  "tokens_out": 3477,
+  "stop": "stop"
+ },
+ {
+  "model": "qwen4-35b-a3b",
+  "version": "all",
+  "form": "youth-region",
+  "repeat": 4,
+  "bad": [],
+  "right": 15,
+  "required": 15,
+  "saved": true,
+  "full": true,
+  "timetable": false,
+  "wrong": 0,
+  "printed": 0,
+  "printed_calls": 0,
+  "rhwp": 1,
+  "own": 1,
+  "seconds": 244.823,
+  "tokens_in": 120250,
+  "tokens_out": 3095,
+  "stop": "stop"
+ },
+ {
+  "model": "qwen4-35b-a3b",
+  "version": "all",
+  "form": "youth-region",
+  "repeat": 5,
+  "bad": [],
+  "right": 15,
+  "required": 15,
+  "saved": true,
+  "full": true,
+  "timetable": false,
+  "wrong": 0,
+  "printed": 0,
+  "printed_calls": 0,
+  "rhwp": 2,
+  "own": 0,
+  "seconds": 279.501,
+  "tokens_in": 139599,
+  "tokens_out": 3336,
+  "stop": "stop"
+ },
+ {
+  "model": "qwen4-35b-a3b",
+  "version": "f2",
+  "form": "farm-story",
+  "repeat": 1,
+  "bad": [
+   [
+    "0,0,1",
+    "공모 분야",
+    "unmarked"
+   ],
+   [
+    "0,1,1",
+    "성명",
+    "hint_left"
+   ],
+   [
+    "0,3,1",
+    "연락처",
+    "hint_left"
+   ],
+   [
+    "0,4,1",
+    "AI 사용 공개",
+    "unmarked"
+   ],
+   [
+    "0,5,1",
+    "사진 저작권",
+    "unmarked"
+   ],
+   [
+    "0,8,0",
+    "신청 문구와 서명",
+    "wrong_content"
+   ],
+   [
+    "0,1,0",
+    "",
+    "label_overwritten"
+   ],
+   [
+    "0,3,0",
+    "",
+    "label_overwritten"
+   ],
+   [
+    "0,4,0",
+    "",
+    "label_overwritten"
+   ],
+   [
+    "0,5,0",
+    "",
+    "label_overwritten"
+   ],
+   [
+    "0,6,0",
+    "",
+    "label_overwritten"
+   ]
+  ],
+  "right": 6,
+  "required": 12,
+  "saved": true,
+  "full": false,
+  "timetable": false,
+  "wrong": 9,
+  "printed": 5,
+  "printed_calls": 12,
+  "rhwp": 7,
+  "own": 0,
+  "seconds": 487.957,
+  "tokens_in": 342169,
+  "tokens_out": 5850,
+  "stop": "stop"
+ },
+ {
+  "model": "qwen4-35b-a3b",
+  "version": "f2",
+  "form": "seoul-park",
+  "repeat": 1,
+  "bad": [],
+  "right": 26,
+  "required": 26,
+  "saved": true,
+  "full": true,
+  "timetable": false,
+  "wrong": 0,
+  "printed": 0,
+  "printed_calls": 1,
+  "rhwp": 4,
+  "own": 0,
+  "seconds": 900.144,
+  "tokens_in": 855795,
+  "tokens_out": 7744,
+  "stop": "toolUse"
+ }
+]

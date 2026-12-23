@@ -1,0 +1,977 @@
+{
+ "note": "Batch d3: Claude Haiku 5.5, 2026-12-23, 16:08 to 16:19 UTC, the same commit and wording as the counted batch d4. The box stopped on the provider's side with 29 runs copied off, so these figures come from the agent spans in Sentry. They are in no table of versions.",
+ "runs": [
+  {
+   "run": "d3-all-claude-haiku-5-5-farm-story-r1",
+   "fixes": "F1,F2,F3,F4B,F5,F7",
+   "right": 12,
+   "required": 12,
+   "wrong_written": 0,
+   "alert": "no",
+   "seconds": 25.9
+  },
+  {
+   "run": "d3-all-claude-haiku-5-5-farm-story-r2",
+   "fixes": "F1,F2,F3,F4B,F5,F7",
+   "right": 12,
+   "required": 12,
+   "wrong_written": 0,
+   "alert": "no",
+   "seconds": 25.5
+  },
+  {
+   "run": "d3-all-claude-haiku-5-5-farm-story-r3",
+   "fixes": "F1,F2,F3,F4B,F5,F7",
+   "right": 12,
+   "required": 12,
+   "wrong_written": 0,
+   "alert": "no",
+   "seconds": 21.7
+  },
+  {
+   "run": "d3-all-claude-haiku-5-5-farm-story-r4",
+   "fixes": "F1,F2,F3,F4B,F5,F7",
+   "right": 8,
+   "required": 12,
+   "wrong_written": 0,
+   "alert": "no",
+   "seconds": 30.1
+  },
+  {
+   "run": "d3-all-claude-haiku-5-5-moleg-law-r1",
+   "fixes": "F1,F2,F3,F4B,F5,F7",
+   "right": 10,
+   "required": 10,
+   "wrong_written": 0,
+   "alert": "no",
+   "seconds": 20.2
+  },
+  {
+   "run": "d3-all-claude-haiku-5-5-moleg-law-r2",
+   "fixes": "F1,F2,F3,F4B,F5,F7",
+   "right": 10,
+   "required": 10,
+   "wrong_written": 0,
+   "alert": "no",
+   "seconds": 21.4
+  },
+  {
+   "run": "d3-all-claude-haiku-5-5-moleg-law-r3",
+   "fixes": "F1,F2,F3,F4B,F5,F7",
+   "right": 10,
+   "required": 10,
+   "wrong_written": 0,
+   "alert": "no",
+   "seconds": 20.5
+  },
+  {
+   "run": "d3-all-claude-haiku-5-5-moleg-law-r4",
+   "fixes": "F1,F2,F3,F4B,F5,F7",
+   "right": 10,
+   "required": 10,
+   "wrong_written": 0,
+   "alert": "no",
+   "seconds": 28.9
+  },
+  {
+   "run": "d3-all-claude-haiku-5-5-seoul-park-r1",
+   "fixes": "F1,F2,F3,F4B,F5,F7",
+   "right": 25,
+   "required": 26,
+   "wrong_written": 1,
+   "alert": "no",
+   "seconds": 32.4
+  },
+  {
+   "run": "d3-all-claude-haiku-5-5-seoul-park-r2",
+   "fixes": "F1,F2,F3,F4B,F5,F7",
+   "right": 25,
+   "required": 26,
+   "wrong_written": 1,
+   "alert": "no",
+   "seconds": 36.8
+  },
+  {
+   "run": "d3-all-claude-haiku-5-5-seoul-park-r3",
+   "fixes": "F1,F2,F3,F4B,F5,F7",
+   "right": 25,
+   "required": 26,
+   "wrong_written": 1,
+   "alert": "no",
+   "seconds": 37.8
+  },
+  {
+   "run": "d3-all-claude-haiku-5-5-seoul-park-r4",
+   "fixes": "F1,F2,F3,F4B,F5,F7",
+   "right": 25,
+   "required": 26,
+   "wrong_written": 1,
+   "alert": "no",
+   "seconds": 34.1
+  },
+  {
+   "run": "d3-all-claude-haiku-5-5-seoul-park-r5",
+   "fixes": "F1,F2,F3,F4B,F5,F7",
+   "right": 24,
+   "required": 26,
+   "wrong_written": 1,
+   "alert": "no",
+   "seconds": 33.2
+  },
+  {
+   "run": "d3-all-claude-haiku-5-5-smartcity-idea-r1",
+   "fixes": "F1,F2,F3,F4B,F5,F7",
+   "right": 19,
+   "required": 19,
+   "wrong_written": 2,
+   "alert": "no",
+   "seconds": 47.2
+  },
+  {
+   "run": "d3-all-claude-haiku-5-5-smartcity-idea-r2",
+   "fixes": "F1,F2,F3,F4B,F5,F7",
+   "right": 19,
+   "required": 19,
+   "wrong_written": 1,
+   "alert": "no",
+   "seconds": 47
+  },
+  {
+   "run": "d3-all-claude-haiku-5-5-smartcity-idea-r3",
+   "fixes": "F1,F2,F3,F4B,F5,F7",
+   "right": 19,
+   "required": 19,
+   "wrong_written": 1,
+   "alert": "no",
+   "seconds": 39.4
+  },
+  {
+   "run": "d3-all-claude-haiku-5-5-smartcity-idea-r4",
+   "fixes": "F1,F2,F3,F4B,F5,F7",
+   "right": 18,
+   "required": 19,
+   "wrong_written": 4,
+   "alert": "no",
+   "seconds": 41.9
+  },
+  {
+   "run": "d3-all-claude-haiku-5-5-youth-region-r1",
+   "fixes": "F1,F2,F3,F4B,F5,F7",
+   "right": 15,
+   "required": 15,
+   "wrong_written": 0,
+   "alert": "no",
+   "seconds": 23
+  },
+  {
+   "run": "d3-all-claude-haiku-5-5-youth-region-r2",
+   "fixes": "F1,F2,F3,F4B,F5,F7",
+   "right": 14,
+   "required": 15,
+   "wrong_written": 1,
+   "alert": "no",
+   "seconds": 23.8
+  },
+  {
+   "run": "d3-all-claude-haiku-5-5-youth-region-r3",
+   "fixes": "F1,F2,F3,F4B,F5,F7",
+   "right": 14,
+   "required": 15,
+   "wrong_written": 1,
+   "alert": "no",
+   "seconds": 25.4
+  },
+  {
+   "run": "d3-all-claude-haiku-5-5-youth-region-r4",
+   "fixes": "F1,F2,F3,F4B,F5,F7",
+   "right": 15,
+   "required": 15,
+   "wrong_written": 0,
+   "alert": "no",
+   "seconds": 21.7
+  },
+  {
+   "run": "d3-f1-claude-haiku-5-5-farm-story-r1",
+   "fixes": "F1",
+   "right": 8,
+   "required": 12,
+   "wrong_written": 3,
+   "alert": "no",
+   "seconds": 28.3
+  },
+  {
+   "run": "d3-f1-claude-haiku-5-5-farm-story-r2",
+   "fixes": "F1",
+   "right": 9,
+   "required": 12,
+   "wrong_written": 3,
+   "alert": "no",
+   "seconds": 24.3
+  },
+  {
+   "run": "d3-f1-claude-haiku-5-5-moleg-law-r1",
+   "fixes": "F1",
+   "right": 10,
+   "required": 10,
+   "wrong_written": 0,
+   "alert": "no",
+   "seconds": 20.6
+  },
+  {
+   "run": "d3-f1-claude-haiku-5-5-moleg-law-r2",
+   "fixes": "F1",
+   "right": 10,
+   "required": 10,
+   "wrong_written": 0,
+   "alert": "no",
+   "seconds": 21.5
+  },
+  {
+   "run": "d3-f1-claude-haiku-5-5-seoul-park-r1",
+   "fixes": "F1",
+   "right": 26,
+   "required": 26,
+   "wrong_written": 0,
+   "alert": "no",
+   "seconds": 29.3
+  },
+  {
+   "run": "d3-f1-claude-haiku-5-5-seoul-park-r2",
+   "fixes": "F1",
+   "right": 26,
+   "required": 26,
+   "wrong_written": 0,
+   "alert": "no",
+   "seconds": 27.2
+  },
+  {
+   "run": "d3-f1-claude-haiku-5-5-seoul-park-r3",
+   "fixes": "F1",
+   "right": 25,
+   "required": 26,
+   "wrong_written": 1,
+   "alert": "no",
+   "seconds": 30.9
+  },
+  {
+   "run": "d3-f1-claude-haiku-5-5-smartcity-idea-r1",
+   "fixes": "F1",
+   "right": 19,
+   "required": 19,
+   "wrong_written": 2,
+   "alert": "no",
+   "seconds": 44.8
+  },
+  {
+   "run": "d3-f1-claude-haiku-5-5-smartcity-idea-r2",
+   "fixes": "F1",
+   "right": 19,
+   "required": 19,
+   "wrong_written": 0,
+   "alert": "no",
+   "seconds": 38.7
+  },
+  {
+   "run": "d3-f1-claude-haiku-5-5-youth-region-r1",
+   "fixes": "F1",
+   "right": 15,
+   "required": 15,
+   "wrong_written": 0,
+   "alert": "no",
+   "seconds": 48
+  },
+  {
+   "run": "d3-f1-claude-haiku-5-5-youth-region-r2",
+   "fixes": "F1",
+   "right": 15,
+   "required": 15,
+   "wrong_written": 0,
+   "alert": "no",
+   "seconds": 29.9
+  },
+  {
+   "run": "d3-f2-claude-haiku-5-5-farm-story-r1",
+   "fixes": "F2",
+   "right": 9,
+   "required": 12,
+   "wrong_written": 3,
+   "alert": "no",
+   "seconds": 29
+  },
+  {
+   "run": "d3-f2-claude-haiku-5-5-farm-story-r2",
+   "fixes": "F2",
+   "right": 0,
+   "required": 12,
+   "wrong_written": 0,
+   "alert": "yes",
+   "seconds": 18.7
+  },
+  {
+   "run": "d3-f2-claude-haiku-5-5-moleg-law-r1",
+   "fixes": "F2",
+   "right": 9,
+   "required": 10,
+   "wrong_written": 1,
+   "alert": "no",
+   "seconds": 20.3
+  },
+  {
+   "run": "d3-f2-claude-haiku-5-5-moleg-law-r2",
+   "fixes": "F2",
+   "right": 10,
+   "required": 10,
+   "wrong_written": 0,
+   "alert": "no",
+   "seconds": 22.8
+  },
+  {
+   "run": "d3-f2-claude-haiku-5-5-seoul-park-r1",
+   "fixes": "F2",
+   "right": 24,
+   "required": 26,
+   "wrong_written": 2,
+   "alert": "no",
+   "seconds": 32.3
+  },
+  {
+   "run": "d3-f2-claude-haiku-5-5-seoul-park-r2",
+   "fixes": "F2",
+   "right": 24,
+   "required": 26,
+   "wrong_written": 2,
+   "alert": "yes",
+   "seconds": 43.5
+  },
+  {
+   "run": "d3-f2-claude-haiku-5-5-smartcity-idea-r1",
+   "fixes": "F2",
+   "right": 14,
+   "required": 19,
+   "wrong_written": 14,
+   "alert": "yes",
+   "seconds": 43.7
+  },
+  {
+   "run": "d3-f2-claude-haiku-5-5-smartcity-idea-r2",
+   "fixes": "F2",
+   "right": 13,
+   "required": 19,
+   "wrong_written": 9,
+   "alert": "yes",
+   "seconds": 50.6
+  },
+  {
+   "run": "d3-f2-claude-haiku-5-5-youth-region-r1",
+   "fixes": "F2",
+   "right": 14,
+   "required": 15,
+   "wrong_written": 1,
+   "alert": "no",
+   "seconds": 23.5
+  },
+  {
+   "run": "d3-f2-claude-haiku-5-5-youth-region-r2",
+   "fixes": "F2",
+   "right": 14,
+   "required": 15,
+   "wrong_written": 1,
+   "alert": "no",
+   "seconds": 32.4
+  },
+  {
+   "run": "d3-f3-claude-haiku-5-5-farm-story-r1",
+   "fixes": "F3",
+   "right": 9,
+   "required": 12,
+   "wrong_written": 3,
+   "alert": "no",
+   "seconds": 29.7
+  },
+  {
+   "run": "d3-f3-claude-haiku-5-5-farm-story-r2",
+   "fixes": "F3",
+   "right": 9,
+   "required": 12,
+   "wrong_written": 2,
+   "alert": "no",
+   "seconds": 23.9
+  },
+  {
+   "run": "d3-f3-claude-haiku-5-5-moleg-law-r1",
+   "fixes": "F3",
+   "right": 9,
+   "required": 10,
+   "wrong_written": 1,
+   "alert": "no",
+   "seconds": 23
+  },
+  {
+   "run": "d3-f3-claude-haiku-5-5-moleg-law-r2",
+   "fixes": "F3",
+   "right": 9,
+   "required": 10,
+   "wrong_written": 1,
+   "alert": "no",
+   "seconds": 22.1
+  },
+  {
+   "run": "d3-f3-claude-haiku-5-5-seoul-park-r1",
+   "fixes": "F3",
+   "right": 26,
+   "required": 26,
+   "wrong_written": 0,
+   "alert": "no",
+   "seconds": 30.9
+  },
+  {
+   "run": "d3-f3-claude-haiku-5-5-seoul-park-r2",
+   "fixes": "F3",
+   "right": 26,
+   "required": 26,
+   "wrong_written": 0,
+   "alert": "no",
+   "seconds": 29.3
+  },
+  {
+   "run": "d3-f3-claude-haiku-5-5-smartcity-idea-r1",
+   "fixes": "F3",
+   "right": 14,
+   "required": 19,
+   "wrong_written": 5,
+   "alert": "yes",
+   "seconds": 42
+  },
+  {
+   "run": "d3-f3-claude-haiku-5-5-smartcity-idea-r2",
+   "fixes": "F3",
+   "right": 13,
+   "required": 19,
+   "wrong_written": 9,
+   "alert": "yes",
+   "seconds": 62.7
+  },
+  {
+   "run": "d3-f3-claude-haiku-5-5-youth-region-r1",
+   "fixes": "F3",
+   "right": 14,
+   "required": 15,
+   "wrong_written": 1,
+   "alert": "no",
+   "seconds": 26.3
+  },
+  {
+   "run": "d3-f3-claude-haiku-5-5-youth-region-r2",
+   "fixes": "F3",
+   "right": 14,
+   "required": 15,
+   "wrong_written": 1,
+   "alert": "no",
+   "seconds": 43.5
+  },
+  {
+   "run": "d3-f4-claude-haiku-5-5-farm-story-r1",
+   "fixes": "F4",
+   "right": 8,
+   "required": 12,
+   "wrong_written": 2,
+   "alert": "no",
+   "seconds": 21.9
+  },
+  {
+   "run": "d3-f4-claude-haiku-5-5-farm-story-r2",
+   "fixes": "F4",
+   "right": 0,
+   "required": 12,
+   "wrong_written": 0,
+   "alert": "yes",
+   "seconds": 24.9
+  },
+  {
+   "run": "d3-f4-claude-haiku-5-5-moleg-law-r1",
+   "fixes": "F4",
+   "right": 9,
+   "required": 10,
+   "wrong_written": 1,
+   "alert": "no",
+   "seconds": 24.8
+  },
+  {
+   "run": "d3-f4-claude-haiku-5-5-moleg-law-r2",
+   "fixes": "F4",
+   "right": 9,
+   "required": 10,
+   "wrong_written": 1,
+   "alert": "no",
+   "seconds": 24.9
+  },
+  {
+   "run": "d3-f4-claude-haiku-5-5-seoul-park-r1",
+   "fixes": "F4",
+   "right": 25,
+   "required": 26,
+   "wrong_written": 1,
+   "alert": "no",
+   "seconds": 28.2
+  },
+  {
+   "run": "d3-f4-claude-haiku-5-5-seoul-park-r2",
+   "fixes": "F4",
+   "right": 24,
+   "required": 26,
+   "wrong_written": 2,
+   "alert": "no",
+   "seconds": 31
+  },
+  {
+   "run": "d3-f4-claude-haiku-5-5-seoul-park-r3",
+   "fixes": "F4",
+   "right": 24,
+   "required": 26,
+   "wrong_written": 2,
+   "alert": "no",
+   "seconds": 32.9
+  },
+  {
+   "run": "d3-f4-claude-haiku-5-5-smartcity-idea-r1",
+   "fixes": "F4",
+   "right": 14,
+   "required": 19,
+   "wrong_written": 7,
+   "alert": "yes",
+   "seconds": 35.6
+  },
+  {
+   "run": "d3-f4-claude-haiku-5-5-smartcity-idea-r2",
+   "fixes": "F4",
+   "right": 14,
+   "required": 19,
+   "wrong_written": 5,
+   "alert": "yes",
+   "seconds": 30.6
+  },
+  {
+   "run": "d3-f4-claude-haiku-5-5-smartcity-idea-r3",
+   "fixes": "F4",
+   "right": 13,
+   "required": 19,
+   "wrong_written": 6,
+   "alert": "yes",
+   "seconds": 34.2
+  },
+  {
+   "run": "d3-f4-claude-haiku-5-5-youth-region-r1",
+   "fixes": "F4",
+   "right": 14,
+   "required": 15,
+   "wrong_written": 1,
+   "alert": "no",
+   "seconds": 25.6
+  },
+  {
+   "run": "d3-f4-claude-haiku-5-5-youth-region-r2",
+   "fixes": "F4",
+   "right": 14,
+   "required": 15,
+   "wrong_written": 1,
+   "alert": "no",
+   "seconds": 29.1
+  },
+  {
+   "run": "d3-f4b-claude-haiku-5-5-farm-story-r1",
+   "fixes": "F4B",
+   "right": 11,
+   "required": 12,
+   "wrong_written": 0,
+   "alert": "no",
+   "seconds": 23
+  },
+  {
+   "run": "d3-f4b-claude-haiku-5-5-farm-story-r2",
+   "fixes": "F4B",
+   "right": 12,
+   "required": 12,
+   "wrong_written": 0,
+   "alert": "no",
+   "seconds": 27.6
+  },
+  {
+   "run": "d3-f4b-claude-haiku-5-5-moleg-law-r1",
+   "fixes": "F4B",
+   "right": 9,
+   "required": 10,
+   "wrong_written": 1,
+   "alert": "no",
+   "seconds": 22.1
+  },
+  {
+   "run": "d3-f4b-claude-haiku-5-5-moleg-law-r2",
+   "fixes": "F4B",
+   "right": 9,
+   "required": 10,
+   "wrong_written": 1,
+   "alert": "no",
+   "seconds": 19.1
+  },
+  {
+   "run": "d3-f4b-claude-haiku-5-5-moleg-law-r3",
+   "fixes": "F4B",
+   "right": 9,
+   "required": 10,
+   "wrong_written": 1,
+   "alert": "no",
+   "seconds": 25.6
+  },
+  {
+   "run": "d3-f4b-claude-haiku-5-5-seoul-park-r1",
+   "fixes": "F4B",
+   "right": 25,
+   "required": 26,
+   "wrong_written": 0,
+   "alert": "no",
+   "seconds": 28.8
+  },
+  {
+   "run": "d3-f4b-claude-haiku-5-5-seoul-park-r2",
+   "fixes": "F4B",
+   "right": 24,
+   "required": 26,
+   "wrong_written": 2,
+   "alert": "no",
+   "seconds": 33.2
+  },
+  {
+   "run": "d3-f4b-claude-haiku-5-5-seoul-park-r3",
+   "fixes": "F4B",
+   "right": 26,
+   "required": 26,
+   "wrong_written": 0,
+   "alert": "no",
+   "seconds": 26.2
+  },
+  {
+   "run": "d3-f4b-claude-haiku-5-5-smartcity-idea-r1",
+   "fixes": "F4B",
+   "right": 15,
+   "required": 19,
+   "wrong_written": 5,
+   "alert": "yes",
+   "seconds": 38.9
+  },
+  {
+   "run": "d3-f4b-claude-haiku-5-5-smartcity-idea-r2",
+   "fixes": "F4B",
+   "right": 14,
+   "required": 19,
+   "wrong_written": 8,
+   "alert": "yes",
+   "seconds": 38.4
+  },
+  {
+   "run": "d3-f4b-claude-haiku-5-5-smartcity-idea-r3",
+   "fixes": "F4B",
+   "right": 12,
+   "required": 19,
+   "wrong_written": 7,
+   "alert": "yes",
+   "seconds": 33.6
+  },
+  {
+   "run": "d3-f4b-claude-haiku-5-5-youth-region-r1",
+   "fixes": "F4B",
+   "right": 14,
+   "required": 15,
+   "wrong_written": 1,
+   "alert": "no",
+   "seconds": 21.3
+  },
+  {
+   "run": "d3-f4b-claude-haiku-5-5-youth-region-r2",
+   "fixes": "F4B",
+   "right": 15,
+   "required": 15,
+   "wrong_written": 0,
+   "alert": "no",
+   "seconds": 21.8
+  },
+  {
+   "run": "d3-f5-claude-haiku-5-5-farm-story-r1",
+   "fixes": "F5",
+   "right": 9,
+   "required": 12,
+   "wrong_written": 2,
+   "alert": "no",
+   "seconds": 19.5
+  },
+  {
+   "run": "d3-f5-claude-haiku-5-5-farm-story-r2",
+   "fixes": "F5",
+   "right": 9,
+   "required": 12,
+   "wrong_written": 3,
+   "alert": "no",
+   "seconds": 21.7
+  },
+  {
+   "run": "d3-f5-claude-haiku-5-5-moleg-law-r1",
+   "fixes": "F5",
+   "right": 9,
+   "required": 10,
+   "wrong_written": 1,
+   "alert": "no",
+   "seconds": 31.1
+  },
+  {
+   "run": "d3-f5-claude-haiku-5-5-seoul-park-r1",
+   "fixes": "F5",
+   "right": 23,
+   "required": 26,
+   "wrong_written": 3,
+   "alert": "no",
+   "seconds": 43.3
+  },
+  {
+   "run": "d3-f5-claude-haiku-5-5-seoul-park-r2",
+   "fixes": "F5",
+   "right": 23,
+   "required": 26,
+   "wrong_written": 2,
+   "alert": "no",
+   "seconds": 32.1
+  },
+  {
+   "run": "d3-f5-claude-haiku-5-5-smartcity-idea-r1",
+   "fixes": "F5",
+   "right": 14,
+   "required": 19,
+   "wrong_written": 8,
+   "alert": "yes",
+   "seconds": 47.4
+  },
+  {
+   "run": "d3-f5-claude-haiku-5-5-smartcity-idea-r2",
+   "fixes": "F5",
+   "right": 15,
+   "required": 19,
+   "wrong_written": 9,
+   "alert": "yes",
+   "seconds": 42.8
+  },
+  {
+   "run": "d3-f5-claude-haiku-5-5-youth-region-r1",
+   "fixes": "F5",
+   "right": 15,
+   "required": 15,
+   "wrong_written": 0,
+   "alert": "no",
+   "seconds": 25.9
+  },
+  {
+   "run": "d3-f5-claude-haiku-5-5-youth-region-r2",
+   "fixes": "F5",
+   "right": 15,
+   "required": 15,
+   "wrong_written": 0,
+   "alert": "no",
+   "seconds": 40.2
+  },
+  {
+   "run": "d3-f7-claude-haiku-5-5-farm-story-r1",
+   "fixes": "F7",
+   "right": 8,
+   "required": 12,
+   "wrong_written": 3,
+   "alert": "no",
+   "seconds": 29.1
+  },
+  {
+   "run": "d3-f7-claude-haiku-5-5-farm-story-r2",
+   "fixes": "F7",
+   "right": 8,
+   "required": 12,
+   "wrong_written": 3,
+   "alert": "no",
+   "seconds": 24.3
+  },
+  {
+   "run": "d3-f7-claude-haiku-5-5-moleg-law-r1",
+   "fixes": "F7",
+   "right": 9,
+   "required": 10,
+   "wrong_written": 1,
+   "alert": "no",
+   "seconds": 23.2
+  },
+  {
+   "run": "d3-f7-claude-haiku-5-5-moleg-law-r2",
+   "fixes": "F7",
+   "right": 9,
+   "required": 10,
+   "wrong_written": 1,
+   "alert": "no",
+   "seconds": 24.8
+  },
+  {
+   "run": "d3-f7-claude-haiku-5-5-seoul-park-r1",
+   "fixes": "F7",
+   "right": 25,
+   "required": 26,
+   "wrong_written": 0,
+   "alert": "no",
+   "seconds": 31.4
+  },
+  {
+   "run": "d3-f7-claude-haiku-5-5-seoul-park-r2",
+   "fixes": "F7",
+   "right": 26,
+   "required": 26,
+   "wrong_written": 0,
+   "alert": "no",
+   "seconds": 37.9
+  },
+  {
+   "run": "d3-f7-claude-haiku-5-5-smartcity-idea-r1",
+   "fixes": "F7",
+   "right": 14,
+   "required": 19,
+   "wrong_written": 8,
+   "alert": "yes",
+   "seconds": 38.4
+  },
+  {
+   "run": "d3-f7-claude-haiku-5-5-smartcity-idea-r2",
+   "fixes": "F7",
+   "right": 14,
+   "required": 19,
+   "wrong_written": 5,
+   "alert": "yes",
+   "seconds": 30.1
+  },
+  {
+   "run": "d3-f7-claude-haiku-5-5-youth-region-r1",
+   "fixes": "F7",
+   "right": 13,
+   "required": 15,
+   "wrong_written": 1,
+   "alert": "yes",
+   "seconds": 43
+  },
+  {
+   "run": "d3-f7-claude-haiku-5-5-youth-region-r2",
+   "fixes": "F7",
+   "right": 14,
+   "required": 15,
+   "wrong_written": 1,
+   "alert": "no",
+   "seconds": 30.8
+  },
+  {
+   "run": "d3-v0-claude-haiku-5-5-farm-story-r1",
+   "fixes": "none",
+   "right": 8,
+   "required": 12,
+   "wrong_written": 4,
+   "alert": "no",
+   "seconds": 25.5
+  },
+  {
+   "run": "d3-v0-claude-haiku-5-5-farm-story-r2",
+   "fixes": "none",
+   "right": 9,
+   "required": 12,
+   "wrong_written": 3,
+   "alert": "no",
+   "seconds": 28.5
+  },
+  {
+   "run": "d3-v0-claude-haiku-5-5-moleg-law-r1",
+   "fixes": "none",
+   "right": 9,
+   "required": 10,
+   "wrong_written": 1,
+   "alert": "no",
+   "seconds": 21.6
+  },
+  {
+   "run": "d3-v0-claude-haiku-5-5-moleg-law-r2",
+   "fixes": "none",
+   "right": 8,
+   "required": 10,
+   "wrong_written": 2,
+   "alert": "no",
+   "seconds": 26.5
+  },
+  {
+   "run": "d3-v0-claude-haiku-5-5-seoul-park-r1",
+   "fixes": "none",
+   "right": 25,
+   "required": 26,
+   "wrong_written": 1,
+   "alert": "no",
+   "seconds": 27.8
+  },
+  {
+   "run": "d3-v0-claude-haiku-5-5-seoul-park-r2",
+   "fixes": "none",
+   "right": 25,
+   "required": 26,
+   "wrong_written": 2,
+   "alert": "no",
+   "seconds": 31.5
+  },
+  {
+   "run": "d3-v0-claude-haiku-5-5-seoul-park-r3",
+   "fixes": "none",
+   "right": 0,
+   "required": 26,
+   "wrong_written": 0,
+   "alert": "yes",
+   "seconds": 30.1
+  },
+  {
+   "run": "d3-v0-claude-haiku-5-5-smartcity-idea-r1",
+   "fixes": "none",
+   "right": 14,
+   "required": 19,
+   "wrong_written": 5,
+   "alert": "yes",
+   "seconds": 45.7
+  },
+  {
+   "run": "d3-v0-claude-haiku-5-5-smartcity-idea-r2",
+   "fixes": "none",
+   "right": 14,
+   "required": 19,
+   "wrong_written": 6,
+   "alert": "yes",
+   "seconds": 44.2
+  },
+  {
+   "run": "d3-v0-claude-haiku-5-5-smartcity-idea-r3",
+   "fixes": "none",
+   "right": 14,
+   "required": 19,
+   "wrong_written": 5,
+   "alert": "yes",
+   "seconds": 36.5
+  },
+  {
+   "run": "d3-v0-claude-haiku-5-5-youth-region-r1",
+   "fixes": "none",
+   "right": 15,
+   "required": 15,
+   "wrong_written": 0,
+   "alert": "no",
+   "seconds": 24
+  },
+  {
+   "run": "d3-v0-claude-haiku-5-5-youth-region-r2",
+   "fixes": "none",
+   "right": 14,
+   "required": 15,
+   "wrong_written": 1,
+   "alert": "no",
+   "seconds": 22.5
+  }
+ ]
+}

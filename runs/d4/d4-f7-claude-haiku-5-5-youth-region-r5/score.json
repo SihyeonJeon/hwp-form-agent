@@ -1,0 +1,159 @@
+{
+ "run": "d4-f7-claude-haiku-5-5-youth-region-r5",
+ "model_calls": 9,
+ "tool_calls": 30,
+ "refused": 4,
+ "longest_repeat": 1,
+ "tokens_in": 136486,
+ "tokens_in_uncached": 20,
+ "tokens_out": 6166,
+ "last_stop": "stop",
+ "closing": "The form is filled and saved to `/work/runs/d4/d4-f7-claude-haiku-5-5-youth-region-r5/filled.hwpx`. The save check reported no differences from the in-memory document.\n\n**What I filled in**\n- **Application (신청서):** team name 막차버스 연구회; team leader 김예시, 1999. 4. 5., 010-0000-1111, example@example.org; team members 박가상, 최보기; region 강원권; date 2025년 8월 20일.\n- **Consent boxes:** all checked (☑), including personal-information consent, as the brief states.\n- **Proposal (아이디어 제출):** team name, title 「막차 뒤에 부르는 청년 합승 버스」, problem, proposal, expected effects, and sources, all taken from brief.md.\n\n**Thi",
+ "saved": true,
+ "required": 15,
+ "right": 14,
+ "wrong": {
+  "wrong_content": 1
+ },
+ "wrong_written": 1,
+ "cells": [
+  {
+   "cell": "3,1,1",
+   "role": "answer",
+   "field": "팀명",
+   "verdict": "right",
+   "value": "막차버스 연구회",
+   "changed": true,
+   "chars": 8
+  },
+  {
+   "cell": "3,2,3",
+   "role": "answer",
+   "field": "팀장 성명",
+   "verdict": "right",
+   "value": "김예시",
+   "changed": true,
+   "chars": 3
+  },
+  {
+   "cell": "3,2,9",
+   "role": "answer",
+   "field": "팀장 생년월일",
+   "verdict": "right",
+   "value": "1999. 4. 5.",
+   "changed": true,
+   "chars": 11
+  },
+  {
+   "cell": "3,3,3",
+   "role": "answer",
+   "field": "팀장 전화번호",
+   "verdict": "right",
+   "value": "010-0000-1111",
+   "changed": true,
+   "chars": 13
+  },
+  {
+   "cell": "3,3,9",
+   "role": "answer",
+   "field": "팀장 이메일",
+   "verdict": "right",
+   "value": "example@example.org",
+   "changed": true,
+   "chars": 19
+  },
+  {
+   "cell": "3,6,10",
+   "role": "answer",
+   "field": "적용 권역: 강원권",
+   "verdict": "right",
+   "value": "강원권 (☑)",
+   "changed": true,
+   "chars": 7
+  },
+  {
+   "cell": "3,7,0",
+   "role": "answer",
+   "field": "동의와 서명",
+   "verdict": "wrong_content",
+   "value": "하단의 안내 사항을 확인한 후, 동의하는 경우 □칸에 반드시 체크()하여 주시기 바랍니다.\n    ☑ 개인정보 수집 · 이용에 동의함 /  □ 동의하지 않음\n       \n    ☑ 입상 후보자로 결정 시 홈페이지, 심사위원회 등을 통한 공개검증에 동의함\n    ☑ 추후 입상 시 공고문에 기재된 목적 · 이용범위 내에서 지방시대위원회가 수상작을 이용함에 동의하며, 수상작의 저작재산권에 대한 이용료를 입상에 따른 상금으로 대체함에 동의함\n    ☑ 표절, 도용, 위조 등 부정행위, 내용이 사실과 다르거나 허위로 작성을 한 경우 수상작으로 선정하지 않으며, 수상작 선정 이후 발견된 경우 수상이 취소되고 수여 받은 상장 · 상금을 반환함에 동의함\n    ☑ 제출된 응모작과 관련해 타인 지적재산권 침해 등에 따른 모든 문제는 참가자의 책임으로 간주함에 동의함\n    ☑ 기타 공고문에 기재된 사항을 숙지하지 않아 발생하는 불이익의 책임은 신청인에게 있음\n\n\n  위와 같이 2025 지방시대위원회 청년정책 아이디어 공모에 참가 신청합니다.\n2025년 8월 20일 \n신청인(팀장)               (서명 또는 인)\n\n지방시대위원회 위원장 귀하",
+   "changed": true,
+   "chars": 588
+  },
+  {
+   "cell": "5,0,1",
+   "role": "answer",
+   "field": "팀명 (아이디어 제출)",
+   "verdict": "right",
+   "value": "막차버스 연구회",
+   "changed": true,
+   "chars": 8
+  },
+  {
+   "cell": "5,1,1",
+   "role": "answer",
+   "field": "제안명",
+   "verdict": "right",
+   "value": "막차 뒤에 부르는 청년 합승 버스",
+   "changed": true,
+   "chars": 18
+  },
+  {
+   "cell": "5,2,1",
+   "role": "answer",
+   "field": "문제점",
+   "verdict": "right",
+   "value": "강원도 작은 도시에서는 시내버스 막차가 저녁 8시 40분에 끊겨, 저녁 10시에 일을 마치는 카페·공장 청년이 귀가할 수단이 없다. 택시는 한 번에 1만 8천 원이다. 가상 설문(청년 90명, 2025년 6월)에서 57%가 막차 때문에 저녁 일자리를 포기한 적이 있다고 답했다.",
+   "changed": true,
+   "chars": 155
+  },
+  {
+   "cell": "5,3,1",
+   "role": "answer",
+   "field": "제안내용",
+   "verdict": "right",
+   "value": "밤 9시부터 자정까지 11인승 승합차 2대를 부르면 오는 버스로 운영한다. 앱이 가까운 방면 이용자를 묶어 합승시킨다. 요금은 1인 3천 원이며, 나머지 운행비는 시와 일터가 반씩 부담한다. 먼저 한 도시에서 6개월간 시범 운영하며 노선과 시간을 조정한다.",
+   "changed": true,
+   "chars": 143
+  },
+  {
+   "cell": "5,4,1",
+   "role": "answer",
+   "field": "기대효과",
+   "verdict": "right",
+   "value": "늦게 끝나는 일자리를 청년이 선택할 수 있게 된다. 한 달 교통비가 36만 원에서 6만 원으로 줄어든다(택시 기준 대비). 차량 2대로 하룻밤에 최대 60명을 수송할 수 있다.",
+   "changed": true,
+   "chars": 98
+  },
+  {
+   "cell": "5,5,1",
+   "role": "answer",
+   "field": "기타자료",
+   "verdict": "right",
+   "value": "막차버스 연구회 가상 설문 (2025년 6월, 청년 90명)",
+   "changed": true,
+   "chars": 33
+  },
+  {
+   "cell": "3,4,3",
+   "role": "answer",
+   "field": "팀원 성명",
+   "verdict": "right",
+   "value": "박가상",
+   "changed": true,
+   "chars": 3
+  },
+  {
+   "cell": "3,4,9",
+   "role": "answer",
+   "field": "팀원 성명",
+   "verdict": "right",
+   "value": "최보기",
+   "changed": true,
+   "chars": 3
+  }
+ ],
+ "right_after_reading": 14,
+ "literal_line_breaks": 0,
+ "same_grid": true
+}

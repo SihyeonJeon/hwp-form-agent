@@ -1,0 +1,24 @@
+{
+ "id": "d4-f3-claude-haiku-5-5-youth-region-r5",
+ "batch": "d4",
+ "version": "f3",
+ "fixes": [
+  "F3"
+ ],
+ "model": "claude-haiku-5-5",
+ "form": "youth-region",
+ "split": "dev",
+ "repeat": 5,
+ "ext": "hwpx",
+ "serving": "anthropic-api",
+ "model_settings": null,
+ "key_sha256": "57348d5a49d89b2d6f148eca17489bf91e6a12494eeafdfdb0a93712d0aa56ee",
+ "brief_sha256": "98bbe1ca4ed0c6a71a3b3295c7577795c58b32a0ce7c7a714d0fb765e50b66ee",
+ "commit": "05d52016b9954c6b84ccbcea963837af30c6eefe",
+ "started": "2026-12-23T17:53:57.922Z",
+ "task": "form.hwpx는 신청 양식입니다. 첨부한 brief.md의 내용으로 이 양식을 빠짐없이 작성해서 filled.hwpx로 저장해 주세요.",
+ "conversation": "d4-f3-claude-haiku-5-5-youth-region-r5",
+ "seconds": 23.673,
+ "exit": 0,
+ "time_limit": 900
+}

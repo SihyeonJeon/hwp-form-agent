@@ -38,7 +38,7 @@
 
 | Attribute | Kind | Meaning |
 |---|---|---|
-| `form.check.alert`, `form.check.alert_reason` | key-free | `yes` when a write went over a label or instruction, no file was saved, the file equals the blank form, or the run ended on the output limit. The Sentry monitor watches this |
+| `form.check.alert`, `form.check.alert_reason` | key-free | `yes` when a write went over a label or instruction, no file was saved, the file equals the blank form, or the run ended on the output limit. The Sentry monitor (`sentry/monitor.json`) watches this |
 | `form.check.printed_over_writes`, `form.check.flagged_writes` | key-free | writes over printed cells; writes with any check fired |
 | `form.check.no_file`, `form.check.same_as_blank`, `form.check.output_limit` | key-free | the other three parts of the alert |
 | `form.check.printed_cells`, `form.check.hints_left`, `form.check.signs_empty` | key-free | in the saved file: printed cells changed, hints still there, signature lines without a name |
@@ -49,6 +49,7 @@
 | `form.score.*`, `form.outcome`, `form.writes.not_right`, `form.required` | key-based | right cells, wrong cells by kind, the result |
 | `form.id`, `form.split`, `form.run`, `form.batch`, `form.repeat`, `form.file_type`, `form.serving` | run label | |
 | `form.model`, `form.fix` | run label | the model; the switches that were on, or `none` |
+| `form.pace.waited_ms`, `form.pace.day_limit` | key-free | hosted endpoints with a request limit: how long the pacer held requests back, and `yes` when the day's limit ended the run |
 | `form.mirror_differs`, `form.score_ms` | run label | health of the tracing itself |
 
 `bench/checks.mjs` compares the key-free checks with the key. Nothing in `agent/` reads a key.
