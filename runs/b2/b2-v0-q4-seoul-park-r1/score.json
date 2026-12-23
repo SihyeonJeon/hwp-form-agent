@@ -1,0 +1,20 @@
+{
+ "run": "b2-v0-q4-seoul-park-r1",
+ "model_calls": 47,
+ "tool_calls": 48,
+ "refused": 2,
+ "longest_repeat": 2,
+ "tokens_in": 590925,
+ "tokens_in_uncached": 16147,
+ "tokens_out": 4464,
+ "last_stop": "toolUse",
+ "closing": "이제 주요일정 테이블을 채우겠습니다.nested table을 확인하여 일정을 입력하겠습니다.",
+ "saved": false,
+ "required": 26,
+ "right": 0,
+ "wrong": {},
+ "wrong_written": 0,
+ "cells": [],
+ "right_in_session": 23,
+ "wrong_written_in_session": 0
+}

@@ -1,0 +1,20 @@
+{
+ "run": "c2-v0-claude-haiku-5-5-farm-story-r4",
+ "model_calls": 8,
+ "tool_calls": 17,
+ "refused": 2,
+ "longest_repeat": 1,
+ "tokens_in": 103137,
+ "tokens_in_uncached": 18,
+ "tokens_out": 4285,
+ "last_stop": "stop",
+ "closing": "I did not save `filled.hwpx`. The form is only partly filled, and the body cell is in a broken state, so I closed the document without writing any output.\n\n**Filled in the in-memory document (not saved):**\n- 성명: 김예시 / 생년월일: 1988년 2월 3일\n- 주소: 강원특별자치도 예시군 보기면 예시길 7\n- 연락처: 010-0000-1111 / E-mail: example@example.org\n- AI 사용: 일부 사용 (맞춤법 확인에만 사용)\n- 사진 저작권: 본인 촬영 (초상권 확보)\n- 제목: 할머니의 감자 창고\n\n**Problems:**\n1. **본문 칸:** The body text went into the \"본문 작성 * 1,900자 이내\" label cell, overwriting the label. The text is about 10 lines and overflows the cell. The tool rejects line breaks in a cell value, so I j",
+ "saved": false,
+ "required": 12,
+ "right": 0,
+ "wrong": {},
+ "wrong_written": 0,
+ "cells": [],
+ "right_in_session": 7,
+ "wrong_written_in_session": 2
+}

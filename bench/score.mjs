@@ -52,7 +52,7 @@ if (process.argv[1]?.endsWith('score.mjs')) {
   for (const dir of given.length ? given : all) {
     const s = scoreRun(dir), text = JSON.stringify(s, null, 1) + '\n', same = check && readFileSync(join(dir, 'score.json'), 'utf8') === text;
     if (check && !same) differ++; if (!check) writeFileSync(join(dir, 'score.json'), text);
-    console.log(s.run, s.saved ? `${s.right_after_reading}/${s.required}` : 'no file', JSON.stringify(s.wrong), check ? (same ? 'same as recorded' : 'DIFFERS from score.json') : '');
+    console.log(s.run, s.saved ? `${s.right}/${s.required}${s.right_after_reading === s.right ? '' : ` (${s.right_after_reading} after reading)`}` : `no file (${s.right_in_session} right in the open document)`, JSON.stringify(s.wrong), check ? (same ? 'same as recorded' : 'DIFFERS from score.json') : '');
   }
   if (check) { console.log(differ ? `${differ} runs differ` : 'every saved run scores as recorded'); process.exitCode = differ ? 1 : 0; }
 }

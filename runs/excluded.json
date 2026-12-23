@@ -1,12 +1,86 @@
 {
- "note": "Runs that have spans in the Sentry project and are not in the tables. Counted runs are the batches b2 (local models) and c1 with c2 (Claude Haiku 5.5).",
+ "note": "Runs that have spans in the Sentry project and are not in the tables. Counted runs are the batches b2 (Gemma 4 E4B, and the finished Qwen4 runs on 8 vCPU), b3 (Qwen4 on 16 vCPU) and c1 with c2 (Claude Haiku 5.5).",
  "runs": [
-  {"batch": "m1", "environment": "bench", "runs": ["e4b seoul-park r1", "e4b smartcity-idea r1", "e4b moleg-law r1", "e4b youth-region r1"], "reason": "finished before the signal rules and the page-count attributes were committed"},
-  {"batch": "m1", "environment": "bench", "runs": ["e4b farm-story r1", "g26b seoul-park r1", "g26b smartcity-idea r1", "g26b moleg-law r1"], "reason": "interrupted when the work was paused; they have model and tool spans and no agent span"},
-  {"batch": "p1", "environment": "pilot", "runs": ["e4b seoul-park r1", "e4b smartcity-idea r1", "e4b moleg-law r1"], "reason": "pilot of the new tracing attributes"},
-  {"batch": "p1", "environment": "pilot", "runs": ["q4 moleg-law r1"], "reason": "stopped: the model server had been started with other sampling settings than v0's"},
-  {"batch": "p2", "environment": "pilot", "runs": ["q4 moleg-law r1"], "reason": "pilot of the second model"},
-  {"batch": "p2", "environment": "pilot", "runs": ["q4 seoul-park r1"], "reason": "stopped to start the counted batch"},
-  {"batch": "b1", "environment": "m1", "runs": ["e4b seoul-park r1"], "reason": "stopped after 4 minutes to change how the tracing extension judges replacements; the agent was not changed"}
+  {
+   "batch": "m1",
+   "environment": "bench",
+   "runs": [
+    "e4b seoul-park r1",
+    "e4b smartcity-idea r1",
+    "e4b moleg-law r1",
+    "e4b youth-region r1"
+   ],
+   "reason": "finished before the signal rules and the page-count attributes were committed"
+  },
+  {
+   "batch": "m1",
+   "environment": "bench",
+   "runs": [
+    "e4b farm-story r1",
+    "g26b seoul-park r1",
+    "g26b smartcity-idea r1",
+    "g26b moleg-law r1"
+   ],
+   "reason": "interrupted when the work was paused; they have model and tool spans and no agent span"
+  },
+  {
+   "batch": "p1",
+   "environment": "pilot",
+   "runs": [
+    "e4b seoul-park r1",
+    "e4b smartcity-idea r1",
+    "e4b moleg-law r1"
+   ],
+   "reason": "pilot of the new tracing attributes"
+  },
+  {
+   "batch": "p1",
+   "environment": "pilot",
+   "runs": [
+    "q4 moleg-law r1"
+   ],
+   "reason": "stopped: the model server had been started with other sampling settings than v0's"
+  },
+  {
+   "batch": "p2",
+   "environment": "pilot",
+   "runs": [
+    "q4 moleg-law r1"
+   ],
+   "reason": "pilot of the second model"
+  },
+  {
+   "batch": "p2",
+   "environment": "pilot",
+   "runs": [
+    "q4 seoul-park r1"
+   ],
+   "reason": "stopped to start the counted batch"
+  },
+  {
+   "batch": "b1",
+   "environment": "m1",
+   "runs": [
+    "e4b seoul-park r1"
+   ],
+   "reason": "stopped after 4 minutes to change how the tracing extension judges replacements; the agent was not changed"
+  },
+  {
+   "batch": "b2",
+   "environment": "m1",
+   "runs": [
+    "q4 smartcity-idea r2",
+    "q4 seoul-park r2"
+   ],
+   "reason": "stopped part-way when the Qwen4 batch moved from 8 to 16 vCPU"
+  },
+  {
+   "batch": "p3",
+   "environment": "pilot",
+   "runs": [
+    "q4 seoul-park r1"
+   ],
+   "reason": "pilot on 16 vCPU that decided the move: it saved inside the time limit, 26 of 26 cells right"
+  }
  ]
 }

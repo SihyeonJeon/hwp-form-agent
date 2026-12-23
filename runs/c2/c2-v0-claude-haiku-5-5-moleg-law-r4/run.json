@@ -1,0 +1,21 @@
+{
+ "id": "c2-v0-claude-haiku-5-5-moleg-law-r4",
+ "batch": "c2",
+ "version": "v0",
+ "model": "claude-haiku-5-5",
+ "form": "moleg-law",
+ "split": "dev",
+ "repeat": 4,
+ "ext": "hwp",
+ "serving": "anthropic-api",
+ "model_settings": null,
+ "key_sha256": "63ce85a037de25b4866e2a2f42a76c78928336ab56380d09f47a74ee49fbf5ce",
+ "brief_sha256": "0f30768c6e3ae979999df90c01fe1e19298a22011e64545996d160ef4b2cb859",
+ "commit": "332297f",
+ "started": "2026-12-23T13:00:35.501Z",
+ "task": "form.hwp는 신청 양식입니다. 첨부한 brief.md의 내용으로 이 양식을 빠짐없이 작성해서 filled.hwp로 저장해 주세요.",
+ "conversation": "c2-v0-claude-haiku-5-5-moleg-law-r4",
+ "seconds": 22.735,
+ "exit": 0,
+ "time_limit": 900
+}
