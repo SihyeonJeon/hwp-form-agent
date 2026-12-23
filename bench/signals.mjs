@@ -56,7 +56,7 @@ function section(title, rs, ws, cs) {
     return [n, top(down, 5), top(down, 10), top(up, 5), top(up, 10), have.length];
   })), '');
   out.push('### Writes, by call', '', `${ws.length} write calls: ${ws.filter(w => w.error).length} refused by rhwp, ${ws.filter(w => !w.error && LEFT_OUT.includes(w.verdict)).length} left out (${LEFT_OUT.map(v => `${v.replaceAll('_', ' ')} ${ws.filter(w => !w.error && w.verdict === v).length}`).join(', ')}), ${judged.length} judged: ${judged.filter(wrongV).length} wrong, ${judged.filter(w => !wrongV(w)).length} right.`, '', table(COLS, WRITE.map(([n, f]) => [n, ...four(judged, wrongV, f)])), '');
-  out.push('### Writes, by cell', '', `Last state of each written cell in the ${rs.length - unsaved.length} runs that saved a file. ${unsaved.length} runs saved none.`, '', table(COLS, WRITE.map(([n, f]) => [n, ...four(cs, wrongV, f)])), '');
+  out.push('### Writes, by cell', '', `Last state of each written cell in the ${rs.length - unsaved.length} runs that saved a file. ${unsaved.length} ${unsaved.length === 1 ? 'run' : 'runs'} saved none.`, '', table(COLS, WRITE.map(([n, f]) => [n, ...four(cs, wrongV, f)])), '');
   const kinds = {}; for (const c of cs) if (wrongV(c)) kinds[c.verdict] = (kinds[c.verdict] ?? 0) + 1;
   out.push(`Wrong cells by kind: ${Object.entries(kinds).sort((x, y) => y[1] - x[1]).map(([k, n]) => `${k.replaceAll('_', ' ')} ${n}`).join(', ') || 'none'}.`, '');
   return out.join('\n');

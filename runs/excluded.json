@@ -81,6 +81,14 @@
     "q4 seoul-park r1"
    ],
    "reason": "pilot on 16 vCPU that decided the move: it saved inside the time limit, 26 of 26 cells right"
+  },
+  {
+   "batch": "localmy06q2zb",
+   "environment": "check",
+   "runs": [
+    "e4b moleg-law r1"
+   ],
+   "reason": "test of the documented run command on a fresh box: 6 of 10 cells right. The same command without a DSN ran just before it, sent nothing, and got 0 of 10"
   }
  ]
 }
