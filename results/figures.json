@@ -3118,5 +3118,155 @@
   "value": 0,
   "command": "jq '[.[] | select(.wrong and .first)] | length' results/uiwang-sns-qwen4-look.json",
   "file_made_by": "node bench/look.mjs --runs runs/gq --out results/uiwang-sns-qwen4-look"
+ },
+ {
+  "name": "Set B per run, Qwen4, v0: median cost shown by Sentry, US$",
+  "value": 0.000806,
+  "command": "jq '[.runs[] | select(.version==\"v0\") | .cost_shown] | sort | (length/2|floor) as $m | if length%2==1 then .[$m] else (.[$m-1]+.[$m])/2 end | .*1000000 | round | ./1000000' results/held-out-b-qwen4.json",
+  "file_made_by": "node bench/heldout.mjs --runs runs/hqb --sentry sentry/exports/hqb.json --out results/held-out-b-qwen4"
+ },
+ {
+  "name": "Set B per run, Qwen4, v0: runs with a real cost per token (a local model has none)",
+  "value": 0,
+  "command": "jq '[.runs[] | select(.version==\"v0\" and .cost!=null)] | length' results/held-out-b-qwen4.json",
+  "file_made_by": "node bench/heldout.mjs --runs runs/hqb --sentry sentry/exports/hqb.json --out results/held-out-b-qwen4"
+ },
+ {
+  "name": "Set B per run, Qwen4, v0: fully right runs by form, of 5",
+  "value": {
+   "incheon-budget": 4,
+   "mafra-rules": 1,
+   "mois-safety": 0,
+   "uiwang-sns": 1
+  },
+  "command": "jq '[.runs[] | select(.version==\"v0\")] | group_by(.form) | map({(.[0].form): (map(select(.full))|length)}) | add' results/held-out-b-qwen4.json",
+  "file_made_by": "node bench/heldout.mjs --runs runs/hqb --sentry sentry/exports/hqb.json --out results/held-out-b-qwen4"
+ },
+ {
+  "name": "Set B per run, Qwen4, v0: right runs marked by form.check.alert, and right runs",
+  "value": [
+   1,
+   6
+  ],
+  "command": "jq '[([.runs[] | select(.right and (.no_file or .same_as_blank or .output_limit or .time_limit or .printed_write))]|length), ([.runs[]|select(.right)]|length)]' results/held-out-b-qwen4-checks-v0.json",
+  "file_made_by": "node bench/checks.mjs --runs runs/hqb --version v0 --out results/held-out-b-qwen4-checks-v0"
+ },
+ {
+  "name": "Set B per run, Qwen4, all3: median cost shown by Sentry, US$",
+  "value": 0.001036,
+  "command": "jq '[.runs[] | select(.version==\"all3\") | .cost_shown] | sort | (length/2|floor) as $m | if length%2==1 then .[$m] else (.[$m-1]+.[$m])/2 end | .*1000000 | round | ./1000000' results/held-out-b-qwen4.json",
+  "file_made_by": "node bench/heldout.mjs --runs runs/hqb --sentry sentry/exports/hqb.json --out results/held-out-b-qwen4"
+ },
+ {
+  "name": "Set B per run, Qwen4, all3: runs with a real cost per token (a local model has none)",
+  "value": 0,
+  "command": "jq '[.runs[] | select(.version==\"all3\" and .cost!=null)] | length' results/held-out-b-qwen4.json",
+  "file_made_by": "node bench/heldout.mjs --runs runs/hqb --sentry sentry/exports/hqb.json --out results/held-out-b-qwen4"
+ },
+ {
+  "name": "Set B per run, Qwen4, all3: fully right runs by form, of 5",
+  "value": {
+   "incheon-budget": 1,
+   "mafra-rules": 0,
+   "mois-safety": 0,
+   "uiwang-sns": 0
+  },
+  "command": "jq '[.runs[] | select(.version==\"all3\")] | group_by(.form) | map({(.[0].form): (map(select(.full))|length)}) | add' results/held-out-b-qwen4.json",
+  "file_made_by": "node bench/heldout.mjs --runs runs/hqb --sentry sentry/exports/hqb.json --out results/held-out-b-qwen4"
+ },
+ {
+  "name": "Set B per run, Qwen4, all3: right runs marked by form.check.alert, and right runs",
+  "value": [
+   0,
+   1
+  ],
+  "command": "jq '[([.runs[] | select(.right and (.no_file or .same_as_blank or .output_limit or .time_limit or .printed_write))]|length), ([.runs[]|select(.right)]|length)]' results/held-out-b-qwen4-checks-all3.json",
+  "file_made_by": "node bench/checks.mjs --runs runs/hqb --version all3 --out results/held-out-b-qwen4-checks-all3"
+ },
+ {
+  "name": "Set B per run, Qwen4: fully right runs lost from v0 to all3 by form",
+  "value": {
+   "incheon-budget": 3,
+   "mafra-rules": 1,
+   "mois-safety": 0,
+   "uiwang-sns": 1
+  },
+  "command": "jq '.runs | group_by(.form) | map({(.[0].form): ((map(select(.version==\"v0\" and .full))|length)-(map(select(.version==\"all3\" and .full))|length))}) | add' results/held-out-b-qwen4.json",
+  "file_made_by": "node bench/heldout.mjs --runs runs/hqb --sentry sentry/exports/hqb.json --out results/held-out-b-qwen4"
+ },
+ {
+  "name": "Set B per run, Haiku, v0: median cost shown by Sentry, US$",
+  "value": 0.007,
+  "command": "jq '[.runs[] | select(.version==\"v0\") | .cost_shown] | sort | (length/2|floor) as $m | if length%2==1 then .[$m] else (.[$m-1]+.[$m])/2 end | .*1000000 | round | ./1000000' results/held-out-b-haiku.json",
+  "file_made_by": "node bench/heldout.mjs --runs runs/hhb --sentry sentry/exports/hhb.json --out results/held-out-b-haiku"
+ },
+ {
+  "name": "Set B per run, Haiku, v0: median cost by the price list, US$",
+  "value": 0.007,
+  "command": "jq '[.runs[] | select(.version==\"v0\") | .cost] | sort | (length/2|floor) as $m | if length%2==1 then .[$m] else (.[$m-1]+.[$m])/2 end | .*1000000 | round | ./1000000' results/held-out-b-haiku.json",
+  "file_made_by": "node bench/heldout.mjs --runs runs/hhb --sentry sentry/exports/hhb.json --out results/held-out-b-haiku"
+ },
+ {
+  "name": "Set B per run, Haiku, v0: fully right runs by form, of 5",
+  "value": {
+   "incheon-budget": 2,
+   "mafra-rules": 0,
+   "mois-safety": 0,
+   "uiwang-sns": 3
+  },
+  "command": "jq '[.runs[] | select(.version==\"v0\")] | group_by(.form) | map({(.[0].form): (map(select(.full))|length)}) | add' results/held-out-b-haiku.json",
+  "file_made_by": "node bench/heldout.mjs --runs runs/hhb --sentry sentry/exports/hhb.json --out results/held-out-b-haiku"
+ },
+ {
+  "name": "Set B per run, Haiku, v0: right runs marked by form.check.alert, and right runs",
+  "value": [
+   3,
+   5
+  ],
+  "command": "jq '[([.runs[] | select(.right and (.no_file or .same_as_blank or .output_limit or .time_limit or .printed_write))]|length), ([.runs[]|select(.right)]|length)]' results/held-out-b-haiku-checks-v0.json",
+  "file_made_by": "node bench/checks.mjs --runs runs/hhb --version v0 --out results/held-out-b-haiku-checks-v0"
+ },
+ {
+  "name": "Set B per run, Haiku, all3: median cost shown by Sentry, US$",
+  "value": 0.008367,
+  "command": "jq '[.runs[] | select(.version==\"all3\") | .cost_shown] | sort | (length/2|floor) as $m | if length%2==1 then .[$m] else (.[$m-1]+.[$m])/2 end | .*1000000 | round | ./1000000' results/held-out-b-haiku.json",
+  "file_made_by": "node bench/heldout.mjs --runs runs/hhb --sentry sentry/exports/hhb.json --out results/held-out-b-haiku"
+ },
+ {
+  "name": "Set B per run, Haiku, all3: median cost by the price list, US$",
+  "value": 0.008367,
+  "command": "jq '[.runs[] | select(.version==\"all3\") | .cost] | sort | (length/2|floor) as $m | if length%2==1 then .[$m] else (.[$m-1]+.[$m])/2 end | .*1000000 | round | ./1000000' results/held-out-b-haiku.json",
+  "file_made_by": "node bench/heldout.mjs --runs runs/hhb --sentry sentry/exports/hhb.json --out results/held-out-b-haiku"
+ },
+ {
+  "name": "Set B per run, Haiku, all3: fully right runs by form, of 5",
+  "value": {
+   "incheon-budget": 0,
+   "mafra-rules": 0,
+   "mois-safety": 0,
+   "uiwang-sns": 0
+  },
+  "command": "jq '[.runs[] | select(.version==\"all3\")] | group_by(.form) | map({(.[0].form): (map(select(.full))|length)}) | add' results/held-out-b-haiku.json",
+  "file_made_by": "node bench/heldout.mjs --runs runs/hhb --sentry sentry/exports/hhb.json --out results/held-out-b-haiku"
+ },
+ {
+  "name": "Set B per run, Haiku, all3: right runs marked by form.check.alert, and right runs",
+  "value": [
+   0,
+   0
+  ],
+  "command": "jq '[([.runs[] | select(.right and (.no_file or .same_as_blank or .output_limit or .time_limit or .printed_write))]|length), ([.runs[]|select(.right)]|length)]' results/held-out-b-haiku-checks-all3.json",
+  "file_made_by": "node bench/checks.mjs --runs runs/hhb --version all3 --out results/held-out-b-haiku-checks-all3"
+ },
+ {
+  "name": "Set B per run, Haiku: fully right runs lost from v0 to all3 by form",
+  "value": {
+   "incheon-budget": 2,
+   "mafra-rules": 0,
+   "mois-safety": 0,
+   "uiwang-sns": 3
+  },
+  "command": "jq '.runs | group_by(.form) | map({(.[0].form): ((map(select(.version==\"v0\" and .full))|length)-(map(select(.version==\"all3\" and .full))|length))}) | add' results/held-out-b-haiku.json",
+  "file_made_by": "node bench/heldout.mjs --runs runs/hhb --sentry sentry/exports/hhb.json --out results/held-out-b-haiku"
  }
 ]
