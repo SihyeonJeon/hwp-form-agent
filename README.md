@@ -296,11 +296,11 @@ The verdict is computed in the tracing extension. It goes to Sentry and never to
 
 ## Reports to the makers of `@sentry/pi`
 
-Three things met on the way, reported with a reproduction that needs no model. `repro/` holds its three files, the same as in the reports.
+Three findings about `@sentry/pi` 0.1.0, each written up with a reproduction that needs no model. `repro/` holds the scripts.
 
-- [ISSUE-1](ISSUE-1-URL): a local model is shown with a 1M context window and a cost instead of the configured values
-- [ISSUE-2](ISSUE-2-URL): `error.type` is `_OTHER` for every failure a tool or an extension words itself
-- [ISSUE-3](ISSUE-3-URL): a run that is killed has chat and tool spans but no `invoke_agent` span
+- [A local model is shown with a 1M context window and a cost instead of the configured values](repro/reports/1-context-window-and-cost.md)
+- [`error.type` is `_OTHER` for every failure a tool or an extension words itself](repro/reports/2-error-type-other.md)
+- [A run that is killed has chat and tool spans but no `invoke_agent` span](repro/reports/3-killed-run-no-agent-span.md)
 
 ## Layout
 
@@ -311,7 +311,7 @@ Three things met on the way, reported with a reproduction that needs no model. `
 | `tracing/` | the pi extension that adds form attributes, a request pacer for hosted endpoints |
 | `bench/` | runner, scorer, self-tests, signal tables, comparison of versions, a static page that shows two or three saved runs side by side (`bench/replay.mjs`) |
 | `docs/` | attributes, signal rules, role rules, and the built replay page in `docs/replay/` |
-| `repro/` | a stand-in model server, a tool that fails and a script, for the reports below |
+| `repro/` | a stand-in model server, a tool that fails and a script, with the three reports on `@sentry/pi` |
 | `sentry/` | reads spans and conversations back from Sentry, builds the dashboards |
 | `runs/` | saved runs: event log, filled form, every write with its verdict, score |
 | `results/` | signal tables, wrong cells, versions side by side, key-free checks |
