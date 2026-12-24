@@ -18,7 +18,20 @@ It builds the image, downloads the four forms that aren't in this repository, do
 
 `node bench/live.mjs` with the same options as `bench/run.mjs` makes the same run and prints each model call and tool call as it happens, then the score.
 
-Score the saved runs again, without a model:
+### Check it without a Sentry account, a GPU or Docker
+
+Node 24, `git` and `jq` are enough, and nothing is installed. From a clone:
+
+| Command | What you see |
+|---|---|
+| `cat keys/SEAL*.txt \| grep -v '^#' \| sha256sum -c --ignore-missing` | `OK` for every form, brief and key in the clone, against the hashes recorded before the runs counted with them, and for the scorer's rules against their latest recorded hash. The four forms that aren't here are skipped |
+| `node bench/readbacks.mjs --logs` | from the spans Sentry returned: wrong writes by span status, the cost Sentry shows, and last the number of spans whose status differs from the run's own log (0) |
+| `node bench/figures.mjs --check` | every quoted figure, read again from `results/`, then `all figures as saved` |
+| `node bench/rolestest.mjs` | the rule for printed cells on the invented tables, then `all passed` |
+
+One run is one folder under `runs/`. In `runs/hhb/hhb-all3-claude-haiku-5-5-uiwang-sns-r1`, `score.json` has every cell with its verdict, `calls.jsonl` every tool call with what it did to the form, and `events.jsonl.gz` the whole conversation.
+
+With Docker, and still no GPU or Sentry account, score every saved run again without a model. It ends with `every saved run scores as recorded` when all of them match. If the host of one of the four downloaded forms doesn't answer, the runs on that form can't be scored:
 
 ```bash
 bash bench/box.sh rescore

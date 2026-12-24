@@ -418,7 +418,7 @@
         "repro-1798040898",
         "repro-1798040900-killed"
       ],
-      "reason": "reproductions with a stand-in server for the upstream drafts; no form and no model"
+      "reason": "reproductions with a stand-in server for reports to the makers of `@sentry/pi`; no form and no model"
     },
     {
       "batch": "hqb",
