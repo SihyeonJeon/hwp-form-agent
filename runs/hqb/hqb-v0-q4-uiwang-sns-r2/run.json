@@ -1,0 +1,31 @@
+{
+ "id": "hqb-v0-q4-uiwang-sns-r2",
+ "batch": "hqb",
+ "version": "v0",
+ "fixes": [],
+ "model": "qwen4-35b-a3b",
+ "form": "uiwang-sns",
+ "split": "held-out-b",
+ "repeat": 2,
+ "ext": "hwp",
+ "serving": "llama.cpp-cpu",
+ "model_settings": [
+  "--reasoning",
+  "off",
+  "--temp",
+  "1.0",
+  "--top-p",
+  "0.95",
+  "--top-k",
+  "64"
+ ],
+ "key_sha256": "4bda54c7346ef01ba62168e45ecf946762142cfaaf7de11733b6c9f6cc0f1fab",
+ "brief_sha256": "3b08596d1f959c74cde3bf37bf9828ea55554b17703387a380b4a9927cbcdd3c",
+ "commit": "698a0d90d659e978953c4a356e8b8e17f45b4dae",
+ "started": "2026-12-23T23:12:32.048Z",
+ "task": "form.hwp는 신청 양식입니다. 첨부한 brief.md의 내용으로 이 양식을 빠짐없이 작성해서 filled.hwp로 저장해 주세요.",
+ "conversation": "hqb-v0-q4-uiwang-sns-r2",
+ "seconds": 345.223,
+ "exit": 0,
+ "time_limit": 900
+}

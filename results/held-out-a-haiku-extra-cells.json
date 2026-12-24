@@ -1,0 +1,32 @@
+[
+ {
+  "form": "guri-policy",
+  "repeat": 1,
+  "cell": "0,11,5",
+  "verdict": "extra",
+  "agent_role": "answer with a hint",
+  "named": true,
+  "written": "after the question",
+  "v0": {
+   "runs": 5,
+   "wrong": 5,
+   "listed": 5,
+   "shown": 5
+  }
+ },
+ {
+  "form": "guri-policy",
+  "repeat": 4,
+  "cell": "0,11,5",
+  "verdict": "extra",
+  "agent_role": "answer with a hint",
+  "named": false,
+  "written": "before the question",
+  "v0": {
+   "runs": 5,
+   "wrong": 5,
+   "listed": 5,
+   "shown": 5
+  }
+ }
+]

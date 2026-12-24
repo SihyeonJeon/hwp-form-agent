@@ -14,7 +14,9 @@ const agents = by(sentry.spans.invoke_agent, 'form.run'), chats = by(sentry.span
 
 const problems = [], moved = [], runs = [], calls = [], cells = [];
 for (const dir of a.runs.split(',').flatMap(b => readdirSync(b).map(r => `${b}/${r}`)).filter(d => existsSync(`${d}/score.json`))) {
-  const meta = json(`${dir}/run.json`), s = json(`${dir}/score.json`), id = meta.id; if (a.version && meta.version !== a.version) continue; const agent = agents[id]?.[0], mineOnly = l => (l ?? []).filter(x => x.trace === agent?.trace), chat = mineOnly(chats[id]), tool = mineOnly(tools[id]);
+  const meta = json(`${dir}/run.json`), s = json(`${dir}/score.json`), id = meta.id; if (a.version && meta.version !== a.version) continue; // A run stopped by the time limit can end before pi sends its agent span. Its trace is then read from the spans that did arrive.
+  const lone = !agents[id]?.[0] && [...new Set((chats[id] ?? []).map(x => x.trace))], agent = agents[id]?.[0] ?? (lone.length === 1 ? { trace: lone[0], 'span.status': 'none', 'span.duration': meta.seconds * 1000 } : undefined); if (lone && agent) problems.push(`${id}: no agent span in Sentry; its ${chats[id].length} model spans and ${(tools[id] ?? []).length} tool spans are there`);
+  const mineOnly = l => (l ?? []).filter(x => x.trace === agent?.trace), chat = mineOnly(chats[id]), tool = mineOnly(tools[id]);
   // A run lost with its sandbox left spans under the same conversation id, in a trace of its own without an agent span. Its repeat is read from its own trace.
   const conv = convs[id]?.traceIds?.length > 1 ? { ...convs[id], errors: [...tool, ...chat].filter(t => t['span.status'] === 'error').length, toolCalls: tool.length, llmCalls: chat.length } : convs[id];
   if (!conv || !agent) { problems.push(`${id}: missing in Sentry`); continue; }

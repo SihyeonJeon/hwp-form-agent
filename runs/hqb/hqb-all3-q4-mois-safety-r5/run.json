@@ -1,0 +1,40 @@
+{
+ "id": "hqb-all3-q4-mois-safety-r5",
+ "batch": "hqb",
+ "version": "all3",
+ "fixes": [
+  "F1",
+  "F2",
+  "F3",
+  "F4B",
+  "F5",
+  "F7",
+  "W",
+  "R"
+ ],
+ "model": "qwen4-35b-a3b",
+ "form": "mois-safety",
+ "split": "held-out-b",
+ "repeat": 5,
+ "ext": "hwpx",
+ "serving": "llama.cpp-cpu",
+ "model_settings": [
+  "--reasoning",
+  "off",
+  "--temp",
+  "1.0",
+  "--top-p",
+  "0.95",
+  "--top-k",
+  "64"
+ ],
+ "key_sha256": "327973119d4e2f82381fe561c12154e339a65dab433bb62eb2580f91507fddd8",
+ "brief_sha256": "a8b1b5d5a5ffb53aec2c01b59146f85275864127a2d743be5bc9d12fcaa073ef",
+ "commit": "698a0d90d659e978953c4a356e8b8e17f45b4dae",
+ "started": "2026-12-24T00:46:49.620Z",
+ "task": "form.hwpx는 신청 양식입니다. 첨부한 brief.md의 내용으로 이 양식을 빠짐없이 작성해서 filled.hwpx로 저장해 주세요.",
+ "conversation": "hqb-all3-q4-mois-safety-r5",
+ "seconds": 482.292,
+ "exit": 0,
+ "time_limit": 900
+}

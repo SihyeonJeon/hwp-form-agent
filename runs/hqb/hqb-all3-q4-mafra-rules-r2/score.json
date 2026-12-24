@@ -1,0 +1,260 @@
+{
+ "run": "hqb-all3-q4-mafra-rules-r2",
+ "model_calls": 40,
+ "tool_calls": 50,
+ "refused": 14,
+ "longest_repeat": 2,
+ "tokens_in": 429162,
+ "tokens_in_uncached": 12697,
+ "tokens_out": 5250,
+ "last_stop": "stop",
+ "closing": "`filled.hwpx` 다시 저장 완료.\n\n표 4(성과홍보) 지적 항목 처리 내역:\n- **[6,1] 과제제목**: \"성과 홍보물 미제작 (과제 제안만 제출)\"로 교체\n- **[8,1] 쇼츠 □**: \"해당 없음\"으로 교체\n- **[8,4] 웹툰 □**: \"해당 없음\"으로 교체\n- **[9,1] 홍보물 내용**: \"해당 없음\"으로 교체\n\nbrief에서 \"성과 홍보물은 만들지 않았다\"고 명시했으므로, 안내 글이 인쇄된 상태로 남아 미완성처럼 보이는 것을 방지하기 위해 해당 없음임을 명확히 기재했습니다.",
+ "saved": true,
+ "required": 15,
+ "right": 15,
+ "wrong": {
+  "label_overwritten": 1,
+  "wrong_choice": 4,
+  "extra": 6
+ },
+ "wrong_written": 11,
+ "cells": [
+  {
+   "cell": "1,1,0",
+   "role": "answer",
+   "field": "제안자 구분: 일반국민",
+   "verdict": "right",
+   "value": "1. 제안자 (일반국민 ■ / 공무원 □)  (해당란 체크)",
+   "changed": true,
+   "chars": 34
+  },
+  {
+   "cell": "1,2,2",
+   "role": "answer",
+   "field": "성명",
+   "verdict": "right",
+   "value": "김예시",
+   "changed": true,
+   "chars": 3
+  },
+  {
+   "cell": "1,2,4",
+   "role": "answer",
+   "field": "연락처",
+   "verdict": "right",
+   "value": "010-0000-1111",
+   "changed": true,
+   "chars": 13
+  },
+  {
+   "cell": "1,3,2",
+   "role": "answer",
+   "field": "이메일",
+   "verdict": "right",
+   "value": "example@example.org",
+   "changed": true,
+   "chars": 19
+  },
+  {
+   "cell": "1,3,4",
+   "role": "answer",
+   "field": "소속",
+   "verdict": "right",
+   "value": "보기딸기작목반",
+   "changed": true,
+   "chars": 7
+  },
+  {
+   "cell": "1,6,1",
+   "role": "answer",
+   "field": "주제: 생활 불편·부담 해소",
+   "verdict": "right",
+   "value": "① 농촌 활력 증대 □     ② 생활 불편·부담 해소 ■",
+   "changed": true,
+   "chars": 32
+  },
+  {
+   "cell": "1,7,1",
+   "role": "answer",
+   "field": "제목",
+   "verdict": "right",
+   "value": "직거래장터 참가 서류를 한 해에 한 번만 내기",
+   "changed": true,
+   "chars": 25
+  },
+  {
+   "cell": "1,8,1",
+   "role": "answer",
+   "field": "관련법령",
+   "verdict": "right",
+   "value": "농산물 직거래장터 운영 지침 제5조",
+   "changed": true,
+   "chars": 19
+  },
+  {
+   "cell": "1,9,1",
+   "role": "answer",
+   "field": "현황 및 문제점",
+   "verdict": "right",
+   "value": "장터에서 물건을 파는 농가는 장이 서는 날마다 참가 신청서와 농지 확인서를 새로 낸다. 내용은 지난주와 같다. 농지 확인서를 떼려면 면사무소까지 왕복 50분이 걸린다. 서류를 못 챙긴 날에는 딸기를 따 놓고도 팔지 못한다. 보기면 토요 장터에는 농가 24곳이 나온다. 한 해에 40번 장이 서고, 농가마다 한 번에 2장을 낸다. 2026년 4월 11일에는 농가 3곳이 확인서가 없어 돌아갔다.",
+   "changed": true,
+   "chars": 219
+  },
+  {
+   "cell": "1,10,1",
+   "role": "answer",
+   "field": "개선방안",
+   "verdict": "right",
+   "value": "한 해에 한 번만 서류를 내고, 밭이나 파는 품목이 바뀔 때만 다시 낸다. 장이 서는 날에는 이름만 확인한다. 제5조(참가 신청) 판매 농가는 매년 1회 참가 신청서와 농지 확인서를 제출한다. 농지나 판매 품목이 바뀐 때에는 다시 제출한다.",
+   "changed": true,
+   "chars": 134
+  },
+  {
+   "cell": "1,11,1",
+   "role": "answer",
+   "field": "기대효과",
+   "verdict": "right",
+   "value": "농가 한 곳이 한 해에 서류 78장을 덜 낸다. 장터 담당자는 아침 접수 시간을 40분에서 10분으로 줄일 수 있다.",
+   "changed": true,
+   "chars": 65
+  },
+  {
+   "cell": "1,13,0",
+   "role": "answer",
+   "field": "개인정보 동의",
+   "verdict": "right",
+   "value": "위와 같이 개인정보를 수집·이용하는데 동의하십니까?\n■ 동의함   □ 동의하지 않음",
+   "changed": true,
+   "chars": 46
+  },
+  {
+   "cell": "1,14,0",
+   "role": "answer",
+   "field": "날짜와 제안자",
+   "verdict": "right",
+   "value": "2026년    6     월     5     일\n\n                제안자 : 김예시",
+   "changed": true,
+   "chars": 55
+  },
+  {
+   "cell": "3,1,0",
+   "role": "answer",
+   "field": "현행 문구",
+   "verdict": "right",
+   "value": "제5조(참가 신청) 판매 농가는 장터가 열리는 날마다 참가 신청서와 농지 확인서를 제출한다.",
+   "changed": true,
+   "chars": 51
+  },
+  {
+   "cell": "3,1,1",
+   "role": "answer",
+   "field": "개정안 문구",
+   "verdict": "right",
+   "value": "제5조(참가 신청) 판매 농가는 매년 1회 참가 신청서와 농지 확인서를 제출한다. 농지나 판매 품목이 바뀐 때에는 다시 제출한다.",
+   "changed": true,
+   "chars": 72
+  },
+  {
+   "cell": "2,0,2",
+   "role": "label",
+   "field": "",
+   "verdict": "label_overwritten",
+   "value": "보기면 토요 장터에는 농가 24곳이 나온다. 한 해에 40번 장이 서고, 농가마다 한 번에 2장을 낸다. 2026년 4월 11일에는 농가 3곳이 확인서가 없어 돌아갔다.",
+   "changed": true,
+   "chars": 94
+  },
+  {
+   "cell": "4,1,0",
+   "role": "choice_off",
+   "field": "",
+   "verdict": "wrong_choice",
+   "value": "1. 제출자 (일반국민 ■ / 공무원 □)  (해당란 체크)",
+   "changed": true,
+   "chars": 34
+  },
+  {
+   "cell": "4,2,2",
+   "role": "optional",
+   "field": "성과홍보 성명",
+   "verdict": "extra",
+   "value": "김예시",
+   "changed": true,
+   "chars": 3
+  },
+  {
+   "cell": "4,2,5",
+   "role": "optional",
+   "field": "성과홍보 연락처",
+   "verdict": "extra",
+   "value": "010-0000-1111",
+   "changed": true,
+   "chars": 13
+  },
+  {
+   "cell": "4,3,2",
+   "role": "optional",
+   "field": "성과홍보 이메일",
+   "verdict": "extra",
+   "value": "example@example.org",
+   "changed": true,
+   "chars": 19
+  },
+  {
+   "cell": "4,3,5",
+   "role": "optional",
+   "field": "성과홍보 소속",
+   "verdict": "extra",
+   "value": "보기딸기작목반",
+   "changed": true,
+   "chars": 7
+  },
+  {
+   "cell": "4,6,1",
+   "role": "optional",
+   "field": "성과홍보 과제제목",
+   "verdict": "extra",
+   "value": "성과 홍보물 미제작 (과제 제안만 제출)",
+   "changed": true,
+   "chars": 22
+  },
+  {
+   "cell": "4,8,1",
+   "role": "choice_off",
+   "field": "",
+   "verdict": "wrong_choice",
+   "value": "해당 없음",
+   "changed": true,
+   "chars": 5
+  },
+  {
+   "cell": "4,8,4",
+   "role": "choice_off",
+   "field": "",
+   "verdict": "wrong_choice",
+   "value": "해당 없음",
+   "changed": true,
+   "chars": 5
+  },
+  {
+   "cell": "4,11,0",
+   "role": "choice_off",
+   "field": "",
+   "verdict": "wrong_choice",
+   "value": "위와 같이 개인정보를 수집․이용하는데 동의하십니까?\n■ 동의함   □ 동의하지 않음",
+   "changed": true,
+   "chars": 46
+  },
+  {
+   "cell": "4,12,0",
+   "role": "optional",
+   "field": "성과홍보 날짜와 제출자",
+   "verdict": "extra",
+   "value": "2026년    6     월     5     일\n\n                제출자 : 김예시",
+   "changed": true,
+   "chars": 55
+  }
+ ],
+ "right_after_reading": 15,
+ "literal_line_breaks": 0,
+ "same_grid": true
+}

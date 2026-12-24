@@ -1,0 +1,20 @@
+{
+ "run": "hqb-v0-q4-mois-safety-r4",
+ "model_calls": 29,
+ "tool_calls": 51,
+ "refused": 2,
+ "longest_repeat": 1,
+ "tokens_in": 467794,
+ "tokens_in_uncached": 24214,
+ "tokens_out": 7137,
+ "last_stop": "length",
+ "closing": "표",
+ "saved": false,
+ "required": 29,
+ "right": 0,
+ "wrong": {},
+ "wrong_written": 0,
+ "cells": [],
+ "right_in_session": 28,
+ "wrong_written_in_session": 0
+}

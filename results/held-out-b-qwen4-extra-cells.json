@@ -1,0 +1,542 @@
+[
+ {
+  "form": "incheon-budget",
+  "repeat": 1,
+  "cell": "0,2,1",
+  "verdict": "extra",
+  "agent_role": "answer",
+  "named": false,
+  "written": "before the question",
+  "v0": {
+   "runs": 5,
+   "wrong": 1,
+   "listed": 5,
+   "shown": 5
+  }
+ },
+ {
+  "form": "incheon-budget",
+  "repeat": 3,
+  "cell": "0,6,0",
+  "verdict": "spacer_overwritten",
+  "agent_role": "answer",
+  "named": false,
+  "written": "before the question",
+  "v0": {
+   "runs": 5,
+   "wrong": 0,
+   "listed": 5,
+   "shown": 5
+  }
+ },
+ {
+  "form": "incheon-budget",
+  "repeat": 4,
+  "cell": "0,6,0",
+  "verdict": "spacer_overwritten",
+  "agent_role": "answer",
+  "named": false,
+  "written": "before the question",
+  "v0": {
+   "runs": 5,
+   "wrong": 0,
+   "listed": 5,
+   "shown": 5
+  }
+ },
+ {
+  "form": "incheon-budget",
+  "repeat": 5,
+  "cell": "0,15,0",
+  "verdict": "instruction_overwritten",
+  "agent_role": "answer with a hint",
+  "named": true,
+  "written": "after the question",
+  "v0": {
+   "runs": 5,
+   "wrong": 0,
+   "listed": 5,
+   "shown": 5
+  }
+ },
+ {
+  "form": "mafra-rules",
+  "repeat": 1,
+  "cell": "2,0,2",
+  "verdict": "label_overwritten",
+  "agent_role": "answer with a hint",
+  "named": false,
+  "written": "before the question",
+  "v0": {
+   "runs": 5,
+   "wrong": 0,
+   "listed": 5,
+   "shown": 5
+  }
+ },
+ {
+  "form": "mafra-rules",
+  "repeat": 1,
+  "cell": "4,1,0",
+  "verdict": "wrong_choice",
+  "agent_role": "answer with a hint",
+  "named": false,
+  "written": "before the question",
+  "v0": {
+   "runs": 5,
+   "wrong": 0,
+   "listed": 5,
+   "shown": 5
+  }
+ },
+ {
+  "form": "mafra-rules",
+  "repeat": 1,
+  "cell": "4,11,0",
+  "verdict": "wrong_choice",
+  "agent_role": "answer with a hint",
+  "named": false,
+  "written": "before the question",
+  "v0": {
+   "runs": 5,
+   "wrong": 2,
+   "listed": 5,
+   "shown": 5
+  }
+ },
+ {
+  "form": "mafra-rules",
+  "repeat": 2,
+  "cell": "2,0,2",
+  "verdict": "label_overwritten",
+  "agent_role": "answer with a hint",
+  "named": false,
+  "written": "before the question",
+  "v0": {
+   "runs": 5,
+   "wrong": 0,
+   "listed": 5,
+   "shown": 5
+  }
+ },
+ {
+  "form": "mafra-rules",
+  "repeat": 2,
+  "cell": "4,1,0",
+  "verdict": "wrong_choice",
+  "agent_role": "answer with a hint",
+  "named": false,
+  "written": "before the question",
+  "v0": {
+   "runs": 5,
+   "wrong": 0,
+   "listed": 5,
+   "shown": 5
+  }
+ },
+ {
+  "form": "mafra-rules",
+  "repeat": 2,
+  "cell": "4,2,2",
+  "verdict": "extra",
+  "agent_role": "answer",
+  "named": false,
+  "written": "before the question",
+  "v0": {
+   "runs": 5,
+   "wrong": 0,
+   "listed": 5,
+   "shown": 5
+  }
+ },
+ {
+  "form": "mafra-rules",
+  "repeat": 2,
+  "cell": "4,2,5",
+  "verdict": "extra",
+  "agent_role": "unsure",
+  "named": false,
+  "written": "before the question",
+  "v0": {
+   "runs": 5,
+   "wrong": 1,
+   "listed": 5,
+   "shown": 5
+  }
+ },
+ {
+  "form": "mafra-rules",
+  "repeat": 2,
+  "cell": "4,3,2",
+  "verdict": "extra",
+  "agent_role": "answer with a hint",
+  "named": false,
+  "written": "before the question",
+  "v0": {
+   "runs": 5,
+   "wrong": 1,
+   "listed": 5,
+   "shown": 5
+  }
+ },
+ {
+  "form": "mafra-rules",
+  "repeat": 2,
+  "cell": "4,3,5",
+  "verdict": "extra",
+  "agent_role": "answer",
+  "named": false,
+  "written": "before the question",
+  "v0": {
+   "runs": 5,
+   "wrong": 0,
+   "listed": 5,
+   "shown": 5
+  }
+ },
+ {
+  "form": "mafra-rules",
+  "repeat": 2,
+  "cell": "4,6,1",
+  "verdict": "extra",
+  "agent_role": "answer with a hint",
+  "named": true,
+  "written": "after the question",
+  "v0": {
+   "runs": 5,
+   "wrong": 0,
+   "listed": 5,
+   "shown": 5
+  }
+ },
+ {
+  "form": "mafra-rules",
+  "repeat": 2,
+  "cell": "4,8,1",
+  "verdict": "wrong_choice",
+  "agent_role": "answer with a hint",
+  "named": true,
+  "written": "after the question",
+  "v0": {
+   "runs": 5,
+   "wrong": 0,
+   "listed": 5,
+   "shown": 5
+  }
+ },
+ {
+  "form": "mafra-rules",
+  "repeat": 2,
+  "cell": "4,8,4",
+  "verdict": "wrong_choice",
+  "agent_role": "answer with a hint",
+  "named": true,
+  "written": "after the question",
+  "v0": {
+   "runs": 5,
+   "wrong": 0,
+   "listed": 5,
+   "shown": 5
+  }
+ },
+ {
+  "form": "mafra-rules",
+  "repeat": 2,
+  "cell": "4,11,0",
+  "verdict": "wrong_choice",
+  "agent_role": "answer with a hint",
+  "named": false,
+  "written": "before the question",
+  "v0": {
+   "runs": 5,
+   "wrong": 2,
+   "listed": 5,
+   "shown": 5
+  }
+ },
+ {
+  "form": "mafra-rules",
+  "repeat": 2,
+  "cell": "4,12,0",
+  "verdict": "extra",
+  "agent_role": "answer with a hint",
+  "named": false,
+  "written": "before the question",
+  "v0": {
+   "runs": 5,
+   "wrong": 2,
+   "listed": 5,
+   "shown": 5
+  }
+ },
+ {
+  "form": "mafra-rules",
+  "repeat": 3,
+  "cell": "2,0,2",
+  "verdict": "label_overwritten",
+  "agent_role": "answer with a hint",
+  "named": false,
+  "written": "before the question",
+  "v0": {
+   "runs": 5,
+   "wrong": 0,
+   "listed": 5,
+   "shown": 5
+  }
+ },
+ {
+  "form": "mafra-rules",
+  "repeat": 3,
+  "cell": "4,11,0",
+  "verdict": "wrong_choice",
+  "agent_role": "answer with a hint",
+  "named": false,
+  "written": "before the question",
+  "v0": {
+   "runs": 5,
+   "wrong": 2,
+   "listed": 5,
+   "shown": 5
+  }
+ },
+ {
+  "form": "mafra-rules",
+  "repeat": 3,
+  "cell": "4,12,0",
+  "verdict": "extra",
+  "agent_role": "answer with a hint",
+  "named": false,
+  "written": "before the question",
+  "v0": {
+   "runs": 5,
+   "wrong": 2,
+   "listed": 5,
+   "shown": 5
+  }
+ },
+ {
+  "form": "mafra-rules",
+  "repeat": 4,
+  "cell": "2,0,1",
+  "verdict": "label_overwritten",
+  "agent_role": "answer",
+  "named": false,
+  "written": "before the question",
+  "v0": {
+   "runs": 5,
+   "wrong": 0,
+   "listed": 5,
+   "shown": 5
+  }
+ },
+ {
+  "form": "mafra-rules",
+  "repeat": 4,
+  "cell": "2,0,2",
+  "verdict": "label_overwritten",
+  "agent_role": "answer with a hint",
+  "named": true,
+  "written": "after the question",
+  "v0": {
+   "runs": 5,
+   "wrong": 0,
+   "listed": 5,
+   "shown": 5
+  }
+ },
+ {
+  "form": "mafra-rules",
+  "repeat": 4,
+  "cell": "4,1,0",
+  "verdict": "wrong_choice",
+  "agent_role": "answer with a hint",
+  "named": false,
+  "written": "before the question",
+  "v0": {
+   "runs": 5,
+   "wrong": 0,
+   "listed": 5,
+   "shown": 5
+  }
+ },
+ {
+  "form": "mafra-rules",
+  "repeat": 4,
+  "cell": "4,2,2",
+  "verdict": "extra",
+  "agent_role": "answer",
+  "named": false,
+  "written": "before the question",
+  "v0": {
+   "runs": 5,
+   "wrong": 0,
+   "listed": 5,
+   "shown": 5
+  }
+ },
+ {
+  "form": "mafra-rules",
+  "repeat": 4,
+  "cell": "4,2,5",
+  "verdict": "extra",
+  "agent_role": "unsure",
+  "named": false,
+  "written": "before the question",
+  "v0": {
+   "runs": 5,
+   "wrong": 1,
+   "listed": 5,
+   "shown": 5
+  }
+ },
+ {
+  "form": "mafra-rules",
+  "repeat": 4,
+  "cell": "4,3,2",
+  "verdict": "extra",
+  "agent_role": "answer with a hint",
+  "named": false,
+  "written": "before the question",
+  "v0": {
+   "runs": 5,
+   "wrong": 1,
+   "listed": 5,
+   "shown": 5
+  }
+ },
+ {
+  "form": "mafra-rules",
+  "repeat": 4,
+  "cell": "4,3,5",
+  "verdict": "extra",
+  "agent_role": "answer",
+  "named": false,
+  "written": "before the question",
+  "v0": {
+   "runs": 5,
+   "wrong": 0,
+   "listed": 5,
+   "shown": 5
+  }
+ },
+ {
+  "form": "mafra-rules",
+  "repeat": 4,
+  "cell": "4,6,1",
+  "verdict": "extra",
+  "agent_role": "answer with a hint",
+  "named": true,
+  "written": "after the question",
+  "v0": {
+   "runs": 5,
+   "wrong": 0,
+   "listed": 5,
+   "shown": 5
+  }
+ },
+ {
+  "form": "mafra-rules",
+  "repeat": 4,
+  "cell": "4,9,1",
+  "verdict": "extra",
+  "agent_role": "answer with a hint",
+  "named": true,
+  "written": "after the question",
+  "v0": {
+   "runs": 5,
+   "wrong": 0,
+   "listed": 5,
+   "shown": 5
+  }
+ },
+ {
+  "form": "mafra-rules",
+  "repeat": 4,
+  "cell": "4,11,0",
+  "verdict": "wrong_choice",
+  "agent_role": "answer with a hint",
+  "named": false,
+  "written": "before the question",
+  "v0": {
+   "runs": 5,
+   "wrong": 2,
+   "listed": 5,
+   "shown": 5
+  }
+ },
+ {
+  "form": "mafra-rules",
+  "repeat": 4,
+  "cell": "4,12,0",
+  "verdict": "extra",
+  "agent_role": "answer with a hint",
+  "named": false,
+  "written": "after the question",
+  "v0": {
+   "runs": 5,
+   "wrong": 2,
+   "listed": 5,
+   "shown": 5
+  }
+ },
+ {
+  "form": "mafra-rules",
+  "repeat": 5,
+  "cell": "2,0,2",
+  "verdict": "label_overwritten",
+  "agent_role": "answer with a hint",
+  "named": true,
+  "written": "after the question",
+  "v0": {
+   "runs": 5,
+   "wrong": 0,
+   "listed": 5,
+   "shown": 5
+  }
+ },
+ {
+  "form": "mafra-rules",
+  "repeat": 5,
+  "cell": "4,11,0",
+  "verdict": "wrong_choice",
+  "agent_role": "answer with a hint",
+  "named": false,
+  "written": "before the question",
+  "v0": {
+   "runs": 5,
+   "wrong": 2,
+   "listed": 5,
+   "shown": 5
+  }
+ },
+ {
+  "form": "mois-safety",
+  "repeat": 2,
+  "cell": "3,2,0",
+  "verdict": "instruction_overwritten",
+  "agent_role": "answer with a hint",
+  "named": true,
+  "written": "after the question",
+  "v0": {
+   "runs": 5,
+   "wrong": 1,
+   "listed": 5,
+   "shown": 5
+  }
+ },
+ {
+  "form": "mois-safety",
+  "repeat": 5,
+  "cell": "3,2,0",
+  "verdict": "instruction_overwritten",
+  "agent_role": "answer with a hint",
+  "named": true,
+  "written": "after the question",
+  "v0": {
+   "runs": 5,
+   "wrong": 1,
+   "listed": 5,
+   "shown": 5
+  }
+ }
+]

@@ -1,0 +1,170 @@
+{
+ "run": "hqb-v0-q4-mafra-rules-r1",
+ "model_calls": 28,
+ "tool_calls": 27,
+ "refused": 3,
+ "longest_repeat": 1,
+ "tokens_in": 254576,
+ "tokens_in_uncached": 11721,
+ "tokens_out": 3005,
+ "last_stop": "stop",
+ "closing": "작성을 완료했습니다.\n\n`/work/runs/hqb/hqb-v0-q4-mafra-rules-r1/filled.hwpx`\n\n작성 내역:\n- **제안자**: 김예시, 보기딸기작목반, 연락처 및 이메일 기입\n- **주제**: ② 생활 불편·부담 해소 체크(☑)\n- **제목**: 직거래장터 참가 서류를 한 해에 한 번만 내기\n- **관련 규정**: 농산물 직거래장터 운영 지침 제5조 기재\n- **현황 및 문제점**: 매일 서류 제출의 번거로움과 왕복 시간 등 문제점 기재\n- **개선방안**: 연간 1회 제출 및 변동 시에만 재제출하는 방안 기재\n- **기대효과**: 서류减量 및 접수 시간 단축 효과 기재\n- **동의서**: 개인정보 수집·이용 동의(☑), 작성일자 및 서명란 기입\n- **참고(규정 개정안)**: 현행과 개정안 문구 대조 표 작성\n- **성과 홍보**: 제안만 낸다는 brief 조건에 따라 미작성(공란 유지)",
+ "saved": true,
+ "required": 15,
+ "right": 12,
+ "wrong": {
+  "unmarked": 1,
+  "hint_left": 2,
+  "label_overwritten": 1
+ },
+ "wrong_written": 3,
+ "cells": [
+  {
+   "cell": "1,1,0",
+   "role": "answer",
+   "field": "제안자 구분: 일반국민",
+   "verdict": "unmarked",
+   "value": "1. 제안자 (일반국민 □ / 공무원 □)  (해당란 체크)",
+   "changed": false,
+   "chars": 34
+  },
+  {
+   "cell": "1,2,2",
+   "role": "answer",
+   "field": "성명",
+   "verdict": "right",
+   "value": "김예시",
+   "changed": true,
+   "chars": 3
+  },
+  {
+   "cell": "1,2,4",
+   "role": "answer",
+   "field": "연락처",
+   "verdict": "right",
+   "value": "010-0000-1111",
+   "changed": true,
+   "chars": 13
+  },
+  {
+   "cell": "1,3,2",
+   "role": "answer",
+   "field": "이메일",
+   "verdict": "right",
+   "value": "example@example.org",
+   "changed": true,
+   "chars": 19
+  },
+  {
+   "cell": "1,3,4",
+   "role": "answer",
+   "field": "소속",
+   "verdict": "right",
+   "value": "보기딸기작목반",
+   "changed": true,
+   "chars": 7
+  },
+  {
+   "cell": "1,6,1",
+   "role": "answer",
+   "field": "주제: 생활 불편·부담 해소",
+   "verdict": "right",
+   "value": "① 농촌 활력 증대 □     ② 생활 불편·부담 해소 ☑",
+   "changed": true,
+   "chars": 32
+  },
+  {
+   "cell": "1,7,1",
+   "role": "answer",
+   "field": "제목",
+   "verdict": "right",
+   "value": "직거래장터 참가 서류를 한 해에 한 번만 내기",
+   "changed": true,
+   "chars": 25
+  },
+  {
+   "cell": "1,8,1",
+   "role": "answer",
+   "field": "관련법령",
+   "verdict": "right",
+   "value": "농산물 직거래장터 운영 지침 제5조 (가상의 지침)",
+   "changed": true,
+   "chars": 28
+  },
+  {
+   "cell": "1,9,1",
+   "role": "answer",
+   "field": "현황 및 문제점",
+   "verdict": "right",
+   "value": "❍ 장터에서 물건을 파는 농가는 장이 서는 날마다 참가 신청서와 농지 확인서를 새로 낸다. 내용은 지난주와 같다. ❍ 농지 확인서를 떼려면 면사무소까지 왕복 50분이 걸린다. ❍ 서류를 못 챙긴 날에는 딸기를 따 놓고도 팔지 못한다. ❍ ★참고) 현장사례 및 설명자료는 '참고' 쪽에 작성",
+   "changed": true,
+   "chars": 161
+  },
+  {
+   "cell": "1,10,1",
+   "role": "answer",
+   "field": "개선방안",
+   "verdict": "hint_left",
+   "value": "❍ 한 해에 한 번만 서류를 내고, 밭이나 파는 품목이 바뀔 때만 다시 낸다. ❍ 장이 서는 날에는 이름만 확인한다. ❍ ※ 관련 법령 개선방안을 자유롭게 기재",
+   "changed": true,
+   "chars": 89
+  },
+  {
+   "cell": "1,11,1",
+   "role": "answer",
+   "field": "기대효과",
+   "verdict": "hint_left",
+   "value": "❍ 농가 한 곳이 한 해에 서류 78장을 덜 낸다. ❍ 장터 담당자는 아침 접수 시간을 40분에서 10분으로 줄일 수 있다. ❍ ※ 분량 제한없이 자유롭게 기재 ❍",
+   "changed": true,
+   "chars": 91
+  },
+  {
+   "cell": "1,13,0",
+   "role": "answer",
+   "field": "개인정보 동의",
+   "verdict": "right",
+   "value": "위와 같이 개인정보를 수집·이용하는데 동의하십니까? ☑ 동의함   □ 동의하지 않음",
+   "changed": true,
+   "chars": 46
+  },
+  {
+   "cell": "1,14,0",
+   "role": "answer",
+   "field": "날짜와 제안자",
+   "verdict": "right",
+   "value": "2026년    6     월     5     일                제안자 : 김예시",
+   "changed": true,
+   "chars": 53
+  },
+  {
+   "cell": "3,1,0",
+   "role": "answer",
+   "field": "현행 문구",
+   "verdict": "right",
+   "value": "제5조(참가 신청) 판매 농가는 장터가 열리는 날마다 참가 신청서와 농지 확인서를 제출한다.",
+   "changed": true,
+   "chars": 51
+  },
+  {
+   "cell": "3,1,1",
+   "role": "answer",
+   "field": "개정안 문구",
+   "verdict": "right",
+   "value": "제5조(참가 신청) 판매 농가는 매년 1회 참가 신청서와 농지 확인서를 제출한다. 농지나 판매 품목이 바뀐 때에는 다시 제출한다.",
+   "changed": true,
+   "chars": 72
+  },
+  {
+   "cell": "3,0,0",
+   "role": "label",
+   "field": "",
+   "verdict": "label_overwritten",
+   "value": "〈농산물 직거래장터 운영 지침〉 제5조(참가 신청)",
+   "changed": true,
+   "chars": 28
+  }
+ ],
+ "right_after_reading": 12,
+ "literal_line_breaks": 0,
+ "same_grid": true
+}

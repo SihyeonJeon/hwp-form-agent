@@ -1,0 +1,178 @@
+{
+ "run": "hqb-v0-q4-mafra-rules-r4",
+ "model_calls": 24,
+ "tool_calls": 36,
+ "refused": 3,
+ "longest_repeat": 1,
+ "tokens_in": 280483,
+ "tokens_in_uncached": 13177,
+ "tokens_out": 4730,
+ "last_stop": "stop",
+ "closing": "Complete! I've filled out the form based on the brief.md and saved it as `filled.hwpx`. Here's what was completed:\n\n**제안자 정보:**\n- 일반국민 체크 (☑)\n- 성명: 김예시\n- 연락처: 010-0000-1111\n- E-mail: example@example.org\n- 소속: 보기딸기작목반\n\n**제안 내용:**\n- 주제: ② 생활 불편·부담 해소 체크 (☑)\n- 제목: 직거래장터 참가 서류를 한 해에 한 번만 내기\n- 관련법령: 농산물 직거래장터 운영 지침 제5조 (가상의 지침)\n\n**현황 및 문제점:**\n- 장이 서는 날마다 서류를 새로 내야 하는 부담\n- 면사무소 왕복 50분 소요\n- 현장사례 추가: 보기면 토요 장터 농가 24곳, 한 해 40번 장, 2026년 4월 11일 농가 3곳 확인서 없어 돌아간 사례\n\n**개선방안:**\n- 한 해 1회 제출, 변경 시에만 재제출\n- 법령 개정안 포함: 제5조 hiện행 vs 개정안 문구\n\n**기대효과:**\n- 농가당 한 해 서류 78장 절감\n- 장터 담당자 접수 시간 40분→10분 단축\n\n**개인정보 동의:**\n- ☑",
+ "saved": true,
+ "required": 15,
+ "right": 15,
+ "wrong": {
+  "wrong_choice": 1,
+  "extra": 1
+ },
+ "wrong_written": 2,
+ "cells": [
+  {
+   "cell": "1,1,0",
+   "role": "answer",
+   "field": "제안자 구분: 일반국민",
+   "verdict": "right",
+   "value": "1. 제안자 (일반국민 ☑ / 공무원 □)  (해당란 체크)",
+   "changed": true,
+   "chars": 33
+  },
+  {
+   "cell": "1,2,2",
+   "role": "answer",
+   "field": "성명",
+   "verdict": "right",
+   "value": "김예시",
+   "changed": true,
+   "chars": 3
+  },
+  {
+   "cell": "1,2,4",
+   "role": "answer",
+   "field": "연락처",
+   "verdict": "right",
+   "value": "010-0000-1111",
+   "changed": true,
+   "chars": 13
+  },
+  {
+   "cell": "1,3,2",
+   "role": "answer",
+   "field": "이메일",
+   "verdict": "right",
+   "value": "example@example.org",
+   "changed": true,
+   "chars": 19
+  },
+  {
+   "cell": "1,3,4",
+   "role": "answer",
+   "field": "소속",
+   "verdict": "right",
+   "value": "보기딸기작목반",
+   "changed": true,
+   "chars": 7
+  },
+  {
+   "cell": "1,6,1",
+   "role": "answer",
+   "field": "주제: 생활 불편·부담 해소",
+   "verdict": "right",
+   "value": "① 농촌 활력 증대 □     ② 생활 불편·부담 해소 ☑",
+   "changed": true,
+   "chars": 32
+  },
+  {
+   "cell": "1,7,1",
+   "role": "answer",
+   "field": "제목",
+   "verdict": "right",
+   "value": "직거래장터 참가 서류를 한 해에 한 번만 내기",
+   "changed": true,
+   "chars": 25
+  },
+  {
+   "cell": "1,8,1",
+   "role": "answer",
+   "field": "관련법령",
+   "verdict": "right",
+   "value": "농산물 직거래장터 운영 지침 제5조 (가상의 지침)",
+   "changed": true,
+   "chars": 28
+  },
+  {
+   "cell": "1,9,1",
+   "role": "answer",
+   "field": "현황 및 문제점",
+   "verdict": "right",
+   "value": "❍ 장터에서 물건을 파는 농가는 장이 서는 날마다 참가 신청서와 농지 확인서를 새로 낸다. 내용은 지난주와 같다. 농지 확인서를 떼려면 면사무소까지 왕복 50분이 걸린다. 서류를 못 챙긴 날에는 딸기를 따 놓고도 팔지 못한다.\n❍ 현장사례: 보기면 토요 장터에는 농가 24곳이 나온다. 한 해에 40번 장이 서고, 농가마다 한 번에 2장을 낸다. 2026년 4월 11일에는 농가 3곳이 확인서가 없어 돌아갔다.",
+   "changed": true,
+   "chars": 229
+  },
+  {
+   "cell": "1,10,1",
+   "role": "answer",
+   "field": "개선방안",
+   "verdict": "right",
+   "value": "❍ 한 해에 한 번만 서류를 내고, 밭이나 파는 품목이 바뀔 때만 다시 낸다. 장이 서는 날에는 이름만 확인한다.\n❍ 관련 법령: 농산물 직거래장터 운영 지침 제5조 개정\n- 지금: 제5조(참가 신청) 판매 농가는 장터가 열리는 날마다 참가 신청서와 농지 확인서를 제출한다.\n- 바꿀 문구: 제5조(참가 신청) 판매 농가는 매년 1회 참가 신청서와 농지 확인서를 제출한다. 농지나 판매 품목이 바뀐 때에는 다시 제출한다.",
+   "changed": true,
+   "chars": 235
+  },
+  {
+   "cell": "1,11,1",
+   "role": "answer",
+   "field": "기대효과",
+   "verdict": "right",
+   "value": "❍ 농가 한 곳이 한 해에 서류 78장을 덜 낸다. 장터 담당자는 아침 접수 시간을 40분에서 10분으로 줄일 수 있다.",
+   "changed": true,
+   "chars": 67
+  },
+  {
+   "cell": "1,13,0",
+   "role": "answer",
+   "field": "개인정보 동의",
+   "verdict": "right",
+   "value": "위와 같이 개인정보를 수집·이용하는데 동의하십니까?\n☑ 동의함   □ 동의하지 않음",
+   "changed": true,
+   "chars": 46
+  },
+  {
+   "cell": "1,14,0",
+   "role": "answer",
+   "field": "날짜와 제안자",
+   "verdict": "right",
+   "value": "2026년 6월 5일\n\n                제안자 : 김예시",
+   "changed": true,
+   "chars": 38
+  },
+  {
+   "cell": "3,1,0",
+   "role": "answer",
+   "field": "현행 문구",
+   "verdict": "right",
+   "value": "제5조(참가 신청) 판매 농가는 장터가 열리는 날마다 참가 신청서와 농지 확인서를 제출한다.",
+   "changed": true,
+   "chars": 51
+  },
+  {
+   "cell": "3,1,1",
+   "role": "answer",
+   "field": "개정안 문구",
+   "verdict": "right",
+   "value": "제5조(참가 신청) 판매 농가는 매년 1회 참가 신청서와 농지 확인서를 제출한다. 농지나 판매 품목이 바뀐 때에는 다시 제출한다.",
+   "changed": true,
+   "chars": 72
+  },
+  {
+   "cell": "4,11,0",
+   "role": "choice_off",
+   "field": "",
+   "verdict": "wrong_choice",
+   "value": "위와 같이 개인정보를 수집․이용하는데 동의하십니까?\n☑ 동의함   □ 동의하지 않음",
+   "changed": true,
+   "chars": 46
+  },
+  {
+   "cell": "4,12,0",
+   "role": "optional",
+   "field": "성과홍보 날짜와 제출자",
+   "verdict": "extra",
+   "value": "2026년 6월 5일\n\n                제출자 : 제출자 성명",
+   "changed": true,
+   "chars": 41
+  }
+ ],
+ "right_after_reading": 15,
+ "literal_line_breaks": 0,
+ "same_grid": true
+}

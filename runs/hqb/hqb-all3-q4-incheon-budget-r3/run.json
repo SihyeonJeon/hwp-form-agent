@@ -1,0 +1,40 @@
+{
+ "id": "hqb-all3-q4-incheon-budget-r3",
+ "batch": "hqb",
+ "version": "all3",
+ "fixes": [
+  "F1",
+  "F2",
+  "F3",
+  "F4B",
+  "F5",
+  "F7",
+  "W",
+  "R"
+ ],
+ "model": "qwen4-35b-a3b",
+ "form": "incheon-budget",
+ "split": "held-out-b",
+ "repeat": 3,
+ "ext": "hwp",
+ "serving": "llama.cpp-cpu",
+ "model_settings": [
+  "--reasoning",
+  "off",
+  "--temp",
+  "1.0",
+  "--top-p",
+  "0.95",
+  "--top-k",
+  "64"
+ ],
+ "key_sha256": "cfaf5dd9056071e3b79a4dfcf7b7fb9dce17220821ed708c9a9fc6b4d9df115c",
+ "brief_sha256": "8026edc739cd43db122d6b739f0fe65024ca9ea2ee2c1e925835b9eda29a081f",
+ "commit": "698a0d90d659e978953c4a356e8b8e17f45b4dae",
+ "started": "2026-12-23T23:14:01.261Z",
+ "task": "form.hwp는 신청 양식입니다. 첨부한 brief.md의 내용으로 이 양식을 빠짐없이 작성해서 filled.hwp로 저장해 주세요.",
+ "conversation": "hqb-all3-q4-incheon-budget-r3",
+ "seconds": 258.637,
+ "exit": 0,
+ "time_limit": 900
+}

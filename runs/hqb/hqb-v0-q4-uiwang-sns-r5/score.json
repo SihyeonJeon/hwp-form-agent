@@ -1,0 +1,20 @@
+{
+ "run": "hqb-v0-q4-uiwang-sns-r5",
+ "model_calls": 50,
+ "tool_calls": 50,
+ "refused": 3,
+ "longest_repeat": 6,
+ "tokens_in": 787315,
+ "tokens_in_uncached": 18906,
+ "tokens_out": 9922,
+ "last_stop": "length",
+ "closing": "",
+ "saved": false,
+ "required": 22,
+ "right": 0,
+ "wrong": {},
+ "wrong_written": 0,
+ "cells": [],
+ "right_in_session": 11,
+ "wrong_written_in_session": 0
+}

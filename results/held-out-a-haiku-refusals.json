@@ -1,0 +1,15 @@
+[
+ {
+  "form": "heritage",
+  "run": "hha all3 r4",
+  "tool": "hwp_doc_set_cell",
+  "cell": "1,5,1",
+  "printed": "아이디어명",
+  "key_role": "label",
+  "text": "아이디어명: 소리로 걷는 성곽길",
+  "verdict": null,
+  "text_right": false,
+  "trace": "0c2f8a7b39784ca9a4b12636a867569e",
+  "cell_at_the_end": "unchanged"
+ }
+]

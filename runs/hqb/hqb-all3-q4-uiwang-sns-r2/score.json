@@ -1,0 +1,223 @@
+{
+ "run": "hqb-all3-q4-uiwang-sns-r2",
+ "model_calls": 16,
+ "tool_calls": 35,
+ "refused": 8,
+ "longest_repeat": 1,
+ "tokens_in": 128721,
+ "tokens_in_uncached": 7422,
+ "tokens_out": 3711,
+ "last_stop": "stop",
+ "closing": "해당 두 칸(표 1, 행 3: 유튜브, 행 4: 기타)은 브리프에 \"다른 채널은 없다\"고 명시되어 있어 신청 내용에 해당하지 않습니다. 의도적으로 비워 둔 칸이므로 그대로 두겠습니다.\n\n추가로 수정하거나 채워야 할 부분이 있으면 알려주세요.",
+ "saved": true,
+ "required": 22,
+ "right": 18,
+ "wrong": {
+  "hint_left": 3,
+  "wrong_content": 1
+ },
+ "wrong_written": 1,
+ "cells": [
+  {
+   "cell": "0,0,1",
+   "role": "answer",
+   "field": "이름",
+   "verdict": "right",
+   "value": "김예시",
+   "changed": true,
+   "chars": 3
+  },
+  {
+   "cell": "0,0,3",
+   "role": "answer",
+   "field": "생년월일",
+   "verdict": "right",
+   "value": "1994년 6월 17일",
+   "changed": true,
+   "chars": 12
+  },
+  {
+   "cell": "0,1,1",
+   "role": "answer",
+   "field": "주소",
+   "verdict": "right",
+   "value": "경기도 의왕시 예시로 1, 202호",
+   "changed": true,
+   "chars": 19
+  },
+  {
+   "cell": "0,2,1",
+   "role": "answer",
+   "field": "연락처",
+   "verdict": "right",
+   "value": "010-0000-1111",
+   "changed": true,
+   "chars": 13
+  },
+  {
+   "cell": "0,2,3",
+   "role": "answer",
+   "field": "이메일",
+   "verdict": "right",
+   "value": "example@example.org",
+   "changed": true,
+   "chars": 19
+  },
+  {
+   "cell": "0,3,1",
+   "role": "answer",
+   "field": "직업",
+   "verdict": "hint_left",
+   "value": "* 학생(학교, 학년, 전공 등) / 직장인(회사명, 부서, 업무 등) / 주부 등",
+   "changed": false,
+   "chars": 46
+  },
+  {
+   "cell": "1,0,1",
+   "role": "answer",
+   "field": "지원분야: 포토",
+   "verdict": "right",
+   "value": "□ 기획취재 서포터즈           ■ 포토 서포터즈\n □ 카드뉴스(카드툰) 서포터즈   □ 영상 서포터즈",
+   "changed": true,
+   "chars": 61
+  },
+  {
+   "cell": "1,1,2",
+   "role": "answer",
+   "field": "블로그 주소",
+   "verdict": "right",
+   "value": "https://blog.example.org/yesi",
+   "changed": true,
+   "chars": 29
+  },
+  {
+   "cell": "1,1,3",
+   "role": "answer",
+   "field": "블로그 이웃수",
+   "verdict": "right",
+   "value": "이웃수: 1,240명",
+   "changed": true,
+   "chars": 11
+  },
+  {
+   "cell": "1,2,2",
+   "role": "answer",
+   "field": "인스타그램 계정",
+   "verdict": "right",
+   "value": "@yesi_photo",
+   "changed": true,
+   "chars": 11
+  },
+  {
+   "cell": "1,2,3",
+   "role": "answer",
+   "field": "인스타그램 팔로워수",
+   "verdict": "right",
+   "value": "팔로워수: 830명",
+   "changed": true,
+   "chars": 10
+  },
+  {
+   "cell": "1,5,1",
+   "role": "answer",
+   "field": "디지털 기기: DSLR과 짐벌",
+   "verdict": "wrong_content",
+   "value": "■ DSLR 카메라 보유 □ 기타 장비(짐벌) 보유 □ 미보유",
+   "changed": true,
+   "chars": 34
+  },
+  {
+   "cell": "1,6,1",
+   "role": "answer",
+   "field": "드론: 불가능",
+   "verdict": "right",
+   "value": "□ 가능   ■ 불가능",
+   "changed": true,
+   "chars": 12
+  },
+  {
+   "cell": "1,7,1",
+   "role": "answer",
+   "field": "본인 제작 콘텐츠 URL",
+   "verdict": "hint_left",
+   "value": "※ 개인 블로그 ․ 인스타그램 채널 콘텐츠 중 호응이 좋았던 콘텐츠\n  ※ 정성평가(심사) 자료로 사용",
+   "changed": false,
+   "chars": 57
+  },
+  {
+   "cell": "3,1,0",
+   "role": "answer",
+   "field": "자기소개와 제작 계획",
+   "verdict": "hint_left",
+   "value": "※ 자기소개(지원동기 및 활동의지 등), 만들고 싶은 콘텐츠에 대하여 자유롭게 작성\n  ※ 형식, 분량 제한 없음\n  ※ 정성평가(심사) 자료로 사용",
+   "changed": false,
+   "chars": 83
+  },
+  {
+   "cell": "6,0,0",
+   "role": "answer",
+   "field": "개인정보 동의",
+   "verdict": "right",
+   "value": "개인정보의 수집 및 이용목적에 동의하십니까?       ■ 동의함  □동의하지 않음",
+   "changed": true,
+   "chars": 46
+  },
+  {
+   "cell": "2,1,1",
+   "role": "answer",
+   "field": "경력 기관(단체)명",
+   "verdict": "right",
+   "value": "예시마을신문",
+   "changed": true,
+   "chars": 6
+  },
+  {
+   "cell": "2,2,1",
+   "role": "answer",
+   "field": "경력 기관(단체)명",
+   "verdict": "right",
+   "value": "보기도서관",
+   "changed": true,
+   "chars": 5
+  },
+  {
+   "cell": "2,1,3",
+   "role": "answer",
+   "field": "경력 기간",
+   "verdict": "right",
+   "value": "2023.3 ~ 2023.12",
+   "changed": true,
+   "chars": 16
+  },
+  {
+   "cell": "2,2,3",
+   "role": "answer",
+   "field": "경력 기간",
+   "verdict": "right",
+   "value": "2024.4 ~ 2024.11",
+   "changed": true,
+   "chars": 16
+  },
+  {
+   "cell": "2,1,4",
+   "role": "answer",
+   "field": "경력 활동내역",
+   "verdict": "right",
+   "value": "주민기자, 사진 기사 14건 작성",
+   "changed": true,
+   "chars": 18
+  },
+  {
+   "cell": "2,2,4",
+   "role": "answer",
+   "field": "경력 활동내역",
+   "verdict": "right",
+   "value": "서포터즈, 행사 사진 9회 촬영",
+   "changed": true,
+   "chars": 17
+  }
+ ],
+ "right_after_reading": 18,
+ "literal_line_breaks": 0,
+ "same_grid": true
+}
