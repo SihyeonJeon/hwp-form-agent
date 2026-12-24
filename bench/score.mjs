@@ -6,7 +6,7 @@ import { existsSync, readFileSync, readdirSync, writeFileSync } from 'node:fs';
 import { gunzipSync } from 'node:zlib';
 import { basename, join } from 'node:path';
 import { gridMap, judgeForm, norm } from './judge.mjs';
-import { ROOT, json, originalTables, readControls, readTables } from './files.mjs';
+import { ROOT, formPath, json, originalTables, readControls, readTables } from './files.mjs';
 
 export function readEvents(dir) {
   const p = join(dir, 'events.jsonl'), text = existsSync(p) ? readFileSync(p, 'utf8') : existsSync(p + '.gz') ? gunzipSync(readFileSync(p + '.gz')).toString() : '';
@@ -48,11 +48,16 @@ export function scoreRun(dir, write = true) {
 
 if (process.argv[1]?.endsWith('score.mjs')) {
   const check = process.argv.includes('--check'), all = readdirSync(`${ROOT}runs`, { recursive: true }).filter(f => basename(f) === 'run.json').map(f => join(ROOT, 'runs', f, '..')).sort();
-  const given = process.argv.slice(2).filter(a => a !== '--check'); let differ = 0;
+  const given = process.argv.slice(2).filter(a => a !== '--check'); let differ = 0, scored = 0; const missing = {};
   for (const dir of given.length ? given : all) {
+    // Four blank forms are downloaded, and a host may not answer. Without the blank form its runs are named and left out.
+    const form = json(join(dir, 'run.json')).form;
+    if (!existsSync(formPath(form)) && !existsSync(`${ROOT}forms/grids/${form}.json`)) { missing[form] = (missing[form] ?? 0) + 1; console.log(basename(dir), 'not scored: the blank form is not here'); continue; }
+    scored++;
     const s = scoreRun(dir, !check), text = JSON.stringify(s, null, 1) + '\n', same = check && readFileSync(join(dir, 'score.json'), 'utf8') === text;
     if (check && !same) differ++; if (!check) writeFileSync(join(dir, 'score.json'), text);
     console.log(s.run, s.saved ? `${s.right}/${s.required}${s.right_after_reading === s.right ? '' : ` (${s.right_after_reading} after reading)`}` : `no file (${s.right_in_session} right in the open document)`, JSON.stringify(s.wrong), check ? (same ? 'same as recorded' : 'DIFFERS from score.json') : '');
   }
-  if (check) { console.log(differ ? `${differ} runs differ` : 'every saved run scores as recorded'); process.exitCode = differ ? 1 : 0; }
+  const left = Object.entries(missing).map(([f, n]) => `${n} runs on ${f}`).join(', '); if (left) console.log(`not scored, because the blank form could not be downloaded: ${left}`);
+  if (check) { console.log(differ ? `${differ} runs differ` : left ? `all ${scored} other saved runs score as recorded` : 'every saved run scores as recorded'); process.exitCode = differ ? 1 : 0; }
 }

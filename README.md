@@ -33,7 +33,7 @@ Node 24, `git` and `jq` are enough, and nothing is installed. From a clone:
 
 One run is one folder under `runs/`. In `runs/hhb/hhb-all3-claude-haiku-5-5-uiwang-sns-r1`, `score.json` has every cell with its verdict, `calls.jsonl` every tool call with what it did to the form, and `events.jsonl.gz` the whole conversation.
 
-With Docker, and still no GPU or Sentry account, score every saved run again without a model. It ends with `every saved run scores as recorded` when all of them match. If the host of one of the four downloaded forms doesn't answer, the runs on that form can't be scored:
+With Docker, and still no GPU or Sentry account, score every saved run again without a model. It ends with `every saved run scores as recorded` when all of them match. Four blank forms are downloaded for it. The server for `gangjin-startup` doesn't answer from every country. Without that file its 15 runs are left out, and the last line is `all 745 other saved runs score as recorded`:
 
 ```bash
 bash bench/box.sh rescore
