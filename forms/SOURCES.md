@@ -1,6 +1,6 @@
 # Where the forms come from
 
-Thirteen published application forms: five for development, four held out as set A, and four held out as set B. Each file is the one the publisher offers for download, unchanged. The pages of the first nine were opened on 2026-12-23, when the files were fetched, and their reuse terms were read again on 2026-12-24. The four of set B were chosen, fetched and given a brief and a key by another agent on 2026-12-24, before this repository received them. Quotations are in the original Korean, with a translation after each.
+Seventeen published application forms: five for development, and four each held out as sets A, B and C. Each file is the one the publisher offers for download, unchanged. The pages of the first nine were opened on 2026-12-23, when the files were fetched, and their reuse terms were read again on 2026-12-24. The eight of sets B and C were chosen, fetched and given a brief and a key by two other agents on 2026-12-24, before this repository received them. Quotations are in the original Korean, with a translation after each.
 
 ## The statute
 
@@ -10,7 +10,7 @@ Copyright Act of Korea, Article 24-2, paragraph 1, as in force since 2026-10-29 
 
 *Works that the State or a local government made in the course of its duties and published, or whose economic rights it holds in full by contract, may be used without permission. There are exceptions, where a work falls under one of the following.* The four exceptions are: information touching national security, private life or trade secrets, information whose disclosure another law restricts, and works registered with the Korea Copyright Commission and managed as state or public property.
 
-Twelve of the forms were published by the State or a local government. One belongs to an association. That form and `mois-safety`, whose publisher asks for prior consultation, stay out of this repository.
+Sixteen of the forms were published by the State or a local government. One belongs to an association. That form and `mois-safety`, whose publisher asks for prior consultation, stay out of this repository. So do `gangjin-startup` and `nonsan-foodtruck`: a foundation drew up each of them, and the notice page doesn't say whether its KOGL mark covers the attachment.
 
 KOGL is the Korea Open Government License. Type 1 asks for attribution and allows commercial use and changes.
 
@@ -214,6 +214,64 @@ The ministry's [copyright policy](https://www.mois.go.kr/frt/sub/a08/copyrightPo
 > 이 게시물은 "공공누리"의 자유이용허락 표시제도에 따라 이용할 수 있습니다.
 
 *This post may be used under the KOGL free-use mark.*
+
+### `gangjin-startup` (held out, set C)
+
+| | |
+|---|---|
+| Form | 「2026년 지역자원 연계 청년창업 지원사업」 참여신청서 및 사업계획서, application and plan for a youth start-up programme |
+| Publisher | Gangjin County; drawn up by the Jeonnam Information & Culture Industry Promotion Agency |
+| Page | <https://www.gangjin.go.kr/www/government/news/notice?idx=669831&mode=view> |
+| File | kept out of this repository. `forms/fetch.sh` downloads it at setup and checks its hash |
+| Mark on the page | KOGL type 1 |
+
+> 본 저작물은 "공공누리" 제1유형:출처표시 공공저작물의 출처를 명시하고, 상업적 활용 여부에 관계없이 이용하며, 2차적저작물 작성 등 변경하여 이용할 수 있다.
+
+*This work may be used under KOGL type 1, attribution, for any purpose and with changes.*
+
+### `naju-farmhouse` (held out, set C)
+
+| | |
+|---|---|
+| Form | 귀농·귀촌인의 집 입주신청서와 귀농·귀촌정착계획서, application to live in the city's house for newcomers to farming |
+| Publisher | Naju City |
+| Page | <https://www.naju.go.kr/www/administration/new/notify?mode=view&idx=613678> |
+| File | `naju-farmhouse.hwpx`, fetched 2026-12-24 |
+| Mark on the page | KOGL type 1 |
+| Terms used | KOGL type 1, attribution |
+
+> 본 저작물은 "공공누리" 공공누리 제1유형 마크:출처표시 조건에 따라 이용 할 수 있습니다.
+
+*This work may be used under KOGL type 1, attribution.*
+
+### `nonsan-foodtruck` (held out, set C)
+
+| | |
+|---|---|
+| Form | 「2026 제24회 논산양촌곶감축제」 푸드트럭(신규) 참가 신청서, application for a food truck at a persimmon festival |
+| Publisher | Nonsan City; drawn up by the Nonsan Cultural and Tourism Foundation |
+| Page | <https://www.nonsan.go.kr/kor/html/sub03/030101.html?mode=V&no=01ce30e233f5f6f937db6e8eeed2f455> |
+| File | kept out of this repository. `forms/fetch.sh` downloads it at setup and checks its hash |
+| Mark on the page | KOGL type 1 |
+
+> 논산시청 이 창작한 2026 양촌곶감축제 푸드트럭 모집 안내 저작물은 공공누리 출처표시 조건에 따라 이용할 수 있습니다.
+
+*This work by Nonsan City may be used under KOGL, attribution.*
+
+### `seosan-friend` (held out, set C)
+
+| | |
+|---|---|
+| Form | 제19기 문화사랑 프렌드(Friend) 지원서, application to join the city's culture volunteers |
+| Publisher | Seosan City |
+| Page | <https://www.seosan.go.kr/www/selectBbsNttView.do?key=1256&bbsNo=97&nttNo=343099> |
+| File | `seosan-friend.hwp`, fetched 2026-12-24 |
+| Mark on the page | KOGL type 1 |
+| Terms used | KOGL type 1, attribution |
+
+> 본 저작물은 "공공누리" 제1유형:출처표시 조건에 따라 이용 할 수 있습니다.
+
+*This work may be used under KOGL type 1, attribution.*
 
 ## Filled copies
 

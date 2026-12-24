@@ -1,6 +1,8 @@
 node_modules/
 forms/files/smartcity-idea.hwpx
 forms/files/mois-safety.hwpx
+forms/files/gangjin-startup.hwpx
+forms/files/nonsan-foodtruck.hwp
 forms/grids/*.json
 runs/**/form.hwp*
 runs/**/session/

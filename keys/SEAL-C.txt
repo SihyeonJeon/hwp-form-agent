@@ -1,0 +1,14 @@
+# Set C, sealed by its author before the import and before the tag freeze-2. Hashes as delivered.
+# sealed 2026-12-23T23:50:03Z (2026-12-24 08:50:03 KST)
+d9bc04f7490a040ea4205d1355dc567a4c54364bf15c0f70cf29c4b68066e54c  forms/files/gangjin-startup.hwpx
+b1c3e2ed4656f49e99763bb5dfec1a20496ada7914f34e3e1575f673b2a1173e  forms/files/naju-farmhouse.hwpx
+2db468b057a245b233d8624019538bfb09afd6d52dada4a3cde6259c8739268f  forms/files/nonsan-foodtruck.hwp
+ff65fdf60f233356d5b26ad53bbb8fad4353bcb474ee1fc3030d805dd2d5b592  forms/files/seosan-friend.hwp
+5a63fecdf14bf3e718a0ebd05b1916a5f861858ca030e0c952f3ce784c3af03c  briefs/gangjin-startup.md
+6fb0d4984bf8d12211537806d1c2f127546a3e00703890cb19addbb2ff178be0  briefs/naju-farmhouse.md
+0e022334fd295c6cc22302d01a6829798dae8b7631ecd1a87469b9d2396df8c4  briefs/nonsan-foodtruck.md
+44820514b3356bdfb67cab26403b1b9bd75950c386511315d2729a6375b35126  briefs/seosan-friend.md
+9557050947396781fedf95a573b0b4a51322e61e19a5ec5ce8f51a10b0358ae5  keys/gangjin-startup.key.json
+391e5c1dbbdb4654cc1c088f08b0df47259985fd9ae5d98b50c2b12cbd3b7d73  keys/naju-farmhouse.key.json
+b90a7bb1632ae42334768efb2c5733aae3fe6c1ccf9f2123fa42086e99945ee7  keys/nonsan-foodtruck.key.json
+9504b8a8647cff32d6f6071cc1ba250b0f861e1a126e0cd9b1531c2e1743e7f7  keys/seosan-friend.key.json
