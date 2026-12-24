@@ -24,7 +24,7 @@ Score the saved runs again, without a model:
 bash bench/box.sh rescore
 ```
 
-`sentry/exports/*.json.gz` holds the spans of nine batches as Sentry returned them, read back between 2026-12-23 23:14 and 2026-12-24 02:59 UTC, with the conversation texts left out. `node bench/readbacks.mjs` recounts wrong writes by span status and the cost Sentry shows from these files alone, and with `--logs` it holds every tool span against the run's own log. Set A is `hqa` and `hha`, set B `hqb` and `hhb`, set C `hhc`.
+`sentry/exports/*.json.gz` holds the spans of nine batches as Sentry returned them, read back between 2026-12-23 23:14 and 2026-12-24 02:59 UTC, with the conversation texts left out. `node bench/readbacks.mjs` recounts wrong writes by span status and the cost Sentry shows from these files alone, and with `--logs` it holds every tool span against the run's own log. Set A is `hqa` and `hha`, set B `hqb` and `hhb`, set C `hhc`. For `b3`, the first Qwen4 runs, the spans give 171 wrong writes and `results/checks-v0.md` 169: three replacements were judged differently when the logs were replayed later. The tables use the replay.
 
 To send traces, set `SENTRY_DSN`, `SENTRY_ENVIRONMENT` and `SENTRY_ORG` first. Without a DSN nothing is sent and the run is the same.
 
