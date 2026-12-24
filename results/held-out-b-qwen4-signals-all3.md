@@ -1,6 +1,6 @@
 # Signal table
 
-Rules: [docs/signals.md](../docs/signals.md). Sentry figures read 2026-12-24T00:56:18.626Z. Version all3 only.
+Rules: [docs/signals.md](../docs/signals.md). Sentry figures read 2026-12-24T01:24:20.641Z. Version all3 only.
 
 ## qwen4-35b-a3b
 

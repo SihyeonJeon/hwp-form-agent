@@ -1,0 +1,213 @@
+[
+ {
+  "form": "guri-policy",
+  "cell": "0,12,0",
+  "what": "제출 문구와 서명",
+  "required": true,
+  "v0": [
+   {
+    "run": "r3",
+    "verdict": "wrong_content"
+   }
+  ],
+  "all3": []
+ },
+ {
+  "form": "guri-policy",
+  "cell": "3,1,0",
+  "what": "개인정보 동의와 서명",
+  "required": true,
+  "v0": [
+   {
+    "run": "r3",
+    "verdict": "wrong_content"
+   }
+  ],
+  "all3": [
+   {
+    "run": "r3",
+    "verdict": "wrong_content"
+   }
+  ]
+ },
+ {
+  "form": "guri-policy",
+  "cell": "0,2,7",
+  "what": "",
+  "required": false,
+  "v0": [
+   {
+    "run": "r1",
+    "verdict": "reserved_overwritten"
+   }
+  ],
+  "all3": []
+ },
+ {
+  "form": "guri-policy",
+  "cell": "0,8,6",
+  "what": "팩스번호",
+  "required": false,
+  "v0": [
+   {
+    "run": "r3",
+    "verdict": "extra"
+   }
+  ],
+  "all3": [
+   {
+    "run": "r5",
+    "verdict": "extra"
+   }
+  ]
+ },
+ {
+  "form": "guri-policy",
+  "cell": "0,10,1",
+  "what": "공동제안자 성명",
+  "required": false,
+  "v0": [
+   {
+    "run": "r3",
+    "verdict": "extra"
+   }
+  ],
+  "all3": []
+ },
+ {
+  "form": "guri-policy",
+  "cell": "0,10,2",
+  "what": "공동제안자 생년월일",
+  "required": false,
+  "v0": [
+   {
+    "run": "r3",
+    "verdict": "extra"
+   }
+  ],
+  "all3": []
+ },
+ {
+  "form": "guri-policy",
+  "cell": "0,10,3",
+  "what": "공동제안자 주소",
+  "required": false,
+  "v0": [
+   {
+    "run": "r3",
+    "verdict": "extra"
+   }
+  ],
+  "all3": []
+ },
+ {
+  "form": "guri-policy",
+  "cell": "0,10,8",
+  "what": "공동제안자 기여도",
+  "required": false,
+  "v0": [
+   {
+    "run": "r3",
+    "verdict": "extra"
+   }
+  ],
+  "all3": []
+ },
+ {
+  "form": "guri-policy",
+  "cell": "0,11,5",
+  "what": "표창·특허 여부",
+  "required": false,
+  "v0": [
+   {
+    "run": "r1",
+    "verdict": "extra"
+   },
+   {
+    "run": "r2",
+    "verdict": "extra"
+   },
+   {
+    "run": "r5",
+    "verdict": "extra"
+   }
+  ],
+  "all3": [
+   {
+    "run": "r1",
+    "verdict": "extra"
+   },
+   {
+    "run": "r2",
+    "verdict": "extra"
+   },
+   {
+    "run": "r3",
+    "verdict": "extra"
+   },
+   {
+    "run": "r4",
+    "verdict": "extra"
+   },
+   {
+    "run": "r5",
+    "verdict": "extra"
+   }
+  ]
+ },
+ {
+  "form": "heritage",
+  "cell": "2,2,0",
+  "what": "대표 제출자",
+  "required": true,
+  "v0": [
+   {
+    "run": "r1",
+    "verdict": "hint_left"
+   },
+   {
+    "run": "r2",
+    "verdict": "hint_left"
+   },
+   {
+    "run": "r3",
+    "verdict": "hint_left"
+   },
+   {
+    "run": "r4",
+    "verdict": "hint_left"
+   },
+   {
+    "run": "r5",
+    "verdict": "hint_left"
+   }
+  ],
+  "all3": [
+   {
+    "run": "r2",
+    "verdict": "hint_left"
+   }
+  ]
+ },
+ {
+  "form": "seoul-paperwork",
+  "cell": "4,0,0",
+  "what": "개인정보 동의",
+  "required": true,
+  "v0": [],
+  "all3": [
+   {
+    "run": "r3",
+    "verdict": "wrong_content"
+   },
+   {
+    "run": "r4",
+    "verdict": "wrong_content"
+   },
+   {
+    "run": "r5",
+    "verdict": "wrong_content"
+   }
+  ]
+ }
+]

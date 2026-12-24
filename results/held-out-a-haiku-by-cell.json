@@ -1,0 +1,110 @@
+[
+ {
+  "form": "guri-policy",
+  "cell": "0,11,5",
+  "what": "표창·특허 여부",
+  "required": false,
+  "v0": [
+   {
+    "run": "r1",
+    "verdict": "extra"
+   },
+   {
+    "run": "r2",
+    "verdict": "extra"
+   },
+   {
+    "run": "r3",
+    "verdict": "extra"
+   },
+   {
+    "run": "r4",
+    "verdict": "extra"
+   },
+   {
+    "run": "r5",
+    "verdict": "extra"
+   }
+  ],
+  "all3": [
+   {
+    "run": "r1",
+    "verdict": "extra"
+   },
+   {
+    "run": "r4",
+    "verdict": "extra"
+   }
+  ]
+ },
+ {
+  "form": "heritage",
+  "cell": "2,2,0",
+  "what": "대표 제출자",
+  "required": true,
+  "v0": [
+   {
+    "run": "r1",
+    "verdict": "hint_left"
+   },
+   {
+    "run": "r4",
+    "verdict": "hint_left"
+   },
+   {
+    "run": "r5",
+    "verdict": "hint_left"
+   }
+  ],
+  "all3": [
+   {
+    "run": "r4",
+    "verdict": "hint_left"
+   }
+  ]
+ },
+ {
+  "form": "seoul-paperwork",
+  "cell": "1,1,3",
+  "what": "성명과 생년월일",
+  "required": true,
+  "v0": [
+   {
+    "run": "r1",
+    "verdict": "hint_left"
+   }
+  ],
+  "all3": [
+   {
+    "run": "r1",
+    "verdict": "wrong_content"
+   }
+  ]
+ },
+ {
+  "form": "seoul-paperwork",
+  "cell": "1,9,2",
+  "what": "현황 및 문제점",
+  "required": true,
+  "v0": [
+   {
+    "run": "r1",
+    "verdict": "wrong_content"
+   }
+  ],
+  "all3": []
+ },
+ {
+  "form": "seoul-paperwork",
+  "cell": "4,0,0",
+  "what": "개인정보 동의",
+  "required": true,
+  "v0": [
+   {
+    "run": "r2",
+    "verdict": "unmarked"
+   }
+  ],
+  "all3": []
+ }
+]

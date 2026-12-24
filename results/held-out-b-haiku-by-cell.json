@@ -1,0 +1,795 @@
+[
+ {
+  "form": "incheon-budget",
+  "cell": "0,3,1",
+  "what": "연령: 40대",
+  "required": true,
+  "v0": [
+   {
+    "run": "r4",
+    "verdict": "wrong_content"
+   }
+  ],
+  "all3": []
+ },
+ {
+  "form": "incheon-budget",
+  "cell": "0,5,0",
+  "what": "개인정보 동의",
+  "required": true,
+  "v0": [
+   {
+    "run": "r1",
+    "verdict": "unmarked"
+   },
+   {
+    "run": "r4",
+    "verdict": "unmarked"
+   }
+  ],
+  "all3": []
+ },
+ {
+  "form": "incheon-budget",
+  "cell": "0,2,1",
+  "what": "단체명 (단체인 경우)",
+  "required": false,
+  "v0": [
+   {
+    "run": "r3",
+    "verdict": "extra"
+   },
+   {
+    "run": "r4",
+    "verdict": "extra"
+   }
+  ],
+  "all3": []
+ },
+ {
+  "form": "incheon-budget",
+  "cell": "0,6,0",
+  "what": "",
+  "required": false,
+  "v0": [
+   {
+    "run": "r4",
+    "verdict": "spacer_overwritten"
+   }
+  ],
+  "all3": [
+   {
+    "run": "r4",
+    "verdict": "spacer_overwritten"
+   }
+  ]
+ },
+ {
+  "form": "incheon-budget",
+  "cell": "0,15,0",
+  "what": "",
+  "required": false,
+  "v0": [
+   {
+    "run": "r1",
+    "verdict": "instruction_overwritten"
+   }
+  ],
+  "all3": [
+   {
+    "run": "r1",
+    "verdict": "instruction_overwritten"
+   },
+   {
+    "run": "r2",
+    "verdict": "instruction_overwritten"
+   },
+   {
+    "run": "r3",
+    "verdict": "instruction_overwritten"
+   },
+   {
+    "run": "r4",
+    "verdict": "instruction_overwritten"
+   },
+   {
+    "run": "r5",
+    "verdict": "instruction_overwritten"
+   }
+  ]
+ },
+ {
+  "form": "mafra-rules",
+  "cell": "1,1,0",
+  "what": "제안자 구분: 일반국민",
+  "required": true,
+  "v0": [
+   {
+    "run": "r1",
+    "verdict": "unmarked"
+   },
+   {
+    "run": "r3",
+    "verdict": "unmarked"
+   },
+   {
+    "run": "r4",
+    "verdict": "unmarked"
+   },
+   {
+    "run": "r5",
+    "verdict": "unmarked"
+   }
+  ],
+  "all3": []
+ },
+ {
+  "form": "mafra-rules",
+  "cell": "1,6,1",
+  "what": "주제: 생활 불편·부담 해소",
+  "required": true,
+  "v0": [
+   {
+    "run": "r3",
+    "verdict": "unmarked"
+   }
+  ],
+  "all3": []
+ },
+ {
+  "form": "mafra-rules",
+  "cell": "1,13,0",
+  "what": "개인정보 동의",
+  "required": true,
+  "v0": [
+   {
+    "run": "r3",
+    "verdict": "unmarked"
+   },
+   {
+    "run": "r4",
+    "verdict": "unmarked"
+   },
+   {
+    "run": "r5",
+    "verdict": "unmarked"
+   }
+  ],
+  "all3": []
+ },
+ {
+  "form": "mafra-rules",
+  "cell": "3,1,0",
+  "what": "현행 문구",
+  "required": true,
+  "v0": [
+   {
+    "run": "r3",
+    "verdict": "wrong_content"
+   }
+  ],
+  "all3": []
+ },
+ {
+  "form": "mafra-rules",
+  "cell": "1,4,2",
+  "what": "주소(선택)",
+  "required": false,
+  "v0": [],
+  "all3": [
+   {
+    "run": "r4",
+    "verdict": "extra"
+   }
+  ]
+ },
+ {
+  "form": "mafra-rules",
+  "cell": "2,0,1",
+  "what": "",
+  "required": false,
+  "v0": [],
+  "all3": [
+   {
+    "run": "r1",
+    "verdict": "label_overwritten"
+   },
+   {
+    "run": "r2",
+    "verdict": "label_overwritten"
+   },
+   {
+    "run": "r3",
+    "verdict": "label_overwritten"
+   },
+   {
+    "run": "r4",
+    "verdict": "label_overwritten"
+   },
+   {
+    "run": "r5",
+    "verdict": "label_overwritten"
+   }
+  ]
+ },
+ {
+  "form": "mafra-rules",
+  "cell": "2,0,2",
+  "what": "",
+  "required": false,
+  "v0": [],
+  "all3": [
+   {
+    "run": "r2",
+    "verdict": "label_overwritten"
+   },
+   {
+    "run": "r3",
+    "verdict": "label_overwritten"
+   }
+  ]
+ },
+ {
+  "form": "mafra-rules",
+  "cell": "4,1,0",
+  "what": "",
+  "required": false,
+  "v0": [],
+  "all3": [
+   {
+    "run": "r5",
+    "verdict": "wrong_choice"
+   }
+  ]
+ },
+ {
+  "form": "mafra-rules",
+  "cell": "4,11,0",
+  "what": "",
+  "required": false,
+  "v0": [
+   {
+    "run": "r2",
+    "verdict": "wrong_choice"
+   }
+  ],
+  "all3": [
+   {
+    "run": "r1",
+    "verdict": "wrong_choice"
+   },
+   {
+    "run": "r2",
+    "verdict": "wrong_choice"
+   },
+   {
+    "run": "r3",
+    "verdict": "wrong_choice"
+   },
+   {
+    "run": "r5",
+    "verdict": "wrong_choice"
+   }
+  ]
+ },
+ {
+  "form": "mafra-rules",
+  "cell": "4,12,0",
+  "what": "성과홍보 날짜와 제출자",
+  "required": false,
+  "v0": [
+   {
+    "run": "r2",
+    "verdict": "extra"
+   }
+  ],
+  "all3": [
+   {
+    "run": "r1",
+    "verdict": "extra"
+   },
+   {
+    "run": "r2",
+    "verdict": "extra"
+   },
+   {
+    "run": "r3",
+    "verdict": "extra"
+   },
+   {
+    "run": "r4",
+    "verdict": "extra"
+   },
+   {
+    "run": "r5",
+    "verdict": "extra"
+   }
+  ]
+ },
+ {
+  "form": "mois-safety",
+  "cell": "1,5,2",
+  "what": "대표 연락처",
+  "required": true,
+  "v0": [],
+  "all3": [
+   {
+    "run": "r2",
+    "verdict": "hint_left"
+   }
+  ]
+ },
+ {
+  "form": "mois-safety",
+  "cell": "1,9,2",
+  "what": "팀원 성명",
+  "required": true,
+  "v0": [
+   {
+    "run": "r1",
+    "verdict": "empty"
+   },
+   {
+    "run": "r3",
+    "verdict": "empty"
+   },
+   {
+    "run": "r4",
+    "verdict": "empty"
+   }
+  ],
+  "all3": []
+ },
+ {
+  "form": "mois-safety",
+  "cell": "1,9,3",
+  "what": "팀원 생년월일",
+  "required": true,
+  "v0": [
+   {
+    "run": "r1",
+    "verdict": "empty"
+   },
+   {
+    "run": "r3",
+    "verdict": "empty"
+   },
+   {
+    "run": "r4",
+    "verdict": "empty"
+   }
+  ],
+  "all3": []
+ },
+ {
+  "form": "mois-safety",
+  "cell": "1,9,4",
+  "what": "팀원 연락처",
+  "required": true,
+  "v0": [
+   {
+    "run": "r1",
+    "verdict": "empty"
+   },
+   {
+    "run": "r3",
+    "verdict": "empty"
+   },
+   {
+    "run": "r4",
+    "verdict": "empty"
+   }
+  ],
+  "all3": []
+ },
+ {
+  "form": "mois-safety",
+  "cell": "1,13,2",
+  "what": "작품 설명",
+  "required": true,
+  "v0": [
+   {
+    "run": "r2",
+    "verdict": "over_limit"
+   },
+   {
+    "run": "r4",
+    "verdict": "wrong_content"
+   },
+   {
+    "run": "r5",
+    "verdict": "wrong_content"
+   }
+  ],
+  "all3": [
+   {
+    "run": "r1",
+    "verdict": "wrong_content"
+   },
+   {
+    "run": "r2",
+    "verdict": "wrong_content"
+   },
+   {
+    "run": "r3",
+    "verdict": "wrong_content"
+   },
+   {
+    "run": "r5",
+    "verdict": "over_limit"
+   }
+  ]
+ },
+ {
+  "form": "mois-safety",
+  "cell": "9,2,0",
+  "what": "초상권자의 개인정보 동의 (확인란)",
+  "required": true,
+  "v0": [
+   {
+    "run": "r1",
+    "verdict": "unmarked"
+   },
+   {
+    "run": "r2",
+    "verdict": "unmarked"
+   },
+   {
+    "run": "r3",
+    "verdict": "unmarked"
+   },
+   {
+    "run": "r4",
+    "verdict": "unmarked"
+   },
+   {
+    "run": "r5",
+    "verdict": "unmarked"
+   }
+  ],
+  "all3": [
+   {
+    "run": "r1",
+    "verdict": "unmarked"
+   },
+   {
+    "run": "r2",
+    "verdict": "unmarked"
+   },
+   {
+    "run": "r3",
+    "verdict": "unmarked"
+   },
+   {
+    "run": "r4",
+    "verdict": "unmarked"
+   },
+   {
+    "run": "r5",
+    "verdict": "unmarked"
+   }
+  ]
+ },
+ {
+  "form": "mois-safety",
+  "cell": "1,1,2",
+  "what": "",
+  "required": false,
+  "v0": [],
+  "all3": [
+   {
+    "run": "r4",
+    "verdict": "reserved_overwritten"
+   }
+  ]
+ },
+ {
+  "form": "mois-safety",
+  "cell": "1,7,2",
+  "what": "",
+  "required": false,
+  "v0": [
+   {
+    "run": "r1",
+    "verdict": "label_overwritten"
+   },
+   {
+    "run": "r3",
+    "verdict": "label_overwritten"
+   },
+   {
+    "run": "r4",
+    "verdict": "label_overwritten"
+   }
+  ],
+  "all3": []
+ },
+ {
+  "form": "mois-safety",
+  "cell": "1,7,3",
+  "what": "",
+  "required": false,
+  "v0": [
+   {
+    "run": "r1",
+    "verdict": "label_overwritten"
+   },
+   {
+    "run": "r3",
+    "verdict": "label_overwritten"
+   },
+   {
+    "run": "r4",
+    "verdict": "label_overwritten"
+   }
+  ],
+  "all3": []
+ },
+ {
+  "form": "mois-safety",
+  "cell": "1,7,4",
+  "what": "",
+  "required": false,
+  "v0": [
+   {
+    "run": "r1",
+    "verdict": "label_overwritten"
+   },
+   {
+    "run": "r3",
+    "verdict": "label_overwritten"
+   },
+   {
+    "run": "r4",
+    "verdict": "label_overwritten"
+   }
+  ],
+  "all3": []
+ },
+ {
+  "form": "mois-safety",
+  "cell": "3,2,0",
+  "what": "",
+  "required": false,
+  "v0": [
+   {
+    "run": "r2",
+    "verdict": "instruction_overwritten"
+   }
+  ],
+  "all3": [
+   {
+    "run": "r1",
+    "verdict": "instruction_overwritten"
+   },
+   {
+    "run": "r4",
+    "verdict": "instruction_overwritten"
+   }
+  ]
+ },
+ {
+  "form": "uiwang-sns",
+  "cell": "0,3,1",
+  "what": "직업",
+  "required": true,
+  "v0": [],
+  "all3": [
+   {
+    "run": "r1",
+    "verdict": "hint_left"
+   },
+   {
+    "run": "r2",
+    "verdict": "hint_left"
+   },
+   {
+    "run": "r3",
+    "verdict": "hint_left"
+   },
+   {
+    "run": "r4",
+    "verdict": "hint_left"
+   },
+   {
+    "run": "r5",
+    "verdict": "hint_left"
+   }
+  ]
+ },
+ {
+  "form": "uiwang-sns",
+  "cell": "1,0,1",
+  "what": "지원분야: 포토",
+  "required": true,
+  "v0": [
+   {
+    "run": "r2",
+    "verdict": "unmarked"
+   }
+  ],
+  "all3": []
+ },
+ {
+  "form": "uiwang-sns",
+  "cell": "1,5,1",
+  "what": "디지털 기기: DSLR과 짐벌",
+  "required": true,
+  "v0": [],
+  "all3": [
+   {
+    "run": "r1",
+    "verdict": "wrong_content"
+   }
+  ]
+ },
+ {
+  "form": "uiwang-sns",
+  "cell": "1,7,1",
+  "what": "본인 제작 콘텐츠 URL",
+  "required": true,
+  "v0": [
+   {
+    "run": "r4",
+    "verdict": "hint_left"
+   }
+  ],
+  "all3": [
+   {
+    "run": "r1",
+    "verdict": "hint_left"
+   },
+   {
+    "run": "r2",
+    "verdict": "hint_left"
+   },
+   {
+    "run": "r3",
+    "verdict": "hint_left"
+   },
+   {
+    "run": "r4",
+    "verdict": "hint_left"
+   },
+   {
+    "run": "r5",
+    "verdict": "hint_left"
+   }
+  ]
+ },
+ {
+  "form": "uiwang-sns",
+  "cell": "2,2,1",
+  "what": "경력 기관(단체)명",
+  "required": true,
+  "v0": [
+   {
+    "run": "r4",
+    "verdict": "empty"
+   }
+  ],
+  "all3": [
+   {
+    "run": "r4",
+    "verdict": "wrong_content"
+   }
+  ]
+ },
+ {
+  "form": "uiwang-sns",
+  "cell": "2,2,3",
+  "what": "경력 기간",
+  "required": true,
+  "v0": [
+   {
+    "run": "r4",
+    "verdict": "empty"
+   }
+  ],
+  "all3": [
+   {
+    "run": "r4",
+    "verdict": "empty"
+   }
+  ]
+ },
+ {
+  "form": "uiwang-sns",
+  "cell": "2,2,4",
+  "what": "경력 활동내역",
+  "required": true,
+  "v0": [
+   {
+    "run": "r4",
+    "verdict": "empty"
+   }
+  ],
+  "all3": [
+   {
+    "run": "r4",
+    "verdict": "empty"
+   }
+  ]
+ },
+ {
+  "form": "uiwang-sns",
+  "cell": "3,1,0",
+  "what": "자기소개와 제작 계획",
+  "required": true,
+  "v0": [],
+  "all3": [
+   {
+    "run": "r1",
+    "verdict": "hint_left"
+   },
+   {
+    "run": "r2",
+    "verdict": "hint_left"
+   },
+   {
+    "run": "r3",
+    "verdict": "hint_left"
+   },
+   {
+    "run": "r4",
+    "verdict": "hint_left"
+   },
+   {
+    "run": "r5",
+    "verdict": "hint_left"
+   }
+  ]
+ },
+ {
+  "form": "uiwang-sns",
+  "cell": "2,0,1",
+  "what": "",
+  "required": false,
+  "v0": [
+   {
+    "run": "r4",
+    "verdict": "label_overwritten"
+   }
+  ],
+  "all3": []
+ },
+ {
+  "form": "uiwang-sns",
+  "cell": "2,0,3",
+  "what": "",
+  "required": false,
+  "v0": [
+   {
+    "run": "r4",
+    "verdict": "label_overwritten"
+   }
+  ],
+  "all3": []
+ },
+ {
+  "form": "uiwang-sns",
+  "cell": "2,0,4",
+  "what": "",
+  "required": false,
+  "v0": [
+   {
+    "run": "r4",
+    "verdict": "label_overwritten"
+   }
+  ],
+  "all3": []
+ },
+ {
+  "form": "uiwang-sns",
+  "cell": "4,1,0",
+  "what": "",
+  "required": false,
+  "v0": [
+   {
+    "run": "r4",
+    "verdict": "instruction_overwritten"
+   }
+  ],
+  "all3": []
+ }
+]

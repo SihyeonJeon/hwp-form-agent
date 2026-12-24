@@ -14,7 +14,7 @@ On a fresh Linux box with git and Docker (8 vCPU, 16 GB of memory for the small 
 bash bench/box.sh run gemma-4-E4B-it moleg-law
 ```
 
-It builds the image, downloads the one form that may not be redistributed, downloads the model, starts the model server, runs the agent once and prints the score. The run is saved under `runs/`. Models are listed in `agent/models.json`, forms in `forms/forms.json`.
+It builds the image, downloads the two forms that may not be redistributed, downloads the model, starts the model server, runs the agent once and prints the score. The run is saved under `runs/`. Models are listed in `agent/models.json`, forms in `forms/forms.json`.
 
 Score the saved runs again, without a model:
 
@@ -124,7 +124,37 @@ Fully right means every required cell is right and no other cell was written wro
 
 All 3 is the version for the held-out forms. Its Qwen4 runs and three of its Haiku runs were made at commit `57236d5`. After that commit one file under `agent/` changed, the role rule in `agent/form/roles.mjs`, and no cell of the five development forms changed its role. The other 22 Haiku runs were made at `f8057e0`. After them the path that stops a stuck run changed as well. It starts at the sixth identical call, and none of these runs made more than two in a row. All 2 and earlier versions have other wordings and lack the repairs, so their rows describe earlier agents.
 
-Full tables, by form and by round: `results/switches-haiku.md` and `results/switches-qwen4.md`. The role rules were adjusted on these five forms, so the figures say nothing yet about a form the agent hasn't seen. On invented tables the rules do make mistakes: `docs/roles.md` lists them with counts. The four held-out forms are for that.
+Full tables, by form and by round: `results/switches-haiku.md` and `results/switches-qwen4.md`. The role rules were adjusted on these five forms, so these figures say nothing about a form the agent hasn't seen. The held-out forms below do. On invented tables the rules make mistakes too: `docs/roles.md` lists them with counts.
+
+## Held-out results
+
+Commit `freeze-1` is the agent these runs used, and nothing under `agent/` has changed since. Eight forms it had never run on, five runs per form, model and version, v0 and All 3 alternating. The two sets stay apart: the keys of set A were written here before the first run, and set B, forms and keys, was gathered separately and opened only after the tag. "Chance" is how often a gap at least this large appears when the version labels are shuffled within each form.
+
+| Set, model | Version | Required cells right | Fully right runs | Labels and instructions changed in the files | Wrong cells written | No file | Median time |
+|---|---|---|---|---|---|---|---|
+| B, Qwen4 | v0 | 339 of 410 (83%) | 6 of 20 | 2 | 24 | 2 | 349 s |
+| B, Qwen4 | All 3 | 360 of 410 (88%) | 1 of 20 | 9 | 44 | 1 | 448 s |
+| | chance | 0.712 | 0.058 | 0.025 | 0.203 | 1.000 | |
+| B, Haiku | v0 | 376 of 410 (92%) | 5 of 20 | 15 | 26 | 0 | 27 s |
+| B, Haiku | All 3 | 381 of 410 (93%) | 0 of 20 | 14 | 33 | 0 | 36 s |
+| | chance | 0.672 | 0.037 | 1.000 | 0.502 | 1.000 | |
+| A, Qwen4 | v0 | 243 of 250 (97%) | 11 of 20 | 0 | 11 | 0 | 264 s |
+| A, Qwen4 | All 3 | 245 of 250 (98%) | 11 of 20 | 0 | 10 | 0 | 197 s |
+| | chance | 0.755 | 1.000 | 1.000 | 1.000 | 1.000 | |
+| A, Haiku | v0 | 244 of 250 (98%) | 10 of 20 | 0 | 6 | 0 | 23 s |
+| A, Haiku | All 3 | 248 of 250 (99%) | 16 of 20 | 0 | 3 | 0 | 25 s |
+| | chance | 0.279 | 0.057 | 1.000 | 0.313 | 1.000 | |
+
+- All 3 is ahead on required cells in all four rows, and none of those gaps is larger than chance produces. The large gain on the development forms did not carry over in full.
+- On set B, All 3 has fewer fully right runs than v0 on both models.
+- The largest loss of right cells comes from switch F1. `uiwang-sns` prints a note that starts with `*` or `※` inside three cells that people fill in. F1 takes the note for a printed instruction and refuses every write there, 100 times in ten runs, and its message names a wrong cell for two of the three.
+- On `mafra-rules` and `incheon-budget`, All 3 gets most required cells right and also writes into cells that should stay as they are: a second application the brief rules out, an empty row, a closing instruction.
+- `heritage` gains its signature line. `mois-safety` gains cells on both models. One of its cells is a check box in a nested table that no tool of the agent ticks, so no run of it can be fully right.
+- All 267 accepted wrong writes have span status `ok`.
+- Under All 3 the check "over a printed cell" flags nothing, because the guard refuses exactly what the check would flag. What gets through is what the rule misjudges. On set B the alert marks 8 of 14 wrong Qwen4 runs of v0 and 2 of 19 of All 3.
+- Two Qwen4 runs of v0 saved nothing because the 32,768-token window was full. One Qwen4 run of All 3 saved nothing: after a refusal it swapped the same two replacements 28 times, until the time limit.
+
+Every cell that went wrong, with what was written, what the key expects and the trace id, is in `results/held-out-*.md`. The same names with `-refusals`, `-extra-cells`, `-by-cell`, `-signals-*` and `-checks-*` hold the refused writes, the extra cells and the signal tables. `node bench/figures.mjs --check` recomputes the quoted figures in `results/figures.json`.
 
 ## Wrong writes a trace can mark without a key
 
@@ -144,7 +174,7 @@ The Sentry monitor watches `form.check.alert`: a write over a label or instructi
 
 ## Forms
 
-Nine published forms, five for development and four held out. The split, the briefs and the keys were committed with their hashes in `keys/SEAL.txt` before any run in this repository. `seoul-park` and `smartcity-idea` had been used in an earlier trial. Their applicants are invented, and nothing was submitted to any office.
+Thirteen published forms: five for development, four held out as set A and four as set B. The split, the briefs and the keys of the first nine were committed with their hashes in `keys/SEAL.txt` before any run in this repository. Set B was added after the freeze, with its hashes in `keys/SEAL-B.txt`. `seoul-park` and `smartcity-idea` had been used in an earlier trial. Their applicants are invented, and nothing was submitted to any office.
 
 | Form | Published by | Use | Required cells |
 |---|---|---|---|
@@ -153,12 +183,16 @@ Nine published forms, five for development and four held out. The split, the bri
 | `moleg-law` | Ministry of Government Legislation | development | 10 |
 | `youth-region` | Presidential Committee for Decentralization and Balanced Development | development | 15 |
 | `farm-story` | Rural Development Administration | development | 12 |
-| `guri-policy` | Guri City | held out | 15 |
-| `seoul-paperwork` | Seoul Metropolitan Government | held out | 14 |
-| `heritage` | Korea Heritage Service | held out | 13 |
-| `procurement` | Public Procurement Service | held out | 8 |
+| `guri-policy` | Guri City | held out, set A | 15 |
+| `seoul-paperwork` | Seoul Metropolitan Government | held out, set A | 14 |
+| `heritage` | Korea Heritage Service | held out, set A | 13 |
+| `procurement` | Public Procurement Service | held out, set A | 8 |
+| `incheon-budget` | Incheon Metropolitan City | held out, set B | 16 |
+| `mafra-rules` | Ministry of Agriculture, Food and Rural Affairs | held out, set B | 15 |
+| `mois-safety` | Ministry of the Interior and Safety | held out, set B | 29 |
+| `uiwang-sns` | Uiwang City | held out, set B | 22 |
 
-`smartcity-idea` is under all rights reserved, so the blank file is downloaded at setup and checked against its hash.
+The publishers of `smartcity-idea` and `mois-safety` grant no reuse, so those two blank files are downloaded at setup and checked against their hashes. `forms/SOURCES.md` lists the source and the terms of each form.
 
 ## What the trace holds
 
@@ -181,7 +215,7 @@ The verdict is computed in the tracing extension. It goes to Sentry and never to
 | `agent/` | versions of the agent, the switches, the key-free checks, models |
 | `forms/`, `briefs/`, `keys/` | blank forms, invented applicants, sealed keys |
 | `tracing/` | the pi extension that adds form attributes, a request pacer for hosted endpoints |
-| `bench/` | runner, scorer, self-tests, signal tables, comparison of versions |
+| `bench/` | runner, scorer, self-tests, signal tables, comparison of versions, a static page that replays two runs side by side (`bench/replay.mjs`) |
 | `sentry/` | reads spans and conversations back from Sentry, builds the dashboards |
 | `runs/` | saved runs: event log, filled form, every write with its verdict, score |
 | `results/` | signal tables, wrong cells, versions side by side, key-free checks |

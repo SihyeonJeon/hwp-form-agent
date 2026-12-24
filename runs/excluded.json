@@ -419,6 +419,33 @@
         "repro-1798040900-killed"
       ],
       "reason": "reproductions with a stand-in server for the upstream drafts; no form and no model"
+    },
+    {
+      "batch": "hqb",
+      "environment": "held-out-qwen4",
+      "runs": [
+        "v0 mafra-rules r1 (first attempt)",
+        "all3 uiwang-sns r4 (first attempt)",
+        "v0 mois-safety r5 (first attempt)"
+      ],
+      "reason": "cut off when the provider stopped the sandbox: they have model and tool spans and no agent span. The counted runs of the same names were made on new sandboxes"
+    },
+    {
+      "batch": "hqb",
+      "environment": "held-out-qwen4",
+      "runs": [
+        "all3 mois-safety r4 (first attempt)"
+      ],
+      "reason": "cut off when the sandbox reached the time limit set for it. The counted run of the same name was made on a new sandbox"
+    },
+    {
+      "batch": "hqa",
+      "environment": "held-out-qwen4",
+      "runs": [
+        "all3 guri-policy r1 (first attempt)",
+        "v0 guri-policy r4 (first attempt)"
+      ],
+      "reason": "cut off when the provider stopped their sandboxes: the first has 6 spans and no agent span, the second sent none. The counted runs of the same names were made on new sandboxes"
     }
   ]
 }
