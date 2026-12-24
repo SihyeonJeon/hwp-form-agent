@@ -23,6 +23,8 @@ const second = [
   widget('Choice of the repair: thirteen known forms, Claude Haiku 5.5', 'Needs the key. Two candidates; fix2a became fix2', `form.batch:g1 ${RUN}`, score, 'release', [3, 0, 3, 3]),
   look('hhc'), look('g1'),
   widget('Set C, Claude Haiku 5.5: runs that need a look, by form', 'On three forms the second rule marks every run. The result needs the key', `form.batch:hhc ${RUN}`, [['form.id', 'form'], ['form.outcome', 'result by the key'], N, ['count_if(form.check.look,equals,yes)', 'marked by look'], ['count_if(form.check.alert,equals,yes)', 'marked by alert']], 'form.id', [0, 6, 6, 3]),
+  // The all3 run that the time limit stopped sent no agent span and saved no file. It counts 0 cells, so the sum is right and a count of runs would say 4.
+  widget('Uiwang City form, Qwen4 35B A3B: required cells right, of 110', 'Five runs of each version, 22 cells each. Needs the key', `form.batch:[hqb,gq] form.id:uiwang-sns ${RUN}`, [V, sum('form.score.right', 'required cells right')], 'release', [0, 9, 6, 2]),
 ];
 // Accepted writes the key calls wrong, whatever the span status says: these are all ok. Writes that changed no cell, that the key leaves out
 // or that hold part of the answer are not among them.
@@ -44,6 +46,6 @@ const widgets = [
   widget('Development forms: refused calls by version', 'By rhwp, or by one of the agent\'s own checks', `${FIRST} form.call.outcome:refused`, [V, ['form.call.refused_by', 'refused by'], ['form.call.refusal', 'reason'], ['count()', 'calls']], '-count()', [3, 22, 3, 4]),
 ];
 // Height of each line of the page, fitted to its rows: a table shows about 3 rows at 2, 6 at 3, 9 at 4, 12 at 5 and 15 at 6.
-const HEIGHTS = [2, 5, 4, 2, 2, 4, 4, 4, 5, 6, 4, 4]; let line = -1, top = 0;
+const HEIGHTS = [2, 5, 4, 2, 2, 2, 4, 4, 4, 5, 6, 4, 4]; let line = -1, top = 0;
 for (const w of widgets) { if (w.layout.x === 0) { top += HEIGHTS[line] ?? 0; line += 1; } w.layout.y = top; w.layout.h = HEIGHTS[line]; }
 console.log(JSON.stringify({ title, widgets, projects: [], environment: [], period: '14d', filters: {} }));
