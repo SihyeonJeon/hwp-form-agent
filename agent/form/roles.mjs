@@ -30,7 +30,12 @@ const NUMBER = /^\(?(?:\d+|[①-⑳])\s*[.)]?\s*(?:년|월|차|회|호)?$/, LIST
 // A cell that prints only its limit, one bracketed remark, or one example.
 const hintOnly = t => (/^\s*\([^()]*\)\s*$/.test(t) || EXAMPLE.test(t) || (LIMIT.test(t) && norm(t).length <= 60));
 
-export function cellRoles(doc) {
+// With `notes` (switch A, docs/roles.md points 13 and 14): a printed note can stand where the answer goes. ASKS is a line that ends in a request to write.
+// ABOUT is a heading whose own text is about guidance, so that the note under it is guidance too.
+const ASKS = /(?:작성|기재|기술|서술|입력|적어|써)(?:\s*(?:하(?:세요|십시오|시오|여\s*주\S*(?:\s*바랍니다)?|기|시기\s*바랍니다|시기\s*바람)|할\s*것|해\s*주\S*(?:\s*바랍니다)?|주(?:세요|십시오|시기\s*바랍니다)|바랍니다|바람|요망|요함))?\s*[).,]*\s*$/m;
+const ABOUT = /안내|유의|주의|참고|비\s*고|방법|요령|기준|제출|첨부|서류/;
+
+export function cellRoles(doc, { notes = false } = {}) {
   const out = {}, tables = doc.tables.map((t, i) => ({ ...t, index: t.index ?? i }));
   const put = (t, c, role, why) => { const text = norm(c.text), k = `${t.index},${c.row},${c.col}`; out[k] = { cell: k, role, why, printed: text, hint: role === 'answer' && Boolean(text), limit: role === 'answer' ? limitOf(c.text) : undefined, nested: Boolean(c.nested?.length) }; };
   tables.forEach((t, n) => {
@@ -41,6 +46,8 @@ export function cellRoles(doc) {
       const c = cells[0], s = c.text, next = tables[n + 1], box = next?.cells.length === 1 && (empty(next.cells[0]) || hintOnly(next.cells[0].text));
       if (empty(c)) return put(t, c, 'answer', 'empty box');
       if (hintOnly(s)) return put(t, c, 'answer', 'prints only a limit or an example');
+      const fill = next?.cells.some(x => empty(x) || hintOnly(x.text));
+      if (notes && NOTICE.test(s) && ASKS.test(s) && !fill) return put(t, c, 'answer', 'a note that asks for writing, with nothing to fill in after it');
       if (NOTICE.test(s) || (box && !/[□☐]/.test(s)) || (REQUEST.test(s) && !blank(s))) return put(t, c, 'instruction', box ? 'guidance above an answer box' : 'guidance in a box of its own');
       return put(t, c, blank(s) || COLON_END.test(s) ? 'answer' : 'unsure', 'text in a box of its own');
     }
@@ -89,6 +96,10 @@ export function cellRoles(doc) {
       if (wide(c)) return c.row > 0 && !NOTICE.test(s) && (LIMIT.test(s) || REQUEST.test(s));
       return REQUEST.test(s);
     };
+    // The only place for the answer to the name on its left: the rows of that name hold no other cell to fill in and no other note.
+    const only = c => { const l = left(c); return Boolean(l) && !wide(c) && !right(c) && named(l) && !ABOUT.test(l.text) && !answers(l) && !cells.some(x => x !== c && x.col > l.col && x.row < l.row + l.rowSpan && x.row + x.rowSpan > l.row && (answers(x) || NOTICE.test(x.text))); };
+    // A full-width note under a full-width heading, which asks for writing and has nothing to fill in under it before the next heading.
+    const section = c => { const u = above(c), b = below(c); return wide(c) && ASKS.test(c.text) && u && wide(u) && plain(u) && !NOTICE.test(u.text) && !ABOUT.test(u.text) && (b ? wide(b) && named(b) && !NOTICE.test(b.text) : !(tables[n + 1]?.cells.length === 1 && empty(tables[n + 1].cells[0]))); };
     for (const c of cells) {
       if (empty(c)) {
         const up = above(c);
@@ -100,7 +111,9 @@ export function cellRoles(doc) {
       // Text above an answer cell names it when the answer has no name on its own left.
       // Otherwise it can be a printed value ("국적 | 대한민국" over "성명 | "), and is left undecided.
       const names = b && answers(b) && (b.col === 0 || !left(b) || answers(left(b)) || !named(left(b)));
-      if (NOTICE.test(c.text) && (wide(c) || !r) && (REQUEST.test(c.text) || norm(c.text).length > 40 || !b)) put(t, c, 'instruction', 'marked as a note');
+      if (notes && NOTICE.test(c.text) && only(c)) put(t, c, 'unsure', 'a note in the only cell beside a name');
+      else if (notes && NOTICE.test(c.text) && section(c)) put(t, c, 'answer', 'a note that asks for writing, with nothing to fill in under it');
+      else if (NOTICE.test(c.text) && (wide(c) || !r) && (REQUEST.test(c.text) || norm(c.text).length > 40 || !b)) put(t, c, 'instruction', 'marked as a note');
       else if (heading(c) || heads(c) || fixed(c) || (b && heads(b)) || wide(c) || (r && answers(r)) || names || (c.col === 0 && cells.some(x => x.row >= c.row && x.row < c.row + c.rowSpan && answers(x)))) put(t, c, 'label', 'names what stands beside or under it');
       else put(t, c, 'unsure', 'printed text with nothing to fill in beside or under it');
     }

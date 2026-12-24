@@ -20,6 +20,7 @@ import { closingClaim } from '../bench/closing.mjs';
 import { cellRoles } from '../agent/form/roles.mjs';
 import { WRITE_CHECKS, checkCall, checkFile } from '../agent/form/checks.mjs';
 import { rhwpProcess } from '../agent/form/rhwp.mjs';
+import { needsLook } from './look.mjs';
 
 const REFUSALS = [[/줄바꿈/, 'line_break'], [/병합/, 'merged_cell'], [/격자를 벗어/, 'outside_table'], [/번이 없습니다/, 'no_such_table']];
 const PRINTED = { label: 'printed_label', instruction: 'printed_instruction', reserved: 'printed_label', choice_off: 'printed_choice', notice: 'printed_notice' };
@@ -33,10 +34,13 @@ export default function formTrace(pi) {
   const key = json(`${ROOT}keys/${run.form}.key.json`), original = gridMap(originalTables(run.form)), docs = {};
   // The cells of each open document. The agent may open the form a second time, or open the file it saved.
   const cellsOf = id => (docs[id] ??= { ...original });
-  const free = { roles: cellRoles(originalTables(run.form)), blank: original, boxes: originalBoxes(run.form) }, note = (globalThis.__formFixes ??= { refused: new Map(), raw: new Map() });
+  const free = { roles: cellRoles(originalTables(run.form), { notes: run.fixes?.includes('A') }), blank: original, boxes: originalBoxes(run.form) }, note = (globalThis.__formFixes ??= { refused: new Map(), raw: new Map(), overruled: new Map() });
   const scope = getGlobalScope(), calls = new Map();
   let live = [], last, repeat = 0, longest = 0, count = 0, refused = 0, scored = false, lastStop;
   const verdicts = {}, shadow = rhwpProcess(RHWP, run.dir, 'mirror'), blankPages = pageCount(`${run.dir}/form.${run.ext}`); const pagesOf = {}; let unmatched = 0, overflowed = 0, repeats = 0, closing = '', over = 0, checksHit = 0, compactions = 0;
+  // Per cell: writes accepted, writes the agent's guard refused, and the last text sent. The totals so far go on every tool span as well,
+  // because a run that is killed sends no agent span: its last tool span then says how far it had come.
+  const written = {}, guarded = {}, sent = {}; let guards = 0, overrules = 0; const add = (o, k) => (o[k] = (o[k] ?? 0) + 1), most = o => Math.max(0, ...Object.values(o));
   // How many of the facts a cell needs its text holds. A replacement that adds one but not the last is `partial`.
   const facts = (k, text) => (key.cells[k]?.must ?? []).filter(m => new RegExp(m, 's').test(norm(text))).length;
   const short = n => n.replace(/^mcp__rhwp__/, '');
@@ -101,6 +105,11 @@ export default function formTrace(pi) {
       Object.assign(attrs, { 'form.write.cells': cells.length, 'form.write.cell': cells[0]?.cell, 'form.write.role': (wrong ?? cells[0])?.role, 'form.write.verdict': !cells.length ? 'no_cell_changed' : wrong?.verdict ?? 'right' });
       verdicts[attrs['form.write.verdict']] = (verdicts[attrs['form.write.verdict']] ?? 0) + 1;
     }
+    if (name === 'hwp_doc_set_cell') sent[`${args.table},${args.row},${args.col}`] = args.text;
+    if (mine?.kind === 'printed_cell') { guards++; add(guarded, mine.cell); Object.assign(attrs, { 'form.guard.refused': 'yes', 'form.guard.cell': mine.cell, 'form.guard.refusals_on_cell': guarded[mine.cell] }); }
+    if (EDITS.includes(name) && done) for (const k of name === 'hwp_doc_set_cell' ? [`${args.table},${args.row},${args.col}`] : (same?.cells ?? []).map(c => c.cell)) attrs['form.write.times'] = Math.max(attrs['form.write.times'] ?? 0, add(written, k));
+    if (note.overruled?.has(e.toolCallId) && done) { overrules++; Object.assign(attrs, { 'form.guard.overruled': 'yes', 'form.guard.cell': note.overruled.get(e.toolCallId) }); }
+    Object.assign(attrs, { 'form.sofar.calls': count, 'form.sofar.guard_refusals': guards, 'form.sofar.guard_refusals_one_cell': most(guarded), 'form.sofar.writes_one_cell': most(written) });
     set(attrs);
     writeFileSync(`${run.dir}/calls.jsonl`, JSON.stringify({ call: e.toolCallId, tool: name, args, error: Boolean(e.isError), ...attrs, ...(same?.cells ? { cells: same.cells } : {}) }) + '\n', { flag: 'a' });
   }));
@@ -119,6 +128,7 @@ export default function formTrace(pi) {
     const filePages = file ? pageCount(`${run.dir}/${file}`) : undefined;
     const f = checkFile({ ...free, grid: s.tables && gridMap(s.tables), controls: s.controls }), stop = !ended || e?.aborted ? 'time_limit' : STOPS[lastStop] ?? 'finished';
     const alert = [f.no_file && 'no_file', f.same_as_blank && 'same_as_blank', stop === 'output_limit' && 'output_limit', stop === 'time_limit' && 'time_limit', over && 'printed_over'].filter(Boolean);
+    const look = needsLook({ blank: original, grid: s.tables && gridMap(s.tables), file: f, stop, sent });
     const v = Object.values(verdicts).reduce((a, b) => a + b, 0);
     set({
       'form.outcome': !file ? 'no_file' : s.right === key.required && !s.wrong_written ? 'correct' : 'wrong', 'form.stop': stop, 'form.saved': yes(file),
@@ -127,7 +137,8 @@ export default function formTrace(pi) {
       'form.calls': count, 'form.refused': refused, 'form.longest_repeat': longest, 'form.writes': v, 'form.writes.not_right': v - ['right', 'partial', 'no_cell_changed', 'not_scored'].reduce((n, k) => n + (verdicts[k] ?? 0), 0), 'form.writes.overflow': overflowed, 'form.repeated_calls': repeats,
       'form.pages': filePages, 'form.pages_over_blank': filePages && filePages - blankPages, 'form.closing': closingClaim(lastStop === 'stop' ? closing : ''), 'form.mirror_differs': unmatched, 'form.compactions': compactions,
       'form.check.no_file': yes(f.no_file), 'form.check.same_as_blank': yes(f.same_as_blank), 'form.check.output_limit': yes(stop === 'output_limit'), 'form.check.time_limit': yes(stop === 'time_limit'), 'form.check.printed_over_writes': over, 'form.check.printed_cells': f.printed_cells.length, 'form.check.hints_left': f.hints.length, 'form.check.signs_empty': f.signs.length,
-      'form.check.flagged_writes': checksHit, 'form.check.alert': yes(alert.length), 'form.check.alert_reason': alert.join(','), 'form.check.asked_again': note.final?.length ?? 0, 'form.check.saved_by_agent': yes(note.savedFor), 'form.score_ms': Date.now() - t0,
+      'form.check.flagged_writes': checksHit, 'form.check.alert': yes(alert.length), 'form.check.alert_reason': alert.join(','), 'form.check.look': yes(look.reasons.length), 'form.check.look_reason': look.reasons.join(','), 'form.check.text_missing': look.missing.length,
+      'form.guard.refusals': guards, 'form.guard.refusals_one_cell': most(guarded), 'form.guard.overruled_writes': overrules, 'form.writes.one_cell': most(written), 'form.check.asked_again': note.final?.length ?? 0, 'form.check.saved_by_agent': yes(note.savedFor), 'form.score_ms': Date.now() - t0,
     });
   });
   pi.on('agent_settled', finish(true));

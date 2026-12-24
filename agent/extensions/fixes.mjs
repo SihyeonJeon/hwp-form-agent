@@ -19,6 +19,9 @@
 //           by repeating the model's own accepted calls in a second rhwp process (a document it closed is saved as well). When the form
 //           was opened more than once, the copy with the last accepted change is saved. A run that never opened a form ends there
 //           too, without a file. After F3 has asked, the count starts again if a form is open
+//   N   F1's refusal names no other cell: it says what is printed in the target and what can be done
+//   A   F1's rule takes a printed note for the place of the answer when the grid leaves no other (docs/roles.md, points 13 and 14)
+//   O   a refusal of F1 can be overruled: once the model has read it, hwp_doc_set_cell on that same cell goes through
 // (F4, showing rhwp's own hwp_set_checkbox, is a line in the version file's tool list.)
 import { execFile } from 'node:child_process';
 import { existsSync } from 'node:fs';
@@ -41,25 +44,34 @@ const roleName = x => ({ gap: 'space', unsure: undefined, answer: x?.hint ? 'hin
 export default function fixes(pi) {
   const on = new Set((process.env.FORM_FIXES ?? '').split(',').filter(Boolean)), has = f => on.has(f); if (!on.size) return;
   // What the tracing needs to know about a call and cannot see from outside: that it was refused here, and rhwp's own answer.
-  const note = (globalThis.__formFixes ??= { refused: new Map(), raw: new Map() });
+  const note = (globalThis.__formFixes ??= { refused: new Map(), raw: new Map(), overruled: new Map() });
   let blank, roles = {}, boxes = [], file, saved, streak = 0, last, checked = false; const ticks = new Map();
   // With R: the file the task asks for, the calls rhwp accepted, and the order of the last change and the last save.
   let target, cwd0 = process.cwd(), seq = 0, lastEdit = 0, lastSave = 0; const accepted = [], started = new Map(), exists = f => Boolean(f) && existsSync(f);
   const goal = () => (target ??= process.env.FORM_OUTPUT && resolve(cwd0, process.env.FORM_OUTPUT)), hasFile = () => exists(has('R') && goal() ? target : saved), named = f => String(f).split('/').pop();
+  // With O: the model's message in which a cell was first refused. Calls of that same message were written before the refusal was read.
+  let message = 0; const told = new Map(); pi.on('message_end', e => { if (e.message?.role === 'assistant') message++; });
+  const overruled = k => has('O') && told.has(k) && told.get(k) < message;
   let queue = Promise.resolve(); const inTurn = f => (queue = queue.then(f, f));
 
   async function learn(path, cwd) {
-    if (blank) return; file = resolve(cwd, path); const d = await tablesOf(file); roles = cellRoles(d); blank = gridOf(d); if (has('F4B')) boxes = controlBoxes(file, d.tables);
+    if (blank) return; file = resolve(cwd, path); const d = await tablesOf(file); roles = cellRoles(d, { notes: has('A') }); blank = gridOf(d); if (has('F4B')) boxes = controlBoxes(file, d.tables);
   }
-  function refusal(name, args) {
+  function refusal(name, args, id) {
     if (has('W') && has('F7') && streak >= 3 && name !== 'hwp_doc_save' && !hasFile()) return { kind: 'repeated_call', reason: `거부: 똑같은 호출이 ${streak}번 이어졌고 결과는 달라지지 않습니다. ${has('R') && goal() ? `${named(target)} 파일이` : '저장한 파일이'} 아직 없으니 지금까지 쓴 내용을 먼저 hwp_doc_save로 저장하고, 그다음에 다른 방법을 쓰세요.` };
     if (has('F7') && streak >= 3) return { kind: 'repeated_call', reason: `거부: 똑같은 호출이 ${streak}번 이어졌고 결과는 달라지지 않습니다. 다른 방법을 쓰거나, 남은 일이 없으면 저장하고 마치세요.`, terminate: streak >= 6 };
     if (!blank) return;
-    const printed = (k, text) => { const x = roles[k]; return { kind: 'printed_cell', reason: `거부: ${where(k)}은 양식에 인쇄된 ${x.role === 'label' ? '항목 이름' : '안내문'}('${cut(blank[k])}')이라 바꾸지 않습니다.${text ?? ''}${x.answer ? ` 이 항목의 답은 ${where(x.answer)}에 씁니다.` : ''}` }; };
+    const printed = (k, text) => { const x = roles[k];
+      if (has('N')) {
+        const what = `거부: ${where(k)}에는 양식의 ${x.role === 'label' ? '항목 이름' : '안내문'}('${cut(blank[k])}')이 인쇄되어 있어 바꾸지 않습니다.${text ? ' 바꾸기는 문서 전체에 적용되므로 이 칸의 글자도 바뀝니다.' : ''}`;
+        if (has('O') && !told.has(k)) told.set(k, message);
+        return { kind: 'printed_cell', cell: k, reason: `${what} ${has('O') ? '이 칸이 답을 쓸 자리가 맞으면 같은 칸에 hwp_doc_set_cell로 쓰세요. 다음번에는 그대로 씁니다. 아니면 이 칸은 두고 답을 쓸 칸에 쓰세요.' : '이 칸은 두고, 답은 빈칸이나 role이 answer 또는 hint인 칸에 hwp_doc_set_cell로 쓰세요.'}` };
+      }
+      return { cell: k, kind: 'printed_cell', reason: `거부: ${where(k)}은 양식에 인쇄된 ${x.role === 'label' ? '항목 이름' : '안내문'}('${cut(blank[k])}')이라 바꾸지 않습니다.${text ?? ''}${x.answer ? ` 이 항목의 답은 ${where(x.answer)}에 씁니다.` : ''}` }; };
     if (name === 'hwp_doc_set_cell') {
       const k = `${args.table},${args.row},${args.col}`;
       if (has('F4B') && boxes.some(b => b.cell === k)) return { kind: 'box_cell', reason: `거부: ${where(k)}의 답은 글자가 아니라 체크 상자입니다. form_tick_box로 표시하세요. 선택지: ${boxes.filter(b => b.cell === k).map(b => b.caption).join(', ')}` };
-      if (has('F1') && isPrinted(roles[k]?.role) && norm(args.text) !== norm(blank[k])) return printed(k);
+      if (has('F1') && isPrinted(roles[k]?.role) && norm(args.text) !== norm(blank[k])) { if (!overruled(k)) return printed(k); note.overruled.set(id, k); }
     }
     if (has('F1') && name === 'hwp_doc_replace_text' && norm(args.find) && args.find !== args.replace) {
       const k = Object.keys(blank).find(k => isPrinted(roles[k]?.role) && (args.caseSensitive === false ? blank[k].toLowerCase().includes(String(args.find).toLowerCase()) : blank[k].includes(args.find)));
@@ -77,7 +89,7 @@ export default function fixes(pi) {
         return void note.refused.set(e.toolCallId, { kind: 'repeated_call', reason: `거부: 똑같은 호출이 ${streak}번 이어져 여기서 멈춥니다. ${kept ? `${named(target)} 파일이 없어서 지금까지 쓴 내용을 그 이름으로 저장해 두었습니다.` : opened ? '파일은 저장하지 못했습니다.' : '열린 양식이 없어서 저장한 파일도 없습니다.'}`, terminate: true });
       }
     }
-    const r = refusal(name, e.args ?? {}); if (r) note.refused.set(e.toolCallId, r);
+    const r = refusal(name, e.args ?? {}, e.toolCallId); if (r) note.refused.set(e.toolCallId, r);
   });
   async function saveForModel() {
     if (!goal() || !accepted.some(c => c.tool === 'hwp_open')) return false; const p = rhwpProcess(RHWP, cwd0, 'form-save'); let docId, edited;

@@ -314,5 +314,25 @@
     ["address with postcode","SSASASA",[[["주소",1,2],"우편번호","(     -     )"],["도로명",""],["전자우편",["              @              ",2]]]],
     ["reduction request","SLLSSASSASA",[["감면 대상","감면율","해당"],["국가 유공자","50%","□"],["다자녀 가구","30%","□"],["그 밖의 사유",["",2]]]],
     ["shuttle seats","LLLLSLRASLRA",[["노선","출발 시각","신청 좌석","비고"],["시청","08:00","      석",""],["역 앞","08:20","      석",""]]]
+  ],
+  "notes, for the switch A": [
+    ["job beside a name","SASA",[["성명",""],["소속","* 학교명 또는 회사명, 부서"]]],
+    ["hobby, last row, merged answer","SASASA",[["이름","","연락처",""],[["취미 및 특기",1],["* 두 가지까지",3]]]],
+    ["links with two notes","SASA",[["블로그 주소",""],["대표 게시물 링크","※ 최근 1년 안에 올린 글\n※ 심사 자료로 씁니다"]]],
+    ["self introduction under a heading","SA",[["자기소개"],["※ 지원 동기와 경험을 자유롭게 작성\n※ 분량 제한 없음"]]],
+    ["two sections, both notes","SASA",[["지원 동기"],["※ 구체적으로 기술"],["활동 계획"],["※ 월별로 나누어 작성하세요."]]],
+    ["plan section in a wide table","SASASA",[["팀명","","팀장",""],[["운영 계획",4]],[["※ 추진 일정과 역할 분담을 포함하여 기재",4]]]],
+    ["note in one box","A",[["※ 제안 이유를 자유롭게 서술하여 주시기 바랍니다."]]],
+    ["bullet note beside a name","SASA",[["주소",""],["사업장 위치","• 도로명 주소, 동 호수까지"]]],
+    ["note above an empty box","SSA",[["연구 내용"],["※ 목적과 방법을 나누어 작성"],[""]]],
+    ["note beside a name, answer under it","SLA",[[["추진 배경",1,2],"※ 현황과 문제를 구분하여 작성"],[""]]],
+    ["note in the remark column","SSSSAS",[["항목","내용","비고"],["생년월일","","* 주민등록 기준"]]],
+    ["remarks section","SASS",[["성명",""],[["비고",2]],[["※ 증빙 서류 별도 제출\n※ 기한 내 작성",2]]]],
+    ["papers to hand in","SALS",[["신청인",""],["제출 서류","※ 신분증 사본 1부, 통장 사본 1부"]]],
+    ["how to fill in","SSSA",[[["작성 방법",2]],[["※ 칸이 모자라면 별지에 작성",2]],["성명",""]]],
+    ["note under the whole table","SASAS",[["성명",""],["연락처",""],[["※ 접수 번호는 담당자가 기재",2]]]],
+    ["notes on both sides","SSS",[["평가 항목","※ 창의성 40점, 실현 가능성 60점","※ 동점이면 창의성 우선"]]],
+    ["terms beside names","SASL",[["참가자",""],["상금 지급","* 수상 발표 뒤 30일 안에 계좌로 입금"]]],
+    ["venue printed as a note","SASL",[["단체명",""],["발표 장소","※ 시청 3층 회의실"]]]
   ]
 }
