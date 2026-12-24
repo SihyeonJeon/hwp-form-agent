@@ -6,6 +6,8 @@ Korean ministries and cities publish their application forms as `.hwp` and `.hwp
 
 An answer key for each form was written and sealed before the first run on that form. It names each cell that needs an answer, the facts that answer must hold, and the printed cells that must stay as they are. So for every green trace there is a second reading: which cells are right.
 
+One form, filled in by three versions of the agent, with every write beside what Sentry and the key say about it: [the replay page](https://sihyeonjeon.github.io/hwp-form-agent/replay/). No login is needed.
+
 ## Run it
 
 On a fresh Linux box with git and Docker (8 vCPU, 16 GB of memory for the small model, 32 GB for the larger ones):
@@ -292,6 +294,14 @@ The verdict is computed in the tracing extension. It goes to Sentry and never to
 
 `docs/signals.md` holds the rules for comparing what a trace shows with what the key says. They were committed before the counted runs, and one change came three minutes after the first of them had started: partial replacements are neither right nor wrong. The tables apply one rule to every run.
 
+## Reports to the makers of `@sentry/pi`
+
+Three things met on the way, reported with a reproduction that needs no model. `repro/` holds its three files, the same as in the reports.
+
+- [ISSUE-1](ISSUE-1-URL): a local model is shown with a 1M context window and a cost instead of the configured values
+- [ISSUE-2](ISSUE-2-URL): `error.type` is `_OTHER` for every failure a tool or an extension words itself
+- [ISSUE-3](ISSUE-3-URL): a run that is killed has chat and tool spans but no `invoke_agent` span
+
 ## Layout
 
 | Folder | Contents |
@@ -299,7 +309,9 @@ The verdict is computed in the tracing extension. It goes to Sentry and never to
 | `agent/` | versions of the agent, the switches, the key-free checks, models |
 | `forms/`, `briefs/`, `keys/` | blank forms, invented applicants, sealed keys |
 | `tracing/` | the pi extension that adds form attributes, a request pacer for hosted endpoints |
-| `bench/` | runner, scorer, self-tests, signal tables, comparison of versions, a static page that replays two runs side by side (`bench/replay.mjs`) |
+| `bench/` | runner, scorer, self-tests, signal tables, comparison of versions, a static page that shows two or three saved runs side by side (`bench/replay.mjs`) |
+| `docs/` | attributes, signal rules, role rules, and the built replay page in `docs/replay/` |
+| `repro/` | a stand-in model server, a tool that fails and a script, for the reports below |
 | `sentry/` | reads spans and conversations back from Sentry, builds the dashboards |
 | `runs/` | saved runs: event log, filled form, every write with its verdict, score |
 | `results/` | signal tables, wrong cells, versions side by side, key-free checks |
