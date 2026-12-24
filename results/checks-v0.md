@@ -2,6 +2,8 @@
 
 Runs: runs/b2,runs/b3,runs/c1,runs/c2. Replayed from the logs with bench/checks.mjs; no run was repeated.
 
+"Any of these" holds the six checks above it. "Any of the seven" adds `form.check.many_cells`, "One replacement changed more than 3 cells", which came later. `docs/attributes.md` lists all seven.
+
 ## All models
 
 ### By call
