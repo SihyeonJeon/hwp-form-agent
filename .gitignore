@@ -10,4 +10,4 @@ runs/**/pages/
 runs/**/events.jsonl
 runs/requests.jsonl
 .env
-sentry/exports/
+sentry/exports/*.json

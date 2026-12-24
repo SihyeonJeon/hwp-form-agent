@@ -1,10 +1,12 @@
 // Reading forms with rhwp, and the check-box controls of HWPX files, which rhwp's table export leaves out.
 import { execFileSync } from 'node:child_process';
 import { existsSync, readFileSync, writeFileSync } from 'node:fs';
+import { gunzipSync } from 'node:zlib';
 import { controlBoxes } from '../agent/form/boxes.mjs';
 export const ROOT = new URL('..', import.meta.url).pathname;
 export const RHWP = process.env.RHWP ?? '/opt/rhwp/rhwp/rhwp';
-export const json = p => JSON.parse(readFileSync(p, 'utf8'));
+// A file kept only gzipped, as the read-backs in sentry/exports are, is read under its plain name.
+export const json = p => JSON.parse(existsSync(p) || !existsSync(`${p}.gz`) ? readFileSync(p, 'utf8') : gunzipSync(readFileSync(`${p}.gz`)));
 export const readTables = f => JSON.parse(execFileSync(RHWP, ['export-tables', f, '--json'], { encoding: 'utf8', maxBuffer: 1 << 26, stdio: ['ignore', 'pipe', 'ignore'] }));
 
 // {"table,row,col": {caption: checked}} for each cell of an HWPX file that holds check-box controls. Read by the same code

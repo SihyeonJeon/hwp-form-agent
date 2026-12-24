@@ -10,7 +10,7 @@ import { timetableFilled } from './timetable.mjs';
 const { values: a } = parseArgs({ options: { runs: { type: 'string' }, sentry: { type: 'string' }, out: { type: 'string' }, version: { type: 'string' } } });
 const read = Object.fromEntries((existsSync('results/closing-messages.json') ? json('results/closing-messages.json') : []).map(r => [r.run, r.reading]));
 const sentry = json(a.sentry), by = (list, k) => Object.groupBy(list, s => s[k]), sum = (l, f) => l.reduce((n, x) => n + (f(x) ?? 0), 0);
-const agents = by(sentry.spans.invoke_agent, 'form.run'), chats = by(sentry.spans.chat, 'form.run'), tools = by(sentry.spans.execute_tool, 'form.run'), convs = Object.fromEntries(sentry.conversations.map(c => [c.conversationId, c]));
+const agents = by(sentry.spans.invoke_agent, 'form.run'), chats = by(sentry.spans.chat, 'form.run'), tools = by(sentry.spans.execute_tool, 'form.run'), convs = Object.fromEntries((sentry.conversations ?? []).map(c => [c.conversationId, c]));
 
 const problems = [], moved = [], runs = [], calls = [], cells = [];
 for (const dir of a.runs.split(',').flatMap(b => readdirSync(b).map(r => `${b}/${r}`)).filter(d => existsSync(`${d}/score.json`))) {
@@ -18,7 +18,8 @@ for (const dir of a.runs.split(',').flatMap(b => readdirSync(b).map(r => `${b}/$
   const lone = !agents[id]?.[0] && [...new Set((chats[id] ?? []).map(x => x.trace))], agent = agents[id]?.[0] ?? (lone.length === 1 ? { trace: lone[0], 'span.status': 'none', 'span.duration': meta.seconds * 1000 } : undefined); if (lone && agent) problems.push(`${id}: no agent span in Sentry; its ${chats[id].length} model spans and ${(tools[id] ?? []).length} tool spans are there`);
   const mineOnly = l => (l ?? []).filter(x => x.trace === agent?.trace), chat = mineOnly(chats[id]), tool = mineOnly(tools[id]);
   // A run lost with its sandbox left spans under the same conversation id, in a trace of its own without an agent span. Its repeat is read from its own trace.
-  const conv = convs[id]?.traceIds?.length > 1 ? { ...convs[id], errors: [...tool, ...chat].filter(t => t['span.status'] === 'error').length, toolCalls: tool.length, llmCalls: chat.length } : convs[id];
+  // The read-backs in the repository have no conversations part. The same three counts then come from the spans.
+  const conv = convs[id]?.traceIds?.length > 1 || (!sentry.conversations && chat.length) ? { ...convs[id], errors: [...tool, ...chat].filter(t => t['span.status'] === 'error').length, toolCalls: tool.length, llmCalls: chat.length } : convs[id];
   if (!conv || !agent) { problems.push(`${id}: missing in Sentry`); continue; }
   const local = { llmCalls: s.model_calls, toolCalls: s.tool_calls, toolErrors: s.refused, tokensIn: s.tokens_in, tokensOut: s.tokens_out }, theirs = { llmCalls: chat.length, toolCalls: tool.length, toolErrors: tool.filter(t => t['span.status'] === 'error').length, tokensIn: sum(chat, c => c['gen_ai.usage.input_tokens']), tokensOut: sum(chat, c => c['gen_ai.usage.output_tokens']) };
   for (const k in local) if (local[k] !== theirs[k]) problems.push(`${id}: ${k} log ${local[k]} Sentry ${theirs[k]}`);

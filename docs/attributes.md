@@ -72,6 +72,13 @@ signature line, or when the last text the agent sent to a cell is nowhere in the
 160 runs it was written from are in `results/look.md` and are fitted. Two of the reasons, `hint_left` and `sign_empty`, examine only cells
 that the role rule of `docs/roles.md` calls answers. The rule doesn't use a refusal, but it depends on the role rule for where it looks.
 
+**Calls that end together.** The attributes of a tool call go on Sentry's current scope, and pi can run the calls of one message at the same
+time. When several end together, a span can get the labels of its neighbour. `node bench/readbacks.mjs --logs` counts this for the nine
+batches in `sentry/exports/`: no label is off on 8,408 `hwp_doc_set_cell` spans and 2 are on 2,694 replacements. It is common on calls that
+return at once: 178 of 359 `form_tick_box` spans, 71 of 465 `hwp_open`, 165 of 960 `hwp_doc_text`, 30 of 744 `hwp_doc_tables`. The span
+status, which Sentry's own package sets, agrees with the log on every one. So use `span.status` to count refused calls, and `calls.jsonl` for
+the cell of a tick. One accepted write of set C lost its verdict this way: the log has 1,537 accepted writes that the key judges, and the spans have 1,536.
+
 **A run that is killed.** Every run up to and including commit `70fc029` was started with `timeout SECONDS pi …`, and so was batch `gq`.
 At the time limit that signals pi and then its process group, so pi can get the signal twice. On a second signal pi leaves at once, before
 the `invoke_agent` span is sent. The tool spans have gone out by then, so they carry the totals. Runs after that use
