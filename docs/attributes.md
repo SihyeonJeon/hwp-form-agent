@@ -71,5 +71,9 @@ needs a look when it saved no file or hit a limit, when the saved file still hol
 signature line, or when the last text the agent sent to a cell is nowhere in the file. The code is `tracing/look.mjs`. The figures on the
 160 runs it was written from are in `results/look.md` and are fitted.
 
-**A run that is killed.** At the time limit `timeout` signals pi and then its process group, so pi can get the signal twice. On a second
-signal pi leaves at once, before the `invoke_agent` span is sent. The tool spans have gone out by then, so they carry the totals.
+**A run that is killed.** Every run up to and including commit `70fc029` was started with `timeout SECONDS pi …`, and so was batch `gq`.
+At the time limit that signals pi and then its process group, so pi can get the signal twice. On a second signal pi leaves at once, before
+the `invoke_agent` span is sent. The tool spans have gone out by then, so they carry the totals. Runs after that use
+`timeout --foreground`, which signals pi once. With a stand-in model that hangs, 48 runs ended by the limit each way: the agent span arrived
+from 45 with the old command and from 48 with the new one, the tool spans from 48 both times, and all 96 ended with exit status 124.
+The model gets the same requests from v0, `all3` and `fix2` under both commands (`bench/samerequests.mjs`).
