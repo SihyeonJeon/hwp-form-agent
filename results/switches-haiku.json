@@ -13,12 +13,16 @@
   "wrong": 0,
   "printed": 0,
   "printed_calls": 0,
-  "rhwp": 3,
+  "rhwp": 2,
+  "tick": 1,
   "own": 0,
   "seconds": 19.864,
+  "model_calls": 6,
+  "cost_shown": null,
   "tokens_in": 62531,
   "tokens_out": 4909,
-  "stop": "stop"
+  "stop": "stop",
+  "compactions": 0
  },
  {
   "model": "claude-haiku-5-5",
@@ -34,12 +38,16 @@
   "wrong": 0,
   "printed": 0,
   "printed_calls": 0,
-  "rhwp": 4,
+  "rhwp": 3,
+  "tick": 1,
   "own": 0,
   "seconds": 33.039,
+  "model_calls": 15,
+  "cost_shown": null,
   "tokens_in": 223812,
   "tokens_out": 6643,
-  "stop": "stop"
+  "stop": "stop",
+  "compactions": 0
  },
  {
   "model": "claude-haiku-5-5",
@@ -55,12 +63,16 @@
   "wrong": 0,
   "printed": 0,
   "printed_calls": 0,
-  "rhwp": 3,
+  "rhwp": 2,
+  "tick": 1,
   "own": 1,
   "seconds": 22.612,
+  "model_calls": 8,
+  "cost_shown": null,
   "tokens_in": 98560,
   "tokens_out": 5280,
-  "stop": "stop"
+  "stop": "stop",
+  "compactions": 0
  },
  {
   "model": "claude-haiku-5-5",
@@ -76,12 +88,16 @@
   "wrong": 0,
   "printed": 0,
   "printed_calls": 0,
-  "rhwp": 9,
+  "rhwp": 5,
+  "tick": 4,
   "own": 0,
   "seconds": 30.462,
+  "model_calls": 12,
+  "cost_shown": null,
   "tokens_in": 184119,
   "tokens_out": 6686,
-  "stop": "stop"
+  "stop": "stop",
+  "compactions": 0
  },
  {
   "model": "claude-haiku-5-5",
@@ -97,12 +113,16 @@
   "wrong": 0,
   "printed": 0,
   "printed_calls": 0,
-  "rhwp": 4,
+  "rhwp": 3,
+  "tick": 1,
   "own": 0,
   "seconds": 24.677,
+  "model_calls": 11,
+  "cost_shown": null,
   "tokens_in": 137281,
   "tokens_out": 5263,
-  "stop": "stop"
+  "stop": "stop",
+  "compactions": 0
  },
  {
   "model": "claude-haiku-5-5",
@@ -119,11 +139,15 @@
   "printed": 0,
   "printed_calls": 0,
   "rhwp": 4,
+  "tick": 0,
   "own": 2,
   "seconds": 29.49,
+  "model_calls": 14,
+  "cost_shown": null,
   "tokens_in": 205634,
   "tokens_out": 6578,
-  "stop": "stop"
+  "stop": "stop",
+  "compactions": 0
  },
  {
   "model": "claude-haiku-5-5",
@@ -140,11 +164,15 @@
   "printed": 0,
   "printed_calls": 0,
   "rhwp": 4,
+  "tick": 0,
   "own": 0,
   "seconds": 25.266,
+  "model_calls": 9,
+  "cost_shown": null,
   "tokens_in": 108966,
   "tokens_out": 5552,
-  "stop": "stop"
+  "stop": "stop",
+  "compactions": 0
  },
  {
   "model": "claude-haiku-5-5",
@@ -167,11 +195,15 @@
   "printed": 0,
   "printed_calls": 0,
   "rhwp": 4,
+  "tick": 0,
   "own": 0,
   "seconds": 23.146,
+  "model_calls": 8,
+  "cost_shown": null,
   "tokens_in": 93997,
   "tokens_out": 5198,
-  "stop": "stop"
+  "stop": "stop",
+  "compactions": 0
  },
  {
   "model": "claude-haiku-5-5",
@@ -188,11 +220,15 @@
   "printed": 0,
   "printed_calls": 0,
   "rhwp": 4,
+  "tick": 0,
   "own": 2,
   "seconds": 41.554,
+  "model_calls": 16,
+  "cost_shown": null,
   "tokens_in": 250027,
   "tokens_out": 9125,
-  "stop": "stop"
+  "stop": "stop",
+  "compactions": 0
  },
  {
   "model": "claude-haiku-5-5",
@@ -209,11 +245,15 @@
   "printed": 0,
   "printed_calls": 0,
   "rhwp": 4,
+  "tick": 0,
   "own": 2,
   "seconds": 26.934,
+  "model_calls": 11,
+  "cost_shown": null,
   "tokens_in": 144775,
   "tokens_out": 5719,
-  "stop": "stop"
+  "stop": "stop",
+  "compactions": 0
  },
  {
   "model": "claude-haiku-5-5",
@@ -235,12 +275,16 @@
   "wrong": 1,
   "printed": 0,
   "printed_calls": 0,
-  "rhwp": 4,
+  "rhwp": 3,
+  "tick": 1,
   "own": 1,
   "seconds": 35.816,
+  "model_calls": 13,
+  "cost_shown": null,
   "tokens_in": 181787,
   "tokens_out": 7888,
-  "stop": "stop"
+  "stop": "stop",
+  "compactions": 0
  },
  {
   "model": "claude-haiku-5-5",
@@ -268,11 +312,15 @@
   "printed": 0,
   "printed_calls": 0,
   "rhwp": 4,
+  "tick": 0,
   "own": 0,
   "seconds": 36.965,
+  "model_calls": 13,
+  "cost_shown": null,
   "tokens_in": 193820,
   "tokens_out": 8647,
-  "stop": "stop"
+  "stop": "stop",
+  "compactions": 0
  },
  {
   "model": "claude-haiku-5-5",
@@ -295,11 +343,15 @@
   "printed": 0,
   "printed_calls": 0,
   "rhwp": 3,
+  "tick": 0,
   "own": 4,
   "seconds": 42.588,
+  "model_calls": 14,
+  "cost_shown": null,
   "tokens_in": 253076,
   "tokens_out": 10021,
-  "stop": "stop"
+  "stop": "stop",
+  "compactions": 0
  },
  {
   "model": "claude-haiku-5-5",
@@ -321,12 +373,16 @@
   "wrong": 1,
   "printed": 0,
   "printed_calls": 0,
-  "rhwp": 3,
+  "rhwp": 2,
+  "tick": 1,
   "own": 3,
   "seconds": 35.44,
+  "model_calls": 12,
+  "cost_shown": null,
   "tokens_in": 165970,
   "tokens_out": 8472,
-  "stop": "stop"
+  "stop": "stop",
+  "compactions": 0
  },
  {
   "model": "claude-haiku-5-5",
@@ -349,11 +405,15 @@
   "printed": 0,
   "printed_calls": 0,
   "rhwp": 3,
+  "tick": 0,
   "own": 5,
   "seconds": 37.715,
+  "model_calls": 12,
+  "cost_shown": null,
   "tokens_in": 215665,
   "tokens_out": 9251,
-  "stop": "stop"
+  "stop": "stop",
+  "compactions": 0
  },
  {
   "model": "claude-haiku-5-5",
@@ -381,11 +441,15 @@
   "printed": 1,
   "printed_calls": 1,
   "rhwp": 5,
+  "tick": 0,
   "own": 7,
   "seconds": 44.315,
+  "model_calls": 11,
+  "cost_shown": null,
   "tokens_in": 217614,
   "tokens_out": 11468,
-  "stop": "stop"
+  "stop": "stop",
+  "compactions": 0
  },
  {
   "model": "claude-haiku-5-5",
@@ -448,11 +512,15 @@
   "printed": 3,
   "printed_calls": 3,
   "rhwp": 5,
+  "tick": 0,
   "own": 8,
   "seconds": 52.682,
+  "model_calls": 13,
+  "cost_shown": null,
   "tokens_in": 270837,
   "tokens_out": 13285,
-  "stop": "stop"
+  "stop": "stop",
+  "compactions": 0
  },
  {
   "model": "claude-haiku-5-5",
@@ -475,11 +543,15 @@
   "printed": 0,
   "printed_calls": 0,
   "rhwp": 3,
+  "tick": 0,
   "own": 4,
   "seconds": 34.513,
+  "model_calls": 9,
+  "cost_shown": null,
   "tokens_in": 147452,
   "tokens_out": 8476,
-  "stop": "stop"
+  "stop": "stop",
+  "compactions": 0
  },
  {
   "model": "claude-haiku-5-5",
@@ -507,11 +579,15 @@
   "printed": 1,
   "printed_calls": 1,
   "rhwp": 2,
+  "tick": 0,
   "own": 1,
   "seconds": 41.111,
+  "model_calls": 11,
+  "cost_shown": null,
   "tokens_in": 193394,
   "tokens_out": 9620,
-  "stop": "stop"
+  "stop": "stop",
+  "compactions": 0
  },
  {
   "model": "claude-haiku-5-5",
@@ -554,11 +630,15 @@
   "printed": 3,
   "printed_calls": 3,
   "rhwp": 5,
+  "tick": 0,
   "own": 0,
   "seconds": 42.316,
+  "model_calls": 11,
+  "cost_shown": null,
   "tokens_in": 201318,
   "tokens_out": 10376,
-  "stop": "stop"
+  "stop": "stop",
+  "compactions": 0
  },
  {
   "model": "claude-haiku-5-5",
@@ -581,11 +661,15 @@
   "printed": 0,
   "printed_calls": 0,
   "rhwp": 2,
+  "tick": 0,
   "own": 0,
   "seconds": 26.741,
+  "model_calls": 11,
+  "cost_shown": null,
   "tokens_in": 155166,
   "tokens_out": 5653,
-  "stop": "stop"
+  "stop": "stop",
+  "compactions": 0
  },
  {
   "model": "claude-haiku-5-5",
@@ -602,11 +686,15 @@
   "printed": 0,
   "printed_calls": 0,
   "rhwp": 2,
+  "tick": 0,
   "own": 1,
   "seconds": 25.434,
+  "model_calls": 10,
+  "cost_shown": null,
   "tokens_in": 134264,
   "tokens_out": 5482,
-  "stop": "stop"
+  "stop": "stop",
+  "compactions": 0
  },
  {
   "model": "claude-haiku-5-5",
@@ -623,11 +711,15 @@
   "printed": 0,
   "printed_calls": 0,
   "rhwp": 1,
+  "tick": 0,
   "own": 0,
   "seconds": 28.835,
+  "model_calls": 11,
+  "cost_shown": null,
   "tokens_in": 178907,
   "tokens_out": 6036,
-  "stop": "stop"
+  "stop": "stop",
+  "compactions": 0
  },
  {
   "model": "claude-haiku-5-5",
@@ -655,11 +747,15 @@
   "printed": 0,
   "printed_calls": 0,
   "rhwp": 2,
+  "tick": 0,
   "own": 1,
   "seconds": 27.668,
+  "model_calls": 9,
+  "cost_shown": null,
   "tokens_in": 117343,
   "tokens_out": 5814,
-  "stop": "stop"
+  "stop": "stop",
+  "compactions": 0
  },
  {
   "model": "claude-haiku-5-5",
@@ -676,11 +772,15 @@
   "printed": 0,
   "printed_calls": 0,
   "rhwp": 2,
+  "tick": 0,
   "own": 1,
   "seconds": 23.12,
+  "model_calls": 7,
+  "cost_shown": null,
   "tokens_in": 83521,
   "tokens_out": 5259,
-  "stop": "stop"
+  "stop": "stop",
+  "compactions": 0
  },
  {
   "model": "claude-haiku-5-5",
@@ -718,11 +818,15 @@
   "printed": 0,
   "printed_calls": 0,
   "rhwp": 1,
+  "tick": 0,
   "own": 0,
   "seconds": 25.906,
+  "model_calls": 10,
+  "cost_shown": null,
   "tokens_in": 172619,
   "tokens_out": 5758,
-  "stop": "stop"
+  "stop": "stop",
+  "compactions": 0
  },
  {
   "model": "claude-haiku-5-5",
@@ -755,11 +859,15 @@
   "printed": 0,
   "printed_calls": 0,
   "rhwp": 1,
+  "tick": 0,
   "own": 0,
   "seconds": 21.622,
+  "model_calls": 9,
+  "cost_shown": null,
   "tokens_in": 116502,
   "tokens_out": 4613,
-  "stop": "stop"
+  "stop": "stop",
+  "compactions": 0
  },
  {
   "model": "claude-haiku-5-5",
@@ -792,11 +900,15 @@
   "printed": 0,
   "printed_calls": 0,
   "rhwp": 2,
+  "tick": 0,
   "own": 0,
   "seconds": 24.595,
+  "model_calls": 10,
+  "cost_shown": null,
   "tokens_in": 152653,
   "tokens_out": 5228,
-  "stop": "stop"
+  "stop": "stop",
+  "compactions": 0
  },
  {
   "model": "claude-haiku-5-5",
@@ -839,11 +951,15 @@
   "printed": 0,
   "printed_calls": 1,
   "rhwp": 3,
+  "tick": 0,
   "own": 0,
   "seconds": 33.061,
+  "model_calls": 13,
+  "cost_shown": null,
   "tokens_in": 222734,
   "tokens_out": 7011,
-  "stop": "stop"
+  "stop": "stop",
+  "compactions": 0
  },
  {
   "model": "claude-haiku-5-5",
@@ -881,11 +997,15 @@
   "printed": 0,
   "printed_calls": 0,
   "rhwp": 2,
+  "tick": 0,
   "own": 0,
   "seconds": 31.524,
+  "model_calls": 13,
+  "cost_shown": null,
   "tokens_in": 222007,
   "tokens_out": 6382,
-  "stop": "stop"
+  "stop": "stop",
+  "compactions": 0
  },
  {
   "model": "claude-haiku-5-5",
@@ -902,11 +1022,15 @@
   "printed": 0,
   "printed_calls": 0,
   "rhwp": 5,
+  "tick": 0,
   "own": 0,
   "seconds": 23.313,
+  "model_calls": 8,
+  "cost_shown": null,
   "tokens_in": 114092,
   "tokens_out": 5324,
-  "stop": "stop"
+  "stop": "stop",
+  "compactions": 0
  },
  {
   "model": "claude-haiku-5-5",
@@ -923,11 +1047,15 @@
   "printed": 0,
   "printed_calls": 0,
   "rhwp": 5,
+  "tick": 0,
   "own": 0,
   "seconds": 28.568,
+  "model_calls": 9,
+  "cost_shown": null,
   "tokens_in": 145034,
   "tokens_out": 6711,
-  "stop": "stop"
+  "stop": "stop",
+  "compactions": 0
  },
  {
   "model": "claude-haiku-5-5",
@@ -950,11 +1078,15 @@
   "printed": 0,
   "printed_calls": 0,
   "rhwp": 2,
+  "tick": 0,
   "own": 0,
   "seconds": 26.748,
+  "model_calls": 11,
+  "cost_shown": null,
   "tokens_in": 183549,
   "tokens_out": 5533,
-  "stop": "stop"
+  "stop": "stop",
+  "compactions": 0
  },
  {
   "model": "claude-haiku-5-5",
@@ -971,11 +1103,15 @@
   "printed": 0,
   "printed_calls": 0,
   "rhwp": 4,
+  "tick": 0,
   "own": 0,
   "seconds": 30.545,
+  "model_calls": 13,
+  "cost_shown": null,
   "tokens_in": 243118,
   "tokens_out": 6380,
-  "stop": "stop"
+  "stop": "stop",
+  "compactions": 0
  },
  {
   "model": "claude-haiku-5-5",
@@ -992,11 +1128,15 @@
   "printed": 0,
   "printed_calls": 0,
   "rhwp": 5,
+  "tick": 0,
   "own": 0,
   "seconds": 28.542,
+  "model_calls": 11,
+  "cost_shown": null,
   "tokens_in": 192215,
   "tokens_out": 6494,
-  "stop": "stop"
+  "stop": "stop",
+  "compactions": 0
  },
  {
   "model": "claude-haiku-5-5",
@@ -1019,11 +1159,15 @@
   "printed": 0,
   "printed_calls": 0,
   "rhwp": 4,
+  "tick": 0,
   "own": 0,
   "seconds": 28.393,
+  "model_calls": 8,
+  "cost_shown": null,
   "tokens_in": 133143,
   "tokens_out": 6921,
-  "stop": "stop"
+  "stop": "stop",
+  "compactions": 0
  },
  {
   "model": "claude-haiku-5-5",
@@ -1046,11 +1190,15 @@
   "printed": 0,
   "printed_calls": 0,
   "rhwp": 6,
+  "tick": 0,
   "own": 0,
   "seconds": 33.089,
+  "model_calls": 9,
+  "cost_shown": null,
   "tokens_in": 182891,
   "tokens_out": 8231,
-  "stop": "stop"
+  "stop": "stop",
+  "compactions": 0
  },
  {
   "model": "claude-haiku-5-5",
@@ -1067,11 +1215,15 @@
   "printed": 0,
   "printed_calls": 0,
   "rhwp": 4,
+  "tick": 0,
   "own": 0,
   "seconds": 33.906,
+  "model_calls": 12,
+  "cost_shown": null,
   "tokens_in": 258172,
   "tokens_out": 8681,
-  "stop": "stop"
+  "stop": "stop",
+  "compactions": 0
  },
  {
   "model": "claude-haiku-5-5",
@@ -1094,11 +1246,15 @@
   "printed": 0,
   "printed_calls": 0,
   "rhwp": 6,
+  "tick": 0,
   "own": 1,
   "seconds": 34.391,
+  "model_calls": 10,
+  "cost_shown": null,
   "tokens_in": 186194,
   "tokens_out": 8558,
-  "stop": "stop"
+  "stop": "stop",
+  "compactions": 0
  },
  {
   "model": "claude-haiku-5-5",
@@ -1115,11 +1271,15 @@
   "printed": 0,
   "printed_calls": 0,
   "rhwp": 7,
+  "tick": 0,
   "own": 0,
   "seconds": 28.576,
+  "model_calls": 7,
+  "cost_shown": null,
   "tokens_in": 112831,
   "tokens_out": 7492,
-  "stop": "stop"
+  "stop": "stop",
+  "compactions": 0
  },
  {
   "model": "claude-haiku-5-5",
@@ -1152,11 +1312,15 @@
   "printed": 0,
   "printed_calls": 0,
   "rhwp": 3,
+  "tick": 0,
   "own": 3,
   "seconds": 43.447,
+  "model_calls": 10,
+  "cost_shown": null,
   "tokens_in": 293061,
   "tokens_out": 10559,
-  "stop": "stop"
+  "stop": "stop",
+  "compactions": 0
  },
  {
   "model": "claude-haiku-5-5",
@@ -1173,11 +1337,15 @@
   "printed": 0,
   "printed_calls": 0,
   "rhwp": 4,
+  "tick": 0,
   "own": 4,
   "seconds": 47.647,
+  "model_calls": 12,
+  "cost_shown": null,
   "tokens_in": 315992,
   "tokens_out": 11669,
-  "stop": "stop"
+  "stop": "stop",
+  "compactions": 0
  },
  {
   "model": "claude-haiku-5-5",
@@ -1205,11 +1373,15 @@
   "printed": 0,
   "printed_calls": 0,
   "rhwp": 5,
+  "tick": 0,
   "own": 6,
   "seconds": 42.072,
+  "model_calls": 9,
+  "cost_shown": null,
   "tokens_in": 213267,
   "tokens_out": 10828,
-  "stop": "stop"
+  "stop": "stop",
+  "compactions": 0
  },
  {
   "model": "claude-haiku-5-5",
@@ -1232,11 +1404,15 @@
   "printed": 0,
   "printed_calls": 0,
   "rhwp": 5,
+  "tick": 0,
   "own": 5,
   "seconds": 47.648,
+  "model_calls": 12,
+  "cost_shown": null,
   "tokens_in": 301346,
   "tokens_out": 11659,
-  "stop": "stop"
+  "stop": "stop",
+  "compactions": 0
  },
  {
   "model": "claude-haiku-5-5",
@@ -1259,11 +1435,15 @@
   "printed": 0,
   "printed_calls": 0,
   "rhwp": 5,
+  "tick": 0,
   "own": 5,
   "seconds": 40.161,
+  "model_calls": 10,
+  "cost_shown": null,
   "tokens_in": 242743,
   "tokens_out": 10149,
-  "stop": "stop"
+  "stop": "stop",
+  "compactions": 0
  },
  {
   "model": "claude-haiku-5-5",
@@ -1286,11 +1466,15 @@
   "printed": 0,
   "printed_calls": 0,
   "rhwp": 2,
+  "tick": 0,
   "own": 0,
   "seconds": 22.821,
+  "model_calls": 7,
+  "cost_shown": null,
   "tokens_in": 99543,
   "tokens_out": 5267,
-  "stop": "stop"
+  "stop": "stop",
+  "compactions": 0
  },
  {
   "model": "claude-haiku-5-5",
@@ -1318,11 +1502,15 @@
   "printed": 0,
   "printed_calls": 0,
   "rhwp": 1,
+  "tick": 0,
   "own": 0,
   "seconds": 34.401,
+  "model_calls": 12,
+  "cost_shown": null,
   "tokens_in": 245851,
   "tokens_out": 6275,
-  "stop": "stop"
+  "stop": "stop",
+  "compactions": 0
  },
  {
   "model": "claude-haiku-5-5",
@@ -1339,11 +1527,15 @@
   "printed": 0,
   "printed_calls": 1,
   "rhwp": 9,
+  "tick": 0,
   "own": 0,
   "seconds": 32.833,
+  "model_calls": 13,
+  "cost_shown": null,
   "tokens_in": 266584,
   "tokens_out": 7655,
-  "stop": "stop"
+  "stop": "stop",
+  "compactions": 0
  },
  {
   "model": "claude-haiku-5-5",
@@ -1366,11 +1558,15 @@
   "printed": 0,
   "printed_calls": 0,
   "rhwp": 9,
+  "tick": 0,
   "own": 0,
   "seconds": 31.556,
+  "model_calls": 9,
+  "cost_shown": null,
   "tokens_in": 157614,
   "tokens_out": 7377,
-  "stop": "stop"
+  "stop": "stop",
+  "compactions": 0
  },
  {
   "model": "claude-haiku-5-5",
@@ -1398,11 +1594,15 @@
   "printed": 0,
   "printed_calls": 0,
   "rhwp": 10,
+  "tick": 0,
   "own": 0,
   "seconds": 47.078,
+  "model_calls": 17,
+  "cost_shown": null,
   "tokens_in": 454501,
   "tokens_out": 11461,
-  "stop": "stop"
+  "stop": "stop",
+  "compactions": 0
  },
  {
   "model": "claude-haiku-5-5",
@@ -1419,11 +1619,15 @@
   "printed": 0,
   "printed_calls": 0,
   "rhwp": 5,
+  "tick": 0,
   "own": 0,
   "seconds": 25.506,
+  "model_calls": 9,
+  "cost_shown": null,
   "tokens_in": 111322,
   "tokens_out": 5784,
-  "stop": "stop"
+  "stop": "stop",
+  "compactions": 0
  },
  {
   "model": "claude-haiku-5-5",
@@ -1440,11 +1644,15 @@
   "printed": 0,
   "printed_calls": 0,
   "rhwp": 3,
+  "tick": 0,
   "own": 0,
   "seconds": 21.509,
+  "model_calls": 7,
+  "cost_shown": null,
   "tokens_in": 73958,
   "tokens_out": 4845,
-  "stop": "stop"
+  "stop": "stop",
+  "compactions": 0
  },
  {
   "model": "claude-haiku-5-5",
@@ -1477,11 +1685,15 @@
   "printed": 0,
   "printed_calls": 0,
   "rhwp": 4,
+  "tick": 0,
   "own": 0,
   "seconds": 32.087,
+  "model_calls": 14,
+  "cost_shown": null,
   "tokens_in": 195250,
   "tokens_out": 7078,
-  "stop": "stop"
+  "stop": "stop",
+  "compactions": 0
  },
  {
   "model": "claude-haiku-5-5",
@@ -1514,11 +1726,15 @@
   "printed": 0,
   "printed_calls": 0,
   "rhwp": 4,
+  "tick": 0,
   "own": 0,
   "seconds": 29.4,
+  "model_calls": 10,
+  "cost_shown": null,
   "tokens_in": 125040,
   "tokens_out": 6771,
-  "stop": "stop"
+  "stop": "stop",
+  "compactions": 0
  },
  {
   "model": "claude-haiku-5-5",
@@ -1551,11 +1767,15 @@
   "printed": 0,
   "printed_calls": 0,
   "rhwp": 2,
+  "tick": 0,
   "own": 0,
   "seconds": 23.32,
+  "model_calls": 9,
+  "cost_shown": null,
   "tokens_in": 103548,
   "tokens_out": 5269,
-  "stop": "stop"
+  "stop": "stop",
+  "compactions": 0
  },
  {
   "model": "claude-haiku-5-5",
@@ -1572,11 +1792,15 @@
   "printed": 0,
   "printed_calls": 0,
   "rhwp": 4,
+  "tick": 0,
   "own": 0,
   "seconds": 25.711,
+  "model_calls": 9,
+  "cost_shown": null,
   "tokens_in": 105073,
   "tokens_out": 5779,
-  "stop": "stop"
+  "stop": "stop",
+  "compactions": 0
  },
  {
   "model": "claude-haiku-5-5",
@@ -1604,11 +1828,15 @@
   "printed": 0,
   "printed_calls": 0,
   "rhwp": 5,
+  "tick": 0,
   "own": 0,
   "seconds": 23.862,
+  "model_calls": 8,
+  "cost_shown": null,
   "tokens_in": 90045,
   "tokens_out": 5645,
-  "stop": "stop"
+  "stop": "stop",
+  "compactions": 0
  },
  {
   "model": "claude-haiku-5-5",
@@ -1631,11 +1859,15 @@
   "printed": 0,
   "printed_calls": 0,
   "rhwp": 6,
+  "tick": 0,
   "own": 0,
   "seconds": 18.742,
+  "model_calls": 6,
+  "cost_shown": null,
   "tokens_in": 57133,
   "tokens_out": 4740,
-  "stop": "stop"
+  "stop": "stop",
+  "compactions": 0
  },
  {
   "model": "claude-haiku-5-5",
@@ -1652,11 +1884,15 @@
   "printed": 0,
   "printed_calls": 0,
   "rhwp": 5,
+  "tick": 0,
   "own": 0,
   "seconds": 20.624,
+  "model_calls": 6,
+  "cost_shown": null,
   "tokens_in": 56769,
   "tokens_out": 4936,
-  "stop": "stop"
+  "stop": "stop",
+  "compactions": 0
  },
  {
   "model": "claude-haiku-5-5",
@@ -1679,11 +1915,15 @@
   "printed": 0,
   "printed_calls": 0,
   "rhwp": 5,
+  "tick": 0,
   "own": 0,
   "seconds": 20.295,
+  "model_calls": 6,
+  "cost_shown": null,
   "tokens_in": 56891,
   "tokens_out": 4883,
-  "stop": "stop"
+  "stop": "stop",
+  "compactions": 0
  },
  {
   "model": "claude-haiku-5-5",
@@ -1716,11 +1956,15 @@
   "printed": 1,
   "printed_calls": 1,
   "rhwp": 3,
+  "tick": 0,
   "own": 0,
   "seconds": 26.705,
+  "model_calls": 7,
+  "cost_shown": null,
   "tokens_in": 76873,
   "tokens_out": 6932,
-  "stop": "stop"
+  "stop": "stop",
+  "compactions": 0
  },
  {
   "model": "claude-haiku-5-5",
@@ -1737,11 +1981,15 @@
   "printed": 0,
   "printed_calls": 6,
   "rhwp": 4,
+  "tick": 0,
   "own": 0,
   "seconds": 36.777,
+  "model_calls": 12,
+  "cost_shown": null,
   "tokens_in": 171148,
   "tokens_out": 8601,
-  "stop": "stop"
+  "stop": "stop",
+  "compactions": 0
  },
  {
   "model": "claude-haiku-5-5",
@@ -1764,11 +2012,15 @@
   "printed": 0,
   "printed_calls": 2,
   "rhwp": 2,
+  "tick": 0,
   "own": 0,
   "seconds": 37.21,
+  "model_calls": 13,
+  "cost_shown": null,
   "tokens_in": 193329,
   "tokens_out": 8651,
-  "stop": "stop"
+  "stop": "stop",
+  "compactions": 0
  },
  {
   "model": "claude-haiku-5-5",
@@ -1791,11 +2043,15 @@
   "printed": 0,
   "printed_calls": 0,
   "rhwp": 5,
+  "tick": 0,
   "own": 0,
   "seconds": 39.159,
+  "model_calls": 12,
+  "cost_shown": null,
   "tokens_in": 162119,
   "tokens_out": 8562,
-  "stop": "stop"
+  "stop": "stop",
+  "compactions": 0
  },
  {
   "model": "claude-haiku-5-5",
@@ -1838,11 +2094,15 @@
   "printed": 0,
   "printed_calls": 0,
   "rhwp": 6,
+  "tick": 0,
   "own": 0,
   "seconds": 31.318,
+  "model_calls": 10,
+  "cost_shown": null,
   "tokens_in": 132752,
   "tokens_out": 7370,
-  "stop": "stop"
+  "stop": "stop",
+  "compactions": 0
  },
  {
   "model": "claude-haiku-5-5",
@@ -1915,11 +2175,15 @@
   "printed": 9,
   "printed_calls": 10,
   "rhwp": 3,
+  "tick": 0,
   "own": 0,
   "seconds": 39.997,
+  "model_calls": 10,
+  "cost_shown": null,
   "tokens_in": 182917,
   "tokens_out": 10441,
-  "stop": "stop"
+  "stop": "stop",
+  "compactions": 0
  },
  {
   "model": "claude-haiku-5-5",
@@ -2012,11 +2276,15 @@
   "printed": 6,
   "printed_calls": 7,
   "rhwp": 5,
+  "tick": 0,
   "own": 0,
   "seconds": 40.457,
+  "model_calls": 9,
+  "cost_shown": null,
   "tokens_in": 148601,
   "tokens_out": 10551,
-  "stop": "stop"
+  "stop": "stop",
+  "compactions": 0
  },
  {
   "model": "claude-haiku-5-5",
@@ -2079,11 +2347,15 @@
   "printed": 5,
   "printed_calls": 7,
   "rhwp": 6,
+  "tick": 0,
   "own": 0,
   "seconds": 36.807,
+  "model_calls": 8,
+  "cost_shown": null,
   "tokens_in": 134065,
   "tokens_out": 9338,
-  "stop": "stop"
+  "stop": "stop",
+  "compactions": 0
  },
  {
   "model": "claude-haiku-5-5",
@@ -2161,11 +2433,15 @@
   "printed": 7,
   "printed_calls": 8,
   "rhwp": 5,
+  "tick": 0,
   "own": 0,
   "seconds": 35.511,
+  "model_calls": 6,
+  "cost_shown": null,
   "tokens_in": 88426,
   "tokens_out": 9223,
-  "stop": "stop"
+  "stop": "stop",
+  "compactions": 0
  },
  {
   "model": "claude-haiku-5-5",
@@ -2233,11 +2509,15 @@
   "printed": 5,
   "printed_calls": 6,
   "rhwp": 5,
+  "tick": 0,
   "own": 0,
   "seconds": 31.497,
+  "model_calls": 7,
+  "cost_shown": null,
   "tokens_in": 106828,
   "tokens_out": 8153,
-  "stop": "stop"
+  "stop": "stop",
+  "compactions": 0
  },
  {
   "model": "claude-haiku-5-5",
@@ -2260,11 +2540,15 @@
   "printed": 0,
   "printed_calls": 0,
   "rhwp": 2,
+  "tick": 0,
   "own": 0,
   "seconds": 23.266,
+  "model_calls": 8,
+  "cost_shown": null,
   "tokens_in": 101924,
   "tokens_out": 5254,
-  "stop": "stop"
+  "stop": "stop",
+  "compactions": 0
  },
  {
   "model": "claude-haiku-5-5",
@@ -2287,11 +2571,15 @@
   "printed": 0,
   "printed_calls": 0,
   "rhwp": 1,
+  "tick": 0,
   "own": 0,
   "seconds": 21.787,
+  "model_calls": 8,
+  "cost_shown": null,
   "tokens_in": 95607,
   "tokens_out": 5192,
-  "stop": "stop"
+  "stop": "stop",
+  "compactions": 0
  },
  {
   "model": "claude-haiku-5-5",
@@ -2308,11 +2596,15 @@
   "printed": 0,
   "printed_calls": 0,
   "rhwp": 2,
+  "tick": 0,
   "own": 0,
   "seconds": 24.4,
+  "model_calls": 9,
+  "cost_shown": null,
   "tokens_in": 116153,
   "tokens_out": 5448,
-  "stop": "stop"
+  "stop": "stop",
+  "compactions": 0
  },
  {
   "model": "claude-haiku-5-5",
@@ -2335,11 +2627,15 @@
   "printed": 0,
   "printed_calls": 0,
   "rhwp": 3,
+  "tick": 0,
   "own": 0,
   "seconds": 24.709,
+  "model_calls": 9,
+  "cost_shown": null,
   "tokens_in": 115051,
   "tokens_out": 5440,
-  "stop": "stop"
+  "stop": "stop",
+  "compactions": 0
  },
  {
   "model": "claude-haiku-5-5",
@@ -2362,11 +2658,15 @@
   "printed": 0,
   "printed_calls": 0,
   "rhwp": 1,
+  "tick": 0,
   "own": 0,
   "seconds": 20.284,
+  "model_calls": 6,
+  "cost_shown": null,
   "tokens_in": 62761,
   "tokens_out": 5058,
-  "stop": "stop"
+  "stop": "stop",
+  "compactions": 0
  },
  {
   "model": "claude-haiku-5-5",
@@ -2404,11 +2704,15 @@
   "printed": 0,
   "printed_calls": 0,
   "rhwp": 3,
+  "tick": 0,
   "own": 0,
   "seconds": 27.738,
+  "model_calls": 10,
+  "cost_shown": null,
   "tokens_in": 144262,
   "tokens_out": 6066,
-  "stop": "stop"
+  "stop": "stop",
+  "compactions": 0
  },
  {
   "model": "claude-haiku-5-5",
@@ -2441,11 +2745,15 @@
   "printed": 0,
   "printed_calls": 0,
   "rhwp": 1,
+  "tick": 0,
   "own": 0,
   "seconds": 25.394,
+  "model_calls": 10,
+  "cost_shown": null,
   "tokens_in": 136346,
   "tokens_out": 5351,
-  "stop": "stop"
+  "stop": "stop",
+  "compactions": 0
  },
  {
   "model": "claude-haiku-5-5",
@@ -2483,11 +2791,15 @@
   "printed": 0,
   "printed_calls": 0,
   "rhwp": 1,
+  "tick": 0,
   "own": 0,
   "seconds": 27.984,
+  "model_calls": 12,
+  "cost_shown": null,
   "tokens_in": 199015,
   "tokens_out": 5403,
-  "stop": "stop"
+  "stop": "stop",
+  "compactions": 0
  },
  {
   "model": "claude-haiku-5-5",
@@ -2520,11 +2832,15 @@
   "printed": 0,
   "printed_calls": 0,
   "rhwp": 2,
+  "tick": 0,
   "own": 0,
   "seconds": 28.117,
+  "model_calls": 14,
+  "cost_shown": null,
   "tokens_in": 230297,
   "tokens_out": 5300,
-  "stop": "stop"
+  "stop": "stop",
+  "compactions": 0
  },
  {
   "model": "claude-haiku-5-5",
@@ -2557,11 +2873,15 @@
   "printed": 0,
   "printed_calls": 0,
   "rhwp": 2,
+  "tick": 0,
   "own": 0,
   "seconds": 44.721,
+  "model_calls": 20,
+  "cost_shown": null,
   "tokens_in": 436560,
   "tokens_out": 9221,
-  "stop": "stop"
+  "stop": "stop",
+  "compactions": 0
  },
  {
   "model": "claude-haiku-5-5",
@@ -2589,11 +2909,15 @@
   "printed": 0,
   "printed_calls": 0,
   "rhwp": 5,
+  "tick": 0,
   "own": 0,
   "seconds": 22.999,
+  "model_calls": 7,
+  "cost_shown": null,
   "tokens_in": 92161,
   "tokens_out": 5597,
-  "stop": "stop"
+  "stop": "stop",
+  "compactions": 0
  },
  {
   "model": "claude-haiku-5-5",
@@ -2621,11 +2945,15 @@
   "printed": 0,
   "printed_calls": 0,
   "rhwp": 5,
+  "tick": 0,
   "own": 0,
   "seconds": 21.32,
+  "model_calls": 6,
+  "cost_shown": null,
   "tokens_in": 71108,
   "tokens_out": 5216,
-  "stop": "stop"
+  "stop": "stop",
+  "compactions": 0
  },
  {
   "model": "claude-haiku-5-5",
@@ -2653,11 +2981,15 @@
   "printed": 0,
   "printed_calls": 0,
   "rhwp": 5,
+  "tick": 0,
   "own": 0,
   "seconds": 28.726,
+  "model_calls": 12,
+  "cost_shown": null,
   "tokens_in": 203301,
   "tokens_out": 6029,
-  "stop": "stop"
+  "stop": "stop",
+  "compactions": 0
  },
  {
   "model": "claude-haiku-5-5",
@@ -2685,11 +3017,15 @@
   "printed": 0,
   "printed_calls": 0,
   "rhwp": 5,
+  "tick": 0,
   "own": 0,
   "seconds": 22.491,
+  "model_calls": 7,
+  "cost_shown": null,
   "tokens_in": 91762,
   "tokens_out": 5404,
-  "stop": "stop"
+  "stop": "stop",
+  "compactions": 0
  },
  {
   "model": "claude-haiku-5-5",
@@ -2717,11 +3053,15 @@
   "printed": 0,
   "printed_calls": 0,
   "rhwp": 6,
+  "tick": 0,
   "own": 0,
   "seconds": 21.939,
+  "model_calls": 7,
+  "cost_shown": null,
   "tokens_in": 92693,
   "tokens_out": 5108,
-  "stop": "stop"
+  "stop": "stop",
+  "compactions": 0
  },
  {
   "model": "claude-haiku-5-5",
@@ -2738,11 +3078,15 @@
   "printed": 0,
   "printed_calls": 0,
   "rhwp": 3,
+  "tick": 0,
   "own": 0,
   "seconds": 41.427,
+  "model_calls": 16,
+  "cost_shown": null,
   "tokens_in": 362600,
   "tokens_out": 9519,
-  "stop": "stop"
+  "stop": "stop",
+  "compactions": 0
  },
  {
   "model": "claude-haiku-5-5",
@@ -2765,11 +3109,15 @@
   "printed": 0,
   "printed_calls": 0,
   "rhwp": 4,
+  "tick": 0,
   "own": 0,
   "seconds": 28.274,
+  "model_calls": 8,
+  "cost_shown": null,
   "tokens_in": 130036,
   "tokens_out": 7280,
-  "stop": "stop"
+  "stop": "stop",
+  "compactions": 0
  },
  {
   "model": "claude-haiku-5-5",
@@ -2792,11 +3140,15 @@
   "printed": 0,
   "printed_calls": 1,
   "rhwp": 4,
+  "tick": 0,
   "own": 0,
   "seconds": 31.188,
+  "model_calls": 10,
+  "cost_shown": null,
   "tokens_in": 173569,
   "tokens_out": 7707,
-  "stop": "stop"
+  "stop": "stop",
+  "compactions": 0
  },
  {
   "model": "claude-haiku-5-5",
@@ -2813,11 +3165,15 @@
   "printed": 0,
   "printed_calls": 0,
   "rhwp": 8,
+  "tick": 0,
   "own": 0,
   "seconds": 33.148,
+  "model_calls": 11,
+  "cost_shown": null,
   "tokens_in": 240345,
   "tokens_out": 8449,
-  "stop": "stop"
+  "stop": "stop",
+  "compactions": 0
  },
  {
   "model": "claude-haiku-5-5",
@@ -2834,11 +3190,15 @@
   "printed": 0,
   "printed_calls": 0,
   "rhwp": 3,
+  "tick": 0,
   "own": 0,
   "seconds": 41.688,
+  "model_calls": 16,
+  "cost_shown": null,
   "tokens_in": 346146,
   "tokens_out": 9493,
-  "stop": "stop"
+  "stop": "stop",
+  "compactions": 0
  },
  {
   "model": "claude-haiku-5-5",
@@ -2926,11 +3286,15 @@
   "printed": 9,
   "printed_calls": 9,
   "rhwp": 2,
+  "tick": 0,
   "own": 0,
   "seconds": 48.432,
+  "model_calls": 17,
+  "cost_shown": null,
   "tokens_in": 508235,
   "tokens_out": 10654,
-  "stop": "stop"
+  "stop": "stop",
+  "compactions": 0
  },
  {
   "model": "claude-haiku-5-5",
@@ -2998,11 +3362,15 @@
   "printed": 5,
   "printed_calls": 5,
   "rhwp": 4,
+  "tick": 0,
   "own": 0,
   "seconds": 32.625,
+  "model_calls": 8,
+  "cost_shown": null,
   "tokens_in": 184173,
   "tokens_out": 8503,
-  "stop": "stop"
+  "stop": "stop",
+  "compactions": 0
  },
  {
   "model": "claude-haiku-5-5",
@@ -3090,11 +3458,15 @@
   "printed": 8,
   "printed_calls": 8,
   "rhwp": 5,
+  "tick": 0,
   "own": 0,
   "seconds": 44.129,
+  "model_calls": 15,
+  "cost_shown": null,
   "tokens_in": 428243,
   "tokens_out": 9984,
-  "stop": "stop"
+  "stop": "stop",
+  "compactions": 0
  },
  {
   "model": "claude-haiku-5-5",
@@ -3182,11 +3554,15 @@
   "printed": 8,
   "printed_calls": 9,
   "rhwp": 2,
+  "tick": 0,
   "own": 0,
   "seconds": 42.718,
+  "model_calls": 15,
+  "cost_shown": null,
   "tokens_in": 489326,
   "tokens_out": 9567,
-  "stop": "stop"
+  "stop": "stop",
+  "compactions": 0
  },
  {
   "model": "claude-haiku-5-5",
@@ -3254,11 +3630,15 @@
   "printed": 5,
   "printed_calls": 5,
   "rhwp": 5,
+  "tick": 0,
   "own": 0,
   "seconds": 35.042,
+  "model_calls": 9,
+  "cost_shown": null,
   "tokens_in": 204345,
   "tokens_out": 8956,
-  "stop": "stop"
+  "stop": "stop",
+  "compactions": 0
  },
  {
   "model": "claude-haiku-5-5",
@@ -3281,11 +3661,15 @@
   "printed": 0,
   "printed_calls": 0,
   "rhwp": 10,
+  "tick": 0,
   "own": 0,
   "seconds": 29.685,
+  "model_calls": 10,
+  "cost_shown": null,
   "tokens_in": 183182,
   "tokens_out": 6945,
-  "stop": "stop"
+  "stop": "stop",
+  "compactions": 0
  },
  {
   "model": "claude-haiku-5-5",
@@ -3308,11 +3692,15 @@
   "printed": 0,
   "printed_calls": 0,
   "rhwp": 1,
+  "tick": 0,
   "own": 0,
   "seconds": 21.28,
+  "model_calls": 6,
+  "cost_shown": null,
   "tokens_in": 81871,
   "tokens_out": 4961,
-  "stop": "stop"
+  "stop": "stop",
+  "compactions": 0
  },
  {
   "model": "claude-haiku-5-5",
@@ -3335,11 +3723,15 @@
   "printed": 0,
   "printed_calls": 0,
   "rhwp": 2,
+  "tick": 0,
   "own": 0,
   "seconds": 23.289,
+  "model_calls": 7,
+  "cost_shown": null,
   "tokens_in": 104619,
   "tokens_out": 5370,
-  "stop": "stop"
+  "stop": "stop",
+  "compactions": 0
  },
  {
   "model": "claude-haiku-5-5",
@@ -3362,11 +3754,15 @@
   "printed": 0,
   "printed_calls": 0,
   "rhwp": 3,
+  "tick": 0,
   "own": 0,
   "seconds": 38.678,
+  "model_calls": 16,
+  "cost_shown": null,
   "tokens_in": 447360,
   "tokens_out": 9108,
-  "stop": "stop"
+  "stop": "stop",
+  "compactions": 0
  },
  {
   "model": "claude-haiku-5-5",
@@ -3383,11 +3779,15 @@
   "printed": 0,
   "printed_calls": 0,
   "rhwp": 2,
+  "tick": 0,
   "own": 0,
   "seconds": 23.673,
+  "model_calls": 8,
+  "cost_shown": null,
   "tokens_in": 126491,
   "tokens_out": 5767,
-  "stop": "stop"
+  "stop": "stop",
+  "compactions": 0
  },
  {
   "model": "claude-haiku-5-5",
@@ -3425,11 +3825,15 @@
   "printed": 0,
   "printed_calls": 0,
   "rhwp": 3,
+  "tick": 0,
   "own": 0,
   "seconds": 27.605,
+  "model_calls": 12,
+  "cost_shown": null,
   "tokens_in": 185283,
   "tokens_out": 5974,
-  "stop": "stop"
+  "stop": "stop",
+  "compactions": 0
  },
  {
   "model": "claude-haiku-5-5",
@@ -3462,11 +3866,15 @@
   "printed": 0,
   "printed_calls": 0,
   "rhwp": 2,
+  "tick": 0,
   "own": 0,
   "seconds": 28.654,
+  "model_calls": 12,
+  "cost_shown": null,
   "tokens_in": 187963,
   "tokens_out": 5975,
-  "stop": "stop"
+  "stop": "stop",
+  "compactions": 0
  },
  {
   "model": "claude-haiku-5-5",
@@ -3499,11 +3907,15 @@
   "printed": 0,
   "printed_calls": 0,
   "rhwp": 1,
+  "tick": 0,
   "own": 0,
   "seconds": 28.986,
+  "model_calls": 12,
+  "cost_shown": null,
   "tokens_in": 195195,
   "tokens_out": 6485,
-  "stop": "stop"
+  "stop": "stop",
+  "compactions": 0
  },
  {
   "model": "claude-haiku-5-5",
@@ -3541,11 +3953,15 @@
   "printed": 0,
   "printed_calls": 0,
   "rhwp": 3,
+  "tick": 0,
   "own": 0,
   "seconds": 27.173,
+  "model_calls": 10,
+  "cost_shown": null,
   "tokens_in": 152463,
   "tokens_out": 6023,
-  "stop": "stop"
+  "stop": "stop",
+  "compactions": 0
  },
  {
   "model": "claude-haiku-5-5",
@@ -3562,11 +3978,15 @@
   "printed": 0,
   "printed_calls": 0,
   "rhwp": 1,
+  "tick": 0,
   "own": 0,
   "seconds": 32.85,
+  "model_calls": 12,
+  "cost_shown": null,
   "tokens_in": 183795,
   "tokens_out": 7095,
-  "stop": "stop"
+  "stop": "stop",
+  "compactions": 0
  },
  {
   "model": "claude-haiku-5-5",
@@ -3594,11 +4014,15 @@
   "printed": 0,
   "printed_calls": 0,
   "rhwp": 5,
+  "tick": 0,
   "own": 0,
   "seconds": 23.012,
+  "model_calls": 6,
+  "cost_shown": null,
   "tokens_in": 74527,
   "tokens_out": 5600,
-  "stop": "stop"
+  "stop": "stop",
+  "compactions": 0
  },
  {
   "model": "claude-haiku-5-5",
@@ -3626,11 +4050,15 @@
   "printed": 0,
   "printed_calls": 0,
   "rhwp": 6,
+  "tick": 0,
   "own": 0,
   "seconds": 29.025,
+  "model_calls": 12,
+  "cost_shown": null,
   "tokens_in": 223144,
   "tokens_out": 6266,
-  "stop": "stop"
+  "stop": "stop",
+  "compactions": 0
  },
  {
   "model": "claude-haiku-5-5",
@@ -3658,11 +4086,15 @@
   "printed": 0,
   "printed_calls": 0,
   "rhwp": 4,
+  "tick": 0,
   "own": 0,
   "seconds": 23.06,
+  "model_calls": 7,
+  "cost_shown": null,
   "tokens_in": 94045,
   "tokens_out": 5461,
-  "stop": "stop"
+  "stop": "stop",
+  "compactions": 0
  },
  {
   "model": "claude-haiku-5-5",
@@ -3695,11 +4127,15 @@
   "printed": 0,
   "printed_calls": 0,
   "rhwp": 6,
+  "tick": 0,
   "own": 0,
   "seconds": 43.937,
+  "model_calls": 18,
+  "cost_shown": null,
   "tokens_in": 404462,
   "tokens_out": 9689,
-  "stop": "stop"
+  "stop": "stop",
+  "compactions": 0
  },
  {
   "model": "claude-haiku-5-5",
@@ -3727,11 +4163,15 @@
   "printed": 0,
   "printed_calls": 0,
   "rhwp": 5,
+  "tick": 0,
   "own": 0,
   "seconds": 21.439,
+  "model_calls": 6,
+  "cost_shown": null,
   "tokens_in": 74448,
   "tokens_out": 5413,
-  "stop": "stop"
+  "stop": "stop",
+  "compactions": 0
  },
  {
   "model": "claude-haiku-5-5",
@@ -3759,11 +4199,15 @@
   "printed": 1,
   "printed_calls": 1,
   "rhwp": 3,
+  "tick": 0,
   "own": 0,
   "seconds": 32.271,
+  "model_calls": 9,
+  "cost_shown": null,
   "tokens_in": 150314,
   "tokens_out": 7940,
-  "stop": "stop"
+  "stop": "stop",
+  "compactions": 0
  },
  {
   "model": "claude-haiku-5-5",
@@ -3786,11 +4230,15 @@
   "printed": 0,
   "printed_calls": 1,
   "rhwp": 5,
+  "tick": 0,
   "own": 0,
   "seconds": 38.951,
+  "model_calls": 14,
+  "cost_shown": null,
   "tokens_in": 288421,
   "tokens_out": 9033,
-  "stop": "stop"
+  "stop": "stop",
+  "compactions": 0
  },
  {
   "model": "claude-haiku-5-5",
@@ -3813,11 +4261,15 @@
   "printed": 0,
   "printed_calls": 0,
   "rhwp": 4,
+  "tick": 0,
   "own": 0,
   "seconds": 33.201,
+  "model_calls": 10,
+  "cost_shown": null,
   "tokens_in": 183769,
   "tokens_out": 7944,
-  "stop": "stop"
+  "stop": "stop",
+  "compactions": 0
  },
  {
   "model": "claude-haiku-5-5",
@@ -3840,11 +4292,15 @@
   "printed": 0,
   "printed_calls": 0,
   "rhwp": 7,
+  "tick": 0,
   "own": 0,
   "seconds": 30.055,
+  "model_calls": 8,
+  "cost_shown": null,
   "tokens_in": 141182,
   "tokens_out": 8036,
-  "stop": "stop"
+  "stop": "stop",
+  "compactions": 0
  },
  {
   "model": "claude-haiku-5-5",
@@ -3867,11 +4323,15 @@
   "printed": 0,
   "printed_calls": 0,
   "rhwp": 3,
+  "tick": 0,
   "own": 0,
   "seconds": 28.418,
+  "model_calls": 10,
+  "cost_shown": null,
   "tokens_in": 179699,
   "tokens_out": 7224,
-  "stop": "stop"
+  "stop": "stop",
+  "compactions": 0
  },
  {
   "model": "claude-haiku-5-5",
@@ -3944,11 +4404,15 @@
   "printed": 5,
   "printed_calls": 5,
   "rhwp": 5,
+  "tick": 0,
   "own": 0,
   "seconds": 29.403,
+  "model_calls": 6,
+  "cost_shown": null,
   "tokens_in": 115599,
   "tokens_out": 7644,
-  "stop": "stop"
+  "stop": "stop",
+  "compactions": 0
  },
  {
   "model": "claude-haiku-5-5",
@@ -4016,11 +4480,15 @@
   "printed": 5,
   "printed_calls": 6,
   "rhwp": 11,
+  "tick": 0,
   "own": 0,
   "seconds": 44.574,
+  "model_calls": 11,
+  "cost_shown": null,
   "tokens_in": 283826,
   "tokens_out": 10848,
-  "stop": "stop"
+  "stop": "stop",
+  "compactions": 0
  },
  {
   "model": "claude-haiku-5-5",
@@ -4088,11 +4556,15 @@
   "printed": 5,
   "printed_calls": 6,
   "rhwp": 2,
+  "tick": 0,
   "own": 0,
   "seconds": 32.752,
+  "model_calls": 9,
+  "cost_shown": null,
   "tokens_in": 191526,
   "tokens_out": 7576,
-  "stop": "stop"
+  "stop": "stop",
+  "compactions": 0
  },
  {
   "model": "claude-haiku-5-5",
@@ -4165,11 +4637,15 @@
   "printed": 5,
   "printed_calls": 5,
   "rhwp": 5,
+  "tick": 0,
   "own": 0,
   "seconds": 35.88,
+  "model_calls": 9,
+  "cost_shown": null,
   "tokens_in": 228108,
   "tokens_out": 8702,
-  "stop": "stop"
+  "stop": "stop",
+  "compactions": 0
  },
  {
   "model": "claude-haiku-5-5",
@@ -4247,11 +4723,15 @@
   "printed": 7,
   "printed_calls": 8,
   "rhwp": 5,
+  "tick": 0,
   "own": 0,
   "seconds": 37.98,
+  "model_calls": 10,
+  "cost_shown": null,
   "tokens_in": 233230,
   "tokens_out": 9122,
-  "stop": "stop"
+  "stop": "stop",
+  "compactions": 0
  },
  {
   "model": "claude-haiku-5-5",
@@ -4274,11 +4754,15 @@
   "printed": 0,
   "printed_calls": 0,
   "rhwp": 9,
+  "tick": 0,
   "own": 0,
   "seconds": 27.768,
+  "model_calls": 8,
+  "cost_shown": null,
   "tokens_in": 133346,
   "tokens_out": 6545,
-  "stop": "stop"
+  "stop": "stop",
+  "compactions": 0
  },
  {
   "model": "claude-haiku-5-5",
@@ -4306,11 +4790,15 @@
   "printed": 0,
   "printed_calls": 0,
   "rhwp": 1,
+  "tick": 0,
   "own": 0,
   "seconds": 44.352,
+  "model_calls": 22,
+  "cost_shown": null,
   "tokens_in": 534529,
   "tokens_out": 8157,
-  "stop": "stop"
+  "stop": "stop",
+  "compactions": 0
  },
  {
   "model": "claude-haiku-5-5",
@@ -4333,11 +4821,15 @@
   "printed": 0,
   "printed_calls": 0,
   "rhwp": 2,
+  "tick": 0,
   "own": 0,
   "seconds": 43.55,
+  "model_calls": 19,
+  "cost_shown": null,
   "tokens_in": 417403,
   "tokens_out": 8607,
-  "stop": "stop"
+  "stop": "stop",
+  "compactions": 0
  },
  {
   "model": "claude-haiku-5-5",
@@ -4360,11 +4852,15 @@
   "printed": 0,
   "printed_calls": 0,
   "rhwp": 3,
+  "tick": 0,
   "own": 0,
   "seconds": 30.289,
+  "model_calls": 9,
+  "cost_shown": null,
   "tokens_in": 151112,
   "tokens_out": 7041,
-  "stop": "stop"
+  "stop": "stop",
+  "compactions": 0
  },
  {
   "model": "claude-haiku-5-5",
@@ -4387,11 +4883,15 @@
   "printed": 0,
   "printed_calls": 1,
   "rhwp": 14,
+  "tick": 0,
   "own": 0,
   "seconds": 37.244,
+  "model_calls": 11,
+  "cost_shown": null,
   "tokens_in": 244643,
   "tokens_out": 8820,
-  "stop": "stop"
+  "stop": "stop",
+  "compactions": 0
  },
  {
   "model": "claude-haiku-5-5",
@@ -4407,12 +4907,16 @@
   "wrong": 0,
   "printed": 0,
   "printed_calls": 0,
-  "rhwp": 6,
+  "rhwp": 2,
+  "tick": 4,
   "own": 0,
   "seconds": 17.547,
+  "model_calls": 6,
+  "cost_shown": null,
   "tokens_in": 67776,
   "tokens_out": 4028,
-  "stop": "stop"
+  "stop": "stop",
+  "compactions": 0
  },
  {
   "model": "claude-haiku-5-5",
@@ -4439,12 +4943,16 @@
   "wrong": 1,
   "printed": 0,
   "printed_calls": 3,
-  "rhwp": 5,
+  "rhwp": 4,
+  "tick": 1,
   "own": 0,
   "seconds": 35.094,
+  "model_calls": 12,
+  "cost_shown": null,
   "tokens_in": 224691,
   "tokens_out": 8071,
-  "stop": "stop"
+  "stop": "stop",
+  "compactions": 0
  },
  {
   "model": "claude-haiku-5-5",
@@ -4471,12 +4979,16 @@
   "wrong": 0,
   "printed": 0,
   "printed_calls": 0,
-  "rhwp": 7,
+  "rhwp": 2,
+  "tick": 5,
   "own": 2,
   "seconds": 21.57,
+  "model_calls": 8,
+  "cost_shown": null,
   "tokens_in": 100979,
   "tokens_out": 4966,
-  "stop": "stop"
+  "stop": "stop",
+  "compactions": 0
  },
  {
   "model": "claude-haiku-5-5",
@@ -4492,12 +5004,16 @@
   "wrong": 0,
   "printed": 0,
   "printed_calls": 0,
-  "rhwp": 4,
+  "rhwp": 3,
+  "tick": 1,
   "own": 0,
   "seconds": 21.172,
+  "model_calls": 9,
+  "cost_shown": null,
   "tokens_in": 130347,
   "tokens_out": 5239,
-  "stop": "stop"
+  "stop": "stop",
+  "compactions": 0
  },
  {
   "model": "claude-haiku-5-5",
@@ -4529,12 +5045,16 @@
   "wrong": 1,
   "printed": 0,
   "printed_calls": 0,
-  "rhwp": 3,
+  "rhwp": 2,
+  "tick": 1,
   "own": 0,
   "seconds": 22.432,
+  "model_calls": 10,
+  "cost_shown": null,
   "tokens_in": 145355,
   "tokens_out": 4583,
-  "stop": "stop"
+  "stop": "stop",
+  "compactions": 0
  },
  {
   "model": "claude-haiku-5-5",
@@ -4567,11 +5087,15 @@
   "printed": 0,
   "printed_calls": 0,
   "rhwp": 5,
+  "tick": 0,
   "own": 0,
   "seconds": 28.368,
+  "model_calls": 9,
+  "cost_shown": null,
   "tokens_in": 150141,
   "tokens_out": 5963,
-  "stop": "stop"
+  "stop": "stop",
+  "compactions": 0
  },
  {
   "model": "claude-haiku-5-5",
@@ -4599,11 +5123,15 @@
   "printed": 0,
   "printed_calls": 0,
   "rhwp": 5,
+  "tick": 0,
   "own": 0,
   "seconds": 22.857,
+  "model_calls": 6,
+  "cost_shown": null,
   "tokens_in": 76258,
   "tokens_out": 5432,
-  "stop": "stop"
+  "stop": "stop",
+  "compactions": 0
  },
  {
   "model": "claude-haiku-5-5",
@@ -4631,11 +5159,15 @@
   "printed": 0,
   "printed_calls": 0,
   "rhwp": 5,
+  "tick": 0,
   "own": 0,
   "seconds": 20.711,
+  "model_calls": 6,
+  "cost_shown": null,
   "tokens_in": 74390,
   "tokens_out": 4936,
-  "stop": "stop"
+  "stop": "stop",
+  "compactions": 0
  },
  {
   "model": "claude-haiku-5-5",
@@ -4663,11 +5195,15 @@
   "printed": 0,
   "printed_calls": 0,
   "rhwp": 4,
+  "tick": 0,
   "own": 0,
   "seconds": 28.933,
+  "model_calls": 10,
+  "cost_shown": null,
   "tokens_in": 168145,
   "tokens_out": 6546,
-  "stop": "stop"
+  "stop": "stop",
+  "compactions": 0
  },
  {
   "model": "claude-haiku-5-5",
@@ -4695,11 +5231,15 @@
   "printed": 0,
   "printed_calls": 0,
   "rhwp": 6,
+  "tick": 0,
   "own": 0,
   "seconds": 22.073,
+  "model_calls": 6,
+  "cost_shown": null,
   "tokens_in": 74855,
   "tokens_out": 5551,
-  "stop": "stop"
+  "stop": "stop",
+  "compactions": 0
  },
  {
   "model": "claude-haiku-5-5",
@@ -4716,11 +5256,15 @@
   "printed": 0,
   "printed_calls": 0,
   "rhwp": 4,
+  "tick": 0,
   "own": 0,
   "seconds": 32.587,
+  "model_calls": 9,
+  "cost_shown": null,
   "tokens_in": 174414,
   "tokens_out": 8443,
-  "stop": "stop"
+  "stop": "stop",
+  "compactions": 0
  },
  {
   "model": "claude-haiku-5-5",
@@ -4737,11 +5281,15 @@
   "printed": 0,
   "printed_calls": 0,
   "rhwp": 2,
+  "tick": 0,
   "own": 0,
   "seconds": 30.512,
+  "model_calls": 9,
+  "cost_shown": null,
   "tokens_in": 160648,
   "tokens_out": 8465,
-  "stop": "stop"
+  "stop": "stop",
+  "compactions": 0
  },
  {
   "model": "claude-haiku-5-5",
@@ -4764,11 +5312,15 @@
   "printed": 0,
   "printed_calls": 0,
   "rhwp": 4,
+  "tick": 0,
   "own": 0,
   "seconds": 30.128,
+  "model_calls": 8,
+  "cost_shown": null,
   "tokens_in": 136013,
   "tokens_out": 7701,
-  "stop": "stop"
+  "stop": "stop",
+  "compactions": 0
  },
  {
   "model": "claude-haiku-5-5",
@@ -4790,12 +5342,16 @@
   "wrong": 1,
   "printed": 0,
   "printed_calls": 0,
-  "rhwp": 3,
+  "rhwp": 2,
+  "tick": 1,
   "own": 0,
   "seconds": 36.664,
+  "model_calls": 11,
+  "cost_shown": null,
   "tokens_in": 223482,
   "tokens_out": 8421,
-  "stop": "stop"
+  "stop": "stop",
+  "compactions": 0
  },
  {
   "model": "claude-haiku-5-5",
@@ -4823,11 +5379,15 @@
   "printed": 0,
   "printed_calls": 0,
   "rhwp": 3,
+  "tick": 0,
   "own": 0,
   "seconds": 30.279,
+  "model_calls": 8,
+  "cost_shown": null,
   "tokens_in": 130859,
   "tokens_out": 7565,
-  "stop": "stop"
+  "stop": "stop",
+  "compactions": 0
  },
  {
   "model": "claude-haiku-5-5",
@@ -4900,11 +5460,15 @@
   "printed": 5,
   "printed_calls": 5,
   "rhwp": 5,
+  "tick": 0,
   "own": 0,
   "seconds": 32.289,
+  "model_calls": 9,
+  "cost_shown": null,
   "tokens_in": 221429,
   "tokens_out": 8228,
-  "stop": "stop"
+  "stop": "stop",
+  "compactions": 0
  },
  {
   "model": "claude-haiku-5-5",
@@ -4972,11 +5536,15 @@
   "printed": 5,
   "printed_calls": 5,
   "rhwp": 5,
+  "tick": 0,
   "own": 0,
   "seconds": 31.675,
+  "model_calls": 8,
+  "cost_shown": null,
   "tokens_in": 165070,
   "tokens_out": 7812,
-  "stop": "stop"
+  "stop": "stop",
+  "compactions": 0
  },
  {
   "model": "claude-haiku-5-5",
@@ -5059,11 +5627,15 @@
   "printed": 8,
   "printed_calls": 9,
   "rhwp": 8,
+  "tick": 0,
   "own": 0,
   "seconds": 43.253,
+  "model_calls": 13,
+  "cost_shown": null,
   "tokens_in": 348578,
   "tokens_out": 10032,
-  "stop": "stop"
+  "stop": "stop",
+  "compactions": 0
  },
  {
   "model": "claude-haiku-5-5",
@@ -5151,11 +5723,15 @@
   "printed": 8,
   "printed_calls": 9,
   "rhwp": 2,
+  "tick": 0,
   "own": 0,
   "seconds": 36.42,
+  "model_calls": 13,
+  "cost_shown": null,
   "tokens_in": 317916,
   "tokens_out": 8785,
-  "stop": "stop"
+  "stop": "stop",
+  "compactions": 0
  },
  {
   "model": "claude-haiku-5-5",
@@ -5243,11 +5819,15 @@
   "printed": 8,
   "printed_calls": 8,
   "rhwp": 5,
+  "tick": 0,
   "own": 0,
   "seconds": 33.005,
+  "model_calls": 6,
+  "cost_shown": null,
   "tokens_in": 119022,
   "tokens_out": 8589,
-  "stop": "stop"
+  "stop": "stop",
+  "compactions": 0
  },
  {
   "model": "claude-haiku-5-5",
@@ -5264,11 +5844,15 @@
   "printed": 0,
   "printed_calls": 0,
   "rhwp": 10,
+  "tick": 0,
   "own": 0,
   "seconds": 27.19,
+  "model_calls": 8,
+  "cost_shown": null,
   "tokens_in": 153108,
   "tokens_out": 6778,
-  "stop": "stop"
+  "stop": "stop",
+  "compactions": 0
  },
  {
   "model": "claude-haiku-5-5",
@@ -5285,11 +5869,15 @@
   "printed": 0,
   "printed_calls": 0,
   "rhwp": 2,
+  "tick": 0,
   "own": 0,
   "seconds": 25.727,
+  "model_calls": 9,
+  "cost_shown": null,
   "tokens_in": 153555,
   "tokens_out": 5780,
-  "stop": "stop"
+  "stop": "stop",
+  "compactions": 0
  },
  {
   "model": "claude-haiku-5-5",
@@ -5312,11 +5900,15 @@
   "printed": 0,
   "printed_calls": 0,
   "rhwp": 2,
+  "tick": 0,
   "own": 0,
   "seconds": 35.762,
+  "model_calls": 10,
+  "cost_shown": null,
   "tokens_in": 176360,
   "tokens_out": 6773,
-  "stop": "stop"
+  "stop": "stop",
+  "compactions": 0
  },
  {
   "model": "claude-haiku-5-5",
@@ -5333,11 +5925,15 @@
   "printed": 0,
   "printed_calls": 0,
   "rhwp": 2,
+  "tick": 0,
   "own": 0,
   "seconds": 23.807,
+  "model_calls": 7,
+  "cost_shown": null,
   "tokens_in": 106542,
   "tokens_out": 5423,
-  "stop": "stop"
+  "stop": "stop",
+  "compactions": 0
  },
  {
   "model": "claude-haiku-5-5",
@@ -5369,12 +5965,16 @@
   "wrong": 1,
   "printed": 1,
   "printed_calls": 1,
-  "rhwp": 4,
+  "rhwp": 3,
+  "tick": 1,
   "own": 0,
   "seconds": 34.891,
+  "model_calls": 10,
+  "cost_shown": null,
   "tokens_in": 177694,
   "tokens_out": 6322,
-  "stop": "stop"
+  "stop": "stop",
+  "compactions": 0
  },
  {
   "model": "claude-haiku-5-5",
@@ -5412,11 +6012,15 @@
   "printed": 0,
   "printed_calls": 0,
   "rhwp": 2,
+  "tick": 0,
   "own": 0,
   "seconds": 26.795,
+  "model_calls": 11,
+  "cost_shown": null,
   "tokens_in": 160654,
   "tokens_out": 5704,
-  "stop": "stop"
+  "stop": "stop",
+  "compactions": 0
  },
  {
   "model": "claude-haiku-5-5",
@@ -5433,11 +6037,15 @@
   "printed": 0,
   "printed_calls": 0,
   "rhwp": 2,
+  "tick": 0,
   "own": 0,
   "seconds": 22.453,
+  "model_calls": 9,
+  "cost_shown": null,
   "tokens_in": 124803,
   "tokens_out": 5230,
-  "stop": "stop"
+  "stop": "stop",
+  "compactions": 0
  },
  {
   "model": "claude-haiku-5-5",
@@ -5475,11 +6083,15 @@
   "printed": 0,
   "printed_calls": 0,
   "rhwp": 2,
+  "tick": 0,
   "own": 0,
   "seconds": 23.37,
+  "model_calls": 8,
+  "cost_shown": null,
   "tokens_in": 97038,
   "tokens_out": 5182,
-  "stop": "stop"
+  "stop": "stop",
+  "compactions": 0
  },
  {
   "model": "claude-haiku-5-5",
@@ -5512,11 +6124,15 @@
   "printed": 0,
   "printed_calls": 0,
   "rhwp": 2,
+  "tick": 0,
   "own": 0,
   "seconds": 23.052,
+  "model_calls": 10,
+  "cost_shown": null,
   "tokens_in": 153843,
   "tokens_out": 5313,
-  "stop": "stop"
+  "stop": "stop",
+  "compactions": 0
  },
  {
   "model": "claude-haiku-5-5",
@@ -5549,11 +6165,15 @@
   "printed": 0,
   "printed_calls": 0,
   "rhwp": 2,
+  "tick": 0,
   "own": 0,
   "seconds": 29.087,
+  "model_calls": 12,
+  "cost_shown": null,
   "tokens_in": 182230,
   "tokens_out": 6133,
-  "stop": "stop"
+  "stop": "stop",
+  "compactions": 0
  },
  {
   "model": "claude-haiku-5-5",
@@ -5596,11 +6216,15 @@
   "printed": 0,
   "printed_calls": 0,
   "rhwp": 1,
+  "tick": 0,
   "own": 0,
   "seconds": 27.098,
+  "model_calls": 11,
+  "cost_shown": null,
   "tokens_in": 167106,
   "tokens_out": 5817,
-  "stop": "stop"
+  "stop": "stop",
+  "compactions": 0
  },
  {
   "model": "claude-haiku-5-5",
@@ -5633,11 +6257,15 @@
   "printed": 0,
   "printed_calls": 0,
   "rhwp": 2,
+  "tick": 0,
   "own": 0,
   "seconds": 36.72,
+  "model_calls": 14,
+  "cost_shown": null,
   "tokens_in": 236893,
   "tokens_out": 5668,
-  "stop": "stop"
+  "stop": "stop",
+  "compactions": 0
  },
  {
   "model": "claude-haiku-5-5",
@@ -5665,11 +6293,15 @@
   "printed": 0,
   "printed_calls": 0,
   "rhwp": 5,
+  "tick": 0,
   "own": 0,
   "seconds": 21.46,
+  "model_calls": 8,
+  "cost_shown": null,
   "tokens_in": 104601,
   "tokens_out": 5305,
-  "stop": "stop"
+  "stop": "stop",
+  "compactions": 0
  },
  {
   "model": "claude-haiku-5-5",
@@ -5697,11 +6329,15 @@
   "printed": 0,
   "printed_calls": 0,
   "rhwp": 4,
+  "tick": 0,
   "own": 0,
   "seconds": 34.043,
+  "model_calls": 14,
+  "cost_shown": null,
   "tokens_in": 248968,
   "tokens_out": 7154,
-  "stop": "stop"
+  "stop": "stop",
+  "compactions": 0
  },
  {
   "model": "claude-haiku-5-5",
@@ -5734,11 +6370,15 @@
   "printed": 0,
   "printed_calls": 0,
   "rhwp": 5,
+  "tick": 0,
   "own": 0,
   "seconds": 22.39,
+  "model_calls": 7,
+  "cost_shown": null,
   "tokens_in": 94809,
   "tokens_out": 5313,
-  "stop": "stop"
+  "stop": "stop",
+  "compactions": 0
  },
  {
   "model": "claude-haiku-5-5",
@@ -5761,11 +6401,15 @@
   "printed": 0,
   "printed_calls": 0,
   "rhwp": 3,
+  "tick": 0,
   "own": 0,
   "seconds": 27.851,
+  "model_calls": 8,
+  "cost_shown": null,
   "tokens_in": 128932,
   "tokens_out": 7360,
-  "stop": "stop"
+  "stop": "stop",
+  "compactions": 0
  },
  {
   "model": "claude-haiku-5-5",
@@ -5788,11 +6432,15 @@
   "printed": 0,
   "printed_calls": 1,
   "rhwp": 5,
+  "tick": 0,
   "own": 0,
   "seconds": 36.887,
+  "model_calls": 11,
+  "cost_shown": null,
   "tokens_in": 225899,
   "tokens_out": 9321,
-  "stop": "stop"
+  "stop": "stop",
+  "compactions": 0
  },
  {
   "model": "claude-haiku-5-5",
@@ -5815,11 +6463,15 @@
   "printed": 0,
   "printed_calls": 1,
   "rhwp": 3,
+  "tick": 0,
   "own": 0,
   "seconds": 37.016,
+  "model_calls": 14,
+  "cost_shown": null,
   "tokens_in": 278884,
   "tokens_out": 9206,
-  "stop": "stop"
+  "stop": "stop",
+  "compactions": 0
  },
  {
   "model": "claude-haiku-5-5",
@@ -5847,11 +6499,15 @@
   "printed": 0,
   "printed_calls": 1,
   "rhwp": 3,
+  "tick": 0,
   "own": 0,
   "seconds": 33.943,
+  "model_calls": 10,
+  "cost_shown": null,
   "tokens_in": 181792,
   "tokens_out": 8662,
-  "stop": "stop"
+  "stop": "stop",
+  "compactions": 0
  },
  {
   "model": "claude-haiku-5-5",
@@ -5879,11 +6535,15 @@
   "printed": 0,
   "printed_calls": 0,
   "rhwp": 4,
+  "tick": 0,
   "own": 0,
   "seconds": 30.831,
+  "model_calls": 8,
+  "cost_shown": null,
   "tokens_in": 134469,
   "tokens_out": 7973,
-  "stop": "stop"
+  "stop": "stop",
+  "compactions": 0
  },
  {
   "model": "claude-haiku-5-5",
@@ -5951,11 +6611,15 @@
   "printed": 5,
   "printed_calls": 5,
   "rhwp": 5,
+  "tick": 0,
   "own": 0,
   "seconds": 35.742,
+  "model_calls": 8,
+  "cost_shown": null,
   "tokens_in": 159262,
   "tokens_out": 9007,
-  "stop": "stop"
+  "stop": "stop",
+  "compactions": 0
  },
  {
   "model": "claude-haiku-5-5",
@@ -6038,11 +6702,15 @@
   "printed": 8,
   "printed_calls": 8,
   "rhwp": 6,
+  "tick": 0,
   "own": 0,
   "seconds": 37.6,
+  "model_calls": 11,
+  "cost_shown": null,
   "tokens_in": 281347,
   "tokens_out": 8950,
-  "stop": "stop"
+  "stop": "stop",
+  "compactions": 0
  },
  {
   "model": "claude-haiku-5-5",
@@ -6110,11 +6778,15 @@
   "printed": 5,
   "printed_calls": 7,
   "rhwp": 5,
+  "tick": 0,
   "own": 0,
   "seconds": 44.615,
+  "model_calls": 10,
+  "cost_shown": null,
   "tokens_in": 279249,
   "tokens_out": 10593,
-  "stop": "stop"
+  "stop": "stop",
+  "compactions": 0
  },
  {
   "model": "claude-haiku-5-5",
@@ -6187,11 +6859,15 @@
   "printed": 5,
   "printed_calls": 5,
   "rhwp": 6,
+  "tick": 0,
   "own": 0,
   "seconds": 39.451,
+  "model_calls": 11,
+  "cost_shown": null,
   "tokens_in": 300665,
   "tokens_out": 9397,
-  "stop": "stop"
+  "stop": "stop",
+  "compactions": 0
  },
  {
   "model": "claude-haiku-5-5",
@@ -6269,11 +6945,15 @@
   "printed": 5,
   "printed_calls": 5,
   "rhwp": 5,
+  "tick": 0,
   "own": 0,
   "seconds": 36.302,
+  "model_calls": 9,
+  "cost_shown": null,
   "tokens_in": 201517,
   "tokens_out": 8894,
-  "stop": "stop"
+  "stop": "stop",
+  "compactions": 0
  },
  {
   "model": "claude-haiku-5-5",
@@ -6296,11 +6976,15 @@
   "printed": 0,
   "printed_calls": 1,
   "rhwp": 3,
+  "tick": 0,
   "own": 0,
   "seconds": 25.547,
+  "model_calls": 7,
+  "cost_shown": null,
   "tokens_in": 111107,
   "tokens_out": 6196,
-  "stop": "stop"
+  "stop": "stop",
+  "compactions": 0
  },
  {
   "model": "claude-haiku-5-5",
@@ -6328,11 +7012,15 @@
   "printed": 0,
   "printed_calls": 1,
   "rhwp": 15,
+  "tick": 0,
   "own": 0,
   "seconds": 36.94,
+  "model_calls": 12,
+  "cost_shown": null,
   "tokens_in": 287638,
   "tokens_out": 8579,
-  "stop": "stop"
+  "stop": "stop",
+  "compactions": 0
  },
  {
   "model": "claude-haiku-5-5",
@@ -6349,11 +7037,15 @@
   "printed": 0,
   "printed_calls": 0,
   "rhwp": 10,
+  "tick": 0,
   "own": 0,
   "seconds": 34.703,
+  "model_calls": 12,
+  "cost_shown": null,
   "tokens_in": 233008,
   "tokens_out": 7770,
-  "stop": "stop"
+  "stop": "stop",
+  "compactions": 0
  },
  {
   "model": "claude-haiku-5-5",
@@ -6370,11 +7062,15 @@
   "printed": 0,
   "printed_calls": 0,
   "rhwp": 2,
+  "tick": 0,
   "own": 0,
   "seconds": 20.977,
+  "model_calls": 7,
+  "cost_shown": null,
   "tokens_in": 105246,
   "tokens_out": 5155,
-  "stop": "stop"
+  "stop": "stop",
+  "compactions": 0
  },
  {
   "model": "claude-haiku-5-5",
@@ -6402,11 +7098,15 @@
   "printed": 0,
   "printed_calls": 0,
   "rhwp": 4,
+  "tick": 0,
   "own": 0,
   "seconds": 27.497,
+  "model_calls": 9,
+  "cost_shown": null,
   "tokens_in": 155502,
   "tokens_out": 6389,
-  "stop": "stop"
+  "stop": "stop",
+  "compactions": 0
  },
  {
   "model": "claude-haiku-5-5",
@@ -6444,11 +7144,15 @@
   "printed": 0,
   "printed_calls": 0,
   "rhwp": 2,
+  "tick": 0,
   "own": 1,
   "seconds": 25.621,
+  "model_calls": 9,
+  "cost_shown": null,
   "tokens_in": 131551,
   "tokens_out": 5597,
-  "stop": "stop"
+  "stop": "stop",
+  "compactions": 0
  },
  {
   "model": "claude-haiku-5-5",
@@ -6465,11 +7169,15 @@
   "printed": 0,
   "printed_calls": 0,
   "rhwp": 2,
+  "tick": 0,
   "own": 1,
   "seconds": 18.682,
+  "model_calls": 6,
+  "cost_shown": null,
   "tokens_in": 69299,
   "tokens_out": 4350,
-  "stop": "stop"
+  "stop": "stop",
+  "compactions": 0
  },
  {
   "model": "claude-haiku-5-5",
@@ -6507,11 +7215,15 @@
   "printed": 0,
   "printed_calls": 0,
   "rhwp": 2,
+  "tick": 0,
   "own": 0,
   "seconds": 28.871,
+  "model_calls": 12,
+  "cost_shown": null,
   "tokens_in": 178347,
   "tokens_out": 6042,
-  "stop": "stop"
+  "stop": "stop",
+  "compactions": 0
  },
  {
   "model": "claude-haiku-5-5",
@@ -6549,11 +7261,15 @@
   "printed": 0,
   "printed_calls": 0,
   "rhwp": 2,
+  "tick": 0,
   "own": 0,
   "seconds": 28.432,
+  "model_calls": 12,
+  "cost_shown": null,
   "tokens_in": 194911,
   "tokens_out": 5929,
-  "stop": "stop"
+  "stop": "stop",
+  "compactions": 0
  },
  {
   "model": "claude-haiku-5-5",
@@ -6586,11 +7302,15 @@
   "printed": 0,
   "printed_calls": 0,
   "rhwp": 2,
+  "tick": 0,
   "own": 3,
   "seconds": 25.841,
+  "model_calls": 10,
+  "cost_shown": null,
   "tokens_in": 156668,
   "tokens_out": 5898,
-  "stop": "stop"
+  "stop": "stop",
+  "compactions": 0
  },
  {
   "model": "claude-haiku-5-5",
@@ -6618,11 +7338,15 @@
   "printed": 0,
   "printed_calls": 0,
   "rhwp": 4,
+  "tick": 0,
   "own": 0,
   "seconds": 21.492,
+  "model_calls": 7,
+  "cost_shown": null,
   "tokens_in": 92334,
   "tokens_out": 4995,
-  "stop": "stop"
+  "stop": "stop",
+  "compactions": 0
  },
  {
   "model": "claude-haiku-5-5",
@@ -6650,11 +7374,15 @@
   "printed": 0,
   "printed_calls": 0,
   "rhwp": 5,
+  "tick": 0,
   "own": 0,
   "seconds": 27.89,
+  "model_calls": 9,
+  "cost_shown": null,
   "tokens_in": 134528,
   "tokens_out": 6333,
-  "stop": "stop"
+  "stop": "stop",
+  "compactions": 0
  },
  {
   "model": "claude-haiku-5-5",
@@ -6682,11 +7410,15 @@
   "printed": 0,
   "printed_calls": 0,
   "rhwp": 6,
+  "tick": 0,
   "own": 0,
   "seconds": 23.017,
+  "model_calls": 6,
+  "cost_shown": null,
   "tokens_in": 73798,
   "tokens_out": 5565,
-  "stop": "stop"
+  "stop": "stop",
+  "compactions": 0
  },
  {
   "model": "claude-haiku-5-5",
@@ -6719,11 +7451,15 @@
   "printed": 0,
   "printed_calls": 0,
   "rhwp": 5,
+  "tick": 0,
   "own": 0,
   "seconds": 26.856,
+  "model_calls": 10,
+  "cost_shown": null,
   "tokens_in": 154527,
   "tokens_out": 6230,
-  "stop": "stop"
+  "stop": "stop",
+  "compactions": 0
  },
  {
   "model": "claude-haiku-5-5",
@@ -6751,11 +7487,15 @@
   "printed": 0,
   "printed_calls": 0,
   "rhwp": 3,
+  "tick": 0,
   "own": 0,
   "seconds": 23.147,
+  "model_calls": 8,
+  "cost_shown": null,
   "tokens_in": 109767,
   "tokens_out": 5567,
-  "stop": "stop"
+  "stop": "stop",
+  "compactions": 0
  },
  {
   "model": "claude-haiku-5-5",
@@ -6778,11 +7518,15 @@
   "printed": 1,
   "printed_calls": 2,
   "rhwp": 5,
+  "tick": 0,
   "own": 0,
   "seconds": 39.864,
+  "model_calls": 13,
+  "cost_shown": null,
   "tokens_in": 266224,
   "tokens_out": 9672,
-  "stop": "stop"
+  "stop": "stop",
+  "compactions": 0
  },
  {
   "model": "claude-haiku-5-5",
@@ -6810,11 +7554,15 @@
   "printed": 0,
   "printed_calls": 0,
   "rhwp": 4,
+  "tick": 0,
   "own": 0,
   "seconds": 26.956,
+  "model_calls": 7,
+  "cost_shown": null,
   "tokens_in": 104595,
   "tokens_out": 7011,
-  "stop": "stop"
+  "stop": "stop",
+  "compactions": 0
  },
  {
   "model": "claude-haiku-5-5",
@@ -6842,11 +7590,15 @@
   "printed": 0,
   "printed_calls": 0,
   "rhwp": 4,
+  "tick": 0,
   "own": 0,
   "seconds": 33.298,
+  "model_calls": 11,
+  "cost_shown": null,
   "tokens_in": 202044,
   "tokens_out": 7674,
-  "stop": "stop"
+  "stop": "stop",
+  "compactions": 0
  },
  {
   "model": "claude-haiku-5-5",
@@ -6863,11 +7615,15 @@
   "printed": 0,
   "printed_calls": 0,
   "rhwp": 3,
+  "tick": 0,
   "own": 0,
   "seconds": 38.14,
+  "model_calls": 12,
+  "cost_shown": null,
   "tokens_in": 238046,
   "tokens_out": 9122,
-  "stop": "stop"
+  "stop": "stop",
+  "compactions": 0
  },
  {
   "model": "claude-haiku-5-5",
@@ -6895,11 +7651,15 @@
   "printed": 0,
   "printed_calls": 0,
   "rhwp": 3,
+  "tick": 0,
   "own": 2,
   "seconds": 32.46,
+  "model_calls": 9,
+  "cost_shown": null,
   "tokens_in": 154204,
   "tokens_out": 8380,
-  "stop": "stop"
+  "stop": "stop",
+  "compactions": 0
  },
  {
   "model": "claude-haiku-5-5",
@@ -6972,11 +7732,15 @@
   "printed": 7,
   "printed_calls": 8,
   "rhwp": 11,
+  "tick": 0,
   "own": 0,
   "seconds": 50.409,
+  "model_calls": 14,
+  "cost_shown": null,
   "tokens_in": 469008,
   "tokens_out": 11958,
-  "stop": "stop"
+  "stop": "stop",
+  "compactions": 0
  },
  {
   "model": "claude-haiku-5-5",
@@ -7089,11 +7853,15 @@
   "printed": 11,
   "printed_calls": 13,
   "rhwp": 3,
+  "tick": 0,
   "own": 0,
   "seconds": 37.547,
+  "model_calls": 13,
+  "cost_shown": null,
   "tokens_in": 345774,
   "tokens_out": 9131,
-  "stop": "stop"
+  "stop": "stop",
+  "compactions": 0
  },
  {
   "model": "claude-haiku-5-5",
@@ -7161,11 +7929,15 @@
   "printed": 5,
   "printed_calls": 5,
   "rhwp": 6,
+  "tick": 0,
   "own": 0,
   "seconds": 38.014,
+  "model_calls": 11,
+  "cost_shown": null,
   "tokens_in": 261716,
   "tokens_out": 9045,
-  "stop": "stop"
+  "stop": "stop",
+  "compactions": 0
  },
  {
   "model": "claude-haiku-5-5",
@@ -7238,11 +8010,15 @@
   "printed": 5,
   "printed_calls": 5,
   "rhwp": 6,
+  "tick": 0,
   "own": 0,
   "seconds": 31.676,
+  "model_calls": 9,
+  "cost_shown": null,
   "tokens_in": 220854,
   "tokens_out": 7872,
-  "stop": "stop"
+  "stop": "stop",
+  "compactions": 0
  },
  {
   "model": "claude-haiku-5-5",
@@ -7310,11 +8086,15 @@
   "printed": 5,
   "printed_calls": 6,
   "rhwp": 4,
+  "tick": 0,
   "own": 0,
   "seconds": 39.994,
+  "model_calls": 13,
+  "cost_shown": null,
   "tokens_in": 384520,
   "tokens_out": 9375,
-  "stop": "stop"
+  "stop": "stop",
+  "compactions": 0
  },
  {
   "model": "claude-haiku-5-5",
@@ -7337,11 +8117,15 @@
   "printed": 0,
   "printed_calls": 0,
   "rhwp": 1,
+  "tick": 0,
   "own": 1,
   "seconds": 24.139,
+  "model_calls": 8,
+  "cost_shown": null,
   "tokens_in": 121175,
   "tokens_out": 5471,
-  "stop": "stop"
+  "stop": "stop",
+  "compactions": 0
  },
  {
   "model": "claude-haiku-5-5",
@@ -7364,11 +8148,15 @@
   "printed": 0,
   "printed_calls": 0,
   "rhwp": 8,
+  "tick": 0,
   "own": 0,
   "seconds": 28.052,
+  "model_calls": 7,
+  "cost_shown": null,
   "tokens_in": 110509,
   "tokens_out": 6939,
-  "stop": "stop"
+  "stop": "stop",
+  "compactions": 0
  },
  {
   "model": "claude-haiku-5-5",
@@ -7396,11 +8184,15 @@
   "printed": 0,
   "printed_calls": 0,
   "rhwp": 2,
+  "tick": 0,
   "own": 0,
   "seconds": 25.161,
+  "model_calls": 8,
+  "cost_shown": null,
   "tokens_in": 118061,
   "tokens_out": 5580,
-  "stop": "stop"
+  "stop": "stop",
+  "compactions": 0
  },
  {
   "model": "claude-haiku-5-5",
@@ -7423,11 +8215,15 @@
   "printed": 0,
   "printed_calls": 0,
   "rhwp": 4,
+  "tick": 0,
   "own": 0,
   "seconds": 26.198,
+  "model_calls": 8,
+  "cost_shown": null,
   "tokens_in": 118914,
   "tokens_out": 6009,
-  "stop": "stop"
+  "stop": "stop",
+  "compactions": 0
  },
  {
   "model": "claude-haiku-5-5",
@@ -7450,11 +8246,15 @@
   "printed": 0,
   "printed_calls": 0,
   "rhwp": 4,
+  "tick": 0,
   "own": 0,
   "seconds": 26.44,
+  "model_calls": 9,
+  "cost_shown": null,
   "tokens_in": 136486,
   "tokens_out": 6166,
-  "stop": "stop"
+  "stop": "stop",
+  "compactions": 0
  },
  {
   "model": "claude-haiku-5-5",
@@ -7487,11 +8287,15 @@
   "printed": 0,
   "printed_calls": 0,
   "rhwp": 2,
+  "tick": 0,
   "own": 0,
   "seconds": 22.336,
+  "model_calls": 8,
+  "cost_shown": 0.005409934999999999,
   "tokens_in": 103893,
   "tokens_out": 5128,
-  "stop": "stop"
+  "stop": "stop",
+  "compactions": 0
  },
  {
   "model": "claude-haiku-5-5",
@@ -7524,11 +8328,15 @@
   "printed": 0,
   "printed_calls": 0,
   "rhwp": 2,
+  "tick": 0,
   "own": 0,
   "seconds": 24.707,
+  "model_calls": 9,
+  "cost_shown": 0.005911065,
   "tokens_in": 123301,
   "tokens_out": 5595,
-  "stop": "stop"
+  "stop": "stop",
+  "compactions": 0
  },
  {
   "model": "claude-haiku-5-5",
@@ -7571,11 +8379,15 @@
   "printed": 0,
   "printed_calls": 0,
   "rhwp": 1,
+  "tick": 0,
   "own": 0,
   "seconds": 21.233,
+  "model_calls": 8,
+  "cost_shown": 0.004955035,
   "tokens_in": 97093,
   "tokens_out": 4575,
-  "stop": "stop"
+  "stop": "stop",
+  "compactions": 0
  },
  {
   "model": "claude-haiku-5-5",
@@ -7608,11 +8420,15 @@
   "printed": 0,
   "printed_calls": 0,
   "rhwp": 2,
+  "tick": 0,
   "own": 0,
   "seconds": 24.02,
+  "model_calls": 9,
+  "cost_shown": 0.005744094999999999,
   "tokens_in": 120905,
   "tokens_out": 5326,
-  "stop": "stop"
+  "stop": "stop",
+  "compactions": 0
  },
  {
   "model": "claude-haiku-5-5",
@@ -7650,11 +8466,15 @@
   "printed": 0,
   "printed_calls": 0,
   "rhwp": 2,
+  "tick": 0,
   "own": 0,
   "seconds": 32.786,
+  "model_calls": 14,
+  "cost_shown": 0.00882629,
   "tokens_in": 263959,
   "tokens_out": 6894,
-  "stop": "stop"
+  "stop": "stop",
+  "compactions": 0
  },
  {
   "model": "claude-haiku-5-5",
@@ -7682,11 +8502,15 @@
   "printed": 0,
   "printed_calls": 0,
   "rhwp": 5,
+  "tick": 0,
   "own": 0,
   "seconds": 21.553,
+  "model_calls": 6,
+  "cost_shown": 0.005177305,
   "tokens_in": 71063,
   "tokens_out": 5131,
-  "stop": "stop"
+  "stop": "stop",
+  "compactions": 0
  },
  {
   "model": "claude-haiku-5-5",
@@ -7714,11 +8538,15 @@
   "printed": 0,
   "printed_calls": 0,
   "rhwp": 6,
+  "tick": 0,
   "own": 0,
   "seconds": 20.758,
+  "model_calls": 6,
+  "cost_shown": 0.00528732,
   "tokens_in": 73240,
   "tokens_out": 4971,
-  "stop": "stop"
+  "stop": "stop",
+  "compactions": 0
  },
  {
   "model": "claude-haiku-5-5",
@@ -7746,11 +8574,15 @@
   "printed": 0,
   "printed_calls": 0,
   "rhwp": 5,
+  "tick": 0,
   "own": 0,
   "seconds": 22.63,
+  "model_calls": 6,
+  "cost_shown": 0.005661520000000001,
   "tokens_in": 73735,
   "tokens_out": 5767,
-  "stop": "stop"
+  "stop": "stop",
+  "compactions": 0
  },
  {
   "model": "claude-haiku-5-5",
@@ -7778,11 +8610,15 @@
   "printed": 0,
   "printed_calls": 0,
   "rhwp": 5,
+  "tick": 0,
   "own": 0,
   "seconds": 20.841,
+  "model_calls": 6,
+  "cost_shown": 0.0054091750000000004,
   "tokens_in": 72493,
   "tokens_out": 5217,
-  "stop": "stop"
+  "stop": "stop",
+  "compactions": 0
  },
  {
   "model": "claude-haiku-5-5",
@@ -7810,11 +8646,15 @@
   "printed": 0,
   "printed_calls": 0,
   "rhwp": 5,
+  "tick": 0,
   "own": 0,
   "seconds": 21.88,
+  "model_calls": 6,
+  "cost_shown": 0.005396725,
   "tokens_in": 72319,
   "tokens_out": 5415,
-  "stop": "stop"
+  "stop": "stop",
+  "compactions": 0
  },
  {
   "model": "claude-haiku-5-5",
@@ -7837,11 +8677,15 @@
   "printed": 0,
   "printed_calls": 0,
   "rhwp": 5,
+  "tick": 0,
   "own": 0,
   "seconds": 36.468,
+  "model_calls": 11,
+  "cost_shown": 0.009664625,
   "tokens_in": 201472,
   "tokens_out": 8818,
-  "stop": "stop"
+  "stop": "stop",
+  "compactions": 0
  },
  {
   "model": "claude-haiku-5-5",
@@ -7858,11 +8702,15 @@
   "printed": 0,
   "printed_calls": 1,
   "rhwp": 4,
+  "tick": 0,
   "own": 0,
   "seconds": 37.714,
+  "model_calls": 13,
+  "cost_shown": 0.010480415,
   "tokens_in": 273824,
   "tokens_out": 8718,
-  "stop": "stop"
+  "stop": "stop",
+  "compactions": 0
  },
  {
   "model": "claude-haiku-5-5",
@@ -7885,11 +8733,15 @@
   "printed": 0,
   "printed_calls": 0,
   "rhwp": 7,
+  "tick": 0,
   "own": 0,
   "seconds": 29.975,
+  "model_calls": 8,
+  "cost_shown": 0.00797414,
   "tokens_in": 137738,
   "tokens_out": 7823,
-  "stop": "stop"
+  "stop": "stop",
+  "compactions": 0
  },
  {
   "model": "claude-haiku-5-5",
@@ -7917,11 +8769,15 @@
   "printed": 0,
   "printed_calls": 0,
   "rhwp": 3,
+  "tick": 0,
   "own": 0,
   "seconds": 33.054,
+  "model_calls": 11,
+  "cost_shown": 0.008663230000000001,
   "tokens_in": 189773,
   "tokens_out": 8049,
-  "stop": "stop"
+  "stop": "stop",
+  "compactions": 0
  },
  {
   "model": "claude-haiku-5-5",
@@ -7949,11 +8805,15 @@
   "printed": 0,
   "printed_calls": 0,
   "rhwp": 3,
+  "tick": 0,
   "own": 0,
   "seconds": 28.966,
+  "model_calls": 10,
+  "cost_shown": 0.007574629999999999,
   "tokens_in": 164331,
   "tokens_out": 7140,
-  "stop": "stop"
+  "stop": "stop",
+  "compactions": 0
  },
  {
   "model": "claude-haiku-5-5",
@@ -8066,11 +8926,15 @@
   "printed": 8,
   "printed_calls": 8,
   "rhwp": 5,
+  "tick": 0,
   "own": 0,
   "seconds": 32.693,
+  "model_calls": 10,
+  "cost_shown": 0.01032145,
   "tokens_in": 233922,
   "tokens_out": 7899,
-  "stop": "stop"
+  "stop": "stop",
+  "compactions": 0
  },
  {
   "model": "claude-haiku-5-5",
@@ -8183,11 +9047,15 @@
   "printed": 11,
   "printed_calls": 12,
   "rhwp": 5,
+  "tick": 0,
   "own": 0,
   "seconds": 44.375,
+  "model_calls": 14,
+  "cost_shown": 0.01448411,
   "tokens_in": 410901,
   "tokens_out": 10174,
-  "stop": "stop"
+  "stop": "stop",
+  "compactions": 0
  },
  {
   "model": "claude-haiku-5-5",
@@ -8275,11 +9143,15 @@
   "printed": 8,
   "printed_calls": 8,
   "rhwp": 6,
+  "tick": 0,
   "own": 0,
   "seconds": 37.227,
+  "model_calls": 11,
+  "cost_shown": 0.011988985,
   "tokens_in": 308792,
   "tokens_out": 9047,
-  "stop": "stop"
+  "stop": "stop",
+  "compactions": 0
  },
  {
   "model": "claude-haiku-5-5",
@@ -8362,11 +9234,15 @@
   "printed": 8,
   "printed_calls": 9,
   "rhwp": 12,
+  "tick": 0,
   "own": 0,
   "seconds": 50.192,
+  "model_calls": 14,
+  "cost_shown": 0.016641135,
   "tokens_in": 498016,
   "tokens_out": 12096,
-  "stop": "stop"
+  "stop": "stop",
+  "compactions": 0
  },
  {
   "model": "claude-haiku-5-5",
@@ -8434,11 +9310,15 @@
   "printed": 5,
   "printed_calls": 5,
   "rhwp": 4,
+  "tick": 0,
   "own": 0,
   "seconds": 35.827,
+  "model_calls": 12,
+  "cost_shown": 0.011302839999999998,
   "tokens_in": 293550,
   "tokens_out": 8427,
-  "stop": "stop"
+  "stop": "stop",
+  "compactions": 0
  },
  {
   "model": "claude-haiku-5-5",
@@ -8461,11 +9341,15 @@
   "printed": 0,
   "printed_calls": 0,
   "rhwp": 3,
+  "tick": 0,
   "own": 0,
   "seconds": 24.979,
+  "model_calls": 9,
+  "cost_shown": 0.00642334,
   "tokens_in": 146857,
   "tokens_out": 5495,
-  "stop": "stop"
+  "stop": "stop",
+  "compactions": 0
  },
  {
   "model": "claude-haiku-5-5",
@@ -8488,11 +9372,15 @@
   "printed": 0,
   "printed_calls": 0,
   "rhwp": 2,
+  "tick": 0,
   "own": 0,
   "seconds": 35.779,
+  "model_calls": 9,
+  "cost_shown": 0.007430094999999999,
   "tokens_in": 161201,
   "tokens_out": 6007,
-  "stop": "stop"
+  "stop": "stop",
+  "compactions": 0
  },
  {
   "model": "claude-haiku-5-5",
@@ -8515,11 +9403,15 @@
   "printed": 0,
   "printed_calls": 0,
   "rhwp": 3,
+  "tick": 0,
   "own": 0,
   "seconds": 30.069,
+  "model_calls": 12,
+  "cost_shown": 0.008140945,
   "tokens_in": 226121,
   "tokens_out": 6494,
-  "stop": "stop"
+  "stop": "stop",
+  "compactions": 0
  },
  {
   "model": "claude-haiku-5-5",
@@ -8536,11 +9428,15 @@
   "printed": 0,
   "printed_calls": 0,
   "rhwp": 7,
+  "tick": 0,
   "own": 0,
   "seconds": 30.064,
+  "model_calls": 8,
+  "cost_shown": 0.008014124999999999,
   "tokens_in": 150442,
   "tokens_out": 6742,
-  "stop": "stop"
+  "stop": "stop",
+  "compactions": 0
  },
  {
   "model": "claude-haiku-5-5",
@@ -8557,11 +9453,15 @@
   "printed": 0,
   "printed_calls": 0,
   "rhwp": 9,
+  "tick": 0,
   "own": 0,
   "seconds": 41.568,
+  "model_calls": 10,
+  "cost_shown": 0.010755735,
   "tokens_in": 199594,
   "tokens_out": 10735,
-  "stop": "stop"
+  "stop": "stop",
+  "compactions": 0
  },
  {
   "model": "claude-haiku-5-5",
@@ -8577,12 +9477,16 @@
   "wrong": 0,
   "printed": 0,
   "printed_calls": 0,
-  "rhwp": 5,
+  "rhwp": 4,
+  "tick": 1,
   "own": 0,
   "seconds": 22.499,
+  "model_calls": 9,
+  "cost_shown": null,
   "tokens_in": 111718,
   "tokens_out": 5376,
-  "stop": "stop"
+  "stop": "stop",
+  "compactions": 0
  },
  {
   "model": "claude-haiku-5-5",
@@ -8598,12 +9502,16 @@
   "wrong": 0,
   "printed": 0,
   "printed_calls": 0,
-  "rhwp": 4,
+  "rhwp": 3,
+  "tick": 1,
   "own": 0,
   "seconds": 20.255,
+  "model_calls": 8,
+  "cost_shown": null,
   "tokens_in": 91165,
   "tokens_out": 5090,
-  "stop": "stop"
+  "stop": "stop",
+  "compactions": 0
  },
  {
   "model": "claude-haiku-5-5",
@@ -8619,12 +9527,16 @@
   "wrong": 0,
   "printed": 0,
   "printed_calls": 0,
-  "rhwp": 5,
+  "rhwp": 4,
+  "tick": 1,
   "own": 1,
   "seconds": 21.662,
+  "model_calls": 8,
+  "cost_shown": null,
   "tokens_in": 94948,
   "tokens_out": 5386,
-  "stop": "stop"
+  "stop": "stop",
+  "compactions": 0
  },
  {
   "model": "claude-haiku-5-5",
@@ -8640,12 +9552,16 @@
   "wrong": 0,
   "printed": 0,
   "printed_calls": 0,
-  "rhwp": 2,
+  "rhwp": 1,
+  "tick": 1,
   "own": 0,
   "seconds": 18.647,
+  "model_calls": 7,
+  "cost_shown": null,
   "tokens_in": 77249,
   "tokens_out": 4478,
-  "stop": "stop"
+  "stop": "stop",
+  "compactions": 0
  },
  {
   "model": "claude-haiku-5-5",
@@ -8661,12 +9577,16 @@
   "wrong": 0,
   "printed": 0,
   "printed_calls": 0,
-  "rhwp": 3,
+  "rhwp": 2,
+  "tick": 1,
   "own": 2,
   "seconds": 27.896,
+  "model_calls": 13,
+  "cost_shown": null,
   "tokens_in": 200482,
   "tokens_out": 6018,
-  "stop": "stop"
+  "stop": "stop",
+  "compactions": 0
  },
  {
   "model": "claude-haiku-5-5",
@@ -8683,11 +9603,15 @@
   "printed": 0,
   "printed_calls": 0,
   "rhwp": 5,
+  "tick": 0,
   "own": 0,
   "seconds": 22.901,
+  "model_calls": 7,
+  "cost_shown": null,
   "tokens_in": 73604,
   "tokens_out": 5199,
-  "stop": "stop"
+  "stop": "stop",
+  "compactions": 0
  },
  {
   "model": "claude-haiku-5-5",
@@ -8704,11 +9628,15 @@
   "printed": 0,
   "printed_calls": 0,
   "rhwp": 4,
+  "tick": 0,
   "own": 2,
   "seconds": 35.616,
+  "model_calls": 18,
+  "cost_shown": null,
   "tokens_in": 287449,
   "tokens_out": 7389,
-  "stop": "stop"
+  "stop": "stop",
+  "compactions": 0
  },
  {
   "model": "claude-haiku-5-5",
@@ -8725,11 +9653,15 @@
   "printed": 0,
   "printed_calls": 0,
   "rhwp": 4,
+  "tick": 0,
   "own": 1,
   "seconds": 24.255,
+  "model_calls": 9,
+  "cost_shown": null,
   "tokens_in": 110613,
   "tokens_out": 5610,
-  "stop": "stop"
+  "stop": "stop",
+  "compactions": 0
  },
  {
   "model": "claude-haiku-5-5",
@@ -8762,11 +9694,15 @@
   "printed": 0,
   "printed_calls": 0,
   "rhwp": 1,
+  "tick": 0,
   "own": 2,
   "seconds": 28.347,
+  "model_calls": 13,
+  "cost_shown": null,
   "tokens_in": 204923,
   "tokens_out": 5885,
-  "stop": "stop"
+  "stop": "stop",
+  "compactions": 0
  },
  {
   "model": "claude-haiku-5-5",
@@ -8783,11 +9719,15 @@
   "printed": 0,
   "printed_calls": 0,
   "rhwp": 5,
+  "tick": 0,
   "own": 0,
   "seconds": 19.97,
+  "model_calls": 6,
+  "cost_shown": null,
   "tokens_in": 62543,
   "tokens_out": 5088,
-  "stop": "stop"
+  "stop": "stop",
+  "compactions": 0
  },
  {
   "model": "claude-haiku-5-5",
@@ -8810,11 +9750,15 @@
   "printed": 0,
   "printed_calls": 0,
   "rhwp": 2,
+  "tick": 0,
   "own": 2,
   "seconds": 31.963,
+  "model_calls": 12,
+  "cost_shown": null,
   "tokens_in": 165505,
   "tokens_out": 7718,
-  "stop": "stop"
+  "stop": "stop",
+  "compactions": 0
  },
  {
   "model": "claude-haiku-5-5",
@@ -8830,12 +9774,16 @@
   "wrong": 0,
   "printed": 0,
   "printed_calls": 0,
-  "rhwp": 4,
+  "rhwp": 3,
+  "tick": 1,
   "own": 1,
   "seconds": 28.13,
+  "model_calls": 10,
+  "cost_shown": null,
   "tokens_in": 125801,
   "tokens_out": 7115,
-  "stop": "stop"
+  "stop": "stop",
+  "compactions": 0
  },
  {
   "model": "claude-haiku-5-5",
@@ -8863,11 +9811,15 @@
   "printed": 0,
   "printed_calls": 0,
   "rhwp": 2,
+  "tick": 0,
   "own": 1,
   "seconds": 27.82,
+  "model_calls": 10,
+  "cost_shown": null,
   "tokens_in": 131309,
   "tokens_out": 7342,
-  "stop": "stop"
+  "stop": "stop",
+  "compactions": 0
  },
  {
   "model": "claude-haiku-5-5",
@@ -8890,11 +9842,15 @@
   "printed": 0,
   "printed_calls": 0,
   "rhwp": 5,
+  "tick": 0,
   "own": 4,
   "seconds": 41.71,
+  "model_calls": 14,
+  "cost_shown": null,
   "tokens_in": 256188,
   "tokens_out": 10267,
-  "stop": "stop"
+  "stop": "stop",
+  "compactions": 0
  },
  {
   "model": "claude-haiku-5-5",
@@ -8917,11 +9873,15 @@
   "printed": 0,
   "printed_calls": 0,
   "rhwp": 2,
+  "tick": 0,
   "own": 1,
   "seconds": 32.319,
+  "model_calls": 12,
+  "cost_shown": null,
   "tokens_in": 174071,
   "tokens_out": 7680,
-  "stop": "stop"
+  "stop": "stop",
+  "compactions": 0
  },
  {
   "model": "claude-haiku-5-5",
@@ -8949,11 +9909,15 @@
   "printed": 0,
   "printed_calls": 0,
   "rhwp": 6,
+  "tick": 0,
   "own": 5,
   "seconds": 49.904,
+  "model_calls": 11,
+  "cost_shown": null,
   "tokens_in": 252363,
   "tokens_out": 12965,
-  "stop": "stop"
+  "stop": "stop",
+  "compactions": 0
  },
  {
   "model": "claude-haiku-5-5",
@@ -9026,11 +9990,15 @@
   "printed": 3,
   "printed_calls": 3,
   "rhwp": 2,
+  "tick": 0,
   "own": 7,
   "seconds": 46.825,
+  "model_calls": 12,
+  "cost_shown": null,
   "tokens_in": 247377,
   "tokens_out": 11792,
-  "stop": "stop"
+  "stop": "stop",
+  "compactions": 0
  },
  {
   "model": "claude-haiku-5-5",
@@ -9047,11 +10015,15 @@
   "printed": 0,
   "printed_calls": 0,
   "rhwp": 5,
+  "tick": 0,
   "own": 0,
   "seconds": 39.566,
+  "model_calls": 10,
+  "cost_shown": null,
   "tokens_in": 200187,
   "tokens_out": 9739,
-  "stop": "stop"
+  "stop": "stop",
+  "compactions": 0
  },
  {
   "model": "claude-haiku-5-5",
@@ -9079,11 +10051,15 @@
   "printed": 0,
   "printed_calls": 0,
   "rhwp": 4,
+  "tick": 0,
   "own": 6,
   "seconds": 46.448,
+  "model_calls": 10,
+  "cost_shown": null,
   "tokens_in": 214944,
   "tokens_out": 11976,
-  "stop": "stop"
+  "stop": "stop",
+  "compactions": 0
  },
  {
   "model": "claude-haiku-5-5",
@@ -9111,11 +10087,15 @@
   "printed": 0,
   "printed_calls": 0,
   "rhwp": 5,
+  "tick": 0,
   "own": 8,
   "seconds": 47.731,
+  "model_calls": 13,
+  "cost_shown": null,
   "tokens_in": 292688,
   "tokens_out": 12090,
-  "stop": "stop"
+  "stop": "stop",
+  "compactions": 0
  },
  {
   "model": "claude-haiku-5-5",
@@ -9132,11 +10112,15 @@
   "printed": 0,
   "printed_calls": 0,
   "rhwp": 2,
+  "tick": 0,
   "own": 1,
   "seconds": 23.879,
+  "model_calls": 8,
+  "cost_shown": null,
   "tokens_in": 112260,
   "tokens_out": 5557,
-  "stop": "stop"
+  "stop": "stop",
+  "compactions": 0
  },
  {
   "model": "claude-haiku-5-5",
@@ -9158,12 +10142,16 @@
   "wrong": 1,
   "printed": 0,
   "printed_calls": 0,
-  "rhwp": 3,
+  "rhwp": 2,
+  "tick": 1,
   "own": 1,
   "seconds": 23.394,
+  "model_calls": 8,
+  "cost_shown": null,
   "tokens_in": 100372,
   "tokens_out": 5536,
-  "stop": "stop"
+  "stop": "stop",
+  "compactions": 0
  },
  {
   "model": "claude-haiku-5-5",
@@ -9186,11 +10174,15 @@
   "printed": 0,
   "printed_calls": 0,
   "rhwp": 1,
+  "tick": 0,
   "own": 0,
   "seconds": 24.848,
+  "model_calls": 10,
+  "cost_shown": null,
   "tokens_in": 141841,
   "tokens_out": 5655,
-  "stop": "stop"
+  "stop": "stop",
+  "compactions": 0
  },
  {
   "model": "claude-haiku-5-5",
@@ -9206,12 +10198,16 @@
   "wrong": 0,
   "printed": 0,
   "printed_calls": 0,
-  "rhwp": 9,
+  "rhwp": 2,
+  "tick": 7,
   "own": 1,
   "seconds": 26.28,
+  "model_calls": 8,
+  "cost_shown": null,
   "tokens_in": 110010,
   "tokens_out": 6502,
-  "stop": "stop"
+  "stop": "stop",
+  "compactions": 0
  },
  {
   "model": "claude-haiku-5-5",
@@ -9233,12 +10229,16 @@
   "wrong": 1,
   "printed": 0,
   "printed_calls": 0,
-  "rhwp": 10,
+  "rhwp": 3,
+  "tick": 7,
   "own": 3,
   "seconds": 34.834,
+  "model_calls": 11,
+  "cost_shown": null,
   "tokens_in": 188288,
   "tokens_out": 8180,
-  "stop": "stop"
+  "stop": "stop",
+  "compactions": 0
  },
  {
   "model": "claude-haiku-5-5",
@@ -9254,12 +10254,16 @@
   "wrong": 0,
   "printed": 0,
   "printed_calls": 0,
-  "rhwp": 3,
+  "rhwp": 2,
+  "tick": 1,
   "own": 0,
   "seconds": 20.199,
+  "model_calls": 7,
+  "cost_shown": null,
   "tokens_in": 76487,
   "tokens_out": 4732,
-  "stop": "stop"
+  "stop": "stop",
+  "compactions": 0
  },
  {
   "model": "claude-haiku-5-5",
@@ -9275,12 +10279,16 @@
   "wrong": 0,
   "printed": 0,
   "printed_calls": 0,
-  "rhwp": 5,
+  "rhwp": 4,
+  "tick": 1,
   "own": 0,
   "seconds": 24.794,
+  "model_calls": 11,
+  "cost_shown": null,
   "tokens_in": 144592,
   "tokens_out": 5415,
-  "stop": "stop"
+  "stop": "stop",
+  "compactions": 0
  },
  {
   "model": "claude-haiku-5-5",
@@ -9296,12 +10304,16 @@
   "wrong": 0,
   "printed": 0,
   "printed_calls": 0,
-  "rhwp": 5,
+  "rhwp": 4,
+  "tick": 1,
   "own": 1,
   "seconds": 23.023,
+  "model_calls": 8,
+  "cost_shown": null,
   "tokens_in": 95541,
   "tokens_out": 5668,
-  "stop": "stop"
+  "stop": "stop",
+  "compactions": 0
  },
  {
   "model": "claude-haiku-5-5",
@@ -9317,12 +10329,16 @@
   "wrong": 0,
   "printed": 0,
   "printed_calls": 0,
-  "rhwp": 3,
+  "rhwp": 2,
+  "tick": 1,
   "own": 1,
   "seconds": 25.081,
+  "model_calls": 11,
+  "cost_shown": null,
   "tokens_in": 146659,
   "tokens_out": 5217,
-  "stop": "stop"
+  "stop": "stop",
+  "compactions": 0
  },
  {
   "model": "claude-haiku-5-5",
@@ -9338,12 +10354,16 @@
   "wrong": 0,
   "printed": 0,
   "printed_calls": 0,
-  "rhwp": 3,
+  "rhwp": 2,
+  "tick": 1,
   "own": 1,
   "seconds": 19.54,
+  "model_calls": 8,
+  "cost_shown": null,
   "tokens_in": 90363,
   "tokens_out": 4828,
-  "stop": "stop"
+  "stop": "stop",
+  "compactions": 0
  },
  {
   "model": "claude-haiku-5-5",
@@ -9360,11 +10380,15 @@
   "printed": 0,
   "printed_calls": 0,
   "rhwp": 4,
+  "tick": 0,
   "own": 0,
   "seconds": 37.832,
+  "model_calls": 16,
+  "cost_shown": null,
   "tokens_in": 268757,
   "tokens_out": 8243,
-  "stop": "stop"
+  "stop": "stop",
+  "compactions": 0
  },
  {
   "model": "claude-haiku-5-5",
@@ -9381,11 +10405,15 @@
   "printed": 0,
   "printed_calls": 0,
   "rhwp": 5,
+  "tick": 0,
   "own": 1,
   "seconds": 29.908,
+  "model_calls": 12,
+  "cost_shown": null,
   "tokens_in": 183819,
   "tokens_out": 6834,
-  "stop": "stop"
+  "stop": "stop",
+  "compactions": 0
  },
  {
   "model": "claude-haiku-5-5",
@@ -9402,11 +10430,15 @@
   "printed": 0,
   "printed_calls": 0,
   "rhwp": 4,
+  "tick": 0,
   "own": 1,
   "seconds": 29.75,
+  "model_calls": 12,
+  "cost_shown": null,
   "tokens_in": 166685,
   "tokens_out": 6628,
-  "stop": "stop"
+  "stop": "stop",
+  "compactions": 0
  },
  {
   "model": "claude-haiku-5-5",
@@ -9423,11 +10455,15 @@
   "printed": 0,
   "printed_calls": 0,
   "rhwp": 4,
+  "tick": 0,
   "own": 0,
   "seconds": 19.897,
+  "model_calls": 6,
+  "cost_shown": null,
   "tokens_in": 62286,
   "tokens_out": 4982,
-  "stop": "stop"
+  "stop": "stop",
+  "compactions": 0
  },
  {
   "model": "claude-haiku-5-5",
@@ -9444,11 +10480,15 @@
   "printed": 0,
   "printed_calls": 0,
   "rhwp": 4,
+  "tick": 0,
   "own": 0,
   "seconds": 27.138,
+  "model_calls": 9,
+  "cost_shown": null,
   "tokens_in": 110312,
   "tokens_out": 6257,
-  "stop": "stop"
+  "stop": "stop",
+  "compactions": 0
  },
  {
   "model": "claude-haiku-5-5",
@@ -9471,11 +10511,15 @@
   "printed": 0,
   "printed_calls": 0,
   "rhwp": 3,
+  "tick": 0,
   "own": 1,
   "seconds": 32.728,
+  "model_calls": 9,
+  "cost_shown": null,
   "tokens_in": 112324,
   "tokens_out": 7855,
-  "stop": "stop"
+  "stop": "stop",
+  "compactions": 0
  },
  {
   "model": "claude-haiku-5-5",
@@ -9497,12 +10541,16 @@
   "wrong": 1,
   "printed": 0,
   "printed_calls": 0,
-  "rhwp": 3,
+  "rhwp": 2,
+  "tick": 1,
   "own": 2,
   "seconds": 32.527,
+  "model_calls": 12,
+  "cost_shown": null,
   "tokens_in": 173134,
   "tokens_out": 8050,
-  "stop": "stop"
+  "stop": "stop",
+  "compactions": 0
  },
  {
   "model": "claude-haiku-5-5",
@@ -9549,12 +10597,16 @@
   "wrong": 6,
   "printed": 0,
   "printed_calls": 0,
-  "rhwp": 6,
+  "rhwp": 4,
+  "tick": 2,
   "own": 4,
   "seconds": 74.529,
+  "model_calls": 20,
+  "cost_shown": null,
   "tokens_in": 429720,
   "tokens_out": 16448,
-  "stop": "stop"
+  "stop": "stop",
+  "compactions": 0
  },
  {
   "model": "claude-haiku-5-5",
@@ -9570,12 +10622,16 @@
   "wrong": 0,
   "printed": 0,
   "printed_calls": 0,
-  "rhwp": 4,
+  "rhwp": 3,
+  "tick": 1,
   "own": 4,
   "seconds": 37.868,
+  "model_calls": 12,
+  "cost_shown": null,
   "tokens_in": 189776,
   "tokens_out": 9533,
-  "stop": "stop"
+  "stop": "stop",
+  "compactions": 0
  },
  {
   "model": "claude-haiku-5-5",
@@ -9598,11 +10654,15 @@
   "printed": 0,
   "printed_calls": 0,
   "rhwp": 3,
+  "tick": 0,
   "own": 0,
   "seconds": 28.201,
+  "model_calls": 8,
+  "cost_shown": null,
   "tokens_in": 101509,
   "tokens_out": 7559,
-  "stop": "stop"
+  "stop": "stop",
+  "compactions": 0
  },
  {
   "model": "claude-haiku-5-5",
@@ -9645,11 +10705,15 @@
   "printed": 3,
   "printed_calls": 3,
   "rhwp": 5,
+  "tick": 0,
   "own": 11,
   "seconds": 45.749,
+  "model_calls": 11,
+  "cost_shown": null,
   "tokens_in": 225706,
   "tokens_out": 12289,
-  "stop": "stop"
+  "stop": "stop",
+  "compactions": 0
  },
  {
   "model": "claude-haiku-5-5",
@@ -9672,11 +10736,15 @@
   "printed": 0,
   "printed_calls": 0,
   "rhwp": 5,
+  "tick": 0,
   "own": 6,
   "seconds": 39.256,
+  "model_calls": 9,
+  "cost_shown": null,
   "tokens_in": 185192,
   "tokens_out": 10316,
-  "stop": "stop"
+  "stop": "stop",
+  "compactions": 0
  },
  {
   "model": "claude-haiku-5-5",
@@ -9714,11 +10782,15 @@
   "printed": 3,
   "printed_calls": 3,
   "rhwp": 5,
+  "tick": 0,
   "own": 8,
   "seconds": 54.781,
+  "model_calls": 13,
+  "cost_shown": null,
   "tokens_in": 337153,
   "tokens_out": 13700,
-  "stop": "stop"
+  "stop": "stop",
+  "compactions": 0
  },
  {
   "model": "claude-haiku-5-5",
@@ -9741,11 +10813,15 @@
   "printed": 0,
   "printed_calls": 0,
   "rhwp": 2,
+  "tick": 0,
   "own": 5,
   "seconds": 40.205,
+  "model_calls": 10,
+  "cost_shown": null,
   "tokens_in": 184179,
   "tokens_out": 9936,
-  "stop": "stop"
+  "stop": "stop",
+  "compactions": 0
  },
  {
   "model": "claude-haiku-5-5",
@@ -9773,11 +10849,15 @@
   "printed": 1,
   "printed_calls": 1,
   "rhwp": 2,
+  "tick": 0,
   "own": 4,
   "seconds": 42.939,
+  "model_calls": 13,
+  "cost_shown": null,
   "tokens_in": 254723,
   "tokens_out": 11100,
-  "stop": "stop"
+  "stop": "stop",
+  "compactions": 0
  },
  {
   "model": "claude-haiku-5-5",
@@ -9799,12 +10879,16 @@
   "wrong": 1,
   "printed": 0,
   "printed_calls": 0,
-  "rhwp": 8,
+  "rhwp": 1,
+  "tick": 7,
   "own": 2,
   "seconds": 29.258,
+  "model_calls": 10,
+  "cost_shown": null,
   "tokens_in": 152204,
   "tokens_out": 6724,
-  "stop": "stop"
+  "stop": "stop",
+  "compactions": 0
  },
  {
   "model": "claude-haiku-5-5",
@@ -9820,12 +10904,16 @@
   "wrong": 0,
   "printed": 0,
   "printed_calls": 0,
-  "rhwp": 8,
+  "rhwp": 2,
+  "tick": 6,
   "own": 2,
   "seconds": 26.587,
+  "model_calls": 8,
+  "cost_shown": null,
   "tokens_in": 106742,
   "tokens_out": 6613,
-  "stop": "stop"
+  "stop": "stop",
+  "compactions": 0
  },
  {
   "model": "claude-haiku-5-5",
@@ -9847,12 +10935,16 @@
   "wrong": 1,
   "printed": 0,
   "printed_calls": 0,
-  "rhwp": 8,
+  "rhwp": 1,
+  "tick": 7,
   "own": 2,
   "seconds": 33.846,
+  "model_calls": 14,
+  "cost_shown": null,
   "tokens_in": 254117,
   "tokens_out": 8089,
-  "stop": "stop"
+  "stop": "stop",
+  "compactions": 0
  },
  {
   "model": "claude-haiku-5-5",
@@ -9874,12 +10966,16 @@
   "wrong": 1,
   "printed": 0,
   "printed_calls": 0,
-  "rhwp": 9,
+  "rhwp": 2,
+  "tick": 7,
   "own": 1,
   "seconds": 30.847,
+  "model_calls": 11,
+  "cost_shown": null,
   "tokens_in": 170877,
   "tokens_out": 6879,
-  "stop": "stop"
+  "stop": "stop",
+  "compactions": 0
  },
  {
   "model": "claude-haiku-5-5",
@@ -9895,11 +10991,15 @@
   "wrong": 0,
   "printed": 0,
   "printed_calls": 0,
-  "rhwp": 3,
+  "rhwp": 2,
+  "tick": 1,
   "own": 4,
   "seconds": 27.614,
+  "model_calls": 9,
+  "cost_shown": null,
   "tokens_in": 120516,
   "tokens_out": 6081,
-  "stop": "stop"
+  "stop": "stop",
+  "compactions": 0
  }
 ]

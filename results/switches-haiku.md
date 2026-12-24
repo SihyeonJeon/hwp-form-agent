@@ -4,19 +4,19 @@ Runs: runs/d4,runs/d5,runs/d6. A run without a file counts as zero right cells. 
 
 ## claude-haiku-5-5
 
-| Version | Runs | Right cells | Share | Against v0 | Chance of that gap by shuffling | Share in runs with a file | Right cells per round, lowest to highest | Fully right runs | of these, seoul-park / with its timetable filled | Wrong cells in the files | of these, labels and instructions | Calls that wrote over one | No file | Refused by rhwp | Refused by the agent's checks | Median seconds | Median tokens in | Median tokens out |
-|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| v0 | 25 | 318 of 410 | 77.6% |  |  | 82.8% | 43 to 71 | 2 | 0 / 0 | 70 | 40 | 43 | 1 | 113 | 0 | 30 | 161201 | 6742 |
-| f1 | 25 | 352 of 410 | 85.9% | +34 | 0.404 | 91.7% | 49 to 77 | 7 | 1 / 0 | 34 | 0 | 2 | 1 | 110 | 24 | 32 | 192215 | 7011 |
-| f2 | 25 | 315 of 410 | 76.8% | -3 | 0.942 | 87.5% | 37 to 73 | 3 | 0 / 0 | 59 | 33 | 47 | 3 | 96 | 0 | 26 | 106828 | 5784 |
-| f3 | 25 | 356 of 410 | 86.8% | +38 | 0.048 | 86.8% | 69 to 73 | 4 | 3 / 0 | 62 | 35 | 37 | 0 | 93 | 0 | 29 | 184173 | 6945 |
-| f4 | 25 | 341 of 410 | 83.2% | +23 | 0.590 | 85.7% | 63 to 71 | 0 | 0 / 0 | 58 | 28 | 33 | 1 | 115 | 0 | 30 | 185283 | 7576 |
-| f4b | 25 | 352 of 410 | 85.9% | +34 | 0.274 | 88.4% | 62 to 75 | 6 | 2 / 0 | 50 | 35 | 40 | 1 | 111 | 2 | 30 | 153108 | 6773 |
-| f5 | 25 | 335 of 410 | 81.7% | +17 | 0.742 | 84.2% | 60 to 71 | 2 | 0 / 0 | 64 | 28 | 35 | 1 | 106 | 0 | 31 | 167106 | 7154 |
-| f7 | 25 | 337 of 410 | 82.2% | +19 | 0.695 | 84.7% | 58 to 72 | 1 | 1 / 0 | 66 | 34 | 39 | 1 | 101 | 8 | 28 | 154204 | 6230 |
-| all | 25 | 399 of 410 | 97.3% | +81 | under 0.001 | 97.3% | 79 to 81 | 12 | 0 / 0 | 29 | 8 | 8 | 0 | 89 | 43 | 30 | 178907 | 6643 |
-| all2 | 25 | 398 of 410 | 97.1% | +80 | under 0.001 | 97.1% | 78 to 81 | 13 | 1 / 0 | 28 | 3 | 3 | 0 | 100 | 49 | 28 | 141841 | 6502 |
-| all3 | 25 | 396 of 410 | 96.6% | +78 | under 0.001 | 96.6% | 75 to 81 | 13 | 1 / 0 | 25 | 7 | 7 | 0 | 114 | 61 | 30 | 166685 | 6879 |
+| Version | Runs | Right cells | Share | Against v0 | Chance of that gap by shuffling | Share in runs with a file | Right cells per round, lowest to highest | Fully right runs | of these, seoul-park / with its timetable filled | Wrong cells in the files | of these, labels and instructions | Calls that wrote over one | No file | Errors from rhwp's own tools | Errors from the agent's tick tool | Refused by the agent's checks | Median seconds | Median tokens in | Median tokens out |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| v0 | 25 | 318 of 410 | 77.6% |  |  | 82.8% | 43 to 71 | 2 | 0 / 0 | 70 | 40 | 43 | 1 | 113 | 0 | 0 | 30 | 161201 | 6742 |
+| f1 | 25 | 352 of 410 | 85.9% | +34 | 0.404 | 91.7% | 49 to 77 | 7 | 1 / 0 | 34 | 0 | 2 | 1 | 110 | 0 | 24 | 32 | 192215 | 7011 |
+| f2 | 25 | 315 of 410 | 76.8% | -3 | 0.942 | 87.5% | 37 to 73 | 3 | 0 / 0 | 59 | 33 | 47 | 3 | 96 | 0 | 0 | 26 | 106828 | 5784 |
+| f3 | 25 | 356 of 410 | 86.8% | +38 | 0.048 | 86.8% | 69 to 73 | 4 | 3 / 0 | 62 | 35 | 37 | 0 | 93 | 0 | 0 | 29 | 184173 | 6945 |
+| f4 | 25 | 341 of 410 | 83.2% | +23 | 0.590 | 85.7% | 63 to 71 | 0 | 0 / 0 | 58 | 28 | 33 | 1 | 115 | 0 | 0 | 30 | 185283 | 7576 |
+| f4b | 25 | 352 of 410 | 85.9% | +34 | 0.274 | 88.4% | 62 to 75 | 6 | 2 / 0 | 50 | 35 | 40 | 1 | 97 | 14 | 2 | 30 | 153108 | 6773 |
+| f5 | 25 | 335 of 410 | 81.7% | +17 | 0.742 | 84.2% | 60 to 71 | 2 | 0 / 0 | 64 | 28 | 35 | 1 | 106 | 0 | 0 | 31 | 167106 | 7154 |
+| f7 | 25 | 337 of 410 | 82.2% | +19 | 0.695 | 84.7% | 58 to 72 | 1 | 1 / 0 | 66 | 34 | 39 | 1 | 101 | 0 | 8 | 28 | 154204 | 6230 |
+| all | 25 | 399 of 410 | 97.3% | +81 | under 0.001 | 97.3% | 79 to 81 | 12 | 0 / 0 | 29 | 8 | 8 | 0 | 79 | 10 | 43 | 30 | 178907 | 6643 |
+| all2 | 25 | 398 of 410 | 97.1% | +80 | under 0.001 | 97.1% | 78 to 81 | 13 | 1 / 0 | 28 | 3 | 3 | 0 | 79 | 21 | 49 | 28 | 141841 | 6502 |
+| all3 | 25 | 396 of 410 | 96.6% | +78 | under 0.001 | 96.6% | 75 to 81 | 13 | 1 / 0 | 25 | 7 | 7 | 0 | 77 | 37 | 61 | 30 | 166685 | 6879 |
 
 Right cells by form:
 

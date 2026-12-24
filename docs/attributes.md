@@ -24,6 +24,8 @@
 | `form.write.overflow`, `form.write.changed_pages` | key-free | rhwp's own notes on the call |
 | `form.write.pages`, `form.write.pages_added`, `form.write.pages_over_blank` | key-free | page count after the call, and against the call before and the blank form |
 | `form.replace.count` | key-free | rhwp's count of replacements |
+| `form.write.times` | key-free | how many times this cell has been written in this run, this write included |
+| `form.guard.overruled`, `form.guard.cell` | key-free | with switch O: the agent's guard had refused this cell, the model read that and wrote to it again |
 | `form.write.verdict` | key-based | `right`, `partial`, or what is wrong: `label_overwritten`, `wrong_content`, `hint_left` and others |
 | `form.write.role`, `form.write.field`, `form.write.limit`, `form.write.replaced_kind` | key-based | what the key says the cell is, which answer belongs there, its limit, what kind of text was replaced |
 
@@ -35,6 +37,8 @@
 |---|---|---|
 | `form.call.outcome`, `form.call.refusal` | key-free | `ok` or `refused`, and the reason |
 | `form.call.refused_by` | key-free | `rhwp`, or `agent_check` when one of the agent's switches refused the call |
+| `form.guard.refused`, `form.guard.cell`, `form.guard.refusals_on_cell` | key-free | the agent's guard for printed cells refused the write; the cell it was aimed at; how many times that cell has been refused in this run |
+| `form.sofar.calls`, `form.sofar.guard_refusals`, `form.sofar.guard_refusals_one_cell`, `form.sofar.writes_one_cell` | key-free | the run's totals up to this call. A killed run can end without an `invoke_agent` span. Its last tool span then still has these |
 | `form.call.repeat` | key-free | how many times in a row the same call was made |
 
 ## On every run (`invoke_agent` spans)
@@ -42,6 +46,9 @@
 | Attribute | Kind | Meaning |
 |---|---|---|
 | `form.check.alert`, `form.check.alert_reason` | key-free | `yes` when a write went over a label or instruction, no file was saved, the file equals the blank form, or the run ended on the output limit or the time limit. The time limit was added after the `all` runs. The Sentry monitor (`sentry/monitor.json`) watches this |
+| `form.check.look`, `form.check.look_reason` | key-free | `yes` when the run needs a look by the rule below, and why: `no_file`, `output_limit`, `time_limit`, `hint_left`, `sign_empty`, `text_missing` |
+| `form.check.text_missing` | key-free | cells whose last text, as the agent sent it, is nowhere in the saved file |
+| `form.guard.refusals`, `form.guard.refusals_one_cell`, `form.guard.overruled_writes`, `form.writes.one_cell` | key-free | writes the guard refused; the most refusals on one cell; writes let through after a refusal; the most accepted writes to one cell |
 | `form.check.printed_over_writes`, `form.check.flagged_writes` | key-free | writes over printed cells; writes with any check fired |
 | `form.check.no_file`, `form.check.same_as_blank`, `form.check.output_limit`, `form.check.time_limit` | key-free | the other four parts of the alert |
 | `form.check.printed_cells`, `form.check.hints_left`, `form.check.signs_empty` | key-free | in the saved file: printed cells changed, hints still there, signature lines without a name |
@@ -57,3 +64,12 @@
 | `form.mirror_differs`, `form.score_ms` | run label | health of the tracing itself |
 
 `bench/checks.mjs` compares the key-free checks with the key. Nothing in `agent/` reads a key.
+
+**The rule behind `form.check.look`.** The first alert watches for writes over printed cells. With the guard on, those are refused, so the
+alert has nothing left to see, and a write the guard refuses wrongly never shows. The second rule doesn't ask what the guard thought. A run
+needs a look when it saved no file or hit a limit, when the saved file still holds a printed request, a blank to fill or an unsigned
+signature line, or when the last text the agent sent to a cell is nowhere in the file. The code is `tracing/look.mjs`. The figures on the
+160 runs it was written from are in `results/look.md` and are fitted.
+
+**A run that is killed.** At the time limit `timeout` signals pi and then its process group, so pi can get the signal twice. On a second
+signal pi leaves at once, before the `invoke_agent` span is sent. The tool spans have gone out by then, so they carry the totals.

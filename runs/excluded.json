@@ -400,7 +400,7 @@
       "runs": [
         "all3 moleg-law r5 (first attempt)"
       ],
-      "reason": "the run ended and all its spans arrived (trace 97ea486a335f48b7bdb036349c763062), but the provider stopped the sandbox before its files were copied, so there is nothing to score again. The counted run of the same name was made on a new sandbox (trace 181d305d799247e49167e18c58af8d29)"
+      "reason": "the run ended and all its spans arrived (trace 97ea486a335f48b7bdb036349c763062), but the provider stopped the sandbox before its files were copied, so there is nothing to score again. The counted run of the same name was made on a new sandbox (trace 181d305d799247e49167e18c58af8d29). Reason corrected on 2026-12-24"
     },
     {
       "batch": "e3",

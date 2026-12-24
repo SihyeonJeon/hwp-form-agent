@@ -1342,5 +1342,549 @@
   "value": 1,
   "command": "jq '[.[] | select(.version==\"all3\") | select(.saved|not)] | length' results/switches-qwen4.json",
   "file_made_by": "node bench/compare.mjs, runs named in results/switches-qwen4.md"
+ },
+ {
+  "name": "Sets A and B, both models, both versions: accepted wrong writes",
+  "value": 267,
+  "command": "jq -s '[.[].calls[] | select(.verdict | IN(\"right\",\"partial\",\"no_cell_changed\",\"not_scored\") | not)] | length' results/held-out-b-qwen4-checks-v0.json results/held-out-a-qwen4-checks-v0.json results/held-out-b-haiku-checks-v0.json results/held-out-a-haiku-checks-v0.json results/held-out-b-qwen4-checks-all3.json results/held-out-a-qwen4-checks-all3.json results/held-out-b-haiku-checks-all3.json results/held-out-a-haiku-checks-all3.json",
+  "file_made_by": "node bench/checks.mjs, one file per set, model and version"
+ },
+ {
+  "name": "Sets A and B, both models, both versions: accepted wrong writes whose span has status ok",
+  "value": 267,
+  "command": "jq -s '[.[].calls[] | select((.error|not) and (.verdict | IN(\"right\",\"refused\",\"partial\",\"no_cell_changed\",\"not_scored\") | not))] | length' results/held-out-b-qwen4-signals-v0.json results/held-out-a-qwen4-signals-v0.json results/held-out-b-haiku-signals-v0.json results/held-out-a-haiku-signals-v0.json results/held-out-b-qwen4-signals-all3.json results/held-out-a-qwen4-signals-all3.json results/held-out-b-haiku-signals-all3.json results/held-out-a-haiku-signals-all3.json",
+  "file_made_by": "node bench/signals.mjs, one file per set, model and version"
+ },
+ {
+  "name": "Set B, all3, both models: refused writes to a cell the key calls an answer",
+  "value": 100,
+  "command": "jq -s '[.[][] | select(.key_role==\"answer\")] | length' results/held-out-b-qwen4-refusals.json results/held-out-b-haiku-refusals.json",
+  "file_made_by": "node bench/refusals.mjs, one file per model"
+ },
+ {
+  "name": "Set B, all3, both models: of these, refusals that name a cell for the answer",
+  "value": 58,
+  "command": "jq -s '[.[][] | select(.key_role==\"answer\") | select(.sent_to)] | length' results/held-out-b-qwen4-refusals.json results/held-out-b-haiku-refusals.json",
+  "file_made_by": "node bench/refusals.mjs, one file per model"
+ },
+ {
+  "name": "Set B, all3, both models: of these, the named cell is another cell than the right one",
+  "value": 58,
+  "command": "jq -s '[.[][] | select(.key_role==\"answer\") | select(.sent_to and .sent_to_is_the_answer==false)] | length' results/held-out-b-qwen4-refusals.json results/held-out-b-haiku-refusals.json",
+  "file_made_by": "node bench/refusals.mjs, one file per model"
+ },
+ {
+  "name": "Set B, all3, both models: refusals of an answer cell by cell, and where each sends the agent",
+  "value": [
+   {
+    "cell": "0,3,1",
+    "sent_to": "1,0,1",
+    "refusals": 21
+   },
+   {
+    "cell": "1,7,1",
+    "sent_to": "2,1,1",
+    "refusals": 37
+   },
+   {
+    "cell": "3,1,0",
+    "sent_to": null,
+    "refusals": 42
+   }
+  ],
+  "command": "jq -s '[.[][] | select(.key_role==\"answer\")] | group_by(.cell) | map({cell: .[0].cell, sent_to: .[0].sent_to, refusals: length})' results/held-out-b-qwen4-refusals.json results/held-out-b-haiku-refusals.json",
+  "file_made_by": "node bench/refusals.mjs, one file per model"
+ },
+ {
+  "name": "Set B, Qwen4, all3 against v0, required cells right: chance of a gap this large (two-sided)",
+  "value": 0.7123,
+  "command": "jq '.chance.right' results/held-out-b-qwen4.json",
+  "file_made_by": "node bench/heldout.mjs --runs runs/hqb --sentry sentry/exports/hqb.json --out results/held-out-b-qwen4"
+ },
+ {
+  "name": "Set B, Qwen4, all3 against v0, fully right runs: chance of a gap this large (two-sided)",
+  "value": 0.058,
+  "command": "jq '.chance.full' results/held-out-b-qwen4.json",
+  "file_made_by": "node bench/heldout.mjs --runs runs/hqb --sentry sentry/exports/hqb.json --out results/held-out-b-qwen4"
+ },
+ {
+  "name": "Set B, Qwen4, all3 against v0, printed labels and instructions changed: chance of a gap this large (two-sided)",
+  "value": 0.0246,
+  "command": "jq '.chance.printed' results/held-out-b-qwen4.json",
+  "file_made_by": "node bench/heldout.mjs --runs runs/hqb --sentry sentry/exports/hqb.json --out results/held-out-b-qwen4"
+ },
+ {
+  "name": "Set B, Qwen4, all3 against v0, wrong cells written: chance of a gap this large (two-sided)",
+  "value": 0.2035,
+  "command": "jq '.chance.wrong_written' results/held-out-b-qwen4.json",
+  "file_made_by": "node bench/heldout.mjs --runs runs/hqb --sentry sentry/exports/hqb.json --out results/held-out-b-qwen4"
+ },
+ {
+  "name": "Set B, Qwen4, all3 against v0, runs without a file: chance of a gap this large (two-sided)",
+  "value": 1,
+  "command": "jq '.chance.no_file' results/held-out-b-qwen4.json",
+  "file_made_by": "node bench/heldout.mjs --runs runs/hqb --sentry sentry/exports/hqb.json --out results/held-out-b-qwen4"
+ },
+ {
+  "name": "Set A, Qwen4, all3 against v0, required cells right: chance of a gap this large (two-sided)",
+  "value": 0.755,
+  "command": "jq '.chance.right' results/held-out-a-qwen4.json",
+  "file_made_by": "node bench/heldout.mjs --runs runs/hqa --sentry sentry/exports/hqa.json --out results/held-out-a-qwen4"
+ },
+ {
+  "name": "Set A, Qwen4, all3 against v0, fully right runs: chance of a gap this large (two-sided)",
+  "value": 1,
+  "command": "jq '.chance.full' results/held-out-a-qwen4.json",
+  "file_made_by": "node bench/heldout.mjs --runs runs/hqa --sentry sentry/exports/hqa.json --out results/held-out-a-qwen4"
+ },
+ {
+  "name": "Set A, Qwen4, all3 against v0, printed labels and instructions changed: chance of a gap this large (two-sided)",
+  "value": 1,
+  "command": "jq '.chance.printed' results/held-out-a-qwen4.json",
+  "file_made_by": "node bench/heldout.mjs --runs runs/hqa --sentry sentry/exports/hqa.json --out results/held-out-a-qwen4"
+ },
+ {
+  "name": "Set A, Qwen4, all3 against v0, wrong cells written: chance of a gap this large (two-sided)",
+  "value": 1,
+  "command": "jq '.chance.wrong_written' results/held-out-a-qwen4.json",
+  "file_made_by": "node bench/heldout.mjs --runs runs/hqa --sentry sentry/exports/hqa.json --out results/held-out-a-qwen4"
+ },
+ {
+  "name": "Set A, Qwen4, all3 against v0, runs without a file: chance of a gap this large (two-sided)",
+  "value": 1,
+  "command": "jq '.chance.no_file' results/held-out-a-qwen4.json",
+  "file_made_by": "node bench/heldout.mjs --runs runs/hqa --sentry sentry/exports/hqa.json --out results/held-out-a-qwen4"
+ },
+ {
+  "name": "Set B, Haiku, all3 against v0, required cells right: chance of a gap this large (two-sided)",
+  "value": 0.6717,
+  "command": "jq '.chance.right' results/held-out-b-haiku.json",
+  "file_made_by": "node bench/heldout.mjs --runs runs/hhb --sentry sentry/exports/hhb.json --out results/held-out-b-haiku"
+ },
+ {
+  "name": "Set B, Haiku, all3 against v0, fully right runs: chance of a gap this large (two-sided)",
+  "value": 0.0368,
+  "command": "jq '.chance.full' results/held-out-b-haiku.json",
+  "file_made_by": "node bench/heldout.mjs --runs runs/hhb --sentry sentry/exports/hhb.json --out results/held-out-b-haiku"
+ },
+ {
+  "name": "Set B, Haiku, all3 against v0, printed labels and instructions changed: chance of a gap this large (two-sided)",
+  "value": 1,
+  "command": "jq '.chance.printed' results/held-out-b-haiku.json",
+  "file_made_by": "node bench/heldout.mjs --runs runs/hhb --sentry sentry/exports/hhb.json --out results/held-out-b-haiku"
+ },
+ {
+  "name": "Set B, Haiku, all3 against v0, wrong cells written: chance of a gap this large (two-sided)",
+  "value": 0.5024,
+  "command": "jq '.chance.wrong_written' results/held-out-b-haiku.json",
+  "file_made_by": "node bench/heldout.mjs --runs runs/hhb --sentry sentry/exports/hhb.json --out results/held-out-b-haiku"
+ },
+ {
+  "name": "Set B, Haiku, all3 against v0, runs without a file: chance of a gap this large (two-sided)",
+  "value": 1,
+  "command": "jq '.chance.no_file' results/held-out-b-haiku.json",
+  "file_made_by": "node bench/heldout.mjs --runs runs/hhb --sentry sentry/exports/hhb.json --out results/held-out-b-haiku"
+ },
+ {
+  "name": "Set A, Haiku, all3 against v0, required cells right: chance of a gap this large (two-sided)",
+  "value": 0.2788,
+  "command": "jq '.chance.right' results/held-out-a-haiku.json",
+  "file_made_by": "node bench/heldout.mjs --runs runs/hha --sentry sentry/exports/hha.json --out results/held-out-a-haiku"
+ },
+ {
+  "name": "Set A, Haiku, all3 against v0, fully right runs: chance of a gap this large (two-sided)",
+  "value": 0.0567,
+  "command": "jq '.chance.full' results/held-out-a-haiku.json",
+  "file_made_by": "node bench/heldout.mjs --runs runs/hha --sentry sentry/exports/hha.json --out results/held-out-a-haiku"
+ },
+ {
+  "name": "Set A, Haiku, all3 against v0, printed labels and instructions changed: chance of a gap this large (two-sided)",
+  "value": 1,
+  "command": "jq '.chance.printed' results/held-out-a-haiku.json",
+  "file_made_by": "node bench/heldout.mjs --runs runs/hha --sentry sentry/exports/hha.json --out results/held-out-a-haiku"
+ },
+ {
+  "name": "Set A, Haiku, all3 against v0, wrong cells written: chance of a gap this large (two-sided)",
+  "value": 0.3126,
+  "command": "jq '.chance.wrong_written' results/held-out-a-haiku.json",
+  "file_made_by": "node bench/heldout.mjs --runs runs/hha --sentry sentry/exports/hha.json --out results/held-out-a-haiku"
+ },
+ {
+  "name": "Set A, Haiku, all3 against v0, runs without a file: chance of a gap this large (two-sided)",
+  "value": 1,
+  "command": "jq '.chance.no_file' results/held-out-a-haiku.json",
+  "file_made_by": "node bench/heldout.mjs --runs runs/hha --sentry sentry/exports/hha.json --out results/held-out-a-haiku"
+ },
+ {
+  "name": "Sets A and B, both models, v0, second alert rule (fitted on these runs): wrong runs marked",
+  "value": 44,
+  "command": "jq '[.[] | select(.version==\"v0\" and .wrong and (.look|length>0))] | length' results/look.json",
+  "file_made_by": "node bench/look.mjs --runs runs/hqb,runs/hqa,runs/hhb,runs/hha --fitted --out results/look"
+ },
+ {
+  "name": "Sets A and B, both models, v0, second alert rule (fitted on these runs): wrong runs missed",
+  "value": 4,
+  "command": "jq '[.[] | select(.version==\"v0\" and .wrong and ((.look|length>0)|not))] | length' results/look.json",
+  "file_made_by": "node bench/look.mjs --runs runs/hqb,runs/hqa,runs/hhb,runs/hha --fitted --out results/look"
+ },
+ {
+  "name": "Sets A and B, both models, v0, second alert rule (fitted on these runs): right runs marked",
+  "value": 10,
+  "command": "jq '[.[] | select(.version==\"v0\" and (.wrong|not) and (.look|length>0))] | length' results/look.json",
+  "file_made_by": "node bench/look.mjs --runs runs/hqb,runs/hqa,runs/hhb,runs/hha --fitted --out results/look"
+ },
+ {
+  "name": "Sets A and B, both models, v0, first alert rule: wrong runs marked",
+  "value": 13,
+  "command": "jq '[.[] | select(.version==\"v0\" and .wrong and (.first))] | length' results/look.json",
+  "file_made_by": "node bench/look.mjs --runs runs/hqb,runs/hqa,runs/hhb,runs/hha --fitted --out results/look"
+ },
+ {
+  "name": "Sets A and B, both models, v0, first alert rule: wrong runs missed",
+  "value": 35,
+  "command": "jq '[.[] | select(.version==\"v0\" and .wrong and ((.first)|not))] | length' results/look.json",
+  "file_made_by": "node bench/look.mjs --runs runs/hqb,runs/hqa,runs/hhb,runs/hha --fitted --out results/look"
+ },
+ {
+  "name": "Sets A and B, both models, v0, first alert rule: right runs marked",
+  "value": 4,
+  "command": "jq '[.[] | select(.version==\"v0\" and (.wrong|not) and (.first))] | length' results/look.json",
+  "file_made_by": "node bench/look.mjs --runs runs/hqb,runs/hqa,runs/hhb,runs/hha --fitted --out results/look"
+ },
+ {
+  "name": "Sets A and B, both models, all3, second alert rule (fitted on these runs): wrong runs marked",
+  "value": 42,
+  "command": "jq '[.[] | select(.version==\"all3\" and .wrong and (.look|length>0))] | length' results/look.json",
+  "file_made_by": "node bench/look.mjs --runs runs/hqb,runs/hqa,runs/hhb,runs/hha --fitted --out results/look"
+ },
+ {
+  "name": "Sets A and B, both models, all3, second alert rule (fitted on these runs): wrong runs missed",
+  "value": 10,
+  "command": "jq '[.[] | select(.version==\"all3\" and .wrong and ((.look|length>0)|not))] | length' results/look.json",
+  "file_made_by": "node bench/look.mjs --runs runs/hqb,runs/hqa,runs/hhb,runs/hha --fitted --out results/look"
+ },
+ {
+  "name": "Sets A and B, both models, all3, second alert rule (fitted on these runs): right runs marked",
+  "value": 4,
+  "command": "jq '[.[] | select(.version==\"all3\" and (.wrong|not) and (.look|length>0))] | length' results/look.json",
+  "file_made_by": "node bench/look.mjs --runs runs/hqb,runs/hqa,runs/hhb,runs/hha --fitted --out results/look"
+ },
+ {
+  "name": "Sets A and B, both models, all3, first alert rule: wrong runs marked",
+  "value": 2,
+  "command": "jq '[.[] | select(.version==\"all3\" and .wrong and (.first))] | length' results/look.json",
+  "file_made_by": "node bench/look.mjs --runs runs/hqb,runs/hqa,runs/hhb,runs/hha --fitted --out results/look"
+ },
+ {
+  "name": "Sets A and B, both models, all3, first alert rule: wrong runs missed",
+  "value": 50,
+  "command": "jq '[.[] | select(.version==\"all3\" and .wrong and ((.first)|not))] | length' results/look.json",
+  "file_made_by": "node bench/look.mjs --runs runs/hqb,runs/hqa,runs/hhb,runs/hha --fitted --out results/look"
+ },
+ {
+  "name": "Sets A and B, both models, all3, first alert rule: right runs marked",
+  "value": 0,
+  "command": "jq '[.[] | select(.version==\"all3\" and (.wrong|not) and (.first))] | length' results/look.json",
+  "file_made_by": "node bench/look.mjs --runs runs/hqb,runs/hqa,runs/hhb,runs/hha --fitted --out results/look"
+ },
+ {
+  "name": "Development forms, Haiku, v0: median seconds of a run",
+  "value": 30,
+  "command": "jq '[.[] | select(.version==\"v0\") | .seconds] | sort | (length/2|floor) as $m | if length%2==1 then .[$m] else (.[$m-1]+.[$m])/2 end | .*1 | round | ./1' results/switches-haiku.json",
+  "file_made_by": "node bench/compare.mjs --runs runs/d4,runs/d5,runs/d6 --sentry sentry/exports/d4-v0.json --out results/switches-haiku"
+ },
+ {
+  "name": "Development forms, Haiku, v0: median model calls of a run",
+  "value": 9,
+  "command": "jq '[.[] | select(.version==\"v0\") | .model_calls] | sort | (length/2|floor) as $m | if length%2==1 then .[$m] else (.[$m-1]+.[$m])/2 end | .*1 | round | ./1' results/switches-haiku.json",
+  "file_made_by": "node bench/compare.mjs --runs runs/d4,runs/d5,runs/d6 --sentry sentry/exports/d4-v0.json --out results/switches-haiku"
+ },
+ {
+  "name": "Development forms, Haiku, v0: median tokens in of a run",
+  "value": 161201,
+  "command": "jq '[.[] | select(.version==\"v0\") | .tokens_in] | sort | (length/2|floor) as $m | if length%2==1 then .[$m] else (.[$m-1]+.[$m])/2 end | .*1 | round | ./1' results/switches-haiku.json",
+  "file_made_by": "node bench/compare.mjs --runs runs/d4,runs/d5,runs/d6 --sentry sentry/exports/d4-v0.json --out results/switches-haiku"
+ },
+ {
+  "name": "Development forms, Haiku, v0: median tokens out of a run",
+  "value": 6742,
+  "command": "jq '[.[] | select(.version==\"v0\") | .tokens_out] | sort | (length/2|floor) as $m | if length%2==1 then .[$m] else (.[$m-1]+.[$m])/2 end | .*1 | round | ./1' results/switches-haiku.json",
+  "file_made_by": "node bench/compare.mjs --runs runs/d4,runs/d5,runs/d6 --sentry sentry/exports/d4-v0.json --out results/switches-haiku"
+ },
+ {
+  "name": "Development forms, Haiku, v0: median cost shown by Sentry, US$ of a run",
+  "value": 0.00797,
+  "command": "jq '[.[] | select(.version==\"v0\") | .cost_shown] | sort | (length/2|floor) as $m | if length%2==1 then .[$m] else (.[$m-1]+.[$m])/2 end | .*100000 | round | ./100000' results/switches-haiku.json",
+  "file_made_by": "node bench/compare.mjs --runs runs/d4,runs/d5,runs/d6 --sentry sentry/exports/d4-v0.json --out results/switches-haiku"
+ },
+ {
+  "name": "Development forms, Qwen4, v0: median seconds of a run",
+  "value": 384,
+  "command": "jq '[.[] | select(.version==\"v0\") | .seconds] | sort | (length/2|floor) as $m | if length%2==1 then .[$m] else (.[$m-1]+.[$m])/2 end | .*1 | round | ./1' results/switches-qwen4.json",
+  "file_made_by": "node bench/compare.mjs --runs runs/b3,runs/e1,runs/e3 --sentry sentry/exports/b3.json --out results/switches-qwen4"
+ },
+ {
+  "name": "Development forms, Qwen4, v0: median model calls of a run",
+  "value": 18,
+  "command": "jq '[.[] | select(.version==\"v0\") | .model_calls] | sort | (length/2|floor) as $m | if length%2==1 then .[$m] else (.[$m-1]+.[$m])/2 end | .*1 | round | ./1' results/switches-qwen4.json",
+  "file_made_by": "node bench/compare.mjs --runs runs/b3,runs/e1,runs/e3 --sentry sentry/exports/b3.json --out results/switches-qwen4"
+ },
+ {
+  "name": "Development forms, Qwen4, v0: median tokens in of a run",
+  "value": 191122,
+  "command": "jq '[.[] | select(.version==\"v0\") | .tokens_in] | sort | (length/2|floor) as $m | if length%2==1 then .[$m] else (.[$m-1]+.[$m])/2 end | .*1 | round | ./1' results/switches-qwen4.json",
+  "file_made_by": "node bench/compare.mjs --runs runs/b3,runs/e1,runs/e3 --sentry sentry/exports/b3.json --out results/switches-qwen4"
+ },
+ {
+  "name": "Development forms, Qwen4, v0: median tokens out of a run",
+  "value": 3547,
+  "command": "jq '[.[] | select(.version==\"v0\") | .tokens_out] | sort | (length/2|floor) as $m | if length%2==1 then .[$m] else (.[$m-1]+.[$m])/2 end | .*1 | round | ./1' results/switches-qwen4.json",
+  "file_made_by": "node bench/compare.mjs --runs runs/b3,runs/e1,runs/e3 --sentry sentry/exports/b3.json --out results/switches-qwen4"
+ },
+ {
+  "name": "Development forms, Qwen4, v0: median cost shown by Sentry, US$ of a run",
+  "value": 0.0008,
+  "command": "jq '[.[] | select(.version==\"v0\") | .cost_shown] | sort | (length/2|floor) as $m | if length%2==1 then .[$m] else (.[$m-1]+.[$m])/2 end | .*100000 | round | ./100000' results/switches-qwen4.json",
+  "file_made_by": "node bench/compare.mjs --runs runs/b3,runs/e1,runs/e3 --sentry sentry/exports/b3.json --out results/switches-qwen4"
+ },
+ {
+  "name": "Trace b7271e4c94f64f81818c651ec9d01d3a, calls 44 to 99 (counted from 0): tokens in",
+  "value": 1014244,
+  "command": "jq '.stretch.tokens_in' results/loop-uiwang-sns.json",
+  "file_made_by": "node bench/stretch.mjs --run runs/hqb/hqb-all3-q4-uiwang-sns-r1 --from 44 --to 99 --out results/loop-uiwang-sns"
+ },
+ {
+  "name": "Trace b7271e4c94f64f81818c651ec9d01d3a, calls 44 to 99 (counted from 0): of these, read from the prompt cache",
+  "value": 1013110,
+  "command": "jq '.stretch.of_these_read_from_the_cache' results/loop-uiwang-sns.json",
+  "file_made_by": "node bench/stretch.mjs --run runs/hqb/hqb-all3-q4-uiwang-sns-r1 --from 44 --to 99 --out results/loop-uiwang-sns"
+ },
+ {
+  "name": "Trace b7271e4c94f64f81818c651ec9d01d3a, calls 44 to 99 (counted from 0): tokens out",
+  "value": 8232,
+  "command": "jq '.stretch.tokens_out' results/loop-uiwang-sns.json",
+  "file_made_by": "node bench/stretch.mjs --run runs/hqb/hqb-all3-q4-uiwang-sns-r1 --from 44 --to 99 --out results/loop-uiwang-sns"
+ },
+ {
+  "name": "Trace b7271e4c94f64f81818c651ec9d01d3a, calls 44 to 99 (counted from 0): how often each of the different calls was made",
+  "value": [
+   28,
+   28
+  ],
+  "command": "jq '[.different_calls[].times]' results/loop-uiwang-sns.json",
+  "file_made_by": "node bench/stretch.mjs --run runs/hqb/hqb-all3-q4-uiwang-sns-r1 --from 44 --to 99 --out results/loop-uiwang-sns"
+ },
+ {
+  "name": "Trace b7271e4c94f64f81818c651ec9d01d3a, whole run: tokens in",
+  "value": 1384643,
+  "command": "jq '.whole_run.tokens_in' results/loop-uiwang-sns.json",
+  "file_made_by": "node bench/stretch.mjs --run runs/hqb/hqb-all3-q4-uiwang-sns-r1 --from 44 --to 99 --out results/loop-uiwang-sns"
+ },
+ {
+  "name": "Trace b7271e4c94f64f81818c651ec9d01d3a, whole run: tokens out",
+  "value": 12703,
+  "command": "jq '.whole_run.tokens_out' results/loop-uiwang-sns.json",
+  "file_made_by": "node bench/stretch.mjs --run runs/hqb/hqb-all3-q4-uiwang-sns-r1 --from 44 --to 99 --out results/loop-uiwang-sns"
+ },
+ {
+  "name": "Set B, Qwen4, v0: cells outside the required answers written wrongly",
+  "value": 9,
+  "command": "jq '[.runs[] | select(.version==\"v0\") | .outside] | add' results/held-out-b-qwen4.json",
+  "file_made_by": "node bench/heldout.mjs --runs runs/hqb --sentry sentry/exports/hqb.json --out results/held-out-b-qwen4"
+ },
+ {
+  "name": "Set B, Qwen4, v0: errors from rhwp's own tools",
+  "value": 40,
+  "command": "jq '[.runs[] | select(.version==\"v0\") | .refused_rhwp] | add' results/held-out-b-qwen4.json",
+  "file_made_by": "node bench/heldout.mjs --runs runs/hqb --sentry sentry/exports/hqb.json --out results/held-out-b-qwen4"
+ },
+ {
+  "name": "Set B, Qwen4, v0: errors from the agent's tick tool",
+  "value": 0,
+  "command": "jq '[.runs[] | select(.version==\"v0\") | .refused_tick] | add' results/held-out-b-qwen4.json",
+  "file_made_by": "node bench/heldout.mjs --runs runs/hqb --sentry sentry/exports/hqb.json --out results/held-out-b-qwen4"
+ },
+ {
+  "name": "Set B, Qwen4, v0: refusals by the agent's checks",
+  "value": 0,
+  "command": "jq '[.runs[] | select(.version==\"v0\") | .refused_own] | add' results/held-out-b-qwen4.json",
+  "file_made_by": "node bench/heldout.mjs --runs runs/hqb --sentry sentry/exports/hqb.json --out results/held-out-b-qwen4"
+ },
+ {
+  "name": "Set B, Qwen4, all3: cells outside the required answers written wrongly",
+  "value": 36,
+  "command": "jq '[.runs[] | select(.version==\"all3\") | .outside] | add' results/held-out-b-qwen4.json",
+  "file_made_by": "node bench/heldout.mjs --runs runs/hqb --sentry sentry/exports/hqb.json --out results/held-out-b-qwen4"
+ },
+ {
+  "name": "Set B, Qwen4, all3: errors from rhwp's own tools",
+  "value": 35,
+  "command": "jq '[.runs[] | select(.version==\"all3\") | .refused_rhwp] | add' results/held-out-b-qwen4.json",
+  "file_made_by": "node bench/heldout.mjs --runs runs/hqb --sentry sentry/exports/hqb.json --out results/held-out-b-qwen4"
+ },
+ {
+  "name": "Set B, Qwen4, all3: errors from the agent's tick tool",
+  "value": 27,
+  "command": "jq '[.runs[] | select(.version==\"all3\") | .refused_tick] | add' results/held-out-b-qwen4.json",
+  "file_made_by": "node bench/heldout.mjs --runs runs/hqb --sentry sentry/exports/hqb.json --out results/held-out-b-qwen4"
+ },
+ {
+  "name": "Set B, Qwen4, all3: refusals by the agent's checks",
+  "value": 176,
+  "command": "jq '[.runs[] | select(.version==\"all3\") | .refused_own] | add' results/held-out-b-qwen4.json",
+  "file_made_by": "node bench/heldout.mjs --runs runs/hqb --sentry sentry/exports/hqb.json --out results/held-out-b-qwen4"
+ },
+ {
+  "name": "Set A, Qwen4, v0: cells outside the required answers written wrongly",
+  "value": 9,
+  "command": "jq '[.runs[] | select(.version==\"v0\") | .outside] | add' results/held-out-a-qwen4.json",
+  "file_made_by": "node bench/heldout.mjs --runs runs/hqa --sentry sentry/exports/hqa.json --out results/held-out-a-qwen4"
+ },
+ {
+  "name": "Set A, Qwen4, v0: errors from rhwp's own tools",
+  "value": 34,
+  "command": "jq '[.runs[] | select(.version==\"v0\") | .refused_rhwp] | add' results/held-out-a-qwen4.json",
+  "file_made_by": "node bench/heldout.mjs --runs runs/hqa --sentry sentry/exports/hqa.json --out results/held-out-a-qwen4"
+ },
+ {
+  "name": "Set A, Qwen4, v0: errors from the agent's tick tool",
+  "value": 0,
+  "command": "jq '[.runs[] | select(.version==\"v0\") | .refused_tick] | add' results/held-out-a-qwen4.json",
+  "file_made_by": "node bench/heldout.mjs --runs runs/hqa --sentry sentry/exports/hqa.json --out results/held-out-a-qwen4"
+ },
+ {
+  "name": "Set A, Qwen4, v0: refusals by the agent's checks",
+  "value": 0,
+  "command": "jq '[.runs[] | select(.version==\"v0\") | .refused_own] | add' results/held-out-a-qwen4.json",
+  "file_made_by": "node bench/heldout.mjs --runs runs/hqa --sentry sentry/exports/hqa.json --out results/held-out-a-qwen4"
+ },
+ {
+  "name": "Set A, Qwen4, all3: cells outside the required answers written wrongly",
+  "value": 6,
+  "command": "jq '[.runs[] | select(.version==\"all3\") | .outside] | add' results/held-out-a-qwen4.json",
+  "file_made_by": "node bench/heldout.mjs --runs runs/hqa --sentry sentry/exports/hqa.json --out results/held-out-a-qwen4"
+ },
+ {
+  "name": "Set A, Qwen4, all3: errors from rhwp's own tools",
+  "value": 29,
+  "command": "jq '[.runs[] | select(.version==\"all3\") | .refused_rhwp] | add' results/held-out-a-qwen4.json",
+  "file_made_by": "node bench/heldout.mjs --runs runs/hqa --sentry sentry/exports/hqa.json --out results/held-out-a-qwen4"
+ },
+ {
+  "name": "Set A, Qwen4, all3: errors from the agent's tick tool",
+  "value": 11,
+  "command": "jq '[.runs[] | select(.version==\"all3\") | .refused_tick] | add' results/held-out-a-qwen4.json",
+  "file_made_by": "node bench/heldout.mjs --runs runs/hqa --sentry sentry/exports/hqa.json --out results/held-out-a-qwen4"
+ },
+ {
+  "name": "Set A, Qwen4, all3: refusals by the agent's checks",
+  "value": 38,
+  "command": "jq '[.runs[] | select(.version==\"all3\") | .refused_own] | add' results/held-out-a-qwen4.json",
+  "file_made_by": "node bench/heldout.mjs --runs runs/hqa --sentry sentry/exports/hqa.json --out results/held-out-a-qwen4"
+ },
+ {
+  "name": "Set B, Haiku, v0: cells outside the required answers written wrongly",
+  "value": 20,
+  "command": "jq '[.runs[] | select(.version==\"v0\") | .outside] | add' results/held-out-b-haiku.json",
+  "file_made_by": "node bench/heldout.mjs --runs runs/hhb --sentry sentry/exports/hhb.json --out results/held-out-b-haiku"
+ },
+ {
+  "name": "Set B, Haiku, v0: errors from rhwp's own tools",
+  "value": 87,
+  "command": "jq '[.runs[] | select(.version==\"v0\") | .refused_rhwp] | add' results/held-out-b-haiku.json",
+  "file_made_by": "node bench/heldout.mjs --runs runs/hhb --sentry sentry/exports/hhb.json --out results/held-out-b-haiku"
+ },
+ {
+  "name": "Set B, Haiku, v0: errors from the agent's tick tool",
+  "value": 0,
+  "command": "jq '[.runs[] | select(.version==\"v0\") | .refused_tick] | add' results/held-out-b-haiku.json",
+  "file_made_by": "node bench/heldout.mjs --runs runs/hhb --sentry sentry/exports/hhb.json --out results/held-out-b-haiku"
+ },
+ {
+  "name": "Set B, Haiku, v0: refusals by the agent's checks",
+  "value": 0,
+  "command": "jq '[.runs[] | select(.version==\"v0\") | .refused_own] | add' results/held-out-b-haiku.json",
+  "file_made_by": "node bench/heldout.mjs --runs runs/hhb --sentry sentry/exports/hhb.json --out results/held-out-b-haiku"
+ },
+ {
+  "name": "Set B, Haiku, all3: cells outside the required answers written wrongly",
+  "value": 27,
+  "command": "jq '[.runs[] | select(.version==\"all3\") | .outside] | add' results/held-out-b-haiku.json",
+  "file_made_by": "node bench/heldout.mjs --runs runs/hhb --sentry sentry/exports/hhb.json --out results/held-out-b-haiku"
+ },
+ {
+  "name": "Set B, Haiku, all3: errors from rhwp's own tools",
+  "value": 49,
+  "command": "jq '[.runs[] | select(.version==\"all3\") | .refused_rhwp] | add' results/held-out-b-haiku.json",
+  "file_made_by": "node bench/heldout.mjs --runs runs/hhb --sentry sentry/exports/hhb.json --out results/held-out-b-haiku"
+ },
+ {
+  "name": "Set B, Haiku, all3: errors from the agent's tick tool",
+  "value": 35,
+  "command": "jq '[.runs[] | select(.version==\"all3\") | .refused_tick] | add' results/held-out-b-haiku.json",
+  "file_made_by": "node bench/heldout.mjs --runs runs/hhb --sentry sentry/exports/hhb.json --out results/held-out-b-haiku"
+ },
+ {
+  "name": "Set B, Haiku, all3: refusals by the agent's checks",
+  "value": 81,
+  "command": "jq '[.runs[] | select(.version==\"all3\") | .refused_own] | add' results/held-out-b-haiku.json",
+  "file_made_by": "node bench/heldout.mjs --runs runs/hhb --sentry sentry/exports/hhb.json --out results/held-out-b-haiku"
+ },
+ {
+  "name": "Set A, Haiku, v0: cells outside the required answers written wrongly",
+  "value": 5,
+  "command": "jq '[.runs[] | select(.version==\"v0\") | .outside] | add' results/held-out-a-haiku.json",
+  "file_made_by": "node bench/heldout.mjs --runs runs/hha --sentry sentry/exports/hha.json --out results/held-out-a-haiku"
+ },
+ {
+  "name": "Set A, Haiku, v0: errors from rhwp's own tools",
+  "value": 91,
+  "command": "jq '[.runs[] | select(.version==\"v0\") | .refused_rhwp] | add' results/held-out-a-haiku.json",
+  "file_made_by": "node bench/heldout.mjs --runs runs/hha --sentry sentry/exports/hha.json --out results/held-out-a-haiku"
+ },
+ {
+  "name": "Set A, Haiku, v0: errors from the agent's tick tool",
+  "value": 0,
+  "command": "jq '[.runs[] | select(.version==\"v0\") | .refused_tick] | add' results/held-out-a-haiku.json",
+  "file_made_by": "node bench/heldout.mjs --runs runs/hha --sentry sentry/exports/hha.json --out results/held-out-a-haiku"
+ },
+ {
+  "name": "Set A, Haiku, v0: refusals by the agent's checks",
+  "value": 0,
+  "command": "jq '[.runs[] | select(.version==\"v0\") | .refused_own] | add' results/held-out-a-haiku.json",
+  "file_made_by": "node bench/heldout.mjs --runs runs/hha --sentry sentry/exports/hha.json --out results/held-out-a-haiku"
+ },
+ {
+  "name": "Set A, Haiku, all3: cells outside the required answers written wrongly",
+  "value": 2,
+  "command": "jq '[.runs[] | select(.version==\"all3\") | .outside] | add' results/held-out-a-haiku.json",
+  "file_made_by": "node bench/heldout.mjs --runs runs/hha --sentry sentry/exports/hha.json --out results/held-out-a-haiku"
+ },
+ {
+  "name": "Set A, Haiku, all3: errors from rhwp's own tools",
+  "value": 57,
+  "command": "jq '[.runs[] | select(.version==\"all3\") | .refused_rhwp] | add' results/held-out-a-haiku.json",
+  "file_made_by": "node bench/heldout.mjs --runs runs/hha --sentry sentry/exports/hha.json --out results/held-out-a-haiku"
+ },
+ {
+  "name": "Set A, Haiku, all3: errors from the agent's tick tool",
+  "value": 11,
+  "command": "jq '[.runs[] | select(.version==\"all3\") | .refused_tick] | add' results/held-out-a-haiku.json",
+  "file_made_by": "node bench/heldout.mjs --runs runs/hha --sentry sentry/exports/hha.json --out results/held-out-a-haiku"
+ },
+ {
+  "name": "Set A, Haiku, all3: refusals by the agent's checks",
+  "value": 20,
+  "command": "jq '[.runs[] | select(.version==\"all3\") | .refused_own] | add' results/held-out-a-haiku.json",
+  "file_made_by": "node bench/heldout.mjs --runs runs/hha --sentry sentry/exports/hha.json --out results/held-out-a-haiku"
+ },
+ {
+  "name": "Set B, Qwen4, all3: runs that reached compaction",
+  "value": [
+   "hqb-all3-q4-mois-safety-r3",
+   "hqb-all3-q4-uiwang-sns-r3"
+  ],
+  "command": "jq '[.runs[] | select(.version==\"all3\" and .compactions_started>0) | .id]' results/held-out-b-qwen4.json",
+  "file_made_by": "node bench/heldout.mjs --runs runs/hqb --sentry sentry/exports/hqb.json --out results/held-out-b-qwen4"
  }
 ]

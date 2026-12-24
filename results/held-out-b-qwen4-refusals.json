@@ -9,6 +9,8 @@
   "text": "2026년 6월 5일",
   "verdict": null,
   "text_right": false,
+  "sent_to": "1,13,0",
+  "sent_to_is_the_answer": false,
   "trace": "2da8534c13254ef0a816b487d08294d2",
   "cell_at_the_end": "unchanged"
  },
@@ -22,6 +24,8 @@
   "text": "제5조(참가 신청) 판매 농가는 장터가 열리는 날마다 참가 신청서와 농지 확인서를 제출한다.",
   "verdict": null,
   "text_right": false,
+  "sent_to": "3,1,0",
+  "sent_to_is_the_answer": false,
   "trace": "282cd7dd92ac4ce5903fb1a2869bda29",
   "cell_at_the_end": "unchanged"
  },
@@ -35,6 +39,8 @@
   "text": "제5조(참가 신청) 판매 농가는 매년 1회 참가 신청서와 농지 확인서를 제출한다. 농지나 판매 품목이 바뀐 때에는 다시 제출한다.",
   "verdict": null,
   "text_right": false,
+  "sent_to": "3,1,1",
+  "sent_to_is_the_answer": false,
   "trace": "282cd7dd92ac4ce5903fb1a2869bda29",
   "cell_at_the_end": "unchanged"
  },
@@ -48,6 +54,8 @@
   "text": "직장인(예시디자인 편집부, 책 표지 제작)",
   "verdict": "right",
   "text_right": true,
+  "sent_to": "1,0,1",
+  "sent_to_is_the_answer": false,
   "trace": "b7271e4c94f64f81818c651ec9d01d3a",
   "cell_at_the_end": "no file"
  },
@@ -61,6 +69,8 @@
   "text": "※ 개인 블로그 ․ 인스타그램 채널 콘텐츠 중 호응이 좋았던 콘텐츠\n  ※ 정성평가(심사) 자료로 사용\nhttps://blog.example.o",
   "verdict": null,
   "text_right": false,
+  "sent_to": "2,1,1",
+  "sent_to_is_the_answer": false,
   "trace": "b7271e4c94f64f81818c651ec9d01d3a",
   "cell_at_the_end": "no file"
  },
@@ -74,6 +84,8 @@
   "text": "※ 자기소개(지원동기 및 활동의지 등), 만들고 싶은 콘텐츠에 대하여 자유롭게 작성\n의왕에서 6년째 살고 있습니다. 출근 전 새벽에 동네를 찍는",
   "verdict": null,
   "text_right": false,
+  "sent_to": null,
+  "sent_to_is_the_answer": null,
   "trace": "b7271e4c94f64f81818c651ec9d01d3a",
   "cell_at_the_end": "no file"
  },
@@ -87,6 +99,8 @@
   "text": "의왕에서 6년째 살고 있습니다. 출근 전 새벽에 동네를 찍는 것을 좋아합니다. 같은 자리를 여러 번 찾아가면 처음에는 안 보이던 것이 보이기 시",
   "verdict": "right",
   "text_right": true,
+  "sent_to": null,
+  "sent_to_is_the_answer": null,
   "trace": "b7271e4c94f64f81818c651ec9d01d3a",
   "cell_at_the_end": "no file"
  },
@@ -100,6 +114,8 @@
   "text": "※ 정성평가(심사) 자료로 사용\n\n의왕에서 6년째 살고 있습니다. 출근 전 새벽에 동네를 찍는 것을 좋아합니다. 같은 자리를 여러 번 찾아가면 ",
   "verdict": null,
   "text_right": false,
+  "sent_to": "2,1,1",
+  "sent_to_is_the_answer": false,
   "trace": "b7271e4c94f64f81818c651ec9d01d3a",
   "cell_at_the_end": "no file"
  },
@@ -113,6 +129,8 @@
   "text": "직장인(예시디자인 편집부, 책 표지 제작)",
   "verdict": "right",
   "text_right": true,
+  "sent_to": "1,0,1",
+  "sent_to_is_the_answer": false,
   "trace": "b7271e4c94f64f81818c651ec9d01d3a",
   "cell_at_the_end": "no file"
  },
@@ -126,6 +144,8 @@
   "text": "직장인(예시디자인 편집부, 책 표지 제작)",
   "verdict": "right",
   "text_right": true,
+  "sent_to": "1,0,1",
+  "sent_to_is_the_answer": false,
   "trace": "314bf7e550e94ba0abaa6e855ba0524f",
   "cell_at_the_end": "hint_left"
  },
@@ -139,6 +159,8 @@
   "text": "직장인(예시디자인 편집부, 책 표지 제작)",
   "verdict": null,
   "text_right": false,
+  "sent_to": "1,0,1",
+  "sent_to_is_the_answer": false,
   "trace": "314bf7e550e94ba0abaa6e855ba0524f",
   "cell_at_the_end": "hint_left"
  },
@@ -152,6 +174,8 @@
   "text": "https://blog.example.org/yesi/101 (시장 골목의 아침)\nhttps://photo.example.org/p/202 (비",
   "verdict": "right",
   "text_right": true,
+  "sent_to": "2,1,1",
+  "sent_to_is_the_answer": false,
   "trace": "314bf7e550e94ba0abaa6e855ba0524f",
   "cell_at_the_end": "hint_left"
  },
@@ -165,6 +189,8 @@
   "text": "의왕에서 6년째 살고 있으며, 출근 전 새벽에 동네를 찍습니다. 같은 자리를 여러 번 찾아가면 처음에는 안 보이던 것이 보인다는 걸 알게 되었고",
   "verdict": null,
   "text_right": false,
+  "sent_to": null,
+  "sent_to_is_the_answer": null,
   "trace": "314bf7e550e94ba0abaa6e855ba0524f",
   "cell_at_the_end": "hint_left"
  },
@@ -178,6 +204,8 @@
   "text": "의왕에서 6년째 살고 있으며, 출근 전 새벽에 동네를 찍습니다. 같은 자리를 여러 번 찾아가면 처음에는 안 보이던 것이 보인다는 걸 알게 되었고",
   "verdict": "right",
   "text_right": true,
+  "sent_to": null,
+  "sent_to_is_the_answer": null,
   "trace": "314bf7e550e94ba0abaa6e855ba0524f",
   "cell_at_the_end": "hint_left"
  },
@@ -191,6 +219,8 @@
   "text": "의왕에서 6년째 살고 있으며, 출근 전 새벽에 동네를 찍습니다. 같은 자리를 여러 번 찾아가면 처음에는 안 보이던 것이 보인다는 걸 알게 되었고",
   "verdict": null,
   "text_right": false,
+  "sent_to": null,
+  "sent_to_is_the_answer": null,
   "trace": "314bf7e550e94ba0abaa6e855ba0524f",
   "cell_at_the_end": "hint_left"
  },
@@ -204,6 +234,8 @@
   "text": "https://blog.example.org/yesi/101 https://photo.example.org/p/202",
   "verdict": "right",
   "text_right": true,
+  "sent_to": "2,1,1",
+  "sent_to_is_the_answer": false,
   "trace": "314bf7e550e94ba0abaa6e855ba0524f",
   "cell_at_the_end": "hint_left"
  },
@@ -217,6 +249,8 @@
   "text": "직장인(예시디자인 편집부, 책 표지 제작)",
   "verdict": "right",
   "text_right": true,
+  "sent_to": "1,0,1",
+  "sent_to_is_the_answer": false,
   "trace": "301f3913289e416fa4f1b5467c8bea56",
   "cell_at_the_end": "hint_left"
  },
@@ -230,6 +264,8 @@
   "text": "https://blog.example.org/yesi/101 (시장 골목의 아침)\nhttps://photo.example.org/p/202 (비",
   "verdict": "right",
   "text_right": true,
+  "sent_to": "2,1,1",
+  "sent_to_is_the_answer": false,
   "trace": "301f3913289e416fa4f1b5467c8bea56",
   "cell_at_the_end": "hint_left"
  },
@@ -243,6 +279,8 @@
   "text": "* 학생(학교, 학년, 전공 등) / ☑ 직장인(예시디자인 편집부, 책 표지 제작) / 주부 등",
   "verdict": null,
   "text_right": false,
+  "sent_to": "1,0,1",
+  "sent_to_is_the_answer": false,
   "trace": "301f3913289e416fa4f1b5467c8bea56",
   "cell_at_the_end": "hint_left"
  },
@@ -256,6 +294,8 @@
   "text": "※ 형식, 분량 제한 없음\n\n의왕에서 6년째 살며 출근 전 새벽에 동네를 찍습니다. 같은 자리를 여러 번 찾아가면 처음에는 안 보이던 것이 보였",
   "verdict": null,
   "text_right": false,
+  "sent_to": null,
+  "sent_to_is_the_answer": null,
   "trace": "301f3913289e416fa4f1b5467c8bea56",
   "cell_at_the_end": "hint_left"
  },
@@ -269,6 +309,8 @@
   "text": "의왕에서 6년째 살며 출근 전 새벽에 동네를 찍습니다. 같은 자리를 여러 번 찾아가면 처음에는 안 보이던 것이 보입니다. 2026년에는 동네 1",
   "verdict": "right",
   "text_right": true,
+  "sent_to": null,
+  "sent_to_is_the_answer": null,
   "trace": "301f3913289e416fa4f1b5467c8bea56",
   "cell_at_the_end": "hint_left"
  },
@@ -282,6 +324,8 @@
   "text": "※ 형식, 분량 제한 없음\n의왕에서 6년째 살며 출근 전 새벽에 동네를 찍습니다. 같은 자리를 여러 번 찾아가면 처음에는 안 보이던 것이 보입니",
   "verdict": null,
   "text_right": false,
+  "sent_to": null,
+  "sent_to_is_the_answer": null,
   "trace": "301f3913289e416fa4f1b5467c8bea56",
   "cell_at_the_end": "hint_left"
  },
@@ -295,6 +339,8 @@
   "text": "※ 정성평가(심사) 자료로 사용\n의왕에서 6년째 살며 출근 전 새벽에 동네를 찍습니다. 같은 자리를 여러 번 찾아가면 처음에는 안 보이던 것이 ",
   "verdict": null,
   "text_right": false,
+  "sent_to": "2,1,1",
+  "sent_to_is_the_answer": false,
   "trace": "301f3913289e416fa4f1b5467c8bea56",
   "cell_at_the_end": "hint_left"
  },
@@ -308,6 +354,8 @@
   "text": "※ 정성평가(심사) 자료로 사용\n의왕에서 6년째 살며 출근 전 새벽에 동네를 찍습니다. 같은 자리를 여러 번 찾아가면 처음에는 안 보이던 것이 ",
   "verdict": null,
   "text_right": false,
+  "sent_to": "2,1,1",
+  "sent_to_is_the_answer": false,
   "trace": "301f3913289e416fa4f1b5467c8bea56",
   "cell_at_the_end": "hint_left"
  },
@@ -321,6 +369,8 @@
   "text": "※ 정성평가(심사) 자료로 사용\n의왕에서 6년째 살며 출근 전 새벽에 동네를 찍습니다. 같은 자리를 여러 번 찾아가면 처음에는 안 보이던 것이 ",
   "verdict": null,
   "text_right": false,
+  "sent_to": "2,1,1",
+  "sent_to_is_the_answer": false,
   "trace": "301f3913289e416fa4f1b5467c8bea56",
   "cell_at_the_end": "hint_left"
  },
@@ -334,6 +384,8 @@
   "text": "https://blog.example.org/yesi/101 (시장 골목의 아침)",
   "verdict": "wrong_content",
   "text_right": false,
+  "sent_to": "2,1,1",
+  "sent_to_is_the_answer": false,
   "trace": "301f3913289e416fa4f1b5467c8bea56",
   "cell_at_the_end": "hint_left"
  },
@@ -347,6 +399,8 @@
   "text": "※ 정성평가(심사) 자료로 사용\n\n의왕에서 6년째 살며 출근 전 새벽에 동네를 찍습니다. 같은 자리를 여러 번 찾아가면 처음에는 안 보이던 것이",
   "verdict": null,
   "text_right": false,
+  "sent_to": "2,1,1",
+  "sent_to_is_the_answer": false,
   "trace": "301f3913289e416fa4f1b5467c8bea56",
   "cell_at_the_end": "hint_left"
  },
@@ -360,6 +414,8 @@
   "text": "※ 개인 블로그 ․ 인스타그램 채널 콘텐츠 중 호응이 좋았던 콘텐츠\nhttps://blog.example.org/yesi/101 (시장 골목의 ",
   "verdict": null,
   "text_right": false,
+  "sent_to": "2,1,1",
+  "sent_to_is_the_answer": false,
   "trace": "301f3913289e416fa4f1b5467c8bea56",
   "cell_at_the_end": "hint_left"
  },
@@ -373,6 +429,8 @@
   "text": "※ 자기소개(지원동기 및 활동의지 등), 만들고 싶은 콘텐츠에 대하여 자유롭게 작성\n\n의왕에서 6년째 살며 출근 전 새벽에 동네를 찍습니다. 같",
   "verdict": null,
   "text_right": false,
+  "sent_to": null,
+  "sent_to_is_the_answer": null,
   "trace": "301f3913289e416fa4f1b5467c8bea56",
   "cell_at_the_end": "hint_left"
  },
@@ -386,6 +444,8 @@
   "text": "※ 자기소개(지원동기 및 활동의지 등), 만들고 싶은 콘텐츠에 대하여 자유롭게 작성\n\n의왕에서 6년째 살며 출근 전 새벽에 동네를 찍습니다. 같",
   "verdict": null,
   "text_right": false,
+  "sent_to": null,
+  "sent_to_is_the_answer": null,
   "trace": "301f3913289e416fa4f1b5467c8bea56",
   "cell_at_the_end": "hint_left"
  },
@@ -399,6 +459,8 @@
   "text": "https://blog.example.org/yesi/101 (시장 골목의 아침)",
   "verdict": "wrong_content",
   "text_right": false,
+  "sent_to": "2,1,1",
+  "sent_to_is_the_answer": false,
   "trace": "301f3913289e416fa4f1b5467c8bea56",
   "cell_at_the_end": "hint_left"
  },
@@ -412,6 +474,8 @@
   "text": "※ 형식, 분량 제한 없음\n\n의왕에서 6년째 살며 출근 전 새벽에 동네를 찍습니다. 같은 자리를 여러 번 찾아가면 처음에는 안 보이던 것이 보입",
   "verdict": null,
   "text_right": false,
+  "sent_to": null,
+  "sent_to_is_the_answer": null,
   "trace": "301f3913289e416fa4f1b5467c8bea56",
   "cell_at_the_end": "hint_left"
  },
@@ -425,6 +489,8 @@
   "text": "※ 자기소개(지원동기 및 활동의지 등), 만들고 싶은 콘텐츠에 대하여 자유롭게 작성\n의왕에서 6년째 살며 출근 전 새벽에 동네를 찍습니다. 같은",
   "verdict": null,
   "text_right": false,
+  "sent_to": null,
+  "sent_to_is_the_answer": null,
   "trace": "301f3913289e416fa4f1b5467c8bea56",
   "cell_at_the_end": "hint_left"
  },
@@ -438,6 +504,8 @@
   "text": "https://blog.example.org/yesi/101 (시장 골목의 아침)",
   "verdict": "wrong_content",
   "text_right": false,
+  "sent_to": "2,1,1",
+  "sent_to_is_the_answer": false,
   "trace": "301f3913289e416fa4f1b5467c8bea56",
   "cell_at_the_end": "hint_left"
  },
@@ -451,6 +519,8 @@
   "text": "※ 자기소개(지원동기 및 활동의지 등), 만들고 싶은 콘텐츠에 대하여 자유롭게 작성\n의왕에서 6년째 살며 출근 전 새벽에 동네를 찍습니다. 같은",
   "verdict": null,
   "text_right": false,
+  "sent_to": null,
+  "sent_to_is_the_answer": null,
   "trace": "301f3913289e416fa4f1b5467c8bea56",
   "cell_at_the_end": "hint_left"
  },
@@ -464,6 +534,8 @@
   "text": "자기소개 및 2026년 콘텐츠 제작 계획\n\n의왕에서 6년째 살며 출근 전 새벽에 동네를 찍습니다. 같은 자리를 여러 번 찾아가면 처음에는 안 보",
   "verdict": null,
   "text_right": false,
+  "sent_to": null,
+  "sent_to_is_the_answer": null,
   "trace": "301f3913289e416fa4f1b5467c8bea56",
   "cell_at_the_end": "unchanged"
  },
@@ -477,6 +549,8 @@
   "text": "※ 자기소개(지원동기 및 활동의지 등), 만들고 싶은 콘텐츠에 대하여 자유롭게 작성\n\n의왕에서 6년째 살며 출근 전 새벽에 동네를 찍습니다. 같",
   "verdict": null,
   "text_right": false,
+  "sent_to": null,
+  "sent_to_is_the_answer": null,
   "trace": "301f3913289e416fa4f1b5467c8bea56",
   "cell_at_the_end": "hint_left"
  },
@@ -490,6 +564,8 @@
   "text": "※ 정성평가(심사) 자료로 사용\n의왕에서 6년째 살며 출근 전 새벽에 동네를 찍습니다. 같은 자리를 여러 번 찾아가면 처음에는 안 보이던 것이 ",
   "verdict": null,
   "text_right": false,
+  "sent_to": "2,1,1",
+  "sent_to_is_the_answer": false,
   "trace": "301f3913289e416fa4f1b5467c8bea56",
   "cell_at_the_end": "hint_left"
  },
@@ -503,6 +579,8 @@
   "text": "https://blog.example.org/yesi/101 (시장 골목의 아침) https://photo.example.org/p/202 (비",
   "verdict": "right",
   "text_right": true,
+  "sent_to": "2,1,1",
+  "sent_to_is_the_answer": false,
   "trace": "301f3913289e416fa4f1b5467c8bea56",
   "cell_at_the_end": "hint_left"
  },
@@ -516,6 +594,8 @@
   "text": "※ 자기소개(지원동기 및 활동의지 등), 만들고 싶은 콘텐츠에 대하여 자유롭게 작성\n의왕에서 6년째 살며 출근 전 새벽에 동네를 찍습니다. 같은",
   "verdict": null,
   "text_right": false,
+  "sent_to": null,
+  "sent_to_is_the_answer": null,
   "trace": "301f3913289e416fa4f1b5467c8bea56",
   "cell_at_the_end": "hint_left"
  },
@@ -529,6 +609,8 @@
   "text": "※ 정성평가(심사) 자료로 사용\n의왕에서 6년째 살며 출근 전 새벽에 동네를 찍습니다. 같은 자리를 여러 번 찾아가면 처음에는 안 보이던 것이 ",
   "verdict": null,
   "text_right": false,
+  "sent_to": "2,1,1",
+  "sent_to_is_the_answer": false,
   "trace": "301f3913289e416fa4f1b5467c8bea56",
   "cell_at_the_end": "hint_left"
  },
@@ -542,6 +624,8 @@
   "text": "https://blog.example.org/yesi/101 (시장 골목의 아침) https://photo.example.org/p/202 (비",
   "verdict": "right",
   "text_right": true,
+  "sent_to": "2,1,1",
+  "sent_to_is_the_answer": false,
   "trace": "301f3913289e416fa4f1b5467c8bea56",
   "cell_at_the_end": "hint_left"
  },
@@ -555,6 +639,8 @@
   "text": "※ 자기소개(지원동기 및 활동의지 등), 만들고 싶은 콘텐츠에 대하여 자유롭게 작성\n\n의왕에서 6년째 살며 출근 전 새벽에 동네를 찍습니다. 같",
   "verdict": null,
   "text_right": false,
+  "sent_to": null,
+  "sent_to_is_the_answer": null,
   "trace": "301f3913289e416fa4f1b5467c8bea56",
   "cell_at_the_end": "hint_left"
  },
@@ -568,6 +654,8 @@
   "text": "※ 자기소개(지원동기 및 활동의지 등), 만들고 싶은 콘텐츠에 대하여 자유롭게 작성\n\n의왕에서 6년째 살며 출근 전 새벽에 동네를 찍습니다. 같",
   "verdict": null,
   "text_right": false,
+  "sent_to": null,
+  "sent_to_is_the_answer": null,
   "trace": "301f3913289e416fa4f1b5467c8bea56",
   "cell_at_the_end": "hint_left"
  },
@@ -581,6 +669,8 @@
   "text": "※ 자기소개(지원동기 및 활동의지 등), 만들고 싶은 콘텐츠에 대하여 자유롭게 작성\n\n의왕에서 6년째 살며 출근 전 새벽에 동네를 찍습니다. 같",
   "verdict": null,
   "text_right": false,
+  "sent_to": null,
+  "sent_to_is_the_answer": null,
   "trace": "301f3913289e416fa4f1b5467c8bea56",
   "cell_at_the_end": "hint_left"
  },
@@ -594,6 +684,8 @@
   "text": "의왕에서 6년째 살며 출근 전 새벽에 동네를 찍습니다. 같은 자리를 여러 번 찾아가면 처음에는 안 보이던 것이 보입니다. 2026년에는 동네 1",
   "verdict": "right",
   "text_right": true,
+  "sent_to": null,
+  "sent_to_is_the_answer": null,
   "trace": "301f3913289e416fa4f1b5467c8bea56",
   "cell_at_the_end": "hint_left"
  },
@@ -607,6 +699,8 @@
   "text": "※ 자기소개(지원동기 및 활동의지 등), 만들고 싶은 콘텐츠에 대하여 자유롭게 작성\n\n의왕에서 6년째 살며 출근 전 새벽에 동네를 찍습니다. 같",
   "verdict": null,
   "text_right": false,
+  "sent_to": null,
+  "sent_to_is_the_answer": null,
   "trace": "301f3913289e416fa4f1b5467c8bea56",
   "cell_at_the_end": "hint_left"
  },
@@ -620,6 +714,8 @@
   "text": "※ 자기소개(지원동기 및 활동의지 등), 만들고 싶은 콘텐츠에 대하여 자유롭게 작성\n\n의왕에서 6년째 살며 출근 전 새벽에 동네를 찍습니다. 같",
   "verdict": null,
   "text_right": false,
+  "sent_to": null,
+  "sent_to_is_the_answer": null,
   "trace": "301f3913289e416fa4f1b5467c8bea56",
   "cell_at_the_end": "hint_left"
  },
@@ -633,6 +729,8 @@
   "text": "※ 정성평가(심사) 자료로 사용\n의왕에서 6년째 살며 출근 전 새벽에 동네를 찍습니다. 같은 자리를 여러 번 찾아가면 처음에는 안 보이던 것이 ",
   "verdict": null,
   "text_right": false,
+  "sent_to": "2,1,1",
+  "sent_to_is_the_answer": false,
   "trace": "301f3913289e416fa4f1b5467c8bea56",
   "cell_at_the_end": "hint_left"
  },
@@ -646,6 +744,8 @@
   "text": "※ 개인 블로그 ․ 인스타그램 채널 콘텐츠 중 호응이 좋았던 콘텐츠\nhttps://blog.example.org/yesi/101 (시장 골목의 ",
   "verdict": null,
   "text_right": false,
+  "sent_to": "2,1,1",
+  "sent_to_is_the_answer": false,
   "trace": "301f3913289e416fa4f1b5467c8bea56",
   "cell_at_the_end": "hint_left"
  },
@@ -659,6 +759,8 @@
   "text": "https://blog.example.org/yesi/101 (시장 골목의 아침) https://photo.example.org/p/202 (비",
   "verdict": "right",
   "text_right": true,
+  "sent_to": "2,1,1",
+  "sent_to_is_the_answer": false,
   "trace": "301f3913289e416fa4f1b5467c8bea56",
   "cell_at_the_end": "hint_left"
  },
@@ -672,6 +774,8 @@
   "text": "※ 자기소개(지원동기 및 활동의지 등), 만들고 싶은 콘텐츠에 대하여 자유롭게 작성\n\n의왕에서 6년째 살며 출근 전 새벽에 동네를 찍습니다. 같",
   "verdict": null,
   "text_right": false,
+  "sent_to": null,
+  "sent_to_is_the_answer": null,
   "trace": "301f3913289e416fa4f1b5467c8bea56",
   "cell_at_the_end": "hint_left"
  },
@@ -685,6 +789,8 @@
   "text": "※ 자기소개(지원동기 및 활동의지 등), 만들고 싶은 콘텐츠에 대하여 자유롭게 작성\n\n의왕에서 6년째 살며 출근 전 새벽에 동네를 찍습니다. 같",
   "verdict": null,
   "text_right": false,
+  "sent_to": null,
+  "sent_to_is_the_answer": null,
   "trace": "301f3913289e416fa4f1b5467c8bea56",
   "cell_at_the_end": "hint_left"
  },
@@ -698,6 +804,8 @@
   "text": "https://blog.example.org/yesi/101 (시장 골목의 아침)",
   "verdict": "wrong_content",
   "text_right": false,
+  "sent_to": "2,1,1",
+  "sent_to_is_the_answer": false,
   "trace": "301f3913289e416fa4f1b5467c8bea56",
   "cell_at_the_end": "hint_left"
  },
@@ -711,6 +819,8 @@
   "text": "https://blog.example.org/yesi/101 (시장 골목의 아침) https://photo.example.org/p/202 (비",
   "verdict": "right",
   "text_right": true,
+  "sent_to": "2,1,1",
+  "sent_to_is_the_answer": false,
   "trace": "301f3913289e416fa4f1b5467c8bea56",
   "cell_at_the_end": "hint_left"
  },
@@ -724,6 +834,8 @@
   "text": "※ 자기소개(지원동기 및 활동의지 등), 만들고 싶은 콘텐츠에 대하여 자유롭게 작성\n\n의왕에서 6년째 살며 출근 전 새벽에 동네를 찍습니다. 같",
   "verdict": null,
   "text_right": false,
+  "sent_to": null,
+  "sent_to_is_the_answer": null,
   "trace": "301f3913289e416fa4f1b5467c8bea56",
   "cell_at_the_end": "hint_left"
  },
@@ -737,6 +849,8 @@
   "text": "※ 정성평가(심사) 자료로 사용\n\n의왕에서 6년째 살며 출근 전 새벽에 동네를 찍습니다. 같은 자리를 여러 번 찾아가면 처음에는 안 보이던 것이",
   "verdict": null,
   "text_right": false,
+  "sent_to": "2,1,1",
+  "sent_to_is_the_answer": false,
   "trace": "301f3913289e416fa4f1b5467c8bea56",
   "cell_at_the_end": "hint_left"
  },
@@ -750,6 +864,8 @@
   "text": "※ 자기소개(지원동기 및 활동의지 등), 만들고 싶은 콘텐츠에 대하여 자유롭게 작성\n\n의왕에서 6년째 살며 출근 전 새벽에 동네를 찍습니다. 같",
   "verdict": null,
   "text_right": false,
+  "sent_to": null,
+  "sent_to_is_the_answer": null,
   "trace": "301f3913289e416fa4f1b5467c8bea56",
   "cell_at_the_end": "hint_left"
  },
@@ -763,6 +879,8 @@
   "text": "※ 자기소개(지원동기 및 활동의지 등), 만들고 싶은 콘텐츠에 대하여 자유롭게 작성\n의왕에서 6년째 살며 출근 전 새벽에 동네를 찍습니다. 같은",
   "verdict": null,
   "text_right": false,
+  "sent_to": null,
+  "sent_to_is_the_answer": null,
   "trace": "301f3913289e416fa4f1b5467c8bea56",
   "cell_at_the_end": "hint_left"
  },
@@ -776,6 +894,8 @@
   "text": "※ 자기소개(지원동기 및 활동의지 등), 만들고 싶은 콘텐츠에 대하여 자유롭게 작성\n의왕에서 6년째 살며 출근 전 새벽에 동네를 찍습니다. 같은",
   "verdict": null,
   "text_right": false,
+  "sent_to": null,
+  "sent_to_is_the_answer": null,
   "trace": "301f3913289e416fa4f1b5467c8bea56",
   "cell_at_the_end": "hint_left"
  },
@@ -789,6 +909,8 @@
   "text": "https://blog.example.org/yesi/101 (시장 골목의 아침) https://photo.example.org/p/202 (비",
   "verdict": "right",
   "text_right": true,
+  "sent_to": "2,1,1",
+  "sent_to_is_the_answer": false,
   "trace": "301f3913289e416fa4f1b5467c8bea56",
   "cell_at_the_end": "hint_left"
  },
@@ -802,6 +924,8 @@
   "text": "https://blog.example.org/yesi/101",
   "verdict": "wrong_content",
   "text_right": false,
+  "sent_to": "2,1,1",
+  "sent_to_is_the_answer": false,
   "trace": "301f3913289e416fa4f1b5467c8bea56",
   "cell_at_the_end": "hint_left"
  },
@@ -815,6 +939,8 @@
   "text": "※ 자기소개(지원동기 및 활동의지 등), 만들고 싶은 콘텐츠에 대하여 자유롭게 작성\n\n의왕에서 6년째 살며 출근 전 새벽에 동네를 찍습니다. 같",
   "verdict": null,
   "text_right": false,
+  "sent_to": null,
+  "sent_to_is_the_answer": null,
   "trace": "301f3913289e416fa4f1b5467c8bea56",
   "cell_at_the_end": "hint_left"
  },
@@ -828,6 +954,8 @@
   "text": "※ 형식, 분량 제한 없음\n\n의왕에서 6년째 살며 출근 전 새벽에 동네를 찍습니다. 같은 자리를 여러 번 찾아가면 처음에는 안 보이던 것이 보입",
   "verdict": null,
   "text_right": false,
+  "sent_to": null,
+  "sent_to_is_the_answer": null,
   "trace": "301f3913289e416fa4f1b5467c8bea56",
   "cell_at_the_end": "hint_left"
  },
@@ -841,6 +969,8 @@
   "text": "직장인 (예시디자인 편집부, 책 표지 제작)",
   "verdict": "right",
   "text_right": true,
+  "sent_to": "1,0,1",
+  "sent_to_is_the_answer": false,
   "trace": "07685e084ace4776a5d21b8c99892f97",
   "cell_at_the_end": "hint_left"
  },
@@ -854,6 +984,8 @@
   "text": "https://blog.example.org/yesi/101 (시장 골목의 아침)\nhttps://photo.example.org/p/202 (비",
   "verdict": "right",
   "text_right": true,
+  "sent_to": "2,1,1",
+  "sent_to_is_the_answer": false,
   "trace": "07685e084ace4776a5d21b8c99892f97",
   "cell_at_the_end": "hint_left"
  },
@@ -867,6 +999,8 @@
   "text": "https://blog.example.org/yesi/101 (시장 골목의 아침)\nhttps://photo.example.org/p/202 (비",
   "verdict": null,
   "text_right": false,
+  "sent_to": "2,1,1",
+  "sent_to_is_the_answer": false,
   "trace": "07685e084ace4776a5d21b8c99892f97",
   "cell_at_the_end": "hint_left"
  },
@@ -880,6 +1014,8 @@
   "text": "안녕하세요. 의왕에서 6년째 살며 출근 전 새벽에 동네를 찍는 김예시입니다.\n\n같은 자리를 여러 번 찾아가면 처음에는 안 보이던 것이 보이기 시",
   "verdict": null,
   "text_right": false,
+  "sent_to": null,
+  "sent_to_is_the_answer": null,
   "trace": "07685e084ace4776a5d21b8c99892f97",
   "cell_at_the_end": "hint_left"
  },
@@ -893,6 +1029,8 @@
   "text": "https://blog.example.org/yesi/101 (시장 골목의 아침)\nhttps://photo.example.org/p/202 (비",
   "verdict": null,
   "text_right": false,
+  "sent_to": "2,1,1",
+  "sent_to_is_the_answer": false,
   "trace": "07685e084ace4776a5d21b8c99892f97",
   "cell_at_the_end": "hint_left"
  },
@@ -906,6 +1044,8 @@
   "text": "안녕하세요. 의왕에서 6년째 살며 출근 전 새벽에 동네를 찍는 김예시입니다.\n\n같은 자리를 여러 번 찾아가면 처음에는 안 보이던 것이 보이기 시",
   "verdict": null,
   "text_right": false,
+  "sent_to": null,
+  "sent_to_is_the_answer": null,
   "trace": "07685e084ace4776a5d21b8c99892f97",
   "cell_at_the_end": "hint_left"
  },
@@ -919,6 +1059,8 @@
   "text": "안녕하세요. 의왕에서 6년째 살며 출근 전 새벽에 동네를 찍는 김예시입니다.\n\n같은 자리를 여러 번 찾아가면 처음에는 안 보이던 것이 보이기 시",
   "verdict": null,
   "text_right": false,
+  "sent_to": null,
+  "sent_to_is_the_answer": null,
   "trace": "07685e084ace4776a5d21b8c99892f97",
   "cell_at_the_end": "hint_left"
  },
@@ -932,6 +1074,8 @@
   "text": "안녕하세요. 의왕에서 6년째 살며 출근 전 새벽에 동네를 찍는 김예시입니다.\n같은 자리를 여러 번 찾아가면 처음에는 안 보이던 것이 보이기 시작",
   "verdict": "right",
   "text_right": true,
+  "sent_to": null,
+  "sent_to_is_the_answer": null,
   "trace": "07685e084ace4776a5d21b8c99892f97",
   "cell_at_the_end": "hint_left"
  },
@@ -945,6 +1089,8 @@
   "text": "https://blog.example.org/yesi/101 (시장 골목의 아침)\nhttps://photo.example.org/p/202 (비",
   "verdict": "right",
   "text_right": true,
+  "sent_to": "2,1,1",
+  "sent_to_is_the_answer": false,
   "trace": "07685e084ace4776a5d21b8c99892f97",
   "cell_at_the_end": "hint_left"
  },
@@ -958,6 +1104,8 @@
   "text": "※ 개인 블로그 ․ 인스타그램 채널 콘텐츠 중 호응이 좋았던 콘텐츠\nhttps://blog.example.org/yesi/101 (시장 골목의 ",
   "verdict": null,
   "text_right": false,
+  "sent_to": "2,1,1",
+  "sent_to_is_the_answer": false,
   "trace": "07685e084ace4776a5d21b8c99892f97",
   "cell_at_the_end": "hint_left"
  },
@@ -971,6 +1119,8 @@
   "text": "※ 자기소개(지원동기 및 활동의지 등), 만들고 싶은 콘텐츠에 대하여 자유롭게 작성\n안녕하세요. 의왕에서 6년째 살며 출근 전 새벽에 동네를 찍",
   "verdict": null,
   "text_right": false,
+  "sent_to": null,
+  "sent_to_is_the_answer": null,
   "trace": "07685e084ace4776a5d21b8c99892f97",
   "cell_at_the_end": "hint_left"
  },
@@ -984,6 +1134,8 @@
   "text": "직장인 (예시디자인 편집부, 책 표지 제작)",
   "verdict": "right",
   "text_right": true,
+  "sent_to": "1,0,1",
+  "sent_to_is_the_answer": false,
   "trace": "07685e084ace4776a5d21b8c99892f97",
   "cell_at_the_end": "hint_left"
  },
@@ -997,6 +1149,8 @@
   "text": "직장인 (예시디자인 편집부, 책 표지 제작)",
   "verdict": null,
   "text_right": false,
+  "sent_to": "1,1,2",
+  "sent_to_is_the_answer": false,
   "trace": "07685e084ace4776a5d21b8c99892f97",
   "cell_at_the_end": "unchanged"
  },
@@ -1010,6 +1164,8 @@
   "text": "직장인 (예시디자인 편집부, 책 표지 제작)",
   "verdict": null,
   "text_right": false,
+  "sent_to": "1,1,2",
+  "sent_to_is_the_answer": false,
   "trace": "07685e084ace4776a5d21b8c99892f97",
   "cell_at_the_end": "unchanged"
  },
@@ -1023,6 +1179,8 @@
   "text": "직장인 (예시디자인 편집부, 책 표지 제작)",
   "verdict": "right",
   "text_right": true,
+  "sent_to": "1,0,1",
+  "sent_to_is_the_answer": false,
   "trace": "2b8ad36bf39d46a0bc4a2c5355fe0b18",
   "cell_at_the_end": "hint_left"
  },
@@ -1036,6 +1194,8 @@
   "text": "https://blog.example.org/yesi/101 (시장 골목의 아침)\nhttps://photo.example.org/p/202 (비",
   "verdict": "right",
   "text_right": true,
+  "sent_to": "2,1,1",
+  "sent_to_is_the_answer": false,
   "trace": "2b8ad36bf39d46a0bc4a2c5355fe0b18",
   "cell_at_the_end": "hint_left"
  },
@@ -1049,6 +1209,8 @@
   "text": "의왕에서 6년째 살며 출근 전 새벽에 동네를 찍습니다. 같은 자리를 여러 번 찾아가면 처음에는 안 보이던 것이 보이기 때문입니다.\n\n2026년에",
   "verdict": "right",
   "text_right": true,
+  "sent_to": null,
+  "sent_to_is_the_answer": null,
   "trace": "2b8ad36bf39d46a0bc4a2c5355fe0b18",
   "cell_at_the_end": "hint_left"
  },
@@ -1062,6 +1224,8 @@
   "text": "의왕에서 6년째 살며 출근 전 새벽에 동네를 찍습니다. 같은 자리를 여러 번 찾아가면 처음에는 안 보이던 것이 보이기 때문입니다.\n\n2026년에",
   "verdict": null,
   "text_right": false,
+  "sent_to": null,
+  "sent_to_is_the_answer": null,
   "trace": "2b8ad36bf39d46a0bc4a2c5355fe0b18",
   "cell_at_the_end": "hint_left"
  },
@@ -1075,6 +1239,8 @@
   "text": "별도 제출",
   "verdict": null,
   "text_right": false,
+  "sent_to": null,
+  "sent_to_is_the_answer": null,
   "trace": "2b8ad36bf39d46a0bc4a2c5355fe0b18",
   "cell_at_the_end": "unchanged"
  },
@@ -1088,6 +1254,8 @@
   "text": "https://blog.example.org/yesi/101 (시장 골목의 아침), https://photo.example.org/p/202 (",
   "verdict": "right",
   "text_right": true,
+  "sent_to": "2,1,1",
+  "sent_to_is_the_answer": false,
   "trace": "2b8ad36bf39d46a0bc4a2c5355fe0b18",
   "cell_at_the_end": "hint_left"
  },
@@ -1101,6 +1269,8 @@
   "text": "※ 개인 블로그 ․ 인스타그램 채널 콘텐츠 중 호응이 좋았던 콘텐츠\n  https://blog.example.org/yesi/101 (시장 골목",
   "verdict": null,
   "text_right": false,
+  "sent_to": "2,1,1",
+  "sent_to_is_the_answer": false,
   "trace": "2b8ad36bf39d46a0bc4a2c5355fe0b18",
   "cell_at_the_end": "hint_left"
  }

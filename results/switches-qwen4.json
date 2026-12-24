@@ -35,11 +35,15 @@
   "printed": 0,
   "printed_calls": 0,
   "rhwp": 1,
+  "tick": 0,
   "own": 0,
   "seconds": 306.754,
+  "model_calls": 20,
+  "cost_shown": 0.00065434,
   "tokens_in": 186296,
   "tokens_out": 2806,
-  "stop": "stop"
+  "stop": "stop",
+  "compactions": 0
  },
  {
   "model": "qwen4-35b-a3b",
@@ -82,11 +86,15 @@
   "printed": 0,
   "printed_calls": 0,
   "rhwp": 0,
+  "tick": 0,
   "own": 0,
   "seconds": 287.327,
+  "model_calls": 17,
+  "cost_shown": 0.00059273,
   "tokens_in": 148732,
   "tokens_out": 2703,
-  "stop": "stop"
+  "stop": "stop",
+  "compactions": 0
  },
  {
   "model": "qwen4-35b-a3b",
@@ -103,11 +111,15 @@
   "printed": 0,
   "printed_calls": 1,
   "rhwp": 2,
+  "tick": 0,
   "own": 0,
   "seconds": 874.319,
+  "model_calls": 113,
+  "cost_shown": 0.001910000000000007,
   "tokens_in": 2192315,
   "tokens_out": 10550,
-  "stop": "length"
+  "stop": "length",
+  "compactions": 0
  },
  {
   "model": "qwen4-35b-a3b",
@@ -145,11 +157,15 @@
   "printed": 0,
   "printed_calls": 0,
   "rhwp": 3,
+  "tick": 0,
   "own": 0,
   "seconds": 212.216,
+  "model_calls": 11,
+  "cost_shown": 0.0004583199999999999,
   "tokens_in": 78399,
   "tokens_out": 2360,
-  "stop": "stop"
+  "stop": "stop",
+  "compactions": 0
  },
  {
   "model": "qwen4-35b-a3b",
@@ -192,11 +208,15 @@
   "printed": 0,
   "printed_calls": 6,
   "rhwp": 4,
+  "tick": 0,
   "own": 0,
   "seconds": 537.216,
+  "model_calls": 28,
+  "cost_shown": 0.0011446199999999998,
   "tokens_in": 396549,
   "tokens_out": 5678,
-  "stop": "stop"
+  "stop": "stop",
+  "compactions": 0
  },
  {
   "model": "qwen4-35b-a3b",
@@ -224,11 +244,15 @@
   "printed": 0,
   "printed_calls": 0,
   "rhwp": 3,
+  "tick": 0,
   "own": 0,
   "seconds": 465.096,
+  "model_calls": 29,
+  "cost_shown": 0.0009815899999999998,
   "tokens_in": 323505,
   "tokens_out": 4739,
-  "stop": "stop"
+  "stop": "stop",
+  "compactions": 0
  },
  {
   "model": "qwen4-35b-a3b",
@@ -245,11 +269,15 @@
   "printed": 0,
   "printed_calls": 0,
   "rhwp": 1,
+  "tick": 0,
   "own": 0,
   "seconds": 267.945,
+  "model_calls": 12,
+  "cost_shown": 0.00057112,
   "tokens_in": 97664,
   "tokens_out": 2496,
-  "stop": "stop"
+  "stop": "stop",
+  "compactions": 0
  },
  {
   "model": "qwen4-35b-a3b",
@@ -277,11 +305,15 @@
   "printed": 0,
   "printed_calls": 0,
   "rhwp": 1,
+  "tick": 0,
   "own": 0,
   "seconds": 220.048,
+  "model_calls": 12,
+  "cost_shown": 0.00045496999999999996,
   "tokens_in": 79126,
   "tokens_out": 2213,
-  "stop": "stop"
+  "stop": "stop",
+  "compactions": 0
  },
  {
   "model": "qwen4-35b-a3b",
@@ -319,11 +351,15 @@
   "printed": 1,
   "printed_calls": 1,
   "rhwp": 1,
+  "tick": 0,
   "own": 0,
   "seconds": 421.262,
+  "model_calls": 25,
+  "cost_shown": 0.0008409800000000001,
   "tokens_in": 253630,
   "tokens_out": 3638,
-  "stop": "stop"
+  "stop": "stop",
+  "compactions": 0
  },
  {
   "model": "qwen4-35b-a3b",
@@ -351,11 +387,15 @@
   "printed": 0,
   "printed_calls": 1,
   "rhwp": 2,
+  "tick": 0,
   "own": 0,
   "seconds": 394.358,
+  "model_calls": 22,
+  "cost_shown": 0.0008450399999999999,
   "tokens_in": 223512,
   "tokens_out": 3972,
-  "stop": "stop"
+  "stop": "stop",
+  "compactions": 0
  },
  {
   "model": "qwen4-35b-a3b",
@@ -372,11 +412,15 @@
   "printed": 0,
   "printed_calls": 0,
   "rhwp": 3,
+  "tick": 0,
   "own": 0,
   "seconds": 650.926,
+  "model_calls": 27,
+  "cost_shown": 0.0014252299999999998,
   "tokens_in": 443853,
   "tokens_out": 6719,
-  "stop": "stop"
+  "stop": "stop",
+  "compactions": 0
  },
  {
   "model": "qwen4-35b-a3b",
@@ -393,11 +437,15 @@
   "printed": 0,
   "printed_calls": 5,
   "rhwp": 9,
+  "tick": 0,
   "own": 0,
   "seconds": 778.683,
+  "model_calls": 28,
+  "cost_shown": 0.0016961699999999997,
   "tokens_in": 469487,
   "tokens_out": 8585,
-  "stop": "length"
+  "stop": "length",
+  "compactions": 0
  },
  {
   "model": "qwen4-35b-a3b",
@@ -435,11 +483,15 @@
   "printed": 4,
   "printed_calls": 13,
   "rhwp": 11,
+  "tick": 0,
   "own": 0,
   "seconds": 672.768,
+  "model_calls": 16,
+  "cost_shown": 0.0013529500000000001,
   "tokens_in": 245984,
   "tokens_out": 6765,
-  "stop": "stop"
+  "stop": "stop",
+  "compactions": 0
  },
  {
   "model": "qwen4-35b-a3b",
@@ -467,11 +519,15 @@
   "printed": 1,
   "printed_calls": 3,
   "rhwp": 2,
+  "tick": 0,
   "own": 0,
   "seconds": 406.549,
+  "model_calls": 21,
+  "cost_shown": 0.00088227,
   "tokens_in": 213798,
   "tokens_out": 4477,
-  "stop": "stop"
+  "stop": "stop",
+  "compactions": 0
  },
  {
   "model": "qwen4-35b-a3b",
@@ -499,11 +555,15 @@
   "printed": 2,
   "printed_calls": 13,
   "rhwp": 10,
+  "tick": 0,
   "own": 0,
   "seconds": 651.504,
+  "model_calls": 42,
+  "cost_shown": 0.0013761000000000001,
   "tokens_in": 569733,
   "tokens_out": 6820,
-  "stop": "stop"
+  "stop": "stop",
+  "compactions": 0
  },
  {
   "model": "qwen4-35b-a3b",
@@ -581,11 +641,15 @@
   "printed": 8,
   "printed_calls": 13,
   "rhwp": 1,
+  "tick": 0,
   "own": 0,
   "seconds": 512.727,
+  "model_calls": 29,
+  "cost_shown": 0.00111918,
   "tokens_in": 411912,
   "tokens_out": 5388,
-  "stop": "stop"
+  "stop": "stop",
+  "compactions": 0
  },
  {
   "model": "qwen4-35b-a3b",
@@ -653,11 +717,15 @@
   "printed": 5,
   "printed_calls": 5,
   "rhwp": 1,
+  "tick": 0,
   "own": 0,
   "seconds": 379.442,
+  "model_calls": 12,
+  "cost_shown": 0.0007986099999999998,
   "tokens_in": 133390,
   "tokens_out": 3547,
-  "stop": "stop"
+  "stop": "stop",
+  "compactions": 0
  },
  {
   "model": "qwen4-35b-a3b",
@@ -725,11 +793,15 @@
   "printed": 5,
   "printed_calls": 5,
   "rhwp": 1,
+  "tick": 0,
   "own": 0,
   "seconds": 383.603,
+  "model_calls": 16,
+  "cost_shown": 0.0007254200000000001,
   "tokens_in": 181445,
   "tokens_out": 3366,
-  "stop": "stop"
+  "stop": "stop",
+  "compactions": 0
  },
  {
   "model": "qwen4-35b-a3b",
@@ -802,11 +874,15 @@
   "printed": 5,
   "printed_calls": 5,
   "rhwp": 1,
+  "tick": 0,
   "own": 0,
   "seconds": 405.148,
+  "model_calls": 16,
+  "cost_shown": 0.0008292500000000001,
   "tokens_in": 191122,
   "tokens_out": 3479,
-  "stop": "stop"
+  "stop": "stop",
+  "compactions": 0
  },
  {
   "model": "qwen4-35b-a3b",
@@ -874,11 +950,15 @@
   "printed": 5,
   "printed_calls": 5,
   "rhwp": 1,
+  "tick": 0,
   "own": 0,
   "seconds": 358.31,
+  "model_calls": 18,
+  "cost_shown": 0.0007522599999999999,
   "tokens_in": 206582,
   "tokens_out": 3220,
-  "stop": "stop"
+  "stop": "stop",
+  "compactions": 0
  },
  {
   "model": "qwen4-35b-a3b",
@@ -901,11 +981,15 @@
   "printed": 0,
   "printed_calls": 0,
   "rhwp": 3,
+  "tick": 0,
   "own": 0,
   "seconds": 283.759,
+  "model_calls": 22,
+  "cost_shown": 0.00062994,
   "tokens_in": 173755,
   "tokens_out": 3046,
-  "stop": "stop"
+  "stop": "stop",
+  "compactions": 0
  },
  {
   "model": "qwen4-35b-a3b",
@@ -928,11 +1012,15 @@
   "printed": 0,
   "printed_calls": 0,
   "rhwp": 1,
+  "tick": 0,
   "own": 0,
   "seconds": 329.904,
+  "model_calls": 15,
+  "cost_shown": 0.00070272,
   "tokens_in": 130563,
   "tokens_out": 3354,
-  "stop": "stop"
+  "stop": "stop",
+  "compactions": 0
  },
  {
   "model": "qwen4-35b-a3b",
@@ -955,11 +1043,15 @@
   "printed": 0,
   "printed_calls": 0,
   "rhwp": 1,
+  "tick": 0,
   "own": 0,
   "seconds": 280.604,
+  "model_calls": 8,
+  "cost_shown": 0.00062479,
   "tokens_in": 72071,
   "tokens_out": 3061,
-  "stop": "stop"
+  "stop": "stop",
+  "compactions": 0
  },
  {
   "model": "qwen4-35b-a3b",
@@ -982,11 +1074,15 @@
   "printed": 0,
   "printed_calls": 0,
   "rhwp": 1,
+  "tick": 0,
   "own": 0,
   "seconds": 342.243,
+  "model_calls": 16,
+  "cost_shown": 0.00072789,
   "tokens_in": 153664,
   "tokens_out": 3415,
-  "stop": "stop"
+  "stop": "stop",
+  "compactions": 0
  },
  {
   "model": "qwen4-35b-a3b",
@@ -1009,11 +1105,15 @@
   "printed": 0,
   "printed_calls": 0,
   "rhwp": 2,
+  "tick": 0,
   "own": 0,
   "seconds": 354.809,
+  "model_calls": 10,
+  "cost_shown": 0.0007693999999999998,
   "tokens_in": 90189,
   "tokens_out": 3670,
-  "stop": "stop"
+  "stop": "stop",
+  "compactions": 0
  },
  {
   "model": "qwen4-35b-a3b",
@@ -1030,11 +1130,15 @@
   "printed": 0,
   "printed_calls": 0,
   "rhwp": 2,
+  "tick": 0,
   "own": 50,
   "seconds": 568.497,
+  "model_calls": 62,
+  "cost_shown": null,
   "tokens_in": 845475,
   "tokens_out": 6023,
-  "stop": "toolUse"
+  "stop": "toolUse",
+  "compactions": 0
  },
  {
   "model": "qwen4-35b-a3b",
@@ -1056,12 +1160,16 @@
   "wrong": 1,
   "printed": 0,
   "printed_calls": 0,
-  "rhwp": 3,
+  "rhwp": 1,
+  "tick": 2,
   "own": 0,
   "seconds": 302.042,
+  "model_calls": 17,
+  "cost_shown": null,
   "tokens_in": 136040,
   "tokens_out": 3986,
-  "stop": "stop"
+  "stop": "stop",
+  "compactions": 0
  },
  {
   "model": "qwen4-35b-a3b",
@@ -1078,11 +1186,15 @@
   "printed": 0,
   "printed_calls": 0,
   "rhwp": 2,
+  "tick": 0,
   "own": 3,
   "seconds": 192.333,
+  "model_calls": 13,
+  "cost_shown": null,
   "tokens_in": 86285,
   "tokens_out": 2373,
-  "stop": "stop"
+  "stop": "stop",
+  "compactions": 0
  },
  {
   "model": "qwen4-35b-a3b",
@@ -1099,11 +1211,15 @@
   "printed": 0,
   "printed_calls": 0,
   "rhwp": 4,
+  "tick": 0,
   "own": 35,
   "seconds": 527.099,
+  "model_calls": 41,
+  "cost_shown": null,
   "tokens_in": 592602,
   "tokens_out": 6115,
-  "stop": "stop"
+  "stop": "stop",
+  "compactions": 0
  },
  {
   "model": "qwen4-35b-a3b",
@@ -1119,12 +1235,16 @@
   "wrong": 0,
   "printed": 0,
   "printed_calls": 0,
-  "rhwp": 4,
+  "rhwp": 3,
+  "tick": 1,
   "own": 1,
   "seconds": 205.942,
+  "model_calls": 17,
+  "cost_shown": null,
   "tokens_in": 113263,
   "tokens_out": 2703,
-  "stop": "stop"
+  "stop": "stop",
+  "compactions": 0
  },
  {
   "model": "qwen4-35b-a3b",
@@ -1147,11 +1267,15 @@
   "printed": 0,
   "printed_calls": 0,
   "rhwp": 3,
+  "tick": 0,
   "own": 2,
   "seconds": 201.122,
+  "model_calls": 10,
+  "cost_shown": null,
   "tokens_in": 51523,
   "tokens_out": 2507,
-  "stop": "stop"
+  "stop": "stop",
+  "compactions": 0
  },
  {
   "model": "qwen4-35b-a3b",
@@ -1168,11 +1292,15 @@
   "printed": 0,
   "printed_calls": 0,
   "rhwp": 4,
+  "tick": 0,
   "own": 0,
   "seconds": 243.424,
+  "model_calls": 8,
+  "cost_shown": null,
   "tokens_in": 48000,
   "tokens_out": 3366,
-  "stop": "stop"
+  "stop": "stop",
+  "compactions": 0
  },
  {
   "model": "qwen4-35b-a3b",
@@ -1195,11 +1323,15 @@
   "printed": 0,
   "printed_calls": 0,
   "rhwp": 1,
+  "tick": 0,
   "own": 3,
   "seconds": 306.996,
+  "model_calls": 24,
+  "cost_shown": null,
   "tokens_in": 188556,
   "tokens_out": 4038,
-  "stop": "stop"
+  "stop": "stop",
+  "compactions": 0
  },
  {
   "model": "qwen4-35b-a3b",
@@ -1216,11 +1348,15 @@
   "printed": 0,
   "printed_calls": 0,
   "rhwp": 1,
+  "tick": 0,
   "own": 0,
   "seconds": 184.633,
+  "model_calls": 15,
+  "cost_shown": null,
   "tokens_in": 74581,
   "tokens_out": 2435,
-  "stop": "stop"
+  "stop": "stop",
+  "compactions": 0
  },
  {
   "model": "qwen4-35b-a3b",
@@ -1237,11 +1373,15 @@
   "printed": 0,
   "printed_calls": 0,
   "rhwp": 1,
+  "tick": 0,
   "own": 0,
   "seconds": 184.373,
+  "model_calls": 18,
+  "cost_shown": null,
   "tokens_in": 102393,
   "tokens_out": 2273,
-  "stop": "stop"
+  "stop": "stop",
+  "compactions": 0
  },
  {
   "model": "qwen4-35b-a3b",
@@ -1258,11 +1398,15 @@
   "printed": 0,
   "printed_calls": 0,
   "rhwp": 2,
+  "tick": 0,
   "own": 5,
   "seconds": 429.186,
+  "model_calls": 30,
+  "cost_shown": null,
   "tokens_in": 250653,
   "tokens_out": 5736,
-  "stop": "stop"
+  "stop": "stop",
+  "compactions": 0
  },
  {
   "model": "qwen4-35b-a3b",
@@ -1279,11 +1423,15 @@
   "printed": 0,
   "printed_calls": 0,
   "rhwp": 2,
+  "tick": 0,
   "own": 9,
   "seconds": 900.088,
+  "model_calls": 60,
+  "cost_shown": null,
   "tokens_in": 741841,
   "tokens_out": 7183,
-  "stop": "toolUse"
+  "stop": "toolUse",
+  "compactions": 1
  },
  {
   "model": "qwen4-35b-a3b",
@@ -1311,11 +1459,15 @@
   "printed": 0,
   "printed_calls": 0,
   "rhwp": 4,
+  "tick": 0,
   "own": 0,
   "seconds": 314.794,
+  "model_calls": 13,
+  "cost_shown": null,
   "tokens_in": 94544,
   "tokens_out": 4679,
-  "stop": "stop"
+  "stop": "stop",
+  "compactions": 0
  },
  {
   "model": "qwen4-35b-a3b",
@@ -1332,11 +1484,15 @@
   "printed": 0,
   "printed_calls": 0,
   "rhwp": 5,
+  "tick": 0,
   "own": 13,
   "seconds": 591.067,
+  "model_calls": 31,
+  "cost_shown": null,
   "tokens_in": 476855,
   "tokens_out": 8081,
-  "stop": "stop"
+  "stop": "stop",
+  "compactions": 0
  },
  {
   "model": "qwen4-35b-a3b",
@@ -1379,11 +1535,15 @@
   "printed": 0,
   "printed_calls": 0,
   "rhwp": 9,
+  "tick": 0,
   "own": 23,
   "seconds": 900.148,
+  "model_calls": 68,
+  "cost_shown": null,
   "tokens_in": 1038020,
   "tokens_out": 10016,
-  "stop": "toolUse"
+  "stop": "toolUse",
+  "compactions": 1
  },
  {
   "model": "qwen4-35b-a3b",
@@ -1400,11 +1560,15 @@
   "printed": 0,
   "printed_calls": 0,
   "rhwp": 2,
+  "tick": 0,
   "own": 4,
   "seconds": 382.696,
+  "model_calls": 12,
+  "cost_shown": null,
   "tokens_in": 128612,
   "tokens_out": 4408,
-  "stop": "stop"
+  "stop": "stop",
+  "compactions": 0
  },
  {
   "model": "qwen4-35b-a3b",
@@ -1427,11 +1591,15 @@
   "printed": 0,
   "printed_calls": 0,
   "rhwp": 1,
+  "tick": 0,
   "own": 4,
   "seconds": 335.625,
+  "model_calls": 9,
+  "cost_shown": null,
   "tokens_in": 75128,
   "tokens_out": 4313,
-  "stop": "stop"
+  "stop": "stop",
+  "compactions": 0
  },
  {
   "model": "qwen4-35b-a3b",
@@ -1454,11 +1622,15 @@
   "printed": 0,
   "printed_calls": 0,
   "rhwp": 3,
+  "tick": 0,
   "own": 1,
   "seconds": 303.686,
+  "model_calls": 10,
+  "cost_shown": null,
   "tokens_in": 90384,
   "tokens_out": 4163,
-  "stop": "stop"
+  "stop": "stop",
+  "compactions": 0
  },
  {
   "model": "qwen4-35b-a3b",
@@ -1475,11 +1647,15 @@
   "printed": 0,
   "printed_calls": 0,
   "rhwp": 3,
+  "tick": 0,
   "own": 0,
   "seconds": 331.347,
+  "model_calls": 13,
+  "cost_shown": null,
   "tokens_in": 115343,
   "tokens_out": 4296,
-  "stop": "stop"
+  "stop": "stop",
+  "compactions": 0
  },
  {
   "model": "qwen4-35b-a3b",
@@ -1496,11 +1672,15 @@
   "printed": 0,
   "printed_calls": 0,
   "rhwp": 1,
+  "tick": 0,
   "own": 2,
   "seconds": 328.069,
+  "model_calls": 31,
+  "cost_shown": null,
   "tokens_in": 291251,
   "tokens_out": 4002,
-  "stop": "stop"
+  "stop": "stop",
+  "compactions": 0
  },
  {
   "model": "qwen4-35b-a3b",
@@ -1517,11 +1697,15 @@
   "printed": 0,
   "printed_calls": 0,
   "rhwp": 1,
+  "tick": 0,
   "own": 3,
   "seconds": 298.794,
+  "model_calls": 18,
+  "cost_shown": null,
   "tokens_in": 153940,
   "tokens_out": 3646,
-  "stop": "stop"
+  "stop": "stop",
+  "compactions": 0
  },
  {
   "model": "qwen4-35b-a3b",
@@ -1538,11 +1722,15 @@
   "printed": 0,
   "printed_calls": 0,
   "rhwp": 1,
+  "tick": 0,
   "own": 1,
   "seconds": 258.654,
+  "model_calls": 15,
+  "cost_shown": null,
   "tokens_in": 119687,
   "tokens_out": 3317,
-  "stop": "stop"
+  "stop": "stop",
+  "compactions": 0
  },
  {
   "model": "qwen4-35b-a3b",
@@ -1559,11 +1747,15 @@
   "printed": 0,
   "printed_calls": 0,
   "rhwp": 3,
+  "tick": 0,
   "own": 0,
   "seconds": 304.666,
+  "model_calls": 16,
+  "cost_shown": null,
   "tokens_in": 151187,
   "tokens_out": 3477,
-  "stop": "stop"
+  "stop": "stop",
+  "compactions": 0
  },
  {
   "model": "qwen4-35b-a3b",
@@ -1580,11 +1772,15 @@
   "printed": 0,
   "printed_calls": 0,
   "rhwp": 1,
+  "tick": 0,
   "own": 1,
   "seconds": 244.823,
+  "model_calls": 16,
+  "cost_shown": null,
   "tokens_in": 120250,
   "tokens_out": 3095,
-  "stop": "stop"
+  "stop": "stop",
+  "compactions": 0
  },
  {
   "model": "qwen4-35b-a3b",
@@ -1601,11 +1797,15 @@
   "printed": 0,
   "printed_calls": 0,
   "rhwp": 2,
+  "tick": 0,
   "own": 0,
   "seconds": 279.501,
+  "model_calls": 16,
+  "cost_shown": null,
   "tokens_in": 139599,
   "tokens_out": 3336,
-  "stop": "stop"
+  "stop": "stop",
+  "compactions": 0
  },
  {
   "model": "qwen4-35b-a3b",
@@ -1678,11 +1878,15 @@
   "printed": 5,
   "printed_calls": 12,
   "rhwp": 7,
+  "tick": 0,
   "own": 0,
   "seconds": 487.957,
+  "model_calls": 31,
+  "cost_shown": null,
   "tokens_in": 342169,
   "tokens_out": 5850,
-  "stop": "stop"
+  "stop": "stop",
+  "compactions": 0
  },
  {
   "model": "qwen4-35b-a3b",
@@ -1699,11 +1903,15 @@
   "printed": 0,
   "printed_calls": 1,
   "rhwp": 4,
+  "tick": 0,
   "own": 0,
   "seconds": 900.144,
+  "model_calls": 59,
+  "cost_shown": null,
   "tokens_in": 855795,
   "tokens_out": 7744,
-  "stop": "toolUse"
+  "stop": "toolUse",
+  "compactions": 1
  },
  {
   "model": "qwen4-35b-a3b",
@@ -1719,12 +1927,16 @@
   "wrong": 0,
   "printed": 0,
   "printed_calls": 0,
-  "rhwp": 3,
+  "rhwp": 2,
+  "tick": 1,
   "own": 5,
   "seconds": 235.697,
+  "model_calls": 17,
+  "cost_shown": null,
   "tokens_in": 105003,
   "tokens_out": 2751,
-  "stop": "stop"
+  "stop": "stop",
+  "compactions": 0
  },
  {
   "model": "qwen4-35b-a3b",
@@ -1740,12 +1952,16 @@
   "wrong": 0,
   "printed": 0,
   "printed_calls": 0,
-  "rhwp": 2,
+  "rhwp": 1,
+  "tick": 1,
   "own": 0,
   "seconds": 175.305,
+  "model_calls": 15,
+  "cost_shown": null,
   "tokens_in": 92357,
   "tokens_out": 2319,
-  "stop": "stop"
+  "stop": "stop",
+  "compactions": 0
  },
  {
   "model": "qwen4-35b-a3b",
@@ -1768,11 +1984,15 @@
   "printed": 0,
   "printed_calls": 0,
   "rhwp": 3,
+  "tick": 0,
   "own": 3,
   "seconds": 257.025,
+  "model_calls": 18,
+  "cost_shown": null,
   "tokens_in": 142362,
   "tokens_out": 2844,
-  "stop": "stop"
+  "stop": "stop",
+  "compactions": 0
  },
  {
   "model": "qwen4-35b-a3b",
@@ -1794,12 +2014,16 @@
   "wrong": 1,
   "printed": 0,
   "printed_calls": 0,
-  "rhwp": 2,
+  "rhwp": 1,
+  "tick": 1,
   "own": 1,
   "seconds": 194.679,
+  "model_calls": 11,
+  "cost_shown": null,
   "tokens_in": 69969,
   "tokens_out": 2378,
-  "stop": "stop"
+  "stop": "stop",
+  "compactions": 0
  },
  {
   "model": "qwen4-35b-a3b",
@@ -1816,11 +2040,15 @@
   "printed": 0,
   "printed_calls": 0,
   "rhwp": 1,
+  "tick": 0,
   "own": 1,
   "seconds": 202.022,
+  "model_calls": 11,
+  "cost_shown": null,
   "tokens_in": 65218,
   "tokens_out": 2427,
-  "stop": "stop"
+  "stop": "stop",
+  "compactions": 0
  },
  {
   "model": "qwen4-35b-a3b",
@@ -1843,11 +2071,15 @@
   "printed": 0,
   "printed_calls": 0,
   "rhwp": 1,
+  "tick": 0,
   "own": 11,
   "seconds": 544.273,
+  "model_calls": 43,
+  "cost_shown": null,
   "tokens_in": 530501,
   "tokens_out": 7282,
-  "stop": "stop"
+  "stop": "stop",
+  "compactions": 0
  },
  {
   "model": "qwen4-35b-a3b",
@@ -1863,12 +2095,16 @@
   "wrong": 0,
   "printed": 0,
   "printed_calls": 0,
-  "rhwp": 2,
+  "rhwp": 1,
+  "tick": 1,
   "own": 0,
   "seconds": 186.483,
+  "model_calls": 17,
+  "cost_shown": null,
   "tokens_in": 87646,
   "tokens_out": 2123,
-  "stop": "stop"
+  "stop": "stop",
+  "compactions": 0
  },
  {
   "model": "qwen4-35b-a3b",
@@ -1885,11 +2121,15 @@
   "printed": 0,
   "printed_calls": 0,
   "rhwp": 1,
+  "tick": 0,
   "own": 3,
   "seconds": 445.227,
+  "model_calls": 27,
+  "cost_shown": null,
   "tokens_in": 241459,
   "tokens_out": 5869,
-  "stop": "stop"
+  "stop": "stop",
+  "compactions": 0
  },
  {
   "model": "qwen4-35b-a3b",
@@ -1906,11 +2146,15 @@
   "printed": 0,
   "printed_calls": 0,
   "rhwp": 1,
+  "tick": 0,
   "own": 3,
   "seconds": 900.122,
+  "model_calls": 20,
+  "cost_shown": null,
   "tokens_in": 240143,
   "tokens_out": 12930,
-  "stop": "toolUse"
+  "stop": "toolUse",
+  "compactions": 0
  },
  {
   "model": "qwen4-35b-a3b",
@@ -1933,11 +2177,15 @@
   "printed": 0,
   "printed_calls": 0,
   "rhwp": 2,
+  "tick": 0,
   "own": 2,
   "seconds": 338.934,
+  "model_calls": 24,
+  "cost_shown": null,
   "tokens_in": 221162,
   "tokens_out": 4124,
-  "stop": "stop"
+  "stop": "stop",
+  "compactions": 0
  },
  {
   "model": "qwen4-35b-a3b",
@@ -1965,11 +2213,15 @@
   "printed": 0,
   "printed_calls": 0,
   "rhwp": 3,
+  "tick": 0,
   "own": 3,
   "seconds": 452.443,
+  "model_calls": 23,
+  "cost_shown": null,
   "tokens_in": 243989,
   "tokens_out": 4987,
-  "stop": "stop"
+  "stop": "stop",
+  "compactions": 0
  },
  {
   "model": "qwen4-35b-a3b",
@@ -1991,12 +2243,16 @@
   "wrong": 0,
   "printed": 0,
   "printed_calls": 0,
-  "rhwp": 4,
+  "rhwp": 3,
+  "tick": 1,
   "own": 12,
   "seconds": 534.219,
+  "model_calls": 70,
+  "cost_shown": null,
   "tokens_in": 727846,
   "tokens_out": 6142,
-  "stop": "stop"
+  "stop": "stop",
+  "compactions": 0
  },
  {
   "model": "qwen4-35b-a3b",
@@ -2013,11 +2269,15 @@
   "printed": 0,
   "printed_calls": 0,
   "rhwp": 1,
+  "tick": 0,
   "own": 1,
   "seconds": 404.095,
+  "model_calls": 31,
+  "cost_shown": null,
   "tokens_in": 307112,
   "tokens_out": 4697,
-  "stop": "stop"
+  "stop": "stop",
+  "compactions": 0
  },
  {
   "model": "qwen4-35b-a3b",
@@ -2034,11 +2294,15 @@
   "printed": 0,
   "printed_calls": 0,
   "rhwp": 2,
+  "tick": 0,
   "own": 2,
   "seconds": 441.817,
+  "model_calls": 25,
+  "cost_shown": null,
   "tokens_in": 233963,
   "tokens_out": 5185,
-  "stop": "stop"
+  "stop": "stop",
+  "compactions": 0
  },
  {
   "model": "qwen4-35b-a3b",
@@ -2055,11 +2319,15 @@
   "printed": 0,
   "printed_calls": 0,
   "rhwp": 4,
+  "tick": 0,
   "own": 1,
   "seconds": 429.678,
+  "model_calls": 12,
+  "cost_shown": null,
   "tokens_in": 114430,
   "tokens_out": 4747,
-  "stop": "stop"
+  "stop": "stop",
+  "compactions": 0
  },
  {
   "model": "qwen4-35b-a3b",
@@ -2082,11 +2350,15 @@
   "printed": 0,
   "printed_calls": 0,
   "rhwp": 1,
+  "tick": 0,
   "own": 1,
   "seconds": 338.007,
+  "model_calls": 23,
+  "cost_shown": null,
   "tokens_in": 209669,
   "tokens_out": 4167,
-  "stop": "stop"
+  "stop": "stop",
+  "compactions": 0
  },
  {
   "model": "qwen4-35b-a3b",
@@ -2102,12 +2374,16 @@
   "wrong": 0,
   "printed": 0,
   "printed_calls": 0,
-  "rhwp": 2,
+  "rhwp": 1,
+  "tick": 1,
   "own": 1,
   "seconds": 289.853,
+  "model_calls": 22,
+  "cost_shown": null,
   "tokens_in": 167767,
   "tokens_out": 3364,
-  "stop": "stop"
+  "stop": "stop",
+  "compactions": 0
  },
  {
   "model": "qwen4-35b-a3b",
@@ -2123,12 +2399,16 @@
   "wrong": 0,
   "printed": 0,
   "printed_calls": 0,
-  "rhwp": 3,
+  "rhwp": 2,
+  "tick": 1,
   "own": 1,
   "seconds": 261.843,
+  "model_calls": 14,
+  "cost_shown": null,
   "tokens_in": 90453,
   "tokens_out": 3369,
-  "stop": "stop"
+  "stop": "stop",
+  "compactions": 0
  },
  {
   "model": "qwen4-35b-a3b",
@@ -2144,12 +2424,16 @@
   "wrong": 0,
   "printed": 0,
   "printed_calls": 0,
-  "rhwp": 8,
+  "rhwp": 1,
+  "tick": 7,
   "own": 1,
   "seconds": 352.688,
+  "model_calls": 15,
+  "cost_shown": null,
   "tokens_in": 115198,
   "tokens_out": 3977,
-  "stop": "stop"
+  "stop": "stop",
+  "compactions": 0
  },
  {
   "model": "qwen4-35b-a3b",
@@ -2171,11 +2455,15 @@
   "wrong": 1,
   "printed": 0,
   "printed_calls": 0,
-  "rhwp": 7,
+  "rhwp": 1,
+  "tick": 6,
   "own": 0,
   "seconds": 298.246,
+  "model_calls": 16,
+  "cost_shown": null,
   "tokens_in": 138987,
   "tokens_out": 3675,
-  "stop": "stop"
+  "stop": "stop",
+  "compactions": 0
  }
 ]

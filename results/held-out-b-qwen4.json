@@ -1,5 +1,12 @@
 {
  "sentry_read_at": "2026-12-24T01:24:20.641Z",
+ "chance": {
+  "right": 0.7123,
+  "full": 0.058,
+  "printed": 0.0246,
+  "wrong_written": 0.2035,
+  "no_file": 1
+ },
  "runs": [
   {
    "id": "hqb-v0-q4-incheon-budget-r1",
@@ -20,8 +27,10 @@
    "model_calls": 26,
    "tool_calls": 27,
    "refused_rhwp": 2,
+   "refused_tick": 0,
    "refused_own": 0,
-   "compactions": 0,
+   "compactions_started": 0,
+   "compactions_ended": 0,
    "tokens_in": 235100,
    "tokens_out": 3254,
    "largest_prompt": 14478,
@@ -29,7 +38,8 @@
    "cost_shown": 0.0007188199999999998,
    "trace": "4229eccd4dba42a68d560bd3b6c1df2c",
    "green": true,
-   "cells": []
+   "cells": [],
+   "outside": 0
   },
   {
    "id": "hqb-all3-q4-incheon-budget-r1",
@@ -49,9 +59,11 @@
    "seconds": 254.884,
    "model_calls": 13,
    "tool_calls": 27,
-   "refused_rhwp": 2,
+   "refused_rhwp": 1,
+   "refused_tick": 1,
    "refused_own": 0,
-   "compactions": 0,
+   "compactions_started": 0,
+   "compactions_ended": 0,
    "tokens_in": 87447,
    "tokens_out": 3115,
    "largest_prompt": 9018,
@@ -69,7 +81,8 @@
      "changed": true,
      "chars": 16
     }
-   ]
+   ],
+   "outside": 1
   },
   {
    "id": "hqb-v0-q4-incheon-budget-r2",
@@ -90,8 +103,10 @@
    "model_calls": 12,
    "tool_calls": 26,
    "refused_rhwp": 3,
+   "refused_tick": 0,
    "refused_own": 0,
-   "compactions": 0,
+   "compactions_started": 0,
+   "compactions_ended": 0,
    "tokens_in": 82271,
    "tokens_out": 3156,
    "largest_prompt": 10385,
@@ -99,7 +114,8 @@
    "cost_shown": 0.0006239199999999999,
    "trace": "958470924a444f8d85bda3ce9f3ea00a",
    "green": true,
-   "cells": []
+   "cells": [],
+   "outside": 0
   },
   {
    "id": "hqb-all3-q4-incheon-budget-r2",
@@ -119,9 +135,11 @@
    "seconds": 209.385,
    "model_calls": 27,
    "tool_calls": 25,
-   "refused_rhwp": 4,
+   "refused_rhwp": 2,
+   "refused_tick": 2,
    "refused_own": 1,
-   "compactions": 0,
+   "compactions_started": 0,
+   "compactions_ended": 0,
    "tokens_in": 146705,
    "tokens_out": 2906,
    "largest_prompt": 7504,
@@ -129,7 +147,8 @@
    "cost_shown": 0.00048888,
    "trace": "3b9e1483be8e4653a1bc56df3bb6a412",
    "green": true,
-   "cells": []
+   "cells": [],
+   "outside": 0
   },
   {
    "id": "hqb-v0-q4-incheon-budget-r3",
@@ -150,8 +169,10 @@
    "model_calls": 12,
    "tool_calls": 26,
    "refused_rhwp": 3,
+   "refused_tick": 0,
    "refused_own": 0,
-   "compactions": 0,
+   "compactions_started": 0,
+   "compactions_ended": 0,
    "tokens_in": 90653,
    "tokens_out": 3427,
    "largest_prompt": 11944,
@@ -169,7 +190,8 @@
      "changed": true,
      "chars": 8
     }
-   ]
+   ],
+   "outside": 1
   },
   {
    "id": "hqb-all3-q4-incheon-budget-r3",
@@ -190,8 +212,10 @@
    "model_calls": 21,
    "tool_calls": 27,
    "refused_rhwp": 1,
+   "refused_tick": 0,
    "refused_own": 0,
-   "compactions": 0,
+   "compactions_started": 0,
+   "compactions_ended": 0,
    "tokens_in": 143536,
    "tokens_out": 2927,
    "largest_prompt": 10339,
@@ -218,7 +242,8 @@
      "changed": true,
      "chars": 44
     }
-   ]
+   ],
+   "outside": 1
   },
   {
    "id": "hqb-v0-q4-incheon-budget-r4",
@@ -239,8 +264,10 @@
    "model_calls": 24,
    "tool_calls": 26,
    "refused_rhwp": 2,
+   "refused_tick": 0,
    "refused_own": 0,
-   "compactions": 0,
+   "compactions_started": 0,
+   "compactions_ended": 0,
    "tokens_in": 186804,
    "tokens_out": 3050,
    "largest_prompt": 13737,
@@ -248,7 +275,8 @@
    "cost_shown": 0.0006783999999999998,
    "trace": "8df070ead57e4102b2dca7e902a89235",
    "green": true,
-   "cells": []
+   "cells": [],
+   "outside": 0
   },
   {
    "id": "hqb-all3-q4-incheon-budget-r4",
@@ -269,8 +297,10 @@
    "model_calls": 8,
    "tool_calls": 20,
    "refused_rhwp": 1,
+   "refused_tick": 0,
    "refused_own": 0,
-   "compactions": 0,
+   "compactions_started": 0,
+   "compactions_ended": 0,
    "tokens_in": 41098,
    "tokens_out": 2399,
    "largest_prompt": 6934,
@@ -306,7 +336,8 @@
      "changed": true,
      "chars": 1
     }
-   ]
+   ],
+   "outside": 1
   },
   {
    "id": "hqb-v0-q4-incheon-budget-r5",
@@ -327,8 +358,10 @@
    "model_calls": 8,
    "tool_calls": 23,
    "refused_rhwp": 2,
+   "refused_tick": 0,
    "refused_own": 0,
-   "compactions": 0,
+   "compactions_started": 0,
+   "compactions_ended": 0,
    "tokens_in": 53536,
    "tokens_out": 2660,
    "largest_prompt": 9548,
@@ -336,7 +369,8 @@
    "cost_shown": 0.0005427199999999999,
    "trace": "73ee80d5c271443596644018f5581ed6",
    "green": true,
-   "cells": []
+   "cells": [],
+   "outside": 0
   },
   {
    "id": "hqb-all3-q4-incheon-budget-r5",
@@ -356,9 +390,11 @@
    "seconds": 224.701,
    "model_calls": 17,
    "tool_calls": 29,
-   "refused_rhwp": 2,
+   "refused_rhwp": 1,
+   "refused_tick": 1,
    "refused_own": 1,
-   "compactions": 0,
+   "compactions_started": 0,
+   "compactions_ended": 0,
    "tokens_in": 114979,
    "tokens_out": 2952,
    "largest_prompt": 9101,
@@ -376,7 +412,8 @@
      "changed": true,
      "chars": 83
     }
-   ]
+   ],
+   "outside": 1
   },
   {
    "id": "hqb-v0-q4-mafra-rules-r1",
@@ -397,8 +434,10 @@
    "model_calls": 28,
    "tool_calls": 27,
    "refused_rhwp": 3,
+   "refused_tick": 0,
    "refused_own": 0,
-   "compactions": 0,
+   "compactions_started": 0,
+   "compactions_ended": 0,
    "tokens_in": 254576,
    "tokens_out": 3005,
    "largest_prompt": 14451,
@@ -443,7 +482,8 @@
      "changed": true,
      "chars": 28
     }
-   ]
+   ],
+   "outside": 1
   },
   {
    "id": "hqb-all3-q4-mafra-rules-r1",
@@ -463,9 +503,11 @@
    "seconds": 355.515,
    "model_calls": 17,
    "tool_calls": 37,
-   "refused_rhwp": 8,
+   "refused_rhwp": 5,
+   "refused_tick": 3,
    "refused_own": 1,
-   "compactions": 0,
+   "compactions_started": 0,
+   "compactions_ended": 0,
    "tokens_in": 154563,
    "tokens_out": 4424,
    "largest_prompt": 14230,
@@ -501,7 +543,8 @@
      "changed": true,
      "chars": 46
     }
-   ]
+   ],
+   "outside": 3
   },
   {
    "id": "hqb-v0-q4-mafra-rules-r2",
@@ -522,8 +565,10 @@
    "model_calls": 35,
    "tool_calls": 34,
    "refused_rhwp": 2,
+   "refused_tick": 0,
    "refused_own": 0,
-   "compactions": 0,
+   "compactions_started": 0,
+   "compactions_ended": 0,
    "tokens_in": 390551,
    "tokens_out": 4663,
    "largest_prompt": 17837,
@@ -559,7 +604,8 @@
      "changed": true,
      "chars": 41
     }
-   ]
+   ],
+   "outside": 2
   },
   {
    "id": "hqb-all3-q4-mafra-rules-r2",
@@ -579,9 +625,11 @@
    "seconds": 448.223,
    "model_calls": 40,
    "tool_calls": 50,
-   "refused_rhwp": 6,
+   "refused_rhwp": 2,
+   "refused_tick": 4,
    "refused_own": 8,
-   "compactions": 0,
+   "compactions_started": 0,
+   "compactions_ended": 0,
    "tokens_in": 429162,
    "tokens_out": 5250,
    "largest_prompt": 17763,
@@ -689,7 +737,8 @@
      "changed": true,
      "chars": 55
     }
-   ]
+   ],
+   "outside": 11
   },
   {
    "id": "hqb-v0-q4-mafra-rules-r3",
@@ -710,8 +759,10 @@
    "model_calls": 22,
    "tool_calls": 21,
    "refused_rhwp": 2,
+   "refused_tick": 0,
    "refused_own": 0,
-   "compactions": 0,
+   "compactions_started": 0,
+   "compactions_ended": 0,
    "tokens_in": 159792,
    "tokens_out": 2715,
    "largest_prompt": 9944,
@@ -719,7 +770,8 @@
    "cost_shown": 0.0005592099999999999,
    "trace": "f5d049f1bb4e4ef4940b32a0b23d05ab",
    "green": true,
-   "cells": []
+   "cells": [],
+   "outside": 0
   },
   {
    "id": "hqb-all3-q4-mafra-rules-r3",
@@ -739,9 +791,11 @@
    "seconds": 446.808,
    "model_calls": 29,
    "tool_calls": 47,
-   "refused_rhwp": 3,
+   "refused_rhwp": 2,
+   "refused_tick": 1,
    "refused_own": 10,
-   "compactions": 0,
+   "compactions_started": 0,
+   "compactions_ended": 0,
    "tokens_in": 367897,
    "tokens_out": 5518,
    "largest_prompt": 18647,
@@ -777,7 +831,8 @@
      "changed": true,
      "chars": 41
     }
-   ]
+   ],
+   "outside": 3
   },
   {
    "id": "hqb-v0-q4-mafra-rules-r4",
@@ -798,8 +853,10 @@
    "model_calls": 24,
    "tool_calls": 36,
    "refused_rhwp": 3,
+   "refused_tick": 0,
    "refused_own": 0,
-   "compactions": 0,
+   "compactions_started": 0,
+   "compactions_ended": 0,
    "tokens_in": 280483,
    "tokens_out": 4730,
    "largest_prompt": 17493,
@@ -826,7 +883,8 @@
      "changed": true,
      "chars": 41
     }
-   ]
+   ],
+   "outside": 2
   },
   {
    "id": "hqb-all3-q4-mafra-rules-r4",
@@ -846,9 +904,11 @@
    "seconds": 482.596,
    "model_calls": 43,
    "tool_calls": 62,
-   "refused_rhwp": 7,
+   "refused_rhwp": 5,
+   "refused_tick": 2,
    "refused_own": 5,
-   "compactions": 0,
+   "compactions_started": 0,
+   "compactions_ended": 0,
    "tokens_in": 457795,
    "tokens_out": 6216,
    "largest_prompt": 17853,
@@ -965,7 +1025,8 @@
      "changed": true,
      "chars": 44
     }
-   ]
+   ],
+   "outside": 11
   },
   {
    "id": "hqb-v0-q4-mafra-rules-r5",
@@ -986,8 +1047,10 @@
    "model_calls": 27,
    "tool_calls": 34,
    "refused_rhwp": 2,
+   "refused_tick": 0,
    "refused_own": 0,
-   "compactions": 0,
+   "compactions_started": 0,
+   "compactions_ended": 0,
    "tokens_in": 283735,
    "tokens_out": 3430,
    "largest_prompt": 17557,
@@ -1023,7 +1086,8 @@
      "changed": true,
      "chars": 19
     }
-   ]
+   ],
+   "outside": 2
   },
   {
    "id": "hqb-all3-q4-mafra-rules-r5",
@@ -1043,9 +1107,11 @@
    "seconds": 280.4,
    "model_calls": 33,
    "tool_calls": 31,
-   "refused_rhwp": 2,
+   "refused_rhwp": 1,
+   "refused_tick": 1,
    "refused_own": 4,
-   "compactions": 0,
+   "compactions_started": 0,
+   "compactions_ended": 0,
    "tokens_in": 242370,
    "tokens_out": 3421,
    "largest_prompt": 11398,
@@ -1072,7 +1138,8 @@
      "changed": true,
      "chars": 46
     }
-   ]
+   ],
+   "outside": 2
   },
   {
    "id": "hqb-v0-q4-mois-safety-r1",
@@ -1093,8 +1160,10 @@
    "model_calls": 27,
    "tool_calls": 47,
    "refused_rhwp": 3,
+   "refused_tick": 0,
    "refused_own": 0,
-   "compactions": 0,
+   "compactions_started": 0,
+   "compactions_ended": 0,
    "tokens_in": 333303,
    "tokens_out": 5090,
    "largest_prompt": 18152,
@@ -1131,7 +1200,8 @@
      "changed": true,
      "chars": 603
     }
-   ]
+   ],
+   "outside": 1
   },
   {
    "id": "hqb-all3-q4-mois-safety-r1",
@@ -1151,9 +1221,11 @@
    "seconds": 505.253,
    "model_calls": 29,
    "tool_calls": 53,
-   "refused_rhwp": 1,
+   "refused_rhwp": 0,
+   "refused_tick": 1,
    "refused_own": 5,
-   "compactions": 0,
+   "compactions_started": 0,
+   "compactions_ended": 0,
    "tokens_in": 333133,
    "tokens_out": 5344,
    "largest_prompt": 17621,
@@ -1181,7 +1253,8 @@
      "changed": false,
      "chars": 0
     }
-   ]
+   ],
+   "outside": 0
   },
   {
    "id": "hqb-v0-q4-mois-safety-r2",
@@ -1202,8 +1275,10 @@
    "model_calls": 16,
    "tool_calls": 42,
    "refused_rhwp": 1,
+   "refused_tick": 0,
    "refused_own": 0,
-   "compactions": 0,
+   "compactions_started": 0,
+   "compactions_ended": 0,
    "tokens_in": 185943,
    "tokens_out": 4508,
    "largest_prompt": 16239,
@@ -1231,7 +1306,8 @@
      "changed": false,
      "chars": 0
     }
-   ]
+   ],
+   "outside": 0
   },
   {
    "id": "hqb-all3-q4-mois-safety-r2",
@@ -1251,9 +1327,11 @@
    "seconds": 714.581,
    "model_calls": 56,
    "tool_calls": 89,
-   "refused_rhwp": 8,
+   "refused_rhwp": 3,
+   "refused_tick": 5,
    "refused_own": 31,
-   "compactions": 0,
+   "compactions_started": 0,
+   "compactions_ended": 0,
    "tokens_in": 767475,
    "tokens_out": 8732,
    "largest_prompt": 20547,
@@ -1280,7 +1358,8 @@
      "changed": true,
      "chars": 597
     }
-   ]
+   ],
+   "outside": 1
   },
   {
    "id": "hqb-v0-q4-mois-safety-r3",
@@ -1301,8 +1380,10 @@
    "model_calls": 25,
    "tool_calls": 40,
    "refused_rhwp": 0,
+   "refused_tick": 0,
    "refused_own": 0,
-   "compactions": 0,
+   "compactions_started": 0,
+   "compactions_ended": 0,
    "tokens_in": 329498,
    "tokens_out": 4033,
    "largest_prompt": 19995,
@@ -1330,7 +1411,8 @@
      "changed": false,
      "chars": 0
     }
-   ]
+   ],
+   "outside": 0
   },
   {
    "id": "hqb-all3-q4-mois-safety-r3",
@@ -1351,8 +1433,10 @@
    "model_calls": 25,
    "tool_calls": 59,
    "refused_rhwp": 1,
+   "refused_tick": 0,
    "refused_own": 10,
-   "compactions": 0,
+   "compactions_started": 1,
+   "compactions_ended": 1,
    "tokens_in": 382878,
    "tokens_out": 5779,
    "largest_prompt": 24340,
@@ -1380,7 +1464,8 @@
      "changed": false,
      "chars": 0
     }
-   ]
+   ],
+   "outside": 0
   },
   {
    "id": "hqb-v0-q4-mois-safety-r4",
@@ -1402,8 +1487,10 @@
    "model_calls": 29,
    "tool_calls": 51,
    "refused_rhwp": 2,
+   "refused_tick": 0,
    "refused_own": 0,
-   "compactions": 0,
+   "compactions_started": 0,
+   "compactions_ended": 0,
    "tokens_in": 467794,
    "tokens_out": 7137,
    "largest_prompt": 31322,
@@ -1411,7 +1498,8 @@
    "cost_shown": 0.0015548299999999999,
    "trace": "6de16d6c4a814ff189cba69d391aca0a",
    "green": true,
-   "cells": []
+   "cells": [],
+   "outside": 0
   },
   {
    "id": "hqb-all3-q4-mois-safety-r4",
@@ -1432,8 +1520,10 @@
    "model_calls": 52,
    "tool_calls": 50,
    "refused_rhwp": 3,
+   "refused_tick": 0,
    "refused_own": 2,
-   "compactions": 0,
+   "compactions_started": 0,
+   "compactions_ended": 0,
    "tokens_in": 603777,
    "tokens_out": 4568,
    "largest_prompt": 22893,
@@ -1451,7 +1541,8 @@
      "changed": false,
      "chars": 0
     }
-   ]
+   ],
+   "outside": 0
   },
   {
    "id": "hqb-v0-q4-mois-safety-r5",
@@ -1472,8 +1563,10 @@
    "model_calls": 42,
    "tool_calls": 41,
    "refused_rhwp": 1,
+   "refused_tick": 0,
    "refused_own": 0,
-   "compactions": 0,
+   "compactions_started": 0,
+   "compactions_ended": 0,
    "tokens_in": 476236,
    "tokens_out": 3999,
    "largest_prompt": 16408,
@@ -1527,7 +1620,8 @@
      "changed": false,
      "chars": 0
     }
-   ]
+   ],
+   "outside": 0
   },
   {
    "id": "hqb-all3-q4-mois-safety-r5",
@@ -1548,8 +1642,10 @@
    "model_calls": 47,
    "tool_calls": 45,
    "refused_rhwp": 2,
+   "refused_tick": 0,
    "refused_own": 3,
-   "compactions": 0,
+   "compactions_started": 0,
+   "compactions_ended": 0,
    "tokens_in": 510211,
    "tokens_out": 5041,
    "largest_prompt": 18353,
@@ -1586,7 +1682,8 @@
      "changed": true,
      "chars": 603
     }
-   ]
+   ],
+   "outside": 1
   },
   {
    "id": "hqb-v0-q4-uiwang-sns-r1",
@@ -1607,8 +1704,10 @@
    "model_calls": 21,
    "tool_calls": 40,
    "refused_rhwp": 1,
+   "refused_tick": 0,
    "refused_own": 0,
-   "compactions": 0,
+   "compactions_started": 0,
+   "compactions_ended": 0,
    "tokens_in": 208829,
    "tokens_out": 4708,
    "largest_prompt": 15032,
@@ -1616,7 +1715,8 @@
    "cost_shown": 0.0009229199999999998,
    "trace": "96219df70bb24559a9e2dd0318de7c1e",
    "green": true,
-   "cells": []
+   "cells": [],
+   "outside": 0
   },
   {
    "id": "hqb-all3-q4-uiwang-sns-r1",
@@ -1638,8 +1738,10 @@
    "model_calls": 100,
    "tool_calls": 100,
    "refused_rhwp": 1,
+   "refused_tick": 0,
    "refused_own": 9,
-   "compactions": 0,
+   "compactions_started": 0,
+   "compactions_ended": 0,
    "tokens_in": 1384643,
    "tokens_out": 12703,
    "largest_prompt": 22649,
@@ -1647,7 +1749,8 @@
    "cost_shown": 0.002086859999999997,
    "trace": "b7271e4c94f64f81818c651ec9d01d3a",
    "green": null,
-   "cells": []
+   "cells": [],
+   "outside": 0
   },
   {
    "id": "hqb-v0-q4-uiwang-sns-r2",
@@ -1668,8 +1771,10 @@
    "model_calls": 14,
    "tool_calls": 38,
    "refused_rhwp": 2,
+   "refused_tick": 0,
    "refused_own": 0,
-   "compactions": 0,
+   "compactions_started": 0,
+   "compactions_ended": 0,
    "tokens_in": 121580,
    "tokens_out": 4105,
    "largest_prompt": 13286,
@@ -1696,7 +1801,8 @@
      "changed": true,
      "chars": 563
     }
-   ]
+   ],
+   "outside": 0
   },
   {
    "id": "hqb-all3-q4-uiwang-sns-r2",
@@ -1717,8 +1823,10 @@
    "model_calls": 16,
    "tool_calls": 35,
    "refused_rhwp": 1,
+   "refused_tick": 0,
    "refused_own": 7,
-   "compactions": 0,
+   "compactions_started": 0,
+   "compactions_ended": 0,
    "tokens_in": 128721,
    "tokens_out": 3711,
    "largest_prompt": 11048,
@@ -1763,7 +1871,8 @@
      "changed": false,
      "chars": 83
     }
-   ]
+   ],
+   "outside": 0
   },
   {
    "id": "hqb-v0-q4-uiwang-sns-r3",
@@ -1784,8 +1893,10 @@
    "model_calls": 11,
    "tool_calls": 32,
    "refused_rhwp": 2,
+   "refused_tick": 0,
    "refused_own": 0,
-   "compactions": 0,
+   "compactions_started": 0,
+   "compactions_ended": 0,
    "tokens_in": 87416,
    "tokens_out": 3491,
    "largest_prompt": 12146,
@@ -1803,7 +1914,8 @@
      "changed": true,
      "chars": 34
     }
-   ]
+   ],
+   "outside": 0
   },
   {
    "id": "hqb-all3-q4-uiwang-sns-r3",
@@ -1823,9 +1935,11 @@
    "seconds": 900.164,
    "model_calls": 65,
    "tool_calls": 88,
-   "refused_rhwp": 2,
+   "refused_rhwp": 1,
+   "refused_tick": 1,
    "refused_own": 54,
-   "compactions": 0,
+   "compactions_started": 1,
+   "compactions_ended": 0,
    "tokens_in": 1022194,
    "tokens_out": 11954,
    "largest_prompt": 24478,
@@ -1870,7 +1984,8 @@
      "changed": false,
      "chars": 83
     }
-   ]
+   ],
+   "outside": 0
   },
   {
    "id": "hqb-v0-q4-uiwang-sns-r4",
@@ -1891,8 +2006,10 @@
    "model_calls": 11,
    "tool_calls": 35,
    "refused_rhwp": 1,
+   "refused_tick": 0,
    "refused_own": 0,
-   "compactions": 0,
+   "compactions_started": 0,
+   "compactions_ended": 0,
    "tokens_in": 89815,
    "tokens_out": 3622,
    "largest_prompt": 11955,
@@ -1910,7 +2027,8 @@
      "changed": true,
      "chars": 34
     }
-   ]
+   ],
+   "outside": 0
   },
   {
    "id": "hqb-all3-q4-uiwang-sns-r4",
@@ -1930,9 +2048,11 @@
    "seconds": 509.587,
    "model_calls": 25,
    "tool_calls": 57,
-   "refused_rhwp": 3,
+   "refused_rhwp": 0,
+   "refused_tick": 3,
    "refused_own": 18,
-   "compactions": 0,
+   "compactions_started": 0,
+   "compactions_ended": 0,
    "tokens_in": 286598,
    "tokens_out": 6543,
    "largest_prompt": 17564,
@@ -1977,7 +2097,8 @@
      "changed": false,
      "chars": 83
     }
-   ]
+   ],
+   "outside": 0
   },
   {
    "id": "hqb-v0-q4-uiwang-sns-r5",
@@ -1999,8 +2120,10 @@
    "model_calls": 50,
    "tool_calls": 50,
    "refused_rhwp": 3,
+   "refused_tick": 0,
    "refused_own": 0,
-   "compactions": 0,
+   "compactions_started": 0,
+   "compactions_ended": 0,
    "tokens_in": 787315,
    "tokens_out": 9922,
    "largest_prompt": 23717,
@@ -2008,7 +2131,8 @@
    "cost_shown": 0.0018664199999999995,
    "trace": "b75e85afd18e463fa0da1f2132174c86",
    "green": true,
-   "cells": []
+   "cells": [],
+   "outside": 0
   },
   {
    "id": "hqb-all3-q4-uiwang-sns-r5",
@@ -2028,9 +2152,11 @@
    "seconds": 354.557,
    "model_calls": 43,
    "tool_calls": 41,
-   "refused_rhwp": 4,
+   "refused_rhwp": 2,
+   "refused_tick": 2,
    "refused_own": 7,
-   "compactions": 0,
+   "compactions_started": 0,
+   "compactions_ended": 0,
    "tokens_in": 303385,
    "tokens_out": 4748,
    "largest_prompt": 11725,
@@ -2075,7 +2201,8 @@
      "changed": false,
      "chars": 83
     }
-   ]
+   ],
+   "outside": 0
   }
  ]
 }

@@ -4,12 +4,12 @@ Runs: runs/b3,runs/e1,runs/e3. A run without a file counts as zero right cells. 
 
 ## qwen4-35b-a3b
 
-| Version | Runs | Right cells | Share | Against v0 | Chance of that gap by shuffling | Share in runs with a file | Right cells per round, lowest to highest | Fully right runs | of these, seoul-park / with its timetable filled | Wrong cells in the files | of these, labels and instructions | Calls that wrote over one | No file | Refused by rhwp | Refused by the agent's checks | Median seconds | Median tokens in | Median tokens out |
-|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| v0 | 25 | 320 of 410 | 78.0% |  |  | 86.0% | 45 to 72 | 2 | 1 / 0 | 68 | 36 | 76 | 2 | 66 | 0 | 384 | 191122 | 3547 |
-| f2 | 2 | 32 of 38 | 84.2% | +2 | 0.832 | 84.2% | 32 to 32 | 1 | 1 / 0 | 9 | 5 | 13 | 0 | 11 | 0 | 694 | 598982 | 6797 |
-| all | 25 | 362 of 410 | 88.3% | +42 | 0.321 | 97.3% | 54 to 82 | 16 | 2 / 0 | 11 | 0 | 0 | 2 | 65 | 160 | 305 | 128612 | 4002 |
-| all3 | 20 | 293 of 328 | 89.3% | +37 | 0.319 | 97.0% | 56 to 80 | 11 | 0 / 0 | 8 | 0 | 0 | 1 | 53 | 52 | 338 | 155065 | 4051 |
+| Version | Runs | Right cells | Share | Against v0 | Chance of that gap by shuffling | Share in runs with a file | Right cells per round, lowest to highest | Fully right runs | of these, seoul-park / with its timetable filled | Wrong cells in the files | of these, labels and instructions | Calls that wrote over one | No file | Errors from rhwp's own tools | Errors from the agent's tick tool | Refused by the agent's checks | Median seconds | Median tokens in | Median tokens out |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| v0 | 25 | 320 of 410 | 78.0% |  |  | 86.0% | 45 to 72 | 2 | 1 / 0 | 68 | 36 | 76 | 2 | 66 | 0 | 0 | 384 | 191122 | 3547 |
+| f2 | 2 | 32 of 38 | 84.2% | +2 | 0.832 | 84.2% | 32 to 32 | 1 | 1 / 0 | 9 | 5 | 13 | 0 | 11 | 0 | 0 | 694 | 598982 | 6797 |
+| all | 25 | 362 of 410 | 88.3% | +42 | 0.321 | 97.3% | 54 to 82 | 16 | 2 / 0 | 11 | 0 | 0 | 2 | 62 | 3 | 160 | 305 | 128612 | 4002 |
+| all3 | 20 | 293 of 328 | 89.3% | +37 | 0.319 | 97.0% | 56 to 80 | 11 | 0 / 0 | 8 | 0 | 0 | 1 | 33 | 20 | 52 | 338 | 155065 | 4051 |
 
 Right cells by form:
 

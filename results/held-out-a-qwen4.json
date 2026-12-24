@@ -1,5 +1,12 @@
 {
  "sentry_read_at": "2026-12-24T01:23:57.746Z",
+ "chance": {
+  "right": 0.755,
+  "full": 1,
+  "printed": 1,
+  "wrong_written": 1,
+  "no_file": 1
+ },
  "runs": [
   {
    "id": "hqa-v0-q4-guri-policy-r1",
@@ -20,8 +27,10 @@
    "model_calls": 13,
    "tool_calls": 32,
    "refused_rhwp": 1,
+   "refused_tick": 0,
    "refused_own": 0,
-   "compactions": 0,
+   "compactions_started": 0,
+   "compactions_ended": 0,
    "tokens_in": 115612,
    "tokens_out": 3477,
    "largest_prompt": 13381,
@@ -48,7 +57,8 @@
      "changed": true,
      "chars": 10
     }
-   ]
+   ],
+   "outside": 2
   },
   {
    "id": "hqa-all3-q4-guri-policy-r1",
@@ -69,8 +79,10 @@
    "model_calls": 40,
    "tool_calls": 38,
    "refused_rhwp": 2,
+   "refused_tick": 0,
    "refused_own": 3,
-   "compactions": 0,
+   "compactions_started": 0,
+   "compactions_ended": 0,
    "tokens_in": 321586,
    "tokens_out": 3811,
    "largest_prompt": 11333,
@@ -88,7 +100,8 @@
      "changed": true,
      "chars": 6
     }
-   ]
+   ],
+   "outside": 1
   },
   {
    "id": "hqa-v0-q4-guri-policy-r2",
@@ -109,8 +122,10 @@
    "model_calls": 21,
    "tool_calls": 60,
    "refused_rhwp": 3,
+   "refused_tick": 0,
    "refused_own": 0,
-   "compactions": 0,
+   "compactions_started": 0,
+   "compactions_ended": 0,
    "tokens_in": 263352,
    "tokens_out": 5944,
    "largest_prompt": 20334,
@@ -128,7 +143,8 @@
      "changed": true,
      "chars": 10
     }
-   ]
+   ],
+   "outside": 1
   },
   {
    "id": "hqa-all3-q4-guri-policy-r2",
@@ -149,8 +165,10 @@
    "model_calls": 45,
    "tool_calls": 43,
    "refused_rhwp": 3,
+   "refused_tick": 0,
    "refused_own": 0,
-   "compactions": 0,
+   "compactions_started": 0,
+   "compactions_ended": 0,
    "tokens_in": 314450,
    "tokens_out": 12208,
    "largest_prompt": 11533,
@@ -168,7 +186,8 @@
      "changed": true,
      "chars": 13
     }
-   ]
+   ],
+   "outside": 1
   },
   {
    "id": "hqa-v0-q4-guri-policy-r3",
@@ -189,8 +208,10 @@
    "model_calls": 12,
    "tool_calls": 30,
    "refused_rhwp": 1,
+   "refused_tick": 0,
    "refused_own": 0,
-   "compactions": 0,
+   "compactions_started": 0,
+   "compactions_ended": 0,
    "tokens_in": 103320,
    "tokens_out": 3364,
    "largest_prompt": 11917,
@@ -262,7 +283,8 @@
      "changed": true,
      "chars": 7
     }
-   ]
+   ],
+   "outside": 5
   },
   {
    "id": "hqa-all3-q4-guri-policy-r3",
@@ -283,8 +305,10 @@
    "model_calls": 39,
    "tool_calls": 37,
    "refused_rhwp": 1,
+   "refused_tick": 0,
    "refused_own": 4,
-   "compactions": 0,
+   "compactions_started": 0,
+   "compactions_ended": 0,
    "tokens_in": 279465,
    "tokens_out": 3780,
    "largest_prompt": 11185,
@@ -311,7 +335,8 @@
      "changed": true,
      "chars": 7
     }
-   ]
+   ],
+   "outside": 1
   },
   {
    "id": "hqa-v0-q4-guri-policy-r4",
@@ -332,8 +357,10 @@
    "model_calls": 15,
    "tool_calls": 35,
    "refused_rhwp": 4,
+   "refused_tick": 0,
    "refused_own": 0,
-   "compactions": 0,
+   "compactions_started": 0,
+   "compactions_ended": 0,
    "tokens_in": 160388,
    "tokens_out": 4230,
    "largest_prompt": 14732,
@@ -341,7 +368,8 @@
    "cost_shown": 0.0008547999999999999,
    "trace": "05ebf217237c40d496d126a1eefa29d3",
    "green": true,
-   "cells": []
+   "cells": [],
+   "outside": 0
   },
   {
    "id": "hqa-all3-q4-guri-policy-r4",
@@ -362,8 +390,10 @@
    "model_calls": 25,
    "tool_calls": 42,
    "refused_rhwp": 1,
+   "refused_tick": 0,
    "refused_own": 4,
-   "compactions": 0,
+   "compactions_started": 0,
+   "compactions_ended": 0,
    "tokens_in": 250407,
    "tokens_out": 3928,
    "largest_prompt": 15279,
@@ -381,7 +411,8 @@
      "changed": true,
      "chars": 10
     }
-   ]
+   ],
+   "outside": 1
   },
   {
    "id": "hqa-v0-q4-guri-policy-r5",
@@ -402,8 +433,10 @@
    "model_calls": 32,
    "tool_calls": 31,
    "refused_rhwp": 1,
+   "refused_tick": 0,
    "refused_own": 0,
-   "compactions": 0,
+   "compactions_started": 0,
+   "compactions_ended": 0,
    "tokens_in": 279572,
    "tokens_out": 3280,
    "largest_prompt": 13085,
@@ -421,7 +454,8 @@
      "changed": true,
      "chars": 7
     }
-   ]
+   ],
+   "outside": 1
   },
   {
    "id": "hqa-all3-q4-guri-policy-r5",
@@ -442,8 +476,10 @@
    "model_calls": 21,
    "tool_calls": 35,
    "refused_rhwp": 2,
+   "refused_tick": 0,
    "refused_own": 3,
-   "compactions": 0,
+   "compactions_started": 0,
+   "compactions_ended": 0,
    "tokens_in": 172124,
    "tokens_out": 3689,
    "largest_prompt": 10302,
@@ -470,7 +506,8 @@
      "changed": true,
      "chars": 7
     }
-   ]
+   ],
+   "outside": 2
   },
   {
    "id": "hqa-v0-q4-heritage-r1",
@@ -491,8 +528,10 @@
    "model_calls": 18,
    "tool_calls": 17,
    "refused_rhwp": 0,
+   "refused_tick": 0,
    "refused_own": 0,
-   "compactions": 0,
+   "compactions_started": 0,
+   "compactions_ended": 0,
    "tokens_in": 99601,
    "tokens_out": 1737,
    "largest_prompt": 7662,
@@ -510,7 +549,8 @@
      "changed": false,
      "chars": 35
     }
-   ]
+   ],
+   "outside": 0
   },
   {
    "id": "hqa-all3-q4-heritage-r1",
@@ -530,9 +570,11 @@
    "seconds": 203.652,
    "model_calls": 14,
    "tool_calls": 22,
-   "refused_rhwp": 1,
+   "refused_rhwp": 0,
+   "refused_tick": 1,
    "refused_own": 0,
-   "compactions": 0,
+   "compactions_started": 0,
+   "compactions_ended": 0,
    "tokens_in": 76296,
    "tokens_out": 2104,
    "largest_prompt": 6780,
@@ -540,7 +582,8 @@
    "cost_shown": 0.00040983999999999997,
    "trace": "54650d29d7624d20b37a092d43bda838",
    "green": true,
-   "cells": []
+   "cells": [],
+   "outside": 0
   },
   {
    "id": "hqa-v0-q4-heritage-r2",
@@ -561,8 +604,10 @@
    "model_calls": 7,
    "tool_calls": 17,
    "refused_rhwp": 0,
+   "refused_tick": 0,
    "refused_own": 0,
-   "compactions": 0,
+   "compactions_started": 0,
+   "compactions_ended": 0,
    "tokens_in": 39210,
    "tokens_out": 1678,
    "largest_prompt": 7601,
@@ -580,7 +625,8 @@
      "changed": false,
      "chars": 35
     }
-   ]
+   ],
+   "outside": 0
   },
   {
    "id": "hqa-all3-q4-heritage-r2",
@@ -600,9 +646,11 @@
    "seconds": 165.627,
    "model_calls": 9,
    "tool_calls": 19,
-   "refused_rhwp": 1,
+   "refused_rhwp": 0,
+   "refused_tick": 1,
    "refused_own": 1,
-   "compactions": 0,
+   "compactions_started": 0,
+   "compactions_ended": 0,
    "tokens_in": 46539,
    "tokens_out": 2058,
    "largest_prompt": 6633,
@@ -620,7 +668,8 @@
      "changed": false,
      "chars": 35
     }
-   ]
+   ],
+   "outside": 0
   },
   {
    "id": "hqa-v0-q4-heritage-r3",
@@ -641,8 +690,10 @@
    "model_calls": 9,
    "tool_calls": 17,
    "refused_rhwp": 0,
+   "refused_tick": 0,
    "refused_own": 0,
-   "compactions": 0,
+   "compactions_started": 0,
+   "compactions_ended": 0,
    "tokens_in": 47679,
    "tokens_out": 1826,
    "largest_prompt": 7658,
@@ -660,7 +711,8 @@
      "changed": false,
      "chars": 35
     }
-   ]
+   ],
+   "outside": 0
   },
   {
    "id": "hqa-all3-q4-heritage-r3",
@@ -680,9 +732,11 @@
    "seconds": 134.717,
    "model_calls": 9,
    "tool_calls": 18,
-   "refused_rhwp": 1,
+   "refused_rhwp": 0,
+   "refused_tick": 1,
    "refused_own": 0,
-   "compactions": 0,
+   "compactions_started": 0,
+   "compactions_ended": 0,
    "tokens_in": 41694,
    "tokens_out": 1905,
    "largest_prompt": 5820,
@@ -690,7 +744,8 @@
    "cost_shown": 0.00033130999999999997,
    "trace": "f3f0cf6d01e1429d9e0406ce769b56cb",
    "green": true,
-   "cells": []
+   "cells": [],
+   "outside": 0
   },
   {
    "id": "hqa-v0-q4-heritage-r4",
@@ -711,8 +766,10 @@
    "model_calls": 11,
    "tool_calls": 30,
    "refused_rhwp": 0,
+   "refused_tick": 0,
    "refused_own": 0,
-   "compactions": 0,
+   "compactions_started": 0,
+   "compactions_ended": 0,
    "tokens_in": 70741,
    "tokens_out": 3082,
    "largest_prompt": 10058,
@@ -730,7 +787,8 @@
      "changed": false,
      "chars": 35
     }
-   ]
+   ],
+   "outside": 0
   },
   {
    "id": "hqa-all3-q4-heritage-r4",
@@ -750,9 +808,11 @@
    "seconds": 162.452,
    "model_calls": 21,
    "tool_calls": 20,
-   "refused_rhwp": 1,
+   "refused_rhwp": 0,
+   "refused_tick": 1,
    "refused_own": 1,
-   "compactions": 0,
+   "compactions_started": 0,
+   "compactions_ended": 0,
    "tokens_in": 104510,
    "tokens_out": 1960,
    "largest_prompt": 6398,
@@ -760,7 +820,8 @@
    "cost_shown": 0.00038763999999999997,
    "trace": "6a350aebadd748e1881038c220f8bf25",
    "green": true,
-   "cells": []
+   "cells": [],
+   "outside": 0
   },
   {
    "id": "hqa-v0-q4-heritage-r5",
@@ -781,8 +842,10 @@
    "model_calls": 10,
    "tool_calls": 17,
    "refused_rhwp": 0,
+   "refused_tick": 0,
    "refused_own": 0,
-   "compactions": 0,
+   "compactions_started": 0,
+   "compactions_ended": 0,
    "tokens_in": 53012,
    "tokens_out": 1898,
    "largest_prompt": 7756,
@@ -800,7 +863,8 @@
      "changed": false,
      "chars": 35
     }
-   ]
+   ],
+   "outside": 0
   },
   {
    "id": "hqa-all3-q4-heritage-r5",
@@ -820,9 +884,11 @@
    "seconds": 137.115,
    "model_calls": 10,
    "tool_calls": 20,
-   "refused_rhwp": 1,
+   "refused_rhwp": 0,
+   "refused_tick": 1,
    "refused_own": 0,
-   "compactions": 0,
+   "compactions_started": 0,
+   "compactions_ended": 0,
    "tokens_in": 49918,
    "tokens_out": 1801,
    "largest_prompt": 6796,
@@ -830,7 +896,8 @@
    "cost_shown": 0.00032756999999999996,
    "trace": "60c8e0d7580c478ea8cfb1f524476127",
    "green": true,
-   "cells": []
+   "cells": [],
+   "outside": 0
   },
   {
    "id": "hqa-v0-q4-procurement-r1",
@@ -851,8 +918,10 @@
    "model_calls": 9,
    "tool_calls": 15,
    "refused_rhwp": 1,
+   "refused_tick": 0,
    "refused_own": 0,
-   "compactions": 0,
+   "compactions_started": 0,
+   "compactions_ended": 0,
    "tokens_in": 71571,
    "tokens_out": 1773,
    "largest_prompt": 10566,
@@ -860,7 +929,8 @@
    "cost_shown": 0.00044707,
    "trace": "d69ee0b6809c4caca239e1b68907160a",
    "green": true,
-   "cells": []
+   "cells": [],
+   "outside": 0
   },
   {
    "id": "hqa-all3-q4-procurement-r1",
@@ -881,8 +951,10 @@
    "model_calls": 16,
    "tool_calls": 15,
    "refused_rhwp": 0,
+   "refused_tick": 0,
    "refused_own": 1,
-   "compactions": 0,
+   "compactions_started": 0,
+   "compactions_ended": 0,
    "tokens_in": 108086,
    "tokens_out": 1758,
    "largest_prompt": 8273,
@@ -890,7 +962,8 @@
    "cost_shown": 0.00035688000000000007,
    "trace": "ef789cbe6212452e8db65cda5428823a",
    "green": true,
-   "cells": []
+   "cells": [],
+   "outside": 0
   },
   {
    "id": "hqa-v0-q4-procurement-r2",
@@ -911,8 +984,10 @@
    "model_calls": 12,
    "tool_calls": 20,
    "refused_rhwp": 2,
+   "refused_tick": 0,
    "refused_own": 0,
-   "compactions": 0,
+   "compactions_started": 0,
+   "compactions_ended": 0,
    "tokens_in": 98590,
    "tokens_out": 2228,
    "largest_prompt": 11240,
@@ -920,7 +995,8 @@
    "cost_shown": 0.0004839999999999999,
    "trace": "4508a17fbe244bb59490da72d50a98cc",
    "green": true,
-   "cells": []
+   "cells": [],
+   "outside": 0
   },
   {
    "id": "hqa-all3-q4-procurement-r2",
@@ -941,8 +1017,10 @@
    "model_calls": 9,
    "tool_calls": 12,
    "refused_rhwp": 0,
+   "refused_tick": 0,
    "refused_own": 0,
-   "compactions": 0,
+   "compactions_started": 0,
+   "compactions_ended": 0,
    "tokens_in": 44273,
    "tokens_out": 1414,
    "largest_prompt": 6071,
@@ -950,7 +1028,8 @@
    "cost_shown": 0.00026255999999999995,
    "trace": "68e5cfe971e8461aa7dc7239d31c36fe",
    "green": true,
-   "cells": []
+   "cells": [],
+   "outside": 0
   },
   {
    "id": "hqa-v0-q4-procurement-r3",
@@ -971,8 +1050,10 @@
    "model_calls": 8,
    "tool_calls": 13,
    "refused_rhwp": 1,
+   "refused_tick": 0,
    "refused_own": 0,
-   "compactions": 0,
+   "compactions_started": 0,
+   "compactions_ended": 0,
    "tokens_in": 47725,
    "tokens_out": 1625,
    "largest_prompt": 7860,
@@ -980,7 +1061,8 @@
    "cost_shown": 0.00033639000000000005,
    "trace": "70bff8f837c946f1be14dbb34a97798a",
    "green": true,
-   "cells": []
+   "cells": [],
+   "outside": 0
   },
   {
    "id": "hqa-all3-q4-procurement-r3",
@@ -1001,8 +1083,10 @@
    "model_calls": 16,
    "tool_calls": 15,
    "refused_rhwp": 0,
+   "refused_tick": 0,
    "refused_own": 0,
-   "compactions": 0,
+   "compactions_started": 0,
+   "compactions_ended": 0,
    "tokens_in": 82104,
    "tokens_out": 1696,
    "largest_prompt": 6165,
@@ -1010,7 +1094,8 @@
    "cost_shown": 0.0003065,
    "trace": "07d02c08cd1340dc9a575bd0dd376308",
    "green": true,
-   "cells": []
+   "cells": [],
+   "outside": 0
   },
   {
    "id": "hqa-v0-q4-procurement-r4",
@@ -1031,8 +1116,10 @@
    "model_calls": 12,
    "tool_calls": 19,
    "refused_rhwp": 2,
+   "refused_tick": 0,
    "refused_own": 0,
-   "compactions": 0,
+   "compactions_started": 0,
+   "compactions_ended": 0,
    "tokens_in": 103696,
    "tokens_out": 1991,
    "largest_prompt": 10670,
@@ -1040,7 +1127,8 @@
    "cost_shown": 0.00047733,
    "trace": "e035f348339b49b6a83febeae1098871",
    "green": true,
-   "cells": []
+   "cells": [],
+   "outside": 0
   },
   {
    "id": "hqa-all3-q4-procurement-r4",
@@ -1061,8 +1149,10 @@
    "model_calls": 10,
    "tool_calls": 19,
    "refused_rhwp": 1,
+   "refused_tick": 0,
    "refused_own": 0,
-   "compactions": 0,
+   "compactions_started": 0,
+   "compactions_ended": 0,
    "tokens_in": 59230,
    "tokens_out": 1736,
    "largest_prompt": 7784,
@@ -1070,7 +1160,8 @@
    "cost_shown": 0.00038448,
    "trace": "4d6da52ad15b4ea08f42192f57e984d0",
    "green": true,
-   "cells": []
+   "cells": [],
+   "outside": 0
   },
   {
    "id": "hqa-v0-q4-procurement-r5",
@@ -1091,8 +1182,10 @@
    "model_calls": 12,
    "tool_calls": 16,
    "refused_rhwp": 1,
+   "refused_tick": 0,
    "refused_own": 0,
-   "compactions": 0,
+   "compactions_started": 0,
+   "compactions_ended": 0,
    "tokens_in": 77426,
    "tokens_out": 1833,
    "largest_prompt": 8189,
@@ -1100,7 +1193,8 @@
    "cost_shown": 0.00040639,
    "trace": "a86ffce54ebf4936a66caab3a794946a",
    "green": true,
-   "cells": []
+   "cells": [],
+   "outside": 0
   },
   {
    "id": "hqa-all3-q4-procurement-r5",
@@ -1121,8 +1215,10 @@
    "model_calls": 9,
    "tool_calls": 14,
    "refused_rhwp": 0,
+   "refused_tick": 0,
    "refused_own": 0,
-   "compactions": 0,
+   "compactions_started": 0,
+   "compactions_ended": 0,
    "tokens_in": 49716,
    "tokens_out": 1442,
    "largest_prompt": 8272,
@@ -1130,7 +1226,8 @@
    "cost_shown": 0.00031226,
    "trace": "a31eb0aa785048e587e745c4fc275c5d",
    "green": true,
-   "cells": []
+   "cells": [],
+   "outside": 0
   },
   {
    "id": "hqa-v0-q4-seoul-paperwork-r1",
@@ -1151,8 +1248,10 @@
    "model_calls": 60,
    "tool_calls": 60,
    "refused_rhwp": 4,
+   "refused_tick": 0,
    "refused_own": 0,
-   "compactions": 0,
+   "compactions_started": 0,
+   "compactions_ended": 0,
    "tokens_in": 854595,
    "tokens_out": 4820,
    "largest_prompt": 23822,
@@ -1160,7 +1259,8 @@
    "cost_shown": 0.00111094,
    "trace": "41dbbfbd1aed4944a4474bda8d402368",
    "green": true,
-   "cells": []
+   "cells": [],
+   "outside": 0
   },
   {
    "id": "hqa-all3-q4-seoul-paperwork-r1",
@@ -1180,9 +1280,11 @@
    "seconds": 547.941,
    "model_calls": 48,
    "tool_calls": 61,
-   "refused_rhwp": 7,
+   "refused_rhwp": 5,
+   "refused_tick": 2,
    "refused_own": 13,
-   "compactions": 0,
+   "compactions_started": 0,
+   "compactions_ended": 0,
    "tokens_in": 598226,
    "tokens_out": 6396,
    "largest_prompt": 21716,
@@ -1190,7 +1292,8 @@
    "cost_shown": 0.0012771799999999995,
    "trace": "096ceeefe13743d69477712bc16be573",
    "green": true,
-   "cells": []
+   "cells": [],
+   "outside": 0
   },
   {
    "id": "hqa-v0-q4-seoul-paperwork-r2",
@@ -1211,8 +1314,10 @@
    "model_calls": 24,
    "tool_calls": 40,
    "refused_rhwp": 5,
+   "refused_tick": 0,
    "refused_own": 0,
-   "compactions": 0,
+   "compactions_started": 0,
+   "compactions_ended": 0,
    "tokens_in": 226946,
    "tokens_out": 4413,
    "largest_prompt": 13387,
@@ -1220,7 +1325,8 @@
    "cost_shown": 0.0008523699999999999,
    "trace": "a6ea0a1494f1401a951063a39f673c4b",
    "green": true,
-   "cells": []
+   "cells": [],
+   "outside": 0
   },
   {
    "id": "hqa-all3-q4-seoul-paperwork-r2",
@@ -1240,9 +1346,11 @@
    "seconds": 295.328,
    "model_calls": 20,
    "tool_calls": 38,
-   "refused_rhwp": 3,
+   "refused_rhwp": 2,
+   "refused_tick": 1,
    "refused_own": 5,
-   "compactions": 0,
+   "compactions_started": 0,
+   "compactions_ended": 0,
    "tokens_in": 159862,
    "tokens_out": 3885,
    "largest_prompt": 10729,
@@ -1250,7 +1358,8 @@
    "cost_shown": 0.00073567,
    "trace": "5a5a90bd29d44226a5af64d87926dcee",
    "green": true,
-   "cells": []
+   "cells": [],
+   "outside": 0
   },
   {
    "id": "hqa-v0-q4-seoul-paperwork-r3",
@@ -1271,8 +1380,10 @@
    "model_calls": 16,
    "tool_calls": 31,
    "refused_rhwp": 3,
+   "refused_tick": 0,
    "refused_own": 0,
-   "compactions": 0,
+   "compactions_started": 0,
+   "compactions_ended": 0,
    "tokens_in": 132812,
    "tokens_out": 3325,
    "largest_prompt": 11372,
@@ -1280,7 +1391,8 @@
    "cost_shown": 0.0006697299999999999,
    "trace": "329045fccf70441681126733b2747933",
    "green": true,
-   "cells": []
+   "cells": [],
+   "outside": 0
   },
   {
    "id": "hqa-all3-q4-seoul-paperwork-r3",
@@ -1300,9 +1412,11 @@
    "seconds": 276.646,
    "model_calls": 17,
    "tool_calls": 33,
-   "refused_rhwp": 6,
+   "refused_rhwp": 4,
+   "refused_tick": 2,
    "refused_own": 2,
-   "compactions": 0,
+   "compactions_started": 0,
+   "compactions_ended": 0,
    "tokens_in": 122490,
    "tokens_out": 3558,
    "largest_prompt": 10424,
@@ -1320,7 +1434,8 @@
      "changed": true,
      "chars": 13
     }
-   ]
+   ],
+   "outside": 0
   },
   {
    "id": "hqa-v0-q4-seoul-paperwork-r4",
@@ -1341,8 +1456,10 @@
    "model_calls": 28,
    "tool_calls": 37,
    "refused_rhwp": 3,
+   "refused_tick": 0,
    "refused_own": 0,
-   "compactions": 0,
+   "compactions_started": 0,
+   "compactions_ended": 0,
    "tokens_in": 257674,
    "tokens_out": 3551,
    "largest_prompt": 14917,
@@ -1350,7 +1467,8 @@
    "cost_shown": 0.00076853,
    "trace": "7761ffdf82804e32a55ec6c4bbee23a6",
    "green": true,
-   "cells": []
+   "cells": [],
+   "outside": 0
   },
   {
    "id": "hqa-all3-q4-seoul-paperwork-r4",
@@ -1370,9 +1488,11 @@
    "seconds": 191.031,
    "model_calls": 10,
    "tool_calls": 23,
-   "refused_rhwp": 4,
+   "refused_rhwp": 3,
+   "refused_tick": 1,
    "refused_own": 0,
-   "compactions": 0,
+   "compactions_started": 0,
+   "compactions_ended": 0,
    "tokens_in": 53904,
    "tokens_out": 2452,
    "largest_prompt": 6819,
@@ -1390,7 +1510,8 @@
      "changed": true,
      "chars": 143
     }
-   ]
+   ],
+   "outside": 0
   },
   {
    "id": "hqa-v0-q4-seoul-paperwork-r5",
@@ -1411,8 +1532,10 @@
    "model_calls": 32,
    "tool_calls": 31,
    "refused_rhwp": 2,
+   "refused_tick": 0,
    "refused_own": 0,
-   "compactions": 0,
+   "compactions_started": 0,
+   "compactions_ended": 0,
    "tokens_in": 284405,
    "tokens_out": 3013,
    "largest_prompt": 15178,
@@ -1420,7 +1543,8 @@
    "cost_shown": 0.0007054900000000001,
    "trace": "5b504e6f046b487a894b1aaba7164b71",
    "green": true,
-   "cells": []
+   "cells": [],
+   "outside": 0
   },
   {
    "id": "hqa-all3-q4-seoul-paperwork-r5",
@@ -1441,8 +1565,10 @@
    "model_calls": 34,
    "tool_calls": 33,
    "refused_rhwp": 5,
+   "refused_tick": 0,
    "refused_own": 1,
-   "compactions": 0,
+   "compactions_started": 0,
+   "compactions_ended": 0,
    "tokens_in": 231244,
    "tokens_out": 3301,
    "largest_prompt": 9023,
@@ -1460,7 +1586,8 @@
      "changed": true,
      "chars": 143
     }
-   ]
+   ],
+   "outside": 0
   }
  ]
 }

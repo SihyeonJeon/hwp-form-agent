@@ -1,0 +1,36 @@
+{
+ "run": "hqb-all3-q4-uiwang-sns-r1",
+ "calls": "44 to 99, counted from 0",
+ "stretch": {
+  "messages": 56,
+  "tokens_in": 1014244,
+  "of_these_read_from_the_cache": 1013110,
+  "tokens_out": 8232
+ },
+ "whole_run": {
+  "messages": 100,
+  "tokens_in": 1384643,
+  "of_these_read_from_the_cache": 1374451,
+  "tokens_out": 12703
+ },
+ "different_calls": [
+  {
+   "tool": "mcp__rhwp__hwp_doc_replace_text",
+   "arguments": {
+    "docId": "doc-1",
+    "find": "□ 기획취재 서포터즈           ■ 포토 서포터즈\n □ 카드뉴스(카드툰) 서포터즈   □ 영상 서포터즈",
+    "replace": "□ 기획취재 서포터즈           ■ 포토 서포터즈\n □ 카드뉴스(카드툰) 서포터즈   □ 영상 서포터즈\n직업: 직장인(예시디자인 편집부, 책 표지 제작)"
+   },
+   "times": 28
+  },
+  {
+   "tool": "mcp__rhwp__hwp_doc_replace_text",
+   "arguments": {
+    "docId": "doc-1",
+    "find": "□ 기획취재 서포터즈           ■ 포토 서포터즈\n □ 카드뉴스(카드툰) 서포터즈   □ 영상 서포터즈\n직업: 직장인(예시디자인 편집부, 책 표지 제작)",
+    "replace": "□ 기획취재 서포터즈           ■ 포토 서포터즈\n □ 카드뉴스(카드툰) 서포터즈   □ 영상 서포터즈"
+   },
+   "times": 28
+  }
+ ]
+}

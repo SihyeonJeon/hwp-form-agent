@@ -147,8 +147,8 @@ Commit `freeze-1` is the agent these runs used, and nothing under `agent/` has c
 
 - All 3 is ahead on required cells in all four rows, and none of those gaps is larger than chance produces. The large gain on the development forms did not carry over in full.
 - On set B, All 3 has fewer fully right runs than v0 on both models.
-- The largest loss of right cells comes from switch F1. `uiwang-sns` prints a note that starts with `*` or `※` inside three cells that people fill in. F1 takes the note for a printed instruction and refuses every write there, 100 times in ten runs, and its message names a wrong cell for two of the three.
-- On `mafra-rules` and `incheon-budget`, All 3 gets most required cells right and also writes into cells that should stay as they are: a second application the brief rules out, an empty row, a closing instruction.
+- The largest loss of right cells comes from switch F1. `uiwang-sns` prints a note that starts with `*` or `※` inside three cells that people fill in. F1 takes the note for a printed instruction and refuses every write there: 100 times in ten runs, at least once in each. For two of the cells its message names a wrong cell, 58 times out of 58. For the third it names none (42 times).
+- On `mafra-rules` and `incheon-budget`, All 3 gets most required cells right and also writes into cells that should stay as they are: a second application the brief rules out, an empty row, a closing instruction. On set B, wrong cells outside the required answers go from 9 to 36 on Qwen4 (chance 0.004) and from 20 to 27 on Haiku (0.495). The column "Wrong cells written" also counts required cells with a wrong text.
 - `heritage` gains its signature line. `mois-safety` gains cells on both models. One of its cells is a check box in a nested table that no tool of the agent ticks, so no run of it can be fully right.
 - All 267 accepted wrong writes have span status `ok`.
 - Under All 3 the check "over a printed cell" flags nothing, because the guard refuses exactly what the check would flag. What gets through is what the rule misjudges. On set B the alert marks 8 of 14 wrong Qwen4 runs of v0 and 2 of 19 of All 3.

@@ -1,5 +1,12 @@
 {
  "sentry_read_at": "2026-12-23T23:14:25.599Z",
+ "chance": {
+  "right": 0.6717,
+  "full": 0.0368,
+  "printed": 1,
+  "wrong_written": 0.5024,
+  "no_file": 1
+ },
  "runs": [
   {
    "id": "hhb-v0-claude-haiku-5-5-incheon-budget-r1",
@@ -20,8 +27,10 @@
    "model_calls": 9,
    "tool_calls": 26,
    "refused_rhwp": 2,
+   "refused_tick": 0,
    "refused_own": 0,
-   "compactions": 0,
+   "compactions_started": 0,
+   "compactions_ended": 0,
    "tokens_in": 132109,
    "tokens_out": 5492,
    "largest_prompt": 21121,
@@ -48,7 +57,8 @@
      "changed": true,
      "chars": 62
     }
-   ]
+   ],
+   "outside": 1
   },
   {
    "id": "hhb-all3-claude-haiku-5-5-incheon-budget-r1",
@@ -68,9 +78,11 @@
    "seconds": 23.98,
    "model_calls": 9,
    "tool_calls": 30,
-   "refused_rhwp": 6,
+   "refused_rhwp": 2,
+   "refused_tick": 4,
    "refused_own": 2,
-   "compactions": 0,
+   "compactions_started": 0,
+   "compactions_ended": 0,
    "tokens_in": 109959,
    "tokens_out": 5672,
    "largest_prompt": 17790,
@@ -88,7 +100,8 @@
      "changed": true,
      "chars": 108
     }
-   ]
+   ],
+   "outside": 1
   },
   {
    "id": "hhb-v0-claude-haiku-5-5-incheon-budget-r2",
@@ -109,8 +122,10 @@
    "model_calls": 7,
    "tool_calls": 26,
    "refused_rhwp": 3,
+   "refused_tick": 0,
    "refused_own": 0,
-   "compactions": 0,
+   "compactions_started": 0,
+   "compactions_ended": 0,
    "tokens_in": 88932,
    "tokens_out": 5240,
    "largest_prompt": 18189,
@@ -118,7 +133,8 @@
    "cost_shown": 0.00530545,
    "trace": "da6362c8c6a24cc5a100699eeebe71a5",
    "green": true,
-   "cells": []
+   "cells": [],
+   "outside": 0
   },
   {
    "id": "hhb-all3-claude-haiku-5-5-incheon-budget-r2",
@@ -138,9 +154,11 @@
    "seconds": 22.03,
    "model_calls": 7,
    "tool_calls": 29,
-   "refused_rhwp": 7,
+   "refused_rhwp": 2,
+   "refused_tick": 5,
    "refused_own": 0,
-   "compactions": 0,
+   "compactions_started": 0,
+   "compactions_ended": 0,
    "tokens_in": 79985,
    "tokens_out": 5377,
    "largest_prompt": 16909,
@@ -158,7 +176,8 @@
      "changed": true,
      "chars": 96
     }
-   ]
+   ],
+   "outside": 1
   },
   {
    "id": "hhb-v0-claude-haiku-5-5-incheon-budget-r3",
@@ -179,8 +198,10 @@
    "model_calls": 8,
    "tool_calls": 29,
    "refused_rhwp": 4,
+   "refused_tick": 0,
    "refused_own": 0,
-   "compactions": 0,
+   "compactions_started": 0,
+   "compactions_ended": 0,
    "tokens_in": 112491,
    "tokens_out": 6190,
    "largest_prompt": 19901,
@@ -198,7 +219,8 @@
      "changed": true,
      "chars": 13
     }
-   ]
+   ],
+   "outside": 1
   },
   {
    "id": "hhb-all3-claude-haiku-5-5-incheon-budget-r3",
@@ -218,9 +240,11 @@
    "seconds": 26.605,
    "model_calls": 9,
    "tool_calls": 30,
-   "refused_rhwp": 7,
+   "refused_rhwp": 2,
+   "refused_tick": 5,
    "refused_own": 0,
-   "compactions": 0,
+   "compactions_started": 0,
+   "compactions_ended": 0,
    "tokens_in": 115714,
    "tokens_out": 5782,
    "largest_prompt": 17882,
@@ -238,7 +262,8 @@
      "changed": true,
      "chars": 99
     }
-   ]
+   ],
+   "outside": 1
   },
   {
    "id": "hhb-v0-claude-haiku-5-5-incheon-budget-r4",
@@ -259,8 +284,10 @@
    "model_calls": 6,
    "tool_calls": 25,
    "refused_rhwp": 3,
+   "refused_tick": 0,
    "refused_own": 0,
-   "compactions": 0,
+   "compactions_started": 0,
+   "compactions_ended": 0,
    "tokens_in": 72477,
    "tokens_out": 5549,
    "largest_prompt": 18819,
@@ -305,7 +332,8 @@
      "changed": true,
      "chars": 44
     }
-   ]
+   ],
+   "outside": 2
   },
   {
    "id": "hhb-all3-claude-haiku-5-5-incheon-budget-r4",
@@ -325,9 +353,11 @@
    "seconds": 21.87,
    "model_calls": 7,
    "tool_calls": 30,
-   "refused_rhwp": 6,
+   "refused_rhwp": 2,
+   "refused_tick": 4,
    "refused_own": 1,
-   "compactions": 0,
+   "compactions_started": 0,
+   "compactions_ended": 0,
    "tokens_in": 81865,
    "tokens_out": 5503,
    "largest_prompt": 17649,
@@ -354,7 +384,8 @@
      "changed": true,
      "chars": 74
     }
-   ]
+   ],
+   "outside": 2
   },
   {
    "id": "hhb-v0-claude-haiku-5-5-incheon-budget-r5",
@@ -375,8 +406,10 @@
    "model_calls": 7,
    "tool_calls": 27,
    "refused_rhwp": 3,
+   "refused_tick": 0,
    "refused_own": 0,
-   "compactions": 0,
+   "compactions_started": 0,
+   "compactions_ended": 0,
    "tokens_in": 91643,
    "tokens_out": 5772,
    "largest_prompt": 19207,
@@ -384,7 +417,8 @@
    "cost_shown": 0.00571563,
    "trace": "27a6364d85be4682929e1e9bd688335b",
    "green": true,
-   "cells": []
+   "cells": [],
+   "outside": 0
   },
   {
    "id": "hhb-all3-claude-haiku-5-5-incheon-budget-r5",
@@ -404,9 +438,11 @@
    "seconds": 25.127,
    "model_calls": 7,
    "tool_calls": 32,
-   "refused_rhwp": 7,
+   "refused_rhwp": 2,
+   "refused_tick": 5,
    "refused_own": 0,
-   "compactions": 0,
+   "compactions_started": 0,
+   "compactions_ended": 0,
    "tokens_in": 83348,
    "tokens_out": 6068,
    "largest_prompt": 18216,
@@ -424,7 +460,8 @@
      "changed": true,
      "chars": 8
     }
-   ]
+   ],
+   "outside": 1
   },
   {
    "id": "hhb-v0-claude-haiku-5-5-mafra-rules-r1",
@@ -445,8 +482,10 @@
    "model_calls": 10,
    "tool_calls": 27,
    "refused_rhwp": 5,
+   "refused_tick": 0,
    "refused_own": 0,
-   "compactions": 0,
+   "compactions_started": 0,
+   "compactions_ended": 0,
    "tokens_in": 167076,
    "tokens_out": 6349,
    "largest_prompt": 23890,
@@ -464,7 +503,8 @@
      "changed": false,
      "chars": 34
     }
-   ]
+   ],
+   "outside": 0
   },
   {
    "id": "hhb-all3-claude-haiku-5-5-mafra-rules-r1",
@@ -485,8 +525,10 @@
    "model_calls": 14,
    "tool_calls": 52,
    "refused_rhwp": 4,
+   "refused_tick": 0,
    "refused_own": 2,
-   "compactions": 0,
+   "compactions_started": 0,
+   "compactions_ended": 0,
    "tokens_in": 320499,
    "tokens_out": 11183,
    "largest_prompt": 33893,
@@ -522,7 +564,8 @@
      "changed": true,
      "chars": 44
     }
-   ]
+   ],
+   "outside": 3
   },
   {
    "id": "hhb-v0-claude-haiku-5-5-mafra-rules-r2",
@@ -543,8 +586,10 @@
    "model_calls": 9,
    "tool_calls": 27,
    "refused_rhwp": 5,
+   "refused_tick": 0,
    "refused_own": 0,
-   "compactions": 0,
+   "compactions_started": 0,
+   "compactions_ended": 0,
    "tokens_in": 133389,
    "tokens_out": 5808,
    "largest_prompt": 20667,
@@ -571,7 +616,8 @@
      "changed": true,
      "chars": 41
     }
-   ]
+   ],
+   "outside": 2
   },
   {
    "id": "hhb-all3-claude-haiku-5-5-mafra-rules-r2",
@@ -591,9 +637,11 @@
    "seconds": 30.322,
    "model_calls": 10,
    "tool_calls": 34,
-   "refused_rhwp": 6,
+   "refused_rhwp": 5,
+   "refused_tick": 1,
    "refused_own": 4,
-   "compactions": 0,
+   "compactions_started": 0,
+   "compactions_ended": 0,
    "tokens_in": 150623,
    "tokens_out": 7347,
    "largest_prompt": 22827,
@@ -638,7 +686,8 @@
      "changed": true,
      "chars": 41
     }
-   ]
+   ],
+   "outside": 4
   },
   {
    "id": "hhb-v0-claude-haiku-5-5-mafra-rules-r3",
@@ -659,8 +708,10 @@
    "model_calls": 10,
    "tool_calls": 27,
    "refused_rhwp": 6,
+   "refused_tick": 0,
    "refused_own": 0,
-   "compactions": 0,
+   "compactions_started": 0,
+   "compactions_ended": 0,
    "tokens_in": 157902,
    "tokens_out": 6197,
    "largest_prompt": 21058,
@@ -705,7 +756,8 @@
      "changed": true,
      "chars": 21
     }
-   ]
+   ],
+   "outside": 0
   },
   {
    "id": "hhb-all3-claude-haiku-5-5-mafra-rules-r3",
@@ -726,8 +778,10 @@
    "model_calls": 11,
    "tool_calls": 35,
    "refused_rhwp": 6,
+   "refused_tick": 0,
    "refused_own": 6,
-   "compactions": 0,
+   "compactions_started": 0,
+   "compactions_ended": 0,
    "tokens_in": 162122,
    "tokens_out": 7670,
    "largest_prompt": 20191,
@@ -772,7 +826,8 @@
      "changed": true,
      "chars": 47
     }
-   ]
+   ],
+   "outside": 4
   },
   {
    "id": "hhb-v0-claude-haiku-5-5-mafra-rules-r4",
@@ -793,8 +848,10 @@
    "model_calls": 8,
    "tool_calls": 26,
    "refused_rhwp": 7,
+   "refused_tick": 0,
    "refused_own": 0,
-   "compactions": 0,
+   "compactions_started": 0,
+   "compactions_ended": 0,
    "tokens_in": 135375,
    "tokens_out": 6086,
    "largest_prompt": 25333,
@@ -821,7 +878,8 @@
      "changed": false,
      "chars": 46
     }
-   ]
+   ],
+   "outside": 0
   },
   {
    "id": "hhb-all3-claude-haiku-5-5-mafra-rules-r4",
@@ -841,9 +899,11 @@
    "seconds": 36.726,
    "model_calls": 12,
    "tool_calls": 39,
-   "refused_rhwp": 7,
+   "refused_rhwp": 6,
+   "refused_tick": 1,
    "refused_own": 3,
-   "compactions": 0,
+   "compactions_started": 0,
+   "compactions_ended": 0,
    "tokens_in": 209975,
    "tokens_out": 8613,
    "largest_prompt": 24419,
@@ -879,7 +939,8 @@
      "changed": true,
      "chars": 41
     }
-   ]
+   ],
+   "outside": 3
   },
   {
    "id": "hhb-v0-claude-haiku-5-5-mafra-rules-r5",
@@ -900,8 +961,10 @@
    "model_calls": 7,
    "tool_calls": 24,
    "refused_rhwp": 6,
+   "refused_tick": 0,
    "refused_own": 0,
-   "compactions": 0,
+   "compactions_started": 0,
+   "compactions_ended": 0,
    "tokens_in": 94677,
    "tokens_out": 5626,
    "largest_prompt": 19750,
@@ -928,7 +991,8 @@
      "changed": false,
      "chars": 46
     }
-   ]
+   ],
+   "outside": 0
   },
   {
    "id": "hhb-all3-claude-haiku-5-5-mafra-rules-r5",
@@ -949,8 +1013,10 @@
    "model_calls": 10,
    "tool_calls": 30,
    "refused_rhwp": 4,
+   "refused_tick": 0,
    "refused_own": 3,
-   "compactions": 0,
+   "compactions_started": 0,
+   "compactions_ended": 0,
    "tokens_in": 136105,
    "tokens_out": 6803,
    "largest_prompt": 18648,
@@ -995,7 +1061,8 @@
      "changed": true,
      "chars": 47
     }
-   ]
+   ],
+   "outside": 4
   },
   {
    "id": "hhb-v0-claude-haiku-5-5-mois-safety-r1",
@@ -1016,8 +1083,10 @@
    "model_calls": 10,
    "tool_calls": 45,
    "refused_rhwp": 2,
+   "refused_tick": 0,
    "refused_own": 0,
-   "compactions": 0,
+   "compactions_started": 0,
+   "compactions_ended": 0,
    "tokens_in": 197798,
    "tokens_out": 8152,
    "largest_prompt": 28242,
@@ -1089,7 +1158,8 @@
      "changed": true,
      "chars": 13
     }
-   ]
+   ],
+   "outside": 3
   },
   {
    "id": "hhb-all3-claude-haiku-5-5-mois-safety-r1",
@@ -1110,8 +1180,10 @@
    "model_calls": 14,
    "tool_calls": 45,
    "refused_rhwp": 1,
+   "refused_tick": 0,
    "refused_own": 1,
-   "compactions": 0,
+   "compactions_started": 0,
+   "compactions_ended": 0,
    "tokens_in": 289727,
    "tokens_out": 9739,
    "largest_prompt": 33847,
@@ -1148,7 +1220,8 @@
      "changed": true,
      "chars": 597
     }
-   ]
+   ],
+   "outside": 1
   },
   {
    "id": "hhb-v0-claude-haiku-5-5-mois-safety-r2",
@@ -1169,8 +1242,10 @@
    "model_calls": 16,
    "tool_calls": 49,
    "refused_rhwp": 2,
+   "refused_tick": 0,
    "refused_own": 0,
-   "compactions": 0,
+   "compactions_started": 0,
+   "compactions_ended": 0,
    "tokens_in": 363151,
    "tokens_out": 9292,
    "largest_prompt": 29382,
@@ -1207,7 +1282,8 @@
      "changed": true,
      "chars": 597
     }
-   ]
+   ],
+   "outside": 1
   },
   {
    "id": "hhb-all3-claude-haiku-5-5-mois-safety-r2",
@@ -1227,9 +1303,11 @@
    "seconds": 38.188,
    "model_calls": 12,
    "tool_calls": 47,
-   "refused_rhwp": 1,
+   "refused_rhwp": 0,
+   "refused_tick": 1,
    "refused_own": 3,
-   "compactions": 0,
+   "compactions_started": 0,
+   "compactions_ended": 0,
    "tokens_in": 233377,
    "tokens_out": 9099,
    "largest_prompt": 29807,
@@ -1266,7 +1344,8 @@
      "changed": false,
      "chars": 0
     }
-   ]
+   ],
+   "outside": 0
   },
   {
    "id": "hhb-v0-claude-haiku-5-5-mois-safety-r3",
@@ -1287,8 +1366,10 @@
    "model_calls": 11,
    "tool_calls": 45,
    "refused_rhwp": 4,
+   "refused_tick": 0,
    "refused_own": 0,
-   "compactions": 0,
+   "compactions_started": 0,
+   "compactions_ended": 0,
    "tokens_in": 230015,
    "tokens_out": 8397,
    "largest_prompt": 28555,
@@ -1360,7 +1441,8 @@
      "changed": true,
      "chars": 13
     }
-   ]
+   ],
+   "outside": 3
   },
   {
    "id": "hhb-all3-claude-haiku-5-5-mois-safety-r3",
@@ -1380,9 +1462,11 @@
    "seconds": 42.587,
    "model_calls": 15,
    "tool_calls": 46,
-   "refused_rhwp": 2,
+   "refused_rhwp": 1,
+   "refused_tick": 1,
    "refused_own": 5,
-   "compactions": 0,
+   "compactions_started": 0,
+   "compactions_ended": 0,
    "tokens_in": 306441,
    "tokens_out": 9380,
    "largest_prompt": 30886,
@@ -1410,7 +1494,8 @@
      "changed": false,
      "chars": 0
     }
-   ]
+   ],
+   "outside": 0
   },
   {
    "id": "hhb-v0-claude-haiku-5-5-mois-safety-r4",
@@ -1431,8 +1516,10 @@
    "model_calls": 10,
    "tool_calls": 41,
    "refused_rhwp": 1,
+   "refused_tick": 0,
    "refused_own": 0,
-   "compactions": 0,
+   "compactions_started": 0,
+   "compactions_ended": 0,
    "tokens_in": 224176,
    "tokens_out": 8089,
    "largest_prompt": 33588,
@@ -1514,7 +1601,8 @@
      "changed": true,
      "chars": 13
     }
-   ]
+   ],
+   "outside": 3
   },
   {
    "id": "hhb-all3-claude-haiku-5-5-mois-safety-r4",
@@ -1534,9 +1622,11 @@
    "seconds": 39.435,
    "model_calls": 11,
    "tool_calls": 48,
-   "refused_rhwp": 2,
+   "refused_rhwp": 1,
+   "refused_tick": 1,
    "refused_own": 6,
-   "compactions": 0,
+   "compactions_started": 0,
+   "compactions_ended": 0,
    "tokens_in": 193081,
    "tokens_out": 9297,
    "largest_prompt": 25706,
@@ -1572,7 +1662,8 @@
      "changed": true,
      "chars": 597
     }
-   ]
+   ],
+   "outside": 2
   },
   {
    "id": "hhb-v0-claude-haiku-5-5-mois-safety-r5",
@@ -1593,8 +1684,10 @@
    "model_calls": 12,
    "tool_calls": 52,
    "refused_rhwp": 10,
+   "refused_tick": 0,
    "refused_own": 0,
-   "compactions": 0,
+   "compactions_started": 0,
+   "compactions_ended": 0,
    "tokens_in": 258957,
    "tokens_out": 9592,
    "largest_prompt": 30282,
@@ -1622,7 +1715,8 @@
      "changed": false,
      "chars": 0
     }
-   ]
+   ],
+   "outside": 0
   },
   {
    "id": "hhb-all3-claude-haiku-5-5-mois-safety-r5",
@@ -1642,9 +1736,11 @@
    "seconds": 38.325,
    "model_calls": 13,
    "tool_calls": 43,
-   "refused_rhwp": 2,
+   "refused_rhwp": 0,
+   "refused_tick": 2,
    "refused_own": 4,
-   "compactions": 0,
+   "compactions_started": 0,
+   "compactions_ended": 0,
    "tokens_in": 271453,
    "tokens_out": 8866,
    "largest_prompt": 30554,
@@ -1672,7 +1768,8 @@
      "changed": false,
      "chars": 0
     }
-   ]
+   ],
+   "outside": 0
   },
   {
    "id": "hhb-v0-claude-haiku-5-5-uiwang-sns-r1",
@@ -1693,8 +1790,10 @@
    "model_calls": 8,
    "tool_calls": 40,
    "refused_rhwp": 4,
+   "refused_tick": 0,
    "refused_own": 0,
-   "compactions": 0,
+   "compactions_started": 0,
+   "compactions_ended": 0,
    "tokens_in": 125785,
    "tokens_out": 7183,
    "largest_prompt": 22247,
@@ -1702,7 +1801,8 @@
    "cost_shown": 0.007409145000000001,
    "trace": "71f636b08e98455c8c68dc77eaa0b88d",
    "green": true,
-   "cells": []
+   "cells": [],
+   "outside": 0
   },
   {
    "id": "hhb-all3-claude-haiku-5-5-uiwang-sns-r1",
@@ -1723,8 +1823,10 @@
    "model_calls": 9,
    "tool_calls": 41,
    "refused_rhwp": 2,
+   "refused_tick": 0,
    "refused_own": 8,
-   "compactions": 0,
+   "compactions_started": 0,
+   "compactions_ended": 0,
    "tokens_in": 135071,
    "tokens_out": 8639,
    "largest_prompt": 22283,
@@ -1769,7 +1871,8 @@
      "changed": false,
      "chars": 83
     }
-   ]
+   ],
+   "outside": 0
   },
   {
    "id": "hhb-v0-claude-haiku-5-5-uiwang-sns-r2",
@@ -1790,8 +1893,10 @@
    "model_calls": 8,
    "tool_calls": 34,
    "refused_rhwp": 4,
+   "refused_tick": 0,
    "refused_own": 0,
-   "compactions": 0,
+   "compactions_started": 0,
+   "compactions_ended": 0,
    "tokens_in": 116855,
    "tokens_out": 7156,
    "largest_prompt": 20759,
@@ -1809,7 +1914,8 @@
      "changed": false,
      "chars": 61
     }
-   ]
+   ],
+   "outside": 0
   },
   {
    "id": "hhb-all3-claude-haiku-5-5-uiwang-sns-r2",
@@ -1829,9 +1935,11 @@
    "seconds": 45.491,
    "model_calls": 16,
    "tool_calls": 52,
-   "refused_rhwp": 3,
+   "refused_rhwp": 2,
+   "refused_tick": 1,
    "refused_own": 9,
-   "compactions": 0,
+   "compactions_started": 0,
+   "compactions_ended": 0,
    "tokens_in": 341069,
    "tokens_out": 10535,
    "largest_prompt": 30878,
@@ -1867,7 +1975,8 @@
      "changed": false,
      "chars": 83
     }
-   ]
+   ],
+   "outside": 0
   },
   {
    "id": "hhb-v0-claude-haiku-5-5-uiwang-sns-r3",
@@ -1888,8 +1997,10 @@
    "model_calls": 6,
    "tool_calls": 38,
    "refused_rhwp": 7,
+   "refused_tick": 0,
    "refused_own": 0,
-   "compactions": 0,
+   "compactions_started": 0,
+   "compactions_ended": 0,
    "tokens_in": 82537,
    "tokens_out": 7439,
    "largest_prompt": 23790,
@@ -1897,7 +2008,8 @@
    "cost_shown": 0.006984935,
    "trace": "24705450ecfc4a19943626dc2a41adfe",
    "green": true,
-   "cells": []
+   "cells": [],
+   "outside": 0
   },
   {
    "id": "hhb-all3-claude-haiku-5-5-uiwang-sns-r3",
@@ -1917,9 +2029,11 @@
    "seconds": 45.388,
    "model_calls": 12,
    "tool_calls": 57,
-   "refused_rhwp": 5,
+   "refused_rhwp": 2,
+   "refused_tick": 3,
    "refused_own": 11,
-   "compactions": 0,
+   "compactions_started": 0,
+   "compactions_ended": 0,
    "tokens_in": 210743,
    "tokens_out": 11511,
    "largest_prompt": 25784,
@@ -1955,7 +2069,8 @@
      "changed": false,
      "chars": 83
     }
-   ]
+   ],
+   "outside": 0
   },
   {
    "id": "hhb-v0-claude-haiku-5-5-uiwang-sns-r4",
@@ -1976,8 +2091,10 @@
    "model_calls": 9,
    "tool_calls": 40,
    "refused_rhwp": 6,
+   "refused_tick": 0,
    "refused_own": 0,
-   "compactions": 0,
+   "compactions_started": 0,
+   "compactions_ended": 0,
    "tokens_in": 152306,
    "tokens_out": 8129,
    "largest_prompt": 23879,
@@ -2058,7 +2175,8 @@
      "changed": true,
      "chars": 88
     }
-   ]
+   ],
+   "outside": 4
   },
   {
    "id": "hhb-all3-claude-haiku-5-5-uiwang-sns-r4",
@@ -2079,8 +2197,10 @@
    "model_calls": 9,
    "tool_calls": 42,
    "refused_rhwp": 2,
+   "refused_tick": 0,
    "refused_own": 7,
-   "compactions": 0,
+   "compactions_started": 0,
+   "compactions_ended": 0,
    "tokens_in": 126007,
    "tokens_out": 7844,
    "largest_prompt": 20291,
@@ -2143,7 +2263,8 @@
      "changed": false,
      "chars": 0
     }
-   ]
+   ],
+   "outside": 0
   },
   {
    "id": "hhb-v0-claude-haiku-5-5-uiwang-sns-r5",
@@ -2164,8 +2285,10 @@
    "model_calls": 10,
    "tool_calls": 39,
    "refused_rhwp": 3,
+   "refused_tick": 0,
    "refused_own": 0,
-   "compactions": 0,
+   "compactions_started": 0,
+   "compactions_ended": 0,
    "tokens_in": 147617,
    "tokens_out": 6862,
    "largest_prompt": 21048,
@@ -2173,7 +2296,8 @@
    "cost_shown": 0.007032625,
    "trace": "e3200efd070a49dba3b9d2772c66fdfd",
    "green": true,
-   "cells": []
+   "cells": [],
+   "outside": 0
   },
   {
    "id": "hhb-all3-claude-haiku-5-5-uiwang-sns-r5",
@@ -2193,9 +2317,11 @@
    "seconds": 40.122,
    "model_calls": 15,
    "tool_calls": 47,
-   "refused_rhwp": 4,
+   "refused_rhwp": 3,
+   "refused_tick": 1,
    "refused_own": 6,
-   "compactions": 0,
+   "compactions_started": 0,
+   "compactions_ended": 0,
    "tokens_in": 263778,
    "tokens_out": 9923,
    "largest_prompt": 23879,
@@ -2231,7 +2357,8 @@
      "changed": false,
      "chars": 83
     }
-   ]
+   ],
+   "outside": 0
   }
  ]
 }

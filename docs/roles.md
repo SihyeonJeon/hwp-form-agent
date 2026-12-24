@@ -57,6 +57,24 @@ Code: `agent/form/roles.mjs`. Test on invented tables: `node bench/rolestest.mjs
     person's correct entry, so the agent isn't stopped. A sentence of guidance in the only cell beside a name is left open
     for the same reason: the answer has no other place to go.
 
+## Notes that stand where the answer goes (switch A)
+
+On a form that no version had seen, points 10 and 12 weren't enough: three cells print a note marked with `※` or `*` and are also
+the only place for the answer. The guard refused 100 writes to them in 10 runs. Version `fix2a` adds two points. They come before point 10.
+
+13. A note is left undecided, so a write goes through, when it stands in the only cell beside a name: a printed name is directly
+    on its left, nothing is on its right, and the rows of that name hold no other cell to fill in and no other note. This isn't
+    done when the name is itself about guidance (`비고`, `제출 서류`, `작성 방법`, `유의사항` and the like).
+14. A full-width note is a cell to fill in when a line of it ends in a request to write (`자유롭게 작성`, `구체적으로 기술하세요`),
+    a full-width heading that isn't about guidance stands directly above it, and under it comes the next heading or the end of the table.
+    An empty box after the table takes the answer instead. A note in a box of its own counts when the next table has nothing to fill in.
+
+**What it costs.** A printed fact with a note mark beside a name looks the same in the grid: `발표 장소 | ※ 시청 3층 회의실`. A write there
+goes through. `node bench/rolesdiff.mjs` lists every cell whose role changes. On the 13 forms these are the three cells and the two
+names beside them, and no printed cell opens. The 300 older invented tables hold no note in such a place and don't change. On 18 tables
+written for these two points, refused right writes go from 9 to 0 of 26, and two printed facts of the kind above open. The request words
+were widened once after the first count on those 18 tables, so that figure is a fit.
+
 ## Known limits
 
 An independent check wrote invented tables for this rule. The last 28 are of form kinds that no other set has. They were

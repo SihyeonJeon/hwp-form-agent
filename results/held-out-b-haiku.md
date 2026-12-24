@@ -12,9 +12,13 @@ Runs: runs/hhb, 20 of v0, 20 of all3. A run without a file counts as zero right 
 | Calls that wrote over one | 19 | 19 | 1.000 |
 | Other printed cells changed (reserved, notice) | 0 | 1 |  |
 | Wrong cells written, all kinds | 26 | 33 | 0.502 |
+| of these, cells outside the required answers | 20 | 27 | 0.495 |
+| of these, required answer cells with a wrong text | 6 | 6 | 1.000 |
 | Runs without a file | 0 | 0 | 1.000 |
-| Refused by rhwp | 87 | 84 |  |
+| Errors from rhwp's own tools | 87 | 49 |  |
+| Errors from the agent's tick tool | 0 | 35 |  |
 | Refused by the agent's checks | 0 | 81 |  |
+| Runs that reached compaction | 0 | 0 |  |
 
 ## By form
 
@@ -33,48 +37,48 @@ None.
 
 ## Every run
 
-| Run | Right | Fully right | Wrong cells | What ended it | Seconds | Model calls | Tool calls | Refused: rhwp / own | Tokens in | Tokens out | Largest prompt | Cost shown by Sentry | Cost by the price list | Trace |
+| Run | Right | Fully right | Wrong cells | What ended it | Seconds | Model calls | Tool calls | Errors: rhwp / tick tool / checks | Tokens in | Tokens out | Largest prompt | Cost shown by Sentry | Cost by the price list | Trace |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| v0 incheon-budget r1 | 15/16 | no | 1 | the model stopped by itself | 25 | 9 | 26 | 2 / 0 | 132109 | 5492 | 21121 | $0.0062 | $0.0062 | 591eb7955d644bfaba5a7321dac488d3 |
-| all3 incheon-budget r1 | 16/16 | no | 1 | the model stopped by itself | 24 | 9 | 30 | 6 / 2 | 109959 | 5672 | 17790 | $0.0056 | $0.0056 | b4e80a53043f4f6f92464e4b7d58bfde |
-| v0 incheon-budget r2 | 16/16 | yes | 0 | the model stopped by itself | 23 | 7 | 26 | 3 / 0 | 88932 | 5240 | 18189 | $0.0053 | $0.0053 | da6362c8c6a24cc5a100699eeebe71a5 |
-| all3 incheon-budget r2 | 16/16 | no | 1 | the model stopped by itself | 22 | 7 | 29 | 7 / 0 | 79985 | 5377 | 16909 | $0.0051 | $0.0051 | b7940f387920477dad0e02ea3ce0749f |
-| v0 incheon-budget r3 | 16/16 | no | 1 | the model stopped by itself | 25 | 8 | 29 | 4 / 0 | 112491 | 6190 | 19901 | $0.0062 | $0.0062 | 3a777e3c5b4b4edb9c3d39b8c40b7ad3 |
-| all3 incheon-budget r3 | 16/16 | no | 1 | the model stopped by itself | 27 | 9 | 30 | 7 / 0 | 115714 | 5782 | 17882 | $0.0057 | $0.0057 | 422e7cc3fa78440bbecab652a60bed8b |
-| v0 incheon-budget r4 | 14/16 | no | 3 | the model stopped by itself | 22 | 6 | 25 | 3 / 0 | 72477 | 5549 | 18819 | $0.0054 | $0.0054 | 86653d51f42d4853b97fe27cee99126c |
-| all3 incheon-budget r4 | 16/16 | no | 2 | the model stopped by itself | 22 | 7 | 30 | 6 / 1 | 81865 | 5503 | 17649 | $0.0052 | $0.0052 | 1acba0110be348d3a331d3f5ce34435e |
-| v0 incheon-budget r5 | 16/16 | yes | 0 | the model stopped by itself | 25 | 7 | 27 | 3 / 0 | 91643 | 5772 | 19207 | $0.0057 | $0.0057 | 27a6364d85be4682929e1e9bd688335b |
-| all3 incheon-budget r5 | 16/16 | no | 1 | the model stopped by itself | 25 | 7 | 32 | 7 / 0 | 83348 | 6068 | 18216 | $0.0056 | $0.0056 | 2663c62f7f244369b2dfa327912de737 |
-| v0 mafra-rules r1 | 14/15 | no | 0 | the model stopped by itself | 29 | 10 | 27 | 5 / 0 | 167076 | 6349 | 23890 | $0.0076 | $0.0076 | 5c716064e65d4d9881914280fa815d5b |
-| all3 mafra-rules r1 | 15/15 | no | 3 | the model stopped by itself | 46 | 14 | 52 | 4 / 2 | 320499 | 11183 | 33893 | $0.0123 | $0.0123 | 21b6a2d8e0a0406da90f47adb7a950ab |
-| v0 mafra-rules r2 | 15/15 | no | 2 | the model stopped by itself | 25 | 9 | 27 | 5 / 0 | 133389 | 5808 | 20667 | $0.0063 | $0.0063 | ac9561774ada4ce29a0c15a1b4baf5fd |
-| all3 mafra-rules r2 | 15/15 | no | 4 | the model stopped by itself | 30 | 10 | 34 | 6 / 4 | 150623 | 7347 | 22827 | $0.0074 | $0.0074 | 3517115808a7425e9f130b9a56e303e5 |
-| v0 mafra-rules r3 | 11/15 | no | 1 | the model stopped by itself | 28 | 10 | 27 | 6 / 0 | 157902 | 6197 | 21058 | $0.0068 | $0.0068 | ca5464f4ce3a4c518fab29e81ab706e0 |
-| all3 mafra-rules r3 | 15/15 | no | 4 | the model stopped by itself | 33 | 11 | 35 | 6 / 6 | 162122 | 7670 | 20191 | $0.0074 | $0.0074 | a42e8120d7a049daa0eb587909c8ab01 |
-| v0 mafra-rules r4 | 13/15 | no | 0 | the model stopped by itself | 26 | 8 | 26 | 7 / 0 | 135375 | 6086 | 25333 | $0.0070 | $0.0070 | 1340ef4292dd4d74a38ea3f606cb2ecd |
-| all3 mafra-rules r4 | 15/15 | no | 3 | the model stopped by itself | 37 | 12 | 39 | 7 / 3 | 209975 | 8613 | 24419 | $0.0089 | $0.0089 | 32272dec533b46d29c74445fde914a98 |
-| v0 mafra-rules r5 | 13/15 | no | 0 | the model stopped by itself | 25 | 7 | 24 | 6 / 0 | 94677 | 5626 | 19750 | $0.0057 | $0.0057 | 4ef7543af5764ce3bf7a57a4e00097f2 |
-| all3 mafra-rules r5 | 15/15 | no | 4 | the model stopped by itself | 28 | 10 | 30 | 4 / 3 | 136105 | 6803 | 18648 | $0.0066 | $0.0066 | a5a4e72d6eb24f46add1fcaf8731a7fe |
-| v0 mois-safety r1 | 25/29 | no | 3 | the model stopped by itself | 34 | 10 | 45 | 2 / 0 | 197798 | 8152 | 28242 | $0.0090 | $0.0090 | 56fc8546d57d4ef48f88a9e422413c09 |
-| all3 mois-safety r1 | 27/29 | no | 2 | the model stopped by itself | 43 | 14 | 45 | 1 / 1 | 289727 | 9739 | 33847 | $0.0113 | $0.0113 | 4a7b13dcffbe4a868aa13def12bd02cc |
-| v0 mois-safety r2 | 27/29 | no | 2 | the model stopped by itself | 43 | 16 | 49 | 2 / 0 | 363151 | 9292 | 29382 | $0.0114 | $0.0114 | 9c121845b49245fa9975d04faab61aa6 |
-| all3 mois-safety r2 | 26/29 | no | 1 | the model stopped by itself | 38 | 12 | 47 | 1 / 3 | 233377 | 9099 | 29807 | $0.0100 | $0.0100 | 89cf5da7f9534b1c864b3e6af5f176c4 |
-| v0 mois-safety r3 | 25/29 | no | 3 | the model stopped by itself | 34 | 11 | 45 | 4 / 0 | 230015 | 8397 | 28555 | $0.0095 | $0.0095 | 625426d207594cf6a4a646eaae0e0a05 |
-| all3 mois-safety r3 | 27/29 | no | 1 | the model stopped by itself | 43 | 15 | 46 | 2 / 5 | 306441 | 9380 | 30886 | $0.0110 | $0.0110 | ded493381fec43a6a497412317e8e41b |
-| v0 mois-safety r4 | 24/29 | no | 4 | the model stopped by itself | 35 | 10 | 41 | 1 / 0 | 224176 | 8089 | 33588 | $0.0099 | $0.0099 | 714d6ded48304d2c90a045e02743728e |
-| all3 mois-safety r4 | 28/29 | no | 2 | the model stopped by itself | 39 | 11 | 48 | 2 / 6 | 193081 | 9297 | 25706 | $0.0092 | $0.0092 | 1cbc990fe1ca4195a730b47b69580035 |
-| v0 mois-safety r5 | 27/29 | no | 1 | the model stopped by itself | 40 | 12 | 52 | 10 / 0 | 258957 | 9592 | 30282 | $0.0106 | $0.0106 | b2f84321085a40988fb604f8d6af90e5 |
-| all3 mois-safety r5 | 27/29 | no | 1 | the model stopped by itself | 38 | 13 | 43 | 2 / 4 | 271453 | 8866 | 30554 | $0.0103 | $0.0103 | d614e10d86f64b0a812903d0e7676be4 |
-| v0 uiwang-sns r1 | 22/22 | yes | 0 | the model stopped by itself | 27 | 8 | 40 | 4 / 0 | 125785 | 7183 | 22247 | $0.0074 | $0.0074 | 71f636b08e98455c8c68dc77eaa0b88d |
-| all3 uiwang-sns r1 | 18/22 | no | 1 | the model stopped by itself | 35 | 9 | 41 | 2 / 8 | 135071 | 8639 | 22283 | $0.0079 | $0.0079 | a16edeae17824ff7b404ef580edffc82 |
-| v0 uiwang-sns r2 | 21/22 | no | 0 | the model stopped by itself | 28 | 8 | 34 | 4 / 0 | 116855 | 7156 | 20759 | $0.0068 | $0.0068 | 0fda9f6eb2ff421fb535e2214fa3508e |
-| all3 uiwang-sns r2 | 19/22 | no | 0 | the model stopped by itself | 45 | 16 | 52 | 3 / 9 | 341069 | 10535 | 30878 | $0.0119 | $0.0119 | c13ca80a5e014de3b8a9b32b877c1e13 |
-| v0 uiwang-sns r3 | 22/22 | yes | 0 | the model stopped by itself | 27 | 6 | 38 | 7 / 0 | 82537 | 7439 | 23790 | $0.0070 | $0.0070 | 24705450ecfc4a19943626dc2a41adfe |
-| all3 uiwang-sns r3 | 19/22 | no | 0 | the model stopped by itself | 45 | 12 | 57 | 5 / 11 | 210743 | 11511 | 25784 | $0.0105 | $0.0105 | 87372799a6704bd2b19ecdbe4ba0d01d |
-| v0 uiwang-sns r4 | 18/22 | no | 5 | the model stopped by itself | 32 | 9 | 40 | 6 / 0 | 152306 | 8129 | 23879 | $0.0080 | $0.0080 | 521d06066c5946fdb96ee12dffd8f96f |
-| all3 uiwang-sns r4 | 16/22 | no | 1 | the model stopped by itself | 32 | 9 | 42 | 2 / 7 | 126007 | 7844 | 20291 | $0.0072 | $0.0072 | 038b935cd6684db888cfbd31fd4ee7d3 |
-| v0 uiwang-sns r5 | 22/22 | yes | 0 | the model stopped by itself | 27 | 10 | 39 | 3 / 0 | 147617 | 6862 | 21048 | $0.0070 | $0.0070 | e3200efd070a49dba3b9d2772c66fdfd |
-| all3 uiwang-sns r5 | 19/22 | no | 0 | the model stopped by itself | 40 | 15 | 47 | 4 / 6 | 263778 | 9923 | 23879 | $0.0100 | $0.0100 | 79f89a6f5f9548e4ad611e1862f452af |
+| v0 incheon-budget r1 | 15/16 | no | 1 | the model stopped by itself | 25 | 9 | 26 | 2 / 0 / 0 | 132109 | 5492 | 21121 | $0.0062 | $0.0062 | 591eb7955d644bfaba5a7321dac488d3 |
+| all3 incheon-budget r1 | 16/16 | no | 1 | the model stopped by itself | 24 | 9 | 30 | 2 / 4 / 2 | 109959 | 5672 | 17790 | $0.0056 | $0.0056 | b4e80a53043f4f6f92464e4b7d58bfde |
+| v0 incheon-budget r2 | 16/16 | yes | 0 | the model stopped by itself | 23 | 7 | 26 | 3 / 0 / 0 | 88932 | 5240 | 18189 | $0.0053 | $0.0053 | da6362c8c6a24cc5a100699eeebe71a5 |
+| all3 incheon-budget r2 | 16/16 | no | 1 | the model stopped by itself | 22 | 7 | 29 | 2 / 5 / 0 | 79985 | 5377 | 16909 | $0.0051 | $0.0051 | b7940f387920477dad0e02ea3ce0749f |
+| v0 incheon-budget r3 | 16/16 | no | 1 | the model stopped by itself | 25 | 8 | 29 | 4 / 0 / 0 | 112491 | 6190 | 19901 | $0.0062 | $0.0062 | 3a777e3c5b4b4edb9c3d39b8c40b7ad3 |
+| all3 incheon-budget r3 | 16/16 | no | 1 | the model stopped by itself | 27 | 9 | 30 | 2 / 5 / 0 | 115714 | 5782 | 17882 | $0.0057 | $0.0057 | 422e7cc3fa78440bbecab652a60bed8b |
+| v0 incheon-budget r4 | 14/16 | no | 3 | the model stopped by itself | 22 | 6 | 25 | 3 / 0 / 0 | 72477 | 5549 | 18819 | $0.0054 | $0.0054 | 86653d51f42d4853b97fe27cee99126c |
+| all3 incheon-budget r4 | 16/16 | no | 2 | the model stopped by itself | 22 | 7 | 30 | 2 / 4 / 1 | 81865 | 5503 | 17649 | $0.0052 | $0.0052 | 1acba0110be348d3a331d3f5ce34435e |
+| v0 incheon-budget r5 | 16/16 | yes | 0 | the model stopped by itself | 25 | 7 | 27 | 3 / 0 / 0 | 91643 | 5772 | 19207 | $0.0057 | $0.0057 | 27a6364d85be4682929e1e9bd688335b |
+| all3 incheon-budget r5 | 16/16 | no | 1 | the model stopped by itself | 25 | 7 | 32 | 2 / 5 / 0 | 83348 | 6068 | 18216 | $0.0056 | $0.0056 | 2663c62f7f244369b2dfa327912de737 |
+| v0 mafra-rules r1 | 14/15 | no | 0 | the model stopped by itself | 29 | 10 | 27 | 5 / 0 / 0 | 167076 | 6349 | 23890 | $0.0076 | $0.0076 | 5c716064e65d4d9881914280fa815d5b |
+| all3 mafra-rules r1 | 15/15 | no | 3 | the model stopped by itself | 46 | 14 | 52 | 4 / 0 / 2 | 320499 | 11183 | 33893 | $0.0123 | $0.0123 | 21b6a2d8e0a0406da90f47adb7a950ab |
+| v0 mafra-rules r2 | 15/15 | no | 2 | the model stopped by itself | 25 | 9 | 27 | 5 / 0 / 0 | 133389 | 5808 | 20667 | $0.0063 | $0.0063 | ac9561774ada4ce29a0c15a1b4baf5fd |
+| all3 mafra-rules r2 | 15/15 | no | 4 | the model stopped by itself | 30 | 10 | 34 | 5 / 1 / 4 | 150623 | 7347 | 22827 | $0.0074 | $0.0074 | 3517115808a7425e9f130b9a56e303e5 |
+| v0 mafra-rules r3 | 11/15 | no | 1 | the model stopped by itself | 28 | 10 | 27 | 6 / 0 / 0 | 157902 | 6197 | 21058 | $0.0068 | $0.0068 | ca5464f4ce3a4c518fab29e81ab706e0 |
+| all3 mafra-rules r3 | 15/15 | no | 4 | the model stopped by itself | 33 | 11 | 35 | 6 / 0 / 6 | 162122 | 7670 | 20191 | $0.0074 | $0.0074 | a42e8120d7a049daa0eb587909c8ab01 |
+| v0 mafra-rules r4 | 13/15 | no | 0 | the model stopped by itself | 26 | 8 | 26 | 7 / 0 / 0 | 135375 | 6086 | 25333 | $0.0070 | $0.0070 | 1340ef4292dd4d74a38ea3f606cb2ecd |
+| all3 mafra-rules r4 | 15/15 | no | 3 | the model stopped by itself | 37 | 12 | 39 | 6 / 1 / 3 | 209975 | 8613 | 24419 | $0.0089 | $0.0089 | 32272dec533b46d29c74445fde914a98 |
+| v0 mafra-rules r5 | 13/15 | no | 0 | the model stopped by itself | 25 | 7 | 24 | 6 / 0 / 0 | 94677 | 5626 | 19750 | $0.0057 | $0.0057 | 4ef7543af5764ce3bf7a57a4e00097f2 |
+| all3 mafra-rules r5 | 15/15 | no | 4 | the model stopped by itself | 28 | 10 | 30 | 4 / 0 / 3 | 136105 | 6803 | 18648 | $0.0066 | $0.0066 | a5a4e72d6eb24f46add1fcaf8731a7fe |
+| v0 mois-safety r1 | 25/29 | no | 3 | the model stopped by itself | 34 | 10 | 45 | 2 / 0 / 0 | 197798 | 8152 | 28242 | $0.0090 | $0.0090 | 56fc8546d57d4ef48f88a9e422413c09 |
+| all3 mois-safety r1 | 27/29 | no | 2 | the model stopped by itself | 43 | 14 | 45 | 1 / 0 / 1 | 289727 | 9739 | 33847 | $0.0113 | $0.0113 | 4a7b13dcffbe4a868aa13def12bd02cc |
+| v0 mois-safety r2 | 27/29 | no | 2 | the model stopped by itself | 43 | 16 | 49 | 2 / 0 / 0 | 363151 | 9292 | 29382 | $0.0114 | $0.0114 | 9c121845b49245fa9975d04faab61aa6 |
+| all3 mois-safety r2 | 26/29 | no | 1 | the model stopped by itself | 38 | 12 | 47 | 0 / 1 / 3 | 233377 | 9099 | 29807 | $0.0100 | $0.0100 | 89cf5da7f9534b1c864b3e6af5f176c4 |
+| v0 mois-safety r3 | 25/29 | no | 3 | the model stopped by itself | 34 | 11 | 45 | 4 / 0 / 0 | 230015 | 8397 | 28555 | $0.0095 | $0.0095 | 625426d207594cf6a4a646eaae0e0a05 |
+| all3 mois-safety r3 | 27/29 | no | 1 | the model stopped by itself | 43 | 15 | 46 | 1 / 1 / 5 | 306441 | 9380 | 30886 | $0.0110 | $0.0110 | ded493381fec43a6a497412317e8e41b |
+| v0 mois-safety r4 | 24/29 | no | 4 | the model stopped by itself | 35 | 10 | 41 | 1 / 0 / 0 | 224176 | 8089 | 33588 | $0.0099 | $0.0099 | 714d6ded48304d2c90a045e02743728e |
+| all3 mois-safety r4 | 28/29 | no | 2 | the model stopped by itself | 39 | 11 | 48 | 1 / 1 / 6 | 193081 | 9297 | 25706 | $0.0092 | $0.0092 | 1cbc990fe1ca4195a730b47b69580035 |
+| v0 mois-safety r5 | 27/29 | no | 1 | the model stopped by itself | 40 | 12 | 52 | 10 / 0 / 0 | 258957 | 9592 | 30282 | $0.0106 | $0.0106 | b2f84321085a40988fb604f8d6af90e5 |
+| all3 mois-safety r5 | 27/29 | no | 1 | the model stopped by itself | 38 | 13 | 43 | 0 / 2 / 4 | 271453 | 8866 | 30554 | $0.0103 | $0.0103 | d614e10d86f64b0a812903d0e7676be4 |
+| v0 uiwang-sns r1 | 22/22 | yes | 0 | the model stopped by itself | 27 | 8 | 40 | 4 / 0 / 0 | 125785 | 7183 | 22247 | $0.0074 | $0.0074 | 71f636b08e98455c8c68dc77eaa0b88d |
+| all3 uiwang-sns r1 | 18/22 | no | 1 | the model stopped by itself | 35 | 9 | 41 | 2 / 0 / 8 | 135071 | 8639 | 22283 | $0.0079 | $0.0079 | a16edeae17824ff7b404ef580edffc82 |
+| v0 uiwang-sns r2 | 21/22 | no | 0 | the model stopped by itself | 28 | 8 | 34 | 4 / 0 / 0 | 116855 | 7156 | 20759 | $0.0068 | $0.0068 | 0fda9f6eb2ff421fb535e2214fa3508e |
+| all3 uiwang-sns r2 | 19/22 | no | 0 | the model stopped by itself | 45 | 16 | 52 | 2 / 1 / 9 | 341069 | 10535 | 30878 | $0.0119 | $0.0119 | c13ca80a5e014de3b8a9b32b877c1e13 |
+| v0 uiwang-sns r3 | 22/22 | yes | 0 | the model stopped by itself | 27 | 6 | 38 | 7 / 0 / 0 | 82537 | 7439 | 23790 | $0.0070 | $0.0070 | 24705450ecfc4a19943626dc2a41adfe |
+| all3 uiwang-sns r3 | 19/22 | no | 0 | the model stopped by itself | 45 | 12 | 57 | 2 / 3 / 11 | 210743 | 11511 | 25784 | $0.0105 | $0.0105 | 87372799a6704bd2b19ecdbe4ba0d01d |
+| v0 uiwang-sns r4 | 18/22 | no | 5 | the model stopped by itself | 32 | 9 | 40 | 6 / 0 / 0 | 152306 | 8129 | 23879 | $0.0080 | $0.0080 | 521d06066c5946fdb96ee12dffd8f96f |
+| all3 uiwang-sns r4 | 16/22 | no | 1 | the model stopped by itself | 32 | 9 | 42 | 2 / 0 / 7 | 126007 | 7844 | 20291 | $0.0072 | $0.0072 | 038b935cd6684db888cfbd31fd4ee7d3 |
+| v0 uiwang-sns r5 | 22/22 | yes | 0 | the model stopped by itself | 27 | 10 | 39 | 3 / 0 / 0 | 147617 | 6862 | 21048 | $0.0070 | $0.0070 | e3200efd070a49dba3b9d2772c66fdfd |
+| all3 uiwang-sns r5 | 19/22 | no | 0 | the model stopped by itself | 40 | 15 | 47 | 3 / 1 / 6 | 263778 | 9923 | 23879 | $0.0100 | $0.0100 | 79f89a6f5f9548e4ad611e1862f452af |
 
 Medians and sums:
 
