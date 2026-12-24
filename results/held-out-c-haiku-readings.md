@@ -1,6 +1,6 @@
 # Answers the key calls wrong and a person would accept
 
-The key stays as sealed. Every other table uses the key's own count.
+The key stays as sealed. Every other table uses the key's own count. These readings were chosen after the runs.
 
 | Version | Right by the key | Right with these answers | Fully right by the key | Fully right with these answers |
 |---|---|---|---|---|

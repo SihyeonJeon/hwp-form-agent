@@ -3321,5 +3321,54 @@
   ],
   "command": "jq '[.[] | select(.reasons|length>0)] | [(map(.points|length)|add), (map(.both|length)|add)]' results/held-out-c-haiku-look-cells.json",
   "file_made_by": "node bench/lookcells.mjs --runs runs/hhc --out results/held-out-c-haiku-look-cells"
+ },
+ {
+  "name": "Set C, Haiku, after the check of 47b5033: printed cells changed of every kind, v0 all3 fix2",
+  "value": [
+   12,
+   15,
+   10
+  ],
+  "command": "jq '[(\"v0\",\"all3\",\"fix2\") as $v | [.runs[] | select(.version==$v)] | [.[] | select(.saved) | .cells[] | select((.verdict|test(\"overwritten\")) or .cell==\"0,10,9\")] | length]' results/held-out-c-haiku.json",
+  "file_made_by": "node bench/heldout.mjs --runs runs/hhc --sentry sentry/exports/hhc.json --out results/held-out-c-haiku"
+ },
+ {
+  "name": "Set C, Haiku, after the check of 47b5033: plan headings 1,2,0 and 1,4,0 of gangjin-startup changed, v0 all3 fix2",
+  "value": [
+   6,
+   10,
+   8
+  ],
+  "command": "jq '[(\"v0\",\"all3\",\"fix2\") as $v | [.runs[] | select(.version==$v)] | [.[] | select(.form==\"gangjin-startup\" and .saved) | .cells[] | select(.verdict==\"label_overwritten\" and (.cell==\"1,2,0\" or .cell==\"1,4,0\"))] | length]' results/held-out-c-haiku.json",
+  "file_made_by": "node bench/heldout.mjs --runs runs/hhc --sentry sentry/exports/hhc.json --out results/held-out-c-haiku"
+ },
+ {
+  "name": "Set C, Haiku, after the check of 47b5033: nonsan-foodtruck, required cells lost in saved files, v0 all3 fix2",
+  "value": [
+   0,
+   5,
+   1
+  ],
+  "command": "jq '[(\"v0\",\"all3\",\"fix2\") as $v | [.runs[] | select(.version==$v)] | [.[] | select(.form==\"nonsan-foodtruck\" and .saved) | .required-.right] | add]' results/held-out-c-haiku.json",
+  "file_made_by": "node bench/heldout.mjs --runs runs/hhc --sentry sentry/exports/hhc.json --out results/held-out-c-haiku"
+ },
+ {
+  "name": "Set C, Haiku, after the check of 47b5033: gangjin-startup, right cells, v0 all3 fix2",
+  "value": [
+   108,
+   117,
+   114
+  ],
+  "command": "jq '[(\"v0\",\"all3\",\"fix2\") as $v | [.runs[] | select(.version==$v)] | [.[] | select(.form==\"gangjin-startup\") | .right] | add]' results/held-out-c-haiku.json",
+  "file_made_by": "node bench/heldout.mjs --runs runs/hhc --sentry sentry/exports/hhc.json --out results/held-out-c-haiku"
+ },
+ {
+  "name": "Set C, Haiku, after the check of 47b5033: cells between v0 and fix2, and of these from career rows and the run without a file",
+  "value": [
+   32,
+   30
+  ],
+  "command": "jq '(.runs) as $r | def lost($v): ([$r[] | select(.version==$v and .form==\"seosan-friend\") | .cells[] | select(.verdict!=\"right\" and (.cell|test(\"^1,[13],[1-4]$\")))] | length) + ([$r[] | select(.version==$v and (.saved|not)) | .required] | add // 0); [([$r[]|select(.version==\"fix2\")|.right]|add)-([$r[]|select(.version==\"v0\")|.right]|add), lost(\"v0\")-lost(\"fix2\")]' results/held-out-c-haiku.json",
+  "file_made_by": "node bench/heldout.mjs --runs runs/hhc --sentry sentry/exports/hhc.json --out results/held-out-c-haiku"
  }
 ]

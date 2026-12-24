@@ -193,13 +193,14 @@ Commit `freeze-2` is the agent of these runs. Set C was gathered and keyed separ
 | chance, All 3 and Fix 2 | 0.681 | 1.000 | 0.775 | 0.805 | 1.000 | |
 
 - No gap between two versions is larger than chance produces.
-- The fault of F1 came back on a new form. `seosan-friend` prints `*자격증이 있는 경우 사본 첨부` (attach a copy if you hold a licence) in the cell for licences. All 3 has that cell right in 0 of 5 runs, Fix 2 in 4 of 5, v0 in 5 of 5. It is the only cell of set C whose role differs between All 3 and Fix 2, and it makes up 4 of the 7 cells between them.
+- The fault of F1 came back on a new form. `seosan-friend` prints `*자격증이 있는 경우 사본 첨부` (attach a copy if you hold a licence) in the cell for licences. All 3 has that cell right in 0 of 5 runs, Fix 2 in 4 of 5, v0 in 5 of 5. It is the only cell of set C whose role differs between All 3 and Fix 2, and it makes up 4 of the 7 cells between them. In one run of each, the licence went into the box for the reasons for applying and took that cell with it.
 - F1 refused 4 writes under All 3, all to that cell. Under Fix 2 it refused 1, to a printed label.
-- Much of v0's distance has another cause. `seosan-friend` asks for the career rows newest first. v0 swaps them in 4 of 5 runs and the other versions in 2 of 5, at 8 cells a run. One v0 run ended without saving, which costs 14 cells. No switch deals with the order of rows.
-- All 3 and Fix 2 change more printed cells than v0. Of the 28 changes in all versions, 24 are on two plan headings of `gangjin-startup`. They contain the word for "write", so the role rule takes them for answer cells and lets the write through.
+- Much of v0's distance has another cause. `seosan-friend` asks for the career rows newest first. v0 swaps them in 4 of 5 runs and the other versions in 2 of 5, at 8 cells a run. One v0 run ended without saving, which costs 14 cells. The two make up 30 of the 32 cells between v0 and Fix 2. No switch deals with the order of rows.
+- All 3 and Fix 2 change more printed labels and instructions than v0: 12 and 10 against 6. Counting every printed cell, with score boxes and the choice that doesn't apply, it is 15 and 10 against 12. Of the 28 labels and instructions, 24 are two plan headings of `gangjin-startup`. One contains the word for "write" and the other the word for "chosen", which the role rule also reads as a request. It takes both for answer cells, so F1 let 18 of the 24 changes through. The other 6 are v0's, which has no such rule. (Corrected on 2026-12-24.)
+- Two forms went down between versions. On `nonsan-foodtruck`, v0 loses no cell in its four saved files, All 3 loses 5 in one run and Fix 2 loses 1. On `gangjin-startup`, Fix 2 has 114 right cells and All 3 has 117.
 - `gangjin-startup` is fully right in none of its 15 runs. One choice, whether the applicant has moved to the county, is wrong in every one.
 - All 215 accepted wrong writes have span status `ok`.
-- Two cells of `naju-farmhouse` have a key stricter than a person would be. The key stands. With those answers counted, the totals are 351, 380 and 388, and still within chance (`results/held-out-c-haiku-readings.md`).
+- Two cells of `naju-farmhouse` have a key stricter than a person would be. The key stands. I chose these readings after the runs. With those answers counted, the totals are 351, 380 and 388, and still within chance (`results/held-out-c-haiku-readings.md`).
 
 Every wrong cell with its trace id is in `results/held-out-c-haiku.md`.
 
