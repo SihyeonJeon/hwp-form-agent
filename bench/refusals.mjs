@@ -10,16 +10,16 @@ import { runDirs } from './writes.mjs';
 import { cellRoles } from '../agent/form/roles.mjs';
 import { isPrinted } from '../agent/form/checks.mjs';
 const { values: a } = parseArgs({ options: { runs: { type: 'string' }, version: { type: 'string' }, out: { type: 'string' }, sentry: { type: 'string' } } }), traces = a.sentry ? (({ chat, invoke_agent }) => Object.fromEntries([...chat, ...invoke_agent].map(s => [s['form.run'], s.trace])))(json(a.sentry).spans) : {};
-const form = {}, at = f => (form[f] ??= (() => { const d = originalTables(f); return { blank: gridMap(d), roles: cellRoles(d), key: json(`${ROOT}keys/${f}.key.json`) }; })());
+const form = {}, at = (f, notes) => (form[`${f}${notes}`] ??= (() => { const d = originalTables(f); return { blank: gridMap(d), roles: cellRoles(d, { notes }), key: json(`${ROOT}keys/${f}.key.json`) }; })());
 const rows = [], runs = {}, edits = {};
 for (const dir of runDirs(a.runs)) {
   const m = json(`${dir}/run.json`); if (a.version && m.version !== a.version) continue;
-  const { blank, roles, key } = at(m.form), score = json(`${dir}/score.json`), calls = existsSync(`${dir}/calls.jsonl`) ? readFileSync(`${dir}/calls.jsonl`, 'utf8').split('\n').filter(Boolean).map(l => JSON.parse(l)) : [];
+  const { blank, roles, key } = at(m.form, Boolean(m.fixes?.includes('A'))), score = json(`${dir}/score.json`), calls = existsSync(`${dir}/calls.jsonl`) ? readFileSync(`${dir}/calls.jsonl`, 'utf8').split('\n').filter(Boolean).map(l => JSON.parse(l)) : [];
   runs[m.form] = (runs[m.form] ?? 0) + 1; edits[m.form] = (edits[m.form] ?? 0) + calls.filter(c => ['hwp_doc_set_cell', 'hwp_doc_replace_text'].includes(c.tool)).length;
   for (const c of calls) if (c['form.call.refusal'] === 'printed_cell' && c['form.call.refused_by'] === 'agent_check') {
     const set = c.tool === 'hwp_doc_set_cell', find = String(c.args.find ?? ''), has = t => (c.args.caseSensitive === false ? t.toLowerCase().includes(find.toLowerCase()) : t.includes(find));
     const cell = set ? `${c.args.table},${c.args.row},${c.args.col}` : Object.keys(blank).find(k => isPrinted(roles[k]?.role) && has(blank[k])), truth = cell && roleOf(key, cell);
-    const to = at(m.form).roles[cell]?.answer && !(m.fixes ?? []).includes('N') ? at(m.form).roles[cell].answer : null; // the cell the refusal names
+    const to = roles[cell]?.answer && !(m.fixes ?? []).includes('N') ? roles[cell].answer : null; // the cell the refusal names
     const verdict = set && truth === 'answer' ? judgeWrite(key, cell, c.args.text, blank[cell]) : undefined, end = score.cells?.find(x => x.cell === cell)?.verdict;
     rows.push({ form: m.form, run: `${m.batch} ${m.version} r${m.repeat}`, tool: c.tool, cell: cell ?? 'not found', printed: (blank[cell] ?? '').replace(/\s+/g, ' ').trim().slice(0, 40), key_role: truth ?? 'not found', text: String(set ? c.args.text : c.args.replace).slice(0, 80), verdict: verdict?.verdict ?? verdict ?? null, text_right: (verdict?.verdict ?? verdict) === 'right', sent_to: to, sent_to_is_the_answer: to ? to === cell : null, trace: traces[m.id] ?? null, cell_at_the_end: end ?? (score.saved ? 'unchanged' : 'no file') });
   }

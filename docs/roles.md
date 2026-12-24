@@ -75,6 +75,21 @@ names beside them, and no printed cell opens. The 300 older invented tables hold
 written for these two points, refused right writes go from 9 to 0 of 26, and two printed facts of the kind above open. The request words
 were widened once after the first count on those 18 tables, so that figure is a fit.
 
+Added after the tag `freeze-2`, from an independent check of the rule. The rule itself didn't change:
+
+- Point 14 has a cost of its own. Some notes end in a word for writing and don't ask anyone to fill them in: `※ 신청서는 두 부 작성`
+  (write two copies), `※ 접수란은 담당 공무원이 기재` (an official fills in the receipt box). Four such notes in the check's tables open.
+  The listing also marks them `<hint>`, which tells the model that an answer replaces the text.
+- On the check's 46 new groups of tables, written after reading the rule and the 18 tables above:
+
+| New tables of the check | `all3` | `fix2` |
+|---|---|---|
+| Cells a person fills in, refused | 14 of 81 | 5 of 81 |
+| Printed cells open to a write | 50 of 144 | 57 of 144 |
+
+- A name beside a note counts as a printed label. On `uiwang-sns`, `직업` and `본인 제작 콘텐츠 URL` were open to a write under `all3`
+  and are refused under `fix2`. A replacement across the whole document that would hit one of them is refused too.
+
 ## Known limits
 
 An independent check wrote invented tables for this rule. The last 28 are of form kinds that no other set has. They were

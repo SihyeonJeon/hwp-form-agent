@@ -175,6 +175,8 @@ The held-out runs showed what F1 does to `uiwang-sns`, so from here on sets A an
 
 The order of the measures was set before the runs. The two repairs are within chance of each other on required cells (0.446), so the smaller number of changed labels and instructions decided, and Fix 2a is `fix2`. Its gain is on the one form the fault was found on: 91 to 105 of 110 cells. On the other twelve forms it has 931 right cells and All 3 has 934. Fix 2b let 22 writes through after a refusal: 15 were right answers and 7 went over printed instructions. `results/fix2-choice.md` has every form.
 
+The new rule has a cost. On new invented tables from an independent check, refused right writes go from 14 to 5 of 81, and printed cells open to a write from 50 to 57 of 144. Four of the open ones are notes such as `※ 신청서는 두 부 작성` (write two copies), which the listing marks as a hint to be replaced. On `uiwang-sns`, the field names `직업` and `본인 제작 콘텐츠 URL` were open under All 3 and are refused now.
+
 ## Wrong writes a trace can mark without a key
 
 A real applicant's form has no answer key. The `form.check.*` attributes are computed from the blank form, the call and the saved file, so a production trace can have them.
@@ -191,7 +193,7 @@ A real applicant's form has no answer key. The `form.check.*` attributes are com
 
 The Sentry monitor watches `form.check.alert`: a write over a label or instruction, no file, a file equal to the blank form, or a run that ended on the output limit or the time limit. `sentry/monitor.json` is its definition. Its window is one hour, because Sentry places a span at its start time and a run may take 15 minutes. 
 
-With F1 on, that alert has little left to see: it marks 2 of 52 wrong runs of All 3. A second rule, `form.check.look`, doesn't use the guard's verdict. A run needs a look when it saved no file or hit a limit, when the saved file still holds a printed request, a blank or an unsigned signature line, or when the last text sent to a cell is nowhere in the file.
+With F1 on, that alert has little left to see: it marks 2 of 52 wrong runs of All 3. A second rule, `form.check.look`, doesn't use the guard's verdict. A run needs a look when it saved no file or hit a limit, when the saved file still holds a printed request, a blank or an unsigned signature line, or when the last text sent to a cell is nowhere in the file. The checks for a printed request and for a signature examine only the cells that the role rule calls answers.
 
 | Runs | Wrong runs marked | Right runs marked | First alert: wrong runs marked | First alert: right runs marked |
 |---|---|---|---|---|

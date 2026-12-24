@@ -11,11 +11,11 @@ import { cellRoles } from '../agent/form/roles.mjs';
 import { WRITE_CHECKS, checkCall, checkFile, hintLeft, isPrinted } from '../agent/form/checks.mjs';
 const { values: a } = parseArgs({ options: { runs: { type: 'string' }, out: { type: 'string' }, version: { type: 'string' } } });
 const forms = {};
-const form = f => (forms[f] ??= (() => { const d = originalTables(f); return { blank: gridMap(d), roles: cellRoles(d), boxes: originalBoxes(f)}; })());
+const form = (f, notes) => (forms[`${f}${notes}`] ??= (() => { const d = originalTables(f); return { blank: gridMap(d), roles: cellRoles(d, { notes }), boxes: originalBoxes(f)}; })());
 const calls = [], cells = [], runs = [];
 for (const dir of a.runs.split(',').flatMap(b => readdirSync(b).map(r => `${b}/${r}`)).filter(d => existsSync(`${d}/score.json`))) {
   const meta = json(`${dir}/run.json`), s = json(`${dir}/score.json`); if (a.version && meta.version !== a.version) continue;
-  const { blank, roles, boxes } = form(meta.form), current = { ...blank }, at = { run: meta.id, model: meta.model, form: meta.form };
+  const { blank, roles, boxes } = form(meta.form, Boolean(meta.fixes?.includes('A'))), current = { ...blank }, at = { run: meta.id, model: meta.model, form: meta.form };
   let over = 0;
   for (const w of writesOf(dir).writes) if (w.done && EDITS.includes(w.tool)) {
     const x = checkCall({ tool: w.tool, roles, blank, changed: w.changed, boxes, count: w.count });

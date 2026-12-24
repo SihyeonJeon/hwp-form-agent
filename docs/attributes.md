@@ -69,7 +69,8 @@
 alert has nothing left to see, and a write the guard refuses wrongly never shows. The second rule doesn't ask what the guard thought. A run
 needs a look when it saved no file or hit a limit, when the saved file still holds a printed request, a blank to fill or an unsigned
 signature line, or when the last text the agent sent to a cell is nowhere in the file. The code is `tracing/look.mjs`. The figures on the
-160 runs it was written from are in `results/look.md` and are fitted.
+160 runs it was written from are in `results/look.md` and are fitted. Two of the reasons, `hint_left` and `sign_empty`, examine only cells
+that the role rule of `docs/roles.md` calls answers. The rule doesn't use a refusal, but it depends on the role rule for where it looks.
 
 **A run that is killed.** Every run up to and including commit `70fc029` was started with `timeout SECONDS pi …`, and so was batch `gq`.
 At the time limit that signals pi and then its process group, so pi can get the signal twice. On a second signal pi leaves at once, before

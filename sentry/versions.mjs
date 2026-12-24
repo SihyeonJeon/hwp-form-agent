@@ -13,7 +13,15 @@ const score = [V, N, sum('form.score.right', 'right cells'), sum('form.required'
 const free = [V, ['form.model', 'model'], N, sum('form.check.printed_over_writes', 'writes over a printed cell'), sum('form.check.flagged_writes', 'flagged writes'), sum('form.check.hints_left', 'hints left'), sum('form.check.signs_empty', 'signatures empty')];
 // The held-out forms, on the frozen version. Set A and set B are never added up.
 const HELD = [['hqb', 'Set B, Qwen4 35B A3B'], ['hqa', 'Set A, Qwen4 35B A3B'], ['hhb', 'Set B, Claude Haiku 5.5'], ['hha', 'Set A, Claude Haiku 5.5']], ANY = 'form.batch:[hqb,hqa,hhb,hha]';
+// Fix 2 was chosen on the thirteen forms above (batch g1) and then run on set C beside v0 and All 3 (batch hhc). Top of the page.
+const look = b => widget(`${b === 'hhc' ? 'Set C, Claude Haiku 5.5' : 'Choice of the repair'}: runs that need a look`, 'The second rule, form.check.look. No key needed', `form.batch:${b} ${RUN} form.check.look:yes`, [V, ['form.check.look_reason', 'reason'], N], '-count()', [b === 'hhc' ? 0 : 3, 3, 3, 3]);
+const second = [
+  widget('Held-out forms: Set C, Claude Haiku 5.5', 'Needs the key. Runs without a file count as zero', `form.batch:hhc ${RUN}`, score, 'release', [0, 0, 3, 3]),
+  widget('Choice of the repair: thirteen known forms, Claude Haiku 5.5', 'Needs the key. Two candidates; fix2a became fix2', `form.batch:g1 ${RUN}`, score, 'release', [3, 0, 3, 3]),
+  look('hhc'), look('g1'),
+];
 const widgets = [
+  ...second,
   ...HELD.map(([b, t], i) => widget(`Held-out forms: ${t}`, 'Needs the key. Runs without a file count as zero', `form.batch:${b} ${RUN}`, score, 'release', [i % 2 ? 3 : 0, i < 2 ? 0 : 3, 3, 3])),
   widget('Held-out forms: key-free checks', 'Read from the blank form, the calls and the saved file', `${ANY} ${RUN}`, [V, ['form.split', 'set'], ...free.slice(1)], 'release', [0, 6, 6, 3]),
   widget('Held-out forms: writes with span status ok', 'Key-free flags beside what the key says', `${ANY} has:form.check.flags span.status:ok`, [['form.check.flags', 'key-free checks'], ['form.write.verdict', 'key says'], ['count()', 'writes']], '-count()', [0, 9, 3, 4]),
@@ -26,4 +34,5 @@ const widgets = [
   widget('Development forms: writes: key-free flags beside the verdict', 'How often a flag and the key agree', `${FIRST} has:form.check.flags`, [['form.check.flags', 'key-free checks'], ['form.write.verdict', 'key says'], ['count()', 'writes']], '-count()', [0, 22, 3, 4]),
   widget('Development forms: refused calls by version', 'By rhwp, or by one of the agent\'s own checks', `${FIRST} form.call.outcome:refused`, [V, ['form.call.refused_by', 'refused by'], ['form.call.refusal', 'reason'], ['count()', 'calls']], '-count()', [3, 22, 3, 4]),
 ];
+for (const w of widgets.slice(second.length)) w.layout.y += 6;
 console.log(JSON.stringify({ title, widgets, projects: [], environment: [], period: '14d', filters: {} }));

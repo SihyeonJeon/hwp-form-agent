@@ -10,7 +10,7 @@ import { runDirs, writesOf } from './writes.mjs';
 import { cellRoles } from '../agent/form/roles.mjs';
 const { values: a } = parseArgs({ options: { runs: { type: 'string' }, version: { type: 'string', default: 'all3' }, out: { type: 'string' } } }), roles = {}, rows = []; let runs = 0, asked = 0;
 for (const dir of runDirs(a.runs)) {
-  const m = json(`${dir}/run.json`), s = json(`${dir}/score.json`); if (m.version !== a.version || !s.saved) continue; runs++; roles[m.form] ??= cellRoles(originalTables(m.form));
+  const m = json(`${dir}/run.json`), s = json(`${dir}/score.json`); if (m.version !== a.version || !s.saved) continue; runs++; roles[m.form] ??= cellRoles(originalTables(m.form), { notes: m.fixes?.includes('A') });
   let ask, order = {}, i = 0; for (const e of readEvents(dir)) { i++; if (e.type === 'tool_execution_start') order[e.toolCallId] = i; if (!ask && e.type === 'entry_appended' && e.entry?.customType === 'form-check') ask = { at: i, text: JSON.stringify(e.entry.content) }; }
   if (ask) asked++; const key = json(`${ROOT}keys/${m.form}.key.json`), last = {}; for (const w of writesOf(dir).writes) if (w.done) for (const c of w.changed) last[c.cell] = w.call;
   for (const c of s.cells) if (c.changed && c.verdict !== 'right' && c.role !== 'answer') { const [t, r, k] = c.cell.split(','), x = roles[m.form][c.cell]; rows.push({ form: m.form, repeat: m.repeat, cell: c.cell, verdict: c.verdict, agent_role: x ? (x.hint ? 'answer with a hint' : x.role) : 'none', named: Boolean(ask?.text.includes(`표 ${t} (행 ${r}, 열 ${k})`)), written: !ask ? 'no question asked' : order[last[c.cell]] > ask.at ? 'after the question' : 'before the question' }); }
