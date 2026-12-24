@@ -9,7 +9,7 @@ const widget = (title, description, conditions, columns, orderby, [x, y, w, h], 
   return { title, description, displayType, widgetType: 'spans', interval: '1h', layout: { x, y, w, h, minH: 1 }, queries: [{ name: '', conditions, columns: names.filter(n => !aggregates.includes(n)), aggregates, fields: names, fieldAliases: columns.map(c => c[1] ?? ''), orderby }] };
 };
 const sum = (n, t) => [`sum(${num(n)})`, t], V = ['release', 'version'], N = ['count()', 'runs'];
-const score = [V, N, sum('form.score.right', 'right cells'), sum('form.required', 'required cells'), sum('form.score.wrong_written', 'wrong cells'), ['p50(span.duration)', 'median time']];
+const score = [V, N, sum('form.score.right', 'right cells'), sum('form.required', 'required'), sum('form.score.wrong_written', 'wrong'), ['p50(span.duration)', 'median']];
 const free = [V, ['form.model', 'model'], N, sum('form.check.printed_over_writes', 'writes over a printed cell'), sum('form.check.flagged_writes', 'flagged writes'), sum('form.check.hints_left', 'hints left'), sum('form.check.signs_empty', 'signatures empty')];
 // The held-out forms, on the frozen version. Set A and set B are never added up.
 const HELD = [['hqb', 'Set B, Qwen4 35B A3B'], ['hqa', 'Set A, Qwen4 35B A3B'], ['hhb', 'Set B, Claude Haiku 5.5'], ['hha', 'Set A, Claude Haiku 5.5']], ANY = 'form.batch:[hqb,hqa,hhb,hha]';
@@ -34,5 +34,7 @@ const widgets = [
   widget('Development forms: writes: key-free flags beside the verdict', 'How often a flag and the key agree', `${FIRST} has:form.check.flags`, [['form.check.flags', 'key-free checks'], ['form.write.verdict', 'key says'], ['count()', 'writes']], '-count()', [0, 22, 3, 4]),
   widget('Development forms: refused calls by version', 'By rhwp, or by one of the agent\'s own checks', `${FIRST} form.call.outcome:refused`, [V, ['form.call.refused_by', 'refused by'], ['form.call.refusal', 'reason'], ['count()', 'calls']], '-count()', [3, 22, 3, 4]),
 ];
-for (const w of widgets.slice(second.length)) w.layout.y += 6;
+// Height of each line of the page, fitted to its rows: a table shows about 3 rows at 2, 6 at 3, 9 at 4, 12 at 5 and 15 at 6.
+const HEIGHTS = [2, 5, 2, 2, 4, 4, 5, 6, 4, 4]; let line = -1, top = 0;
+for (const w of widgets) { if (w.layout.x === 0) { top += HEIGHTS[line] ?? 0; line += 1; } w.layout.y = top; w.layout.h = HEIGHTS[line]; }
 console.log(JSON.stringify({ title, widgets, projects: [], environment: [], period: '14d', filters: {} }));

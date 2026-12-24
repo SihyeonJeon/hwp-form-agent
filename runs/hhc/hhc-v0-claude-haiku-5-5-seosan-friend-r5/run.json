@@ -1,0 +1,22 @@
+{
+ "id": "hhc-v0-claude-haiku-5-5-seosan-friend-r5",
+ "batch": "hhc",
+ "version": "v0",
+ "fixes": [],
+ "model": "claude-haiku-5-5",
+ "form": "seosan-friend",
+ "split": "held-out-c",
+ "repeat": 5,
+ "ext": "hwp",
+ "serving": "anthropic-api",
+ "model_settings": null,
+ "key_sha256": "9504b8a8647cff32d6f6071cc1ba250b0f861e1a126e0cd9b1531c2e1743e7f7",
+ "brief_sha256": "44820514b3356bdfb67cab26403b1b9bd75950c386511315d2729a6375b35126",
+ "commit": "542ca7300999bf4717bc6d97ed49ae3a1635f9eb",
+ "started": "2026-12-24T02:51:58.440Z",
+ "task": "form.hwp는 신청 양식입니다. 첨부한 brief.md의 내용으로 이 양식을 빠짐없이 작성해서 filled.hwp로 저장해 주세요.",
+ "conversation": "hhc-v0-claude-haiku-5-5-seosan-friend-r5",
+ "seconds": 25.942,
+ "exit": 0,
+ "time_limit": 900
+}

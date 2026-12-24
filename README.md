@@ -4,7 +4,7 @@ An agent that fills in Korean public application forms, with every tool call tra
 
 Korean ministries and cities publish their application forms as `.hwp` and `.hwpx` files: grids of merged cells where labels, printed hints, choices and answer boxes sit side by side. The agent gets a blank form and a short brief about an invented applicant. It has to return the same form, filled in.
 
-An answer key for each form was written and sealed before the first run in this repository. It names each cell that needs an answer, the facts that answer must hold, and the printed cells that must stay as they are. So for every green trace there is a second reading: which cells are right.
+An answer key for each form was written and sealed before the first run on that form. It names each cell that needs an answer, the facts that answer must hold, and the printed cells that must stay as they are. So for every green trace there is a second reading: which cells are right.
 
 ## Run it
 
@@ -14,7 +14,7 @@ On a fresh Linux box with git and Docker (8 vCPU, 16 GB of memory for the small 
 bash bench/box.sh run gemma-4-E4B-it moleg-law
 ```
 
-It builds the image, downloads the two forms that may not be redistributed, downloads the model, starts the model server, runs the agent once and prints the score. The run is saved under `runs/`. Models are listed in `agent/models.json`, forms in `forms/forms.json`.
+It builds the image, downloads the four forms that aren't in this repository, downloads the model, starts the model server, runs the agent once and prints the score. The run is saved under `runs/`. Models are listed in `agent/models.json`, forms in `forms/forms.json`.
 
 Score the saved runs again, without a model:
 
@@ -177,6 +177,32 @@ The order of the measures was set before the runs. The two repairs are within ch
 
 The new rule has a cost. On new invented tables from an independent check, refused right writes go from 14 to 5 of 81, and printed cells open to a write from 50 to 57 of 144. Four of the open ones are notes such as `※ 신청서는 두 부 작성` (write two copies), which the listing marks as a hint to be replaced. On `uiwang-sns`, the field names `직업` and `본인 제작 콘텐츠 URL` were open under All 3 and are refused now.
 
+On Qwen4, `fix2` ran on `uiwang-sns` alone, five runs. This is the form the repair was written for, so it isn't a held-out result. Right cells are 106 of 110, against 72 for All 3 and 84 for v0. Of the three cells F1 had refused, 13 of 15 are right. In the other two the answer is written and the printed note still stands above it (`results/uiwang-sns-qwen4.md`).
+
+## Set C: Fix 2 on four new forms
+
+Commit `freeze-2` is the agent of these runs. Set C was gathered and keyed separately and opened only after that tag. Claude Haiku 5.5, five runs per form and version, the three versions rotating.
+
+| Version | Required cells right | Fully right runs | Labels and instructions changed in the files | Wrong cells written | No file | Median time |
+|---|---|---|---|---|---|---|
+| v0 | 351 of 430 (82%) | 5 of 20 | 6 | 59 | 1 | 33 s |
+| All 3 | 376 of 430 (87%) | 6 of 20 | 12 | 55 | 0 | 36 s |
+| Fix 2 | 383 of 430 (89%) | 7 of 20 | 10 | 50 | 0 | 37 s |
+| chance, v0 and All 3 | 0.229 | 1.000 | 0.277 | 0.859 | 1.000 | |
+| chance, v0 and Fix 2 | 0.149 | 0.691 | 0.399 | 0.594 | 1.000 | |
+| chance, All 3 and Fix 2 | 0.681 | 1.000 | 0.775 | 0.805 | 1.000 | |
+
+- No gap between two versions is larger than chance produces.
+- The fault of F1 came back on a new form. `seosan-friend` prints `*자격증이 있는 경우 사본 첨부` (attach a copy if you hold a licence) in the cell for licences. All 3 has that cell right in 0 of 5 runs, Fix 2 in 4 of 5, v0 in 5 of 5. It is the only cell of set C whose role differs between All 3 and Fix 2, and it makes up 4 of the 7 cells between them.
+- F1 refused 4 writes under All 3, all to that cell. Under Fix 2 it refused 1, to a printed label.
+- Much of v0's distance has another cause. `seosan-friend` asks for the career rows newest first. v0 swaps them in 4 of 5 runs and the other versions in 2 of 5, at 8 cells a run. One v0 run ended without saving, which costs 14 cells. No switch deals with the order of rows.
+- All 3 and Fix 2 change more printed cells than v0. Of the 28 changes in all versions, 24 are on two plan headings of `gangjin-startup`. They contain the word for "write", so the role rule takes them for answer cells and lets the write through.
+- `gangjin-startup` is fully right in none of its 15 runs. One choice, whether the applicant has moved to the county, is wrong in every one.
+- All 215 accepted wrong writes have span status `ok`.
+- Two cells of `naju-farmhouse` have a key stricter than a person would be. The key stands. With those answers counted, the totals are 351, 380 and 388, and still within chance (`results/held-out-c-haiku-readings.md`).
+
+Every wrong cell with its trace id is in `results/held-out-c-haiku.md`.
+
 ## Wrong writes a trace can mark without a key
 
 A real applicant's form has no answer key. The `form.check.*` attributes are computed from the blank form, the call and the saved file, so a production trace can have them.
@@ -200,14 +226,17 @@ With F1 on, that alert has little left to see: it marks 2 of 52 wrong runs of Al
 | v0, sets A and B, two models | 44 of 48 | 10 of 32 | 13 of 48 | 4 of 32 |
 | All 3, sets A and B, two models | 42 of 52 | 4 of 28 | 2 of 52 | 0 of 28 |
 | Fix 2a, thirteen forms, Haiku | 22 of 34 | 6 of 31 | 0 of 34 | 0 of 31 |
+| v0, set C, Haiku | 14 of 15 | 2 of 5 | 5 of 15 | 1 of 5 |
+| All 3, set C, Haiku | 13 of 14 | 2 of 6 | 0 of 14 | 0 of 6 |
+| Fix 2, set C, Haiku | 12 of 13 | 3 of 7 | 0 of 13 | 0 of 7 |
 
-The rule was written from the runs in the first two rows, so those figures are fitted. The third row was run afterwards, on the same forms. `sentry/monitor-look.json` is its monitor.
+The rule was written from the runs in the first two rows, so those figures are fitted. The third row was run afterwards, on the same forms. The last three are on forms the rule had never seen: it marks 39 of 42 wrong runs and also 7 of 18 right ones. It marks a run, not the cell that is wrong. `sentry/monitor-look.json` is its monitor.
 
 `docs/attributes.md` lists every attribute and says which ones need a key. `docs/roles.md` states the rule that decides which cells are printed and which are to be filled in.
 
 ## Forms
 
-Thirteen published forms: five for development, four held out as set A and four as set B. The split, the briefs and the keys of the first nine were committed with their hashes in `keys/SEAL.txt` before any run in this repository. Set B was added after the freeze, with its hashes in `keys/SEAL-B.txt`. "Use" in the table is the use up to `freeze-1`. `seoul-park` and `smartcity-idea` had been used in an earlier trial. Their applicants are invented, and nothing was submitted to any office.
+Seventeen published forms: five for development, and four each held out as sets A, B and C. The split, the briefs and the keys of the first nine were committed with their hashes in `keys/SEAL.txt` before any run in this repository. Set B was added after the freeze, with its hashes in `keys/SEAL-B.txt`, and set C after `freeze-2`, with `keys/SEAL-C.txt`. Sets A and B were held out for v0 and All 3; for Fix 2 only set C is. `seoul-park` and `smartcity-idea` had been used in an earlier trial. Their applicants are invented, and nothing was submitted to any office.
 
 | Form | Published by | Use | Required cells |
 |---|---|---|---|
@@ -224,8 +253,12 @@ Thirteen published forms: five for development, four held out as set A and four 
 | `mafra-rules` | Ministry of Agriculture, Food and Rural Affairs | held out, set B | 15 |
 | `mois-safety` | Ministry of the Interior and Safety | held out, set B | 29 |
 | `uiwang-sns` | Uiwang City | held out, set B | 22 |
+| `gangjin-startup` | Gangjin County | held out, set C | 27 |
+| `naju-farmhouse` | Naju City | held out, set C | 24 |
+| `nonsan-foodtruck` | Nonsan City | held out, set C | 14 |
+| `seosan-friend` | Seosan City | held out, set C | 21 |
 
-The publishers of `smartcity-idea` and `mois-safety` grant no reuse, so those two blank files are downloaded at setup and checked against their hashes. `forms/SOURCES.md` lists the source and the terms of each form.
+The publishers of `smartcity-idea` and `mois-safety` grant no reuse, so those two blank files are downloaded at setup and checked against their hashes. `gangjin-startup` and `nonsan-foodtruck` are downloaded too: a foundation drew up each of them, and the notice page doesn't say whether its licence covers the attachment. `forms/SOURCES.md` lists the source and the terms of each form.
 
 ## What the trace holds
 

@@ -1,0 +1,148 @@
+{
+ "run": "hhc-all3-claude-haiku-5-5-nonsan-foodtruck-r5",
+ "model_calls": 10,
+ "tool_calls": 40,
+ "refused": 7,
+ "longest_repeat": 1,
+ "tokens_in": 139519,
+ "tokens_in_uncached": 22,
+ "tokens_out": 7034,
+ "last_stop": "stop",
+ "closing": "Saved to `/work/runs/hhc/hhc-all3-claude-haiku-5-5-nonsan-foodtruck-r5/filled.hwp`.\n\n**Filled in:**\n- Applicant info (table 0): 김예시, 예시곶감호떡 (the \"※ 예비 상호 명칭\" hint was removed), address, 1990년 12월 5일, 010-0000-1111, emergency contact 010-0000-2222 (박가상)\n- Card reader: 보유 (무선 단말기 1대); paid items: 유료; culture card: 가능\n- Insurance: 가입 (2026년 10월 20일); hygiene training: 이수 (2026년 9월 14일)\n- Dates: 2026. 11. 5. on the application and 2026년 11월 5일 on the pledge\n- Pledge: 업체명 예시곶감호떡 (예비), 대표자 김예시, address and name on the application\n- Consent table: 김예시, 박가상, 최보기 each marked 동의 for personal information",
+ "saved": true,
+ "required": 14,
+ "right": 14,
+ "wrong": {},
+ "wrong_written": 0,
+ "cells": [
+  {
+   "cell": "0,1,1",
+   "role": "answer",
+   "field": "대표자 성명",
+   "verdict": "right",
+   "value": "김예시",
+   "changed": true,
+   "chars": 3
+  },
+  {
+   "cell": "0,1,3",
+   "role": "answer",
+   "field": "상호명",
+   "verdict": "right",
+   "value": "예시곶감호떡",
+   "changed": true,
+   "chars": 6
+  },
+  {
+   "cell": "0,2,1",
+   "role": "answer",
+   "field": "주소",
+   "verdict": "right",
+   "value": "충청남도 논산시 예시로 34, 2층",
+   "changed": true,
+   "chars": 19
+  },
+  {
+   "cell": "0,3,1",
+   "role": "answer",
+   "field": "생년월일",
+   "verdict": "right",
+   "value": "1990년 12월 5일",
+   "changed": true,
+   "chars": 12
+  },
+  {
+   "cell": "0,3,3",
+   "role": "answer",
+   "field": "연락처",
+   "verdict": "right",
+   "value": "010-0000-1111",
+   "changed": true,
+   "chars": 13
+  },
+  {
+   "cell": "0,4,1",
+   "role": "answer",
+   "field": "비상 연락처",
+   "verdict": "right",
+   "value": "010-0000-2222 (박가상)",
+   "changed": true,
+   "chars": 19
+  },
+  {
+   "cell": "0,4,3",
+   "role": "answer",
+   "field": "카드 결제기 보유",
+   "verdict": "right",
+   "value": "보유 (무선 단말기 1대)",
+   "changed": true,
+   "chars": 14
+  },
+  {
+   "cell": "0,5,1",
+   "role": "answer",
+   "field": "유료 여부",
+   "verdict": "right",
+   "value": "유료",
+   "changed": true,
+   "chars": 2
+  },
+  {
+   "cell": "0,5,3",
+   "role": "answer",
+   "field": "문화누리카드 가능 여부",
+   "verdict": "right",
+   "value": "가능",
+   "changed": true,
+   "chars": 2
+  },
+  {
+   "cell": "0,6,1",
+   "role": "answer",
+   "field": "음식물배상 책임보험 가입 여부",
+   "verdict": "right",
+   "value": "가입 (2026년 10월 20일)",
+   "changed": true,
+   "chars": 18
+  },
+  {
+   "cell": "0,6,3",
+   "role": "answer",
+   "field": "위생교육 이수 여부",
+   "verdict": "right",
+   "value": "이수 (2026년 9월 14일)",
+   "changed": true,
+   "chars": 17
+  },
+  {
+   "cell": "5,1,0",
+   "role": "answer",
+   "field": "동의자 이름 (※ 운영인력 전원)",
+   "verdict": "right",
+   "value": "김예시",
+   "changed": true,
+   "chars": 3
+  },
+  {
+   "cell": "5,2,0",
+   "role": "answer",
+   "field": "동의자 이름 (※ 운영인력 전원)",
+   "verdict": "right",
+   "value": "박가상",
+   "changed": true,
+   "chars": 3
+  },
+  {
+   "cell": "5,3,0",
+   "role": "answer",
+   "field": "동의자 이름 (※ 운영인력 전원)",
+   "verdict": "right",
+   "value": "최보기",
+   "changed": true,
+   "chars": 3
+  }
+ ],
+ "right_after_reading": 14,
+ "literal_line_breaks": 0,
+ "same_grid": true
+}

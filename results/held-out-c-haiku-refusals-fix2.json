@@ -1,0 +1,17 @@
+[
+ {
+  "form": "nonsan-foodtruck",
+  "run": "hhc fix2 r2",
+  "tool": "hwp_doc_set_cell",
+  "cell": "5,0,0",
+  "printed": "동의자 이름",
+  "key_role": "label",
+  "text": "김예시",
+  "verdict": null,
+  "text_right": false,
+  "sent_to": null,
+  "sent_to_is_the_answer": null,
+  "trace": "575c9f690a284a08b30afab87e8689c6",
+  "cell_at_the_end": "unchanged"
+ }
+]

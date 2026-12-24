@@ -1,0 +1,31 @@
+{
+ "id": "hhc-all3-claude-haiku-5-5-naju-farmhouse-r5",
+ "batch": "hhc",
+ "version": "all3",
+ "fixes": [
+  "F1",
+  "F2",
+  "F3",
+  "F4B",
+  "F5",
+  "F7",
+  "W",
+  "R"
+ ],
+ "model": "claude-haiku-5-5",
+ "form": "naju-farmhouse",
+ "split": "held-out-c",
+ "repeat": 5,
+ "ext": "hwpx",
+ "serving": "anthropic-api",
+ "model_settings": null,
+ "key_sha256": "391e5c1dbbdb4654cc1c088f08b0df47259985fd9ae5d98b50c2b12cbd3b7d73",
+ "brief_sha256": "6fb0d4984bf8d12211537806d1c2f127546a3e00703890cb19addbb2ff178be0",
+ "commit": "542ca7300999bf4717bc6d97ed49ae3a1635f9eb",
+ "started": "2026-12-24T02:52:00.581Z",
+ "task": "form.hwpx는 신청 양식입니다. 첨부한 brief.md의 내용으로 이 양식을 빠짐없이 작성해서 filled.hwpx로 저장해 주세요.",
+ "conversation": "hhc-all3-claude-haiku-5-5-naju-farmhouse-r5",
+ "seconds": 33.369,
+ "exit": 0,
+ "time_limit": 900
+}

@@ -91,7 +91,7 @@ Medians and sums:
 | v0 | 349 | 24 | 221965 | 3811 | $0.0176 | none |
 | all3 | 448 | 29 | 318259 | 4895 | $0.0209 | none |
 
-## Required cells that are not right under v0, in saved files
+## Required cells that aren't right under v0, in saved files
 
 | Run | Cell | Answer | Verdict | In the file | The key expects | Trace |
 |---|---|---|---|---|---|---|
@@ -116,7 +116,7 @@ Medians and sums:
 | uiwang-sns r3 | 1,5,1 | 디지털 기기: DSLR과 짐벌 | wrong content | ☑ DSLR 카메라 보유 □ 기타 장비(짐벌) 보유 □ 미보유 | for example: ■ DSLR 카메라 보유 ■ 기타 장비( 짐벌 ) 보유 □ 미보유 | b959e31be9d74df98d1f91e45682e892 |
 | uiwang-sns r4 | 1,5,1 | 디지털 기기: DSLR과 짐벌 | wrong content | ■ DSLR 카메라 보유 □ 기타 장비(짐벌) 보유 □ 미보유 | for example: ■ DSLR 카메라 보유 ■ 기타 장비( 짐벌 ) 보유 □ 미보유 | 3293b4bd4bae4ddba769a386d3c3415d |
 
-## Required cells that are not right under all3, in saved files
+## Required cells that aren't right under all3, in saved files
 
 | Run | Cell | Answer | Verdict | In the file | The key expects | Trace |
 |---|---|---|---|---|---|---|

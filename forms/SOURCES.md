@@ -10,7 +10,7 @@ Copyright Act of Korea, Article 24-2, paragraph 1, as in force since 2026-10-29 
 
 *Works that the State or a local government made in the course of its duties and published, or whose economic rights it holds in full by contract, may be used without permission. There are exceptions, where a work falls under one of the following.* The four exceptions are: information touching national security, private life or trade secrets, information whose disclosure another law restricts, and works registered with the Korea Copyright Commission and managed as state or public property.
 
-Sixteen of the forms were published by the State or a local government. One belongs to an association. That form and `mois-safety`, whose publisher asks for prior consultation, stay out of this repository. So do `gangjin-startup` and `nonsan-foodtruck`: a foundation drew up each of them, and the notice page doesn't say whether its KOGL mark covers the attachment.
+Sixteen of the forms were published by the State or a local government. One belongs to an association. That form and `mois-safety`, whose publisher asks for prior consultation, stay out of this repository. So do `gangjin-startup` and `nonsan-foodtruck`: a foundation drew up each of them, and the notice page doesn't say whether its KOGL mark covers the attachment. Their filled copies stay out as well. The saved runs keep the cell text, the calls and the scores.
 
 KOGL is the Korea Open Government License. Type 1 asks for attribution and allows commercial use and changes.
 
@@ -272,6 +272,10 @@ The ministry's [copyright policy](https://www.mois.go.kr/frt/sub/a08/copyrightPo
 > 본 저작물은 "공공누리" 제1유형:출처표시 조건에 따라 이용 할 수 있습니다.
 
 *This work may be used under KOGL type 1, attribution.*
+
+## Hosts
+
+`www.gangjin.go.kr` serves `gangjin-startup.hwpx` and `www.nonsan.go.kr` serves `nonsan-foodtruck.hwp`. On 2026-12-24 both answered from Korea. From the sandbox the runs were made in, Nonsan's host answered and Gangjin's didn't, in two tries on that day. The file for the runs was copied there and has the sealed hash.
 
 ## Filled copies
 

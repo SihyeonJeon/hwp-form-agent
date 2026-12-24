@@ -87,7 +87,7 @@ Medians and sums:
 | v0 | 23 | 8 | 104923 | 5580 | $0.1145 | $0.1145 |
 | all3 | 25 | 8 | 100990 | 5788 | $0.1067 | $0.1067 |
 
-## Required cells that are not right under v0, in saved files
+## Required cells that aren't right under v0, in saved files
 
 | Run | Cell | Answer | Verdict | In the file | The key expects | Trace |
 |---|---|---|---|---|---|---|
@@ -98,7 +98,7 @@ Medians and sums:
 | seoul-paperwork r1 | 1,9,2 | 현황 및 문제점 | wrong content | ㅇ 이름·주소 등 같은 내용을 여러 번 적고, 가족 수 칸이 두 곳이며 기준이 다름. 글자가 작아 어르신이 창구에서 직원 대필 시 1인당 약 12분 소요 | for example: ㅇ 신청서가 세 쪽이고 이름과 주소를 네 번 쓴다. | 279d05048b7a4063a2cd66b7271ad5fc |
 | seoul-paperwork r2 | 4,0,0 | 개인정보 동의 | unmarked | as printed: 상기 개인정보 수집·이용과 관련하여 동의를 거부할 수 있습니다. 단, 동의하지 않을 경우 공모전에 작품을 접… | for example: 상기 개인정보 수집·이용과 관련하여 ■ 동의 □ 동의하지 않음 | 322e6fa73f594c558fc277cbe9e4ba32 |
 
-## Required cells that are not right under all3, in saved files
+## Required cells that aren't right under all3, in saved files
 
 | Run | Cell | Answer | Verdict | In the file | The key expects | Trace |
 |---|---|---|---|---|---|---|

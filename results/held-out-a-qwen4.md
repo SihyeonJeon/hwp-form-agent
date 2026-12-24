@@ -87,7 +87,7 @@ Medians and sums:
 | v0 | 264 | 12.5 | 103508 | 3048 | $0.0126 | none |
 | all3 | 197 | 16.5 | 106298 | 2278 | $0.0121 | none |
 
-## Required cells that are not right under v0, in saved files
+## Required cells that aren't right under v0, in saved files
 
 | Run | Cell | Answer | Verdict | In the file | The key expects | Trace |
 |---|---|---|---|---|---|---|
@@ -99,7 +99,7 @@ Medians and sums:
 | heritage r4 | 2,2,0 | 대표 제출자 | hint left | as printed: 대표 제출자 : (서명) | for example: 대표 제출자 : 김예시 (서명) | fd023317587a4d83b52047fa951ce005 |
 | heritage r5 | 2,2,0 | 대표 제출자 | hint left | as printed: 대표 제출자 : (서명) | for example: 대표 제출자 : 김예시 (서명) | f12654481cba49b59cff5466de56a4bc |
 
-## Required cells that are not right under all3, in saved files
+## Required cells that aren't right under all3, in saved files
 
 | Run | Cell | Answer | Verdict | In the file | The key expects | Trace |
 |---|---|---|---|---|---|---|

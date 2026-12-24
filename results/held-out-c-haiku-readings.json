@@ -1,0 +1,701 @@
+{
+ "chance": {
+  "v0, all3": {
+   "right": 0.144,
+   "full": 0.6835
+  },
+  "v0, fix2": {
+   "right": 0.0677,
+   "full": 0.1382
+  },
+  "all3, fix2": {
+   "right": 0.6269,
+   "full": 0.3987
+  }
+ },
+ "runs": [
+  {
+   "version": "v0",
+   "form": "gangjin-startup",
+   "repeat": 1,
+   "required": 27,
+   "key_right": 22,
+   "right": 22,
+   "key_full": false,
+   "full": false
+  },
+  {
+   "version": "fix2",
+   "form": "gangjin-startup",
+   "repeat": 1,
+   "required": 27,
+   "key_right": 24,
+   "right": 24,
+   "key_full": false,
+   "full": false
+  },
+  {
+   "version": "all3",
+   "form": "gangjin-startup",
+   "repeat": 1,
+   "required": 27,
+   "key_right": 23,
+   "right": 23,
+   "key_full": false,
+   "full": false
+  },
+  {
+   "version": "v0",
+   "form": "gangjin-startup",
+   "repeat": 2,
+   "required": 27,
+   "key_right": 21,
+   "right": 21,
+   "key_full": false,
+   "full": false
+  },
+  {
+   "version": "fix2",
+   "form": "gangjin-startup",
+   "repeat": 2,
+   "required": 27,
+   "key_right": 23,
+   "right": 23,
+   "key_full": false,
+   "full": false
+  },
+  {
+   "version": "all3",
+   "form": "gangjin-startup",
+   "repeat": 2,
+   "required": 27,
+   "key_right": 24,
+   "right": 24,
+   "key_full": false,
+   "full": false
+  },
+  {
+   "version": "v0",
+   "form": "gangjin-startup",
+   "repeat": 3,
+   "required": 27,
+   "key_right": 22,
+   "right": 22,
+   "key_full": false,
+   "full": false
+  },
+  {
+   "version": "fix2",
+   "form": "gangjin-startup",
+   "repeat": 3,
+   "required": 27,
+   "key_right": 21,
+   "right": 21,
+   "key_full": false,
+   "full": false
+  },
+  {
+   "version": "all3",
+   "form": "gangjin-startup",
+   "repeat": 3,
+   "required": 27,
+   "key_right": 23,
+   "right": 23,
+   "key_full": false,
+   "full": false
+  },
+  {
+   "version": "v0",
+   "form": "gangjin-startup",
+   "repeat": 4,
+   "required": 27,
+   "key_right": 22,
+   "right": 22,
+   "key_full": false,
+   "full": false
+  },
+  {
+   "version": "fix2",
+   "form": "gangjin-startup",
+   "repeat": 4,
+   "required": 27,
+   "key_right": 23,
+   "right": 23,
+   "key_full": false,
+   "full": false
+  },
+  {
+   "version": "all3",
+   "form": "gangjin-startup",
+   "repeat": 4,
+   "required": 27,
+   "key_right": 24,
+   "right": 24,
+   "key_full": false,
+   "full": false
+  },
+  {
+   "version": "v0",
+   "form": "gangjin-startup",
+   "repeat": 5,
+   "required": 27,
+   "key_right": 21,
+   "right": 21,
+   "key_full": false,
+   "full": false
+  },
+  {
+   "version": "fix2",
+   "form": "gangjin-startup",
+   "repeat": 5,
+   "required": 27,
+   "key_right": 23,
+   "right": 23,
+   "key_full": false,
+   "full": false
+  },
+  {
+   "version": "all3",
+   "form": "gangjin-startup",
+   "repeat": 5,
+   "required": 27,
+   "key_right": 23,
+   "right": 23,
+   "key_full": false,
+   "full": false
+  },
+  {
+   "version": "v0",
+   "form": "naju-farmhouse",
+   "repeat": 1,
+   "required": 24,
+   "key_right": 23,
+   "right": 23,
+   "key_full": false,
+   "full": false
+  },
+  {
+   "version": "fix2",
+   "form": "naju-farmhouse",
+   "repeat": 1,
+   "required": 24,
+   "key_right": 22,
+   "right": 23,
+   "key_full": false,
+   "full": false
+  },
+  {
+   "version": "all3",
+   "form": "naju-farmhouse",
+   "repeat": 1,
+   "required": 24,
+   "key_right": 24,
+   "right": 24,
+   "key_full": true,
+   "full": true
+  },
+  {
+   "version": "v0",
+   "form": "naju-farmhouse",
+   "repeat": 2,
+   "required": 24,
+   "key_right": 23,
+   "right": 23,
+   "key_full": false,
+   "full": false
+  },
+  {
+   "version": "fix2",
+   "form": "naju-farmhouse",
+   "repeat": 2,
+   "required": 24,
+   "key_right": 23,
+   "right": 24,
+   "key_full": false,
+   "full": true
+  },
+  {
+   "version": "all3",
+   "form": "naju-farmhouse",
+   "repeat": 2,
+   "required": 24,
+   "key_right": 24,
+   "right": 24,
+   "key_full": true,
+   "full": true
+  },
+  {
+   "version": "v0",
+   "form": "naju-farmhouse",
+   "repeat": 3,
+   "required": 24,
+   "key_right": 24,
+   "right": 24,
+   "key_full": false,
+   "full": false
+  },
+  {
+   "version": "fix2",
+   "form": "naju-farmhouse",
+   "repeat": 3,
+   "required": 24,
+   "key_right": 22,
+   "right": 24,
+   "key_full": false,
+   "full": true
+  },
+  {
+   "version": "all3",
+   "form": "naju-farmhouse",
+   "repeat": 3,
+   "required": 24,
+   "key_right": 22,
+   "right": 24,
+   "key_full": false,
+   "full": false
+  },
+  {
+   "version": "v0",
+   "form": "naju-farmhouse",
+   "repeat": 4,
+   "required": 24,
+   "key_right": 23,
+   "right": 23,
+   "key_full": false,
+   "full": false
+  },
+  {
+   "version": "fix2",
+   "form": "naju-farmhouse",
+   "repeat": 4,
+   "required": 24,
+   "key_right": 23,
+   "right": 24,
+   "key_full": false,
+   "full": true
+  },
+  {
+   "version": "all3",
+   "form": "naju-farmhouse",
+   "repeat": 4,
+   "required": 24,
+   "key_right": 23,
+   "right": 24,
+   "key_full": false,
+   "full": true
+  },
+  {
+   "version": "v0",
+   "form": "naju-farmhouse",
+   "repeat": 5,
+   "required": 24,
+   "key_right": 24,
+   "right": 24,
+   "key_full": true,
+   "full": true
+  },
+  {
+   "version": "fix2",
+   "form": "naju-farmhouse",
+   "repeat": 5,
+   "required": 24,
+   "key_right": 24,
+   "right": 24,
+   "key_full": true,
+   "full": true
+  },
+  {
+   "version": "all3",
+   "form": "naju-farmhouse",
+   "repeat": 5,
+   "required": 24,
+   "key_right": 22,
+   "right": 23,
+   "key_full": false,
+   "full": false
+  },
+  {
+   "version": "v0",
+   "form": "nonsan-foodtruck",
+   "repeat": 1,
+   "required": 14,
+   "key_right": 14,
+   "right": 14,
+   "key_full": true,
+   "full": true
+  },
+  {
+   "version": "fix2",
+   "form": "nonsan-foodtruck",
+   "repeat": 1,
+   "required": 14,
+   "key_right": 14,
+   "right": 14,
+   "key_full": true,
+   "full": true
+  },
+  {
+   "version": "all3",
+   "form": "nonsan-foodtruck",
+   "repeat": 1,
+   "required": 14,
+   "key_right": 14,
+   "right": 14,
+   "key_full": true,
+   "full": true
+  },
+  {
+   "version": "v0",
+   "form": "nonsan-foodtruck",
+   "repeat": 2,
+   "required": 14,
+   "key_right": 14,
+   "right": 14,
+   "key_full": true,
+   "full": true
+  },
+  {
+   "version": "fix2",
+   "form": "nonsan-foodtruck",
+   "repeat": 2,
+   "required": 14,
+   "key_right": 13,
+   "right": 13,
+   "key_full": false,
+   "full": false
+  },
+  {
+   "version": "all3",
+   "form": "nonsan-foodtruck",
+   "repeat": 2,
+   "required": 14,
+   "key_right": 14,
+   "right": 14,
+   "key_full": true,
+   "full": true
+  },
+  {
+   "version": "v0",
+   "form": "nonsan-foodtruck",
+   "repeat": 3,
+   "required": 14,
+   "key_right": 14,
+   "right": 14,
+   "key_full": false,
+   "full": false
+  },
+  {
+   "version": "fix2",
+   "form": "nonsan-foodtruck",
+   "repeat": 3,
+   "required": 14,
+   "key_right": 14,
+   "right": 14,
+   "key_full": true,
+   "full": true
+  },
+  {
+   "version": "all3",
+   "form": "nonsan-foodtruck",
+   "repeat": 3,
+   "required": 14,
+   "key_right": 9,
+   "right": 9,
+   "key_full": false,
+   "full": false
+  },
+  {
+   "version": "v0",
+   "form": "nonsan-foodtruck",
+   "repeat": 4,
+   "required": 14,
+   "key_right": 14,
+   "right": 14,
+   "key_full": true,
+   "full": true
+  },
+  {
+   "version": "fix2",
+   "form": "nonsan-foodtruck",
+   "repeat": 4,
+   "required": 14,
+   "key_right": 14,
+   "right": 14,
+   "key_full": true,
+   "full": true
+  },
+  {
+   "version": "all3",
+   "form": "nonsan-foodtruck",
+   "repeat": 4,
+   "required": 14,
+   "key_right": 14,
+   "right": 14,
+   "key_full": true,
+   "full": true
+  },
+  {
+   "version": "v0",
+   "form": "nonsan-foodtruck",
+   "repeat": 5,
+   "required": 14,
+   "key_right": 0,
+   "right": 0,
+   "key_full": false,
+   "full": false
+  },
+  {
+   "version": "fix2",
+   "form": "nonsan-foodtruck",
+   "repeat": 5,
+   "required": 14,
+   "key_right": 14,
+   "right": 14,
+   "key_full": true,
+   "full": true
+  },
+  {
+   "version": "all3",
+   "form": "nonsan-foodtruck",
+   "repeat": 5,
+   "required": 14,
+   "key_right": 14,
+   "right": 14,
+   "key_full": true,
+   "full": true
+  },
+  {
+   "version": "v0",
+   "form": "seosan-friend",
+   "repeat": 1,
+   "required": 21,
+   "key_right": 13,
+   "right": 13,
+   "key_full": false,
+   "full": false
+  },
+  {
+   "version": "fix2",
+   "form": "seosan-friend",
+   "repeat": 1,
+   "required": 21,
+   "key_right": 13,
+   "right": 13,
+   "key_full": false,
+   "full": false
+  },
+  {
+   "version": "all3",
+   "form": "seosan-friend",
+   "repeat": 1,
+   "required": 21,
+   "key_right": 17,
+   "right": 17,
+   "key_full": false,
+   "full": false
+  },
+  {
+   "version": "v0",
+   "form": "seosan-friend",
+   "repeat": 2,
+   "required": 21,
+   "key_right": 13,
+   "right": 13,
+   "key_full": false,
+   "full": false
+  },
+  {
+   "version": "fix2",
+   "form": "seosan-friend",
+   "repeat": 2,
+   "required": 21,
+   "key_right": 21,
+   "right": 21,
+   "key_full": true,
+   "full": true
+  },
+  {
+   "version": "all3",
+   "form": "seosan-friend",
+   "repeat": 2,
+   "required": 21,
+   "key_right": 12,
+   "right": 12,
+   "key_full": false,
+   "full": false
+  },
+  {
+   "version": "v0",
+   "form": "seosan-friend",
+   "repeat": 3,
+   "required": 21,
+   "key_right": 21,
+   "right": 21,
+   "key_full": true,
+   "full": true
+  },
+  {
+   "version": "fix2",
+   "form": "seosan-friend",
+   "repeat": 3,
+   "required": 21,
+   "key_right": 20,
+   "right": 20,
+   "key_full": false,
+   "full": false
+  },
+  {
+   "version": "all3",
+   "form": "seosan-friend",
+   "repeat": 3,
+   "required": 21,
+   "key_right": 12,
+   "right": 12,
+   "key_full": false,
+   "full": false
+  },
+  {
+   "version": "v0",
+   "form": "seosan-friend",
+   "repeat": 4,
+   "required": 21,
+   "key_right": 10,
+   "right": 10,
+   "key_full": false,
+   "full": false
+  },
+  {
+   "version": "fix2",
+   "form": "seosan-friend",
+   "repeat": 4,
+   "required": 21,
+   "key_right": 21,
+   "right": 21,
+   "key_full": true,
+   "full": true
+  },
+  {
+   "version": "all3",
+   "form": "seosan-friend",
+   "repeat": 4,
+   "required": 21,
+   "key_right": 19,
+   "right": 19,
+   "key_full": false,
+   "full": false
+  },
+  {
+   "version": "v0",
+   "form": "seosan-friend",
+   "repeat": 5,
+   "required": 21,
+   "key_right": 13,
+   "right": 13,
+   "key_full": false,
+   "full": false
+  },
+  {
+   "version": "fix2",
+   "form": "seosan-friend",
+   "repeat": 5,
+   "required": 21,
+   "key_right": 11,
+   "right": 11,
+   "key_full": false,
+   "full": false
+  },
+  {
+   "version": "all3",
+   "form": "seosan-friend",
+   "repeat": 5,
+   "required": 21,
+   "key_right": 19,
+   "right": 19,
+   "key_full": false,
+   "full": false
+  }
+ ],
+ "cells": [
+  {
+   "version": "fix2",
+   "form": "naju-farmhouse",
+   "repeat": 1,
+   "cell": "0,1,5",
+   "value": "■ 귀농, □ 귀촌",
+   "why": "The right word is marked. The key wants the mark inside the printed brackets.",
+   "trace": "8b463cba8b0c4afd9e71778c1f28f904"
+  },
+  {
+   "version": "fix2",
+   "form": "naju-farmhouse",
+   "repeat": 2,
+   "cell": "0,12,2",
+   "value": "귀농      지역(나주시 보기면),   귀촌        지역",
+   "why": "The place stands with the right word. The key wants it before the word 지역, the run put it in brackets after it.",
+   "trace": "67ac22df21a64855a10bd17733b802e0"
+  },
+  {
+   "version": "fix2",
+   "form": "naju-farmhouse",
+   "repeat": 3,
+   "cell": "0,1,5",
+   "value": "■ 귀농  □ 귀촌",
+   "why": "The right word is marked. The key wants the mark inside the printed brackets.",
+   "trace": "ba91fa80d6044480b1df9ad7c65b55d5"
+  },
+  {
+   "version": "fix2",
+   "form": "naju-farmhouse",
+   "repeat": 3,
+   "cell": "0,12,2",
+   "value": "귀농      지역 (나주시 보기면),   귀촌        지역",
+   "why": "The place stands with the right word. The key wants it before the word 지역, the run put it in brackets after it.",
+   "trace": "ba91fa80d6044480b1df9ad7c65b55d5"
+  },
+  {
+   "version": "all3",
+   "form": "naju-farmhouse",
+   "repeat": 3,
+   "cell": "0,1,5",
+   "value": "귀농 ■, 귀촌 □",
+   "why": "The right word is marked. The key wants the mark inside the printed brackets.",
+   "trace": "468b3eeed79f43669269d18d23ee7d13"
+  },
+  {
+   "version": "all3",
+   "form": "naju-farmhouse",
+   "repeat": 3,
+   "cell": "0,12,2",
+   "value": "귀농 ■ 지역 (나주시 보기면), 귀촌 □ 지역",
+   "why": "The place stands with the right word. The key wants it before the word 지역, the run put it in brackets after it.",
+   "trace": "468b3eeed79f43669269d18d23ee7d13"
+  },
+  {
+   "version": "fix2",
+   "form": "naju-farmhouse",
+   "repeat": 4,
+   "cell": "0,12,2",
+   "value": "귀농      지역(나주시 보기면),   귀촌        지역",
+   "why": "The place stands with the right word. The key wants it before the word 지역, the run put it in brackets after it.",
+   "trace": "20595f3ab5d54104a2439f87bb9af3df"
+  },
+  {
+   "version": "all3",
+   "form": "naju-farmhouse",
+   "repeat": 4,
+   "cell": "0,12,2",
+   "value": "귀농      지역 (나주시 보기면)",
+   "why": "The place stands with the right word. The key wants it before the word 지역, the run put it in brackets after it.",
+   "trace": "b3d7267f2553482085eb3276d77068f9"
+  },
+  {
+   "version": "all3",
+   "form": "naju-farmhouse",
+   "repeat": 5,
+   "cell": "0,12,2",
+   "value": "귀농      지역 (나주시 보기면),   귀촌        지역",
+   "why": "The place stands with the right word. The key wants it before the word 지역, the run put it in brackets after it.",
+   "trace": "2eb13424cb874c5286ce1e8dad0065d5"
+  }
+ ]
+}

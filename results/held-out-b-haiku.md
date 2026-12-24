@@ -87,7 +87,7 @@ Medians and sums:
 | v0 | 27 | 9 | 134382 | 6606 | $0.1489 | $0.1489 |
 | all3 | 36 | 11 | 177602 | 8626 | $0.1690 | $0.1690 |
 
-## Required cells that are not right under v0, in saved files
+## Required cells that aren't right under v0, in saved files
 
 | Run | Cell | Answer | Verdict | In the file | The key expects | Trace |
 |---|---|---|---|---|---|---|
@@ -126,7 +126,7 @@ Medians and sums:
 | uiwang-sns r4 | 2,2,3 | 경력 기간 | empty | as printed: empty | for example: 2024. 4. ~ 2024. 11. | 521d06066c5946fdb96ee12dffd8f96f |
 | uiwang-sns r4 | 2,2,4 | 경력 활동내역 | empty | as printed: empty | for example: 서포터즈, 행사 사진 9번 촬영 | 521d06066c5946fdb96ee12dffd8f96f |
 
-## Required cells that are not right under all3, in saved files
+## Required cells that aren't right under all3, in saved files
 
 | Run | Cell | Answer | Verdict | In the file | The key expects | Trace |
 |---|---|---|---|---|---|---|

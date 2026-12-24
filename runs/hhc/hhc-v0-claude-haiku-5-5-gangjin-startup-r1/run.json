@@ -1,0 +1,22 @@
+{
+ "id": "hhc-v0-claude-haiku-5-5-gangjin-startup-r1",
+ "batch": "hhc",
+ "version": "v0",
+ "fixes": [],
+ "model": "claude-haiku-5-5",
+ "form": "gangjin-startup",
+ "split": "held-out-c",
+ "repeat": 1,
+ "ext": "hwpx",
+ "serving": "anthropic-api",
+ "model_settings": null,
+ "key_sha256": "9557050947396781fedf95a573b0b4a51322e61e19a5ec5ce8f51a10b0358ae5",
+ "brief_sha256": "5a63fecdf14bf3e718a0ebd05b1916a5f861858ca030e0c952f3ce784c3af03c",
+ "commit": "542ca7300999bf4717bc6d97ed49ae3a1635f9eb",
+ "started": "2026-12-24T02:44:14.419Z",
+ "task": "form.hwpx는 신청 양식입니다. 첨부한 brief.md의 내용으로 이 양식을 빠짐없이 작성해서 filled.hwpx로 저장해 주세요.",
+ "conversation": "hhc-v0-claude-haiku-5-5-gangjin-startup-r1",
+ "seconds": 37.044,
+ "exit": 0,
+ "time_limit": 900
+}

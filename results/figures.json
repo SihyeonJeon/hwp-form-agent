@@ -2108,5 +2108,1015 @@
   "value": 109,
   "command": "jq '.fix2b | [.[]|select(.form==\"uiwang-sns\")|.right]|add' results/fix2-choice.json",
   "file_made_by": "node bench/choose.mjs --a runs/g1:fix2a --b runs/g1:fix2b --base runs/d6:all3,runs/hhb:all3,runs/hha:all3 --cells 'uiwang-sns:0,3,1;1,7,1;3,1,0' --out results/fix2-choice"
+ },
+ {
+  "name": "Set C, Haiku, v0: runs",
+  "value": 20,
+  "command": "jq '[.runs[] | select(.version==\"v0\")] | length' results/held-out-c-haiku.json",
+  "file_made_by": "node bench/heldout.mjs --runs runs/hhc --sentry sentry/exports/hhc.json --out results/held-out-c-haiku"
+ },
+ {
+  "name": "Set C, Haiku, v0: required cells right",
+  "value": 351,
+  "command": "jq '[.runs[] | select(.version==\"v0\") | .right] | add' results/held-out-c-haiku.json",
+  "file_made_by": "node bench/heldout.mjs --runs runs/hhc --sentry sentry/exports/hhc.json --out results/held-out-c-haiku"
+ },
+ {
+  "name": "Set C, Haiku, v0: required cells",
+  "value": 430,
+  "command": "jq '[.runs[] | select(.version==\"v0\") | .required] | add' results/held-out-c-haiku.json",
+  "file_made_by": "node bench/heldout.mjs --runs runs/hhc --sentry sentry/exports/hhc.json --out results/held-out-c-haiku"
+ },
+ {
+  "name": "Set C, Haiku, v0: fully right runs",
+  "value": 5,
+  "command": "jq '[.runs[] | select(.version==\"v0\") | select(.full)] | length' results/held-out-c-haiku.json",
+  "file_made_by": "node bench/heldout.mjs --runs runs/hhc --sentry sentry/exports/hhc.json --out results/held-out-c-haiku"
+ },
+ {
+  "name": "Set C, Haiku, v0: printed labels and instructions changed in the files",
+  "value": 6,
+  "command": "jq '[.runs[] | select(.version==\"v0\") | .printed] | add' results/held-out-c-haiku.json",
+  "file_made_by": "node bench/heldout.mjs --runs runs/hhc --sentry sentry/exports/hhc.json --out results/held-out-c-haiku"
+ },
+ {
+  "name": "Set C, Haiku, v0: wrong cells written",
+  "value": 59,
+  "command": "jq '[.runs[] | select(.version==\"v0\") | .wrong_written] | add' results/held-out-c-haiku.json",
+  "file_made_by": "node bench/heldout.mjs --runs runs/hhc --sentry sentry/exports/hhc.json --out results/held-out-c-haiku"
+ },
+ {
+  "name": "Set C, Haiku, v0: runs without a file",
+  "value": 1,
+  "command": "jq '[.runs[] | select(.version==\"v0\") | select(.saved|not)] | length' results/held-out-c-haiku.json",
+  "file_made_by": "node bench/heldout.mjs --runs runs/hhc --sentry sentry/exports/hhc.json --out results/held-out-c-haiku"
+ },
+ {
+  "name": "Set C, Haiku, v0: right and required cells by form",
+  "value": {
+   "gangjin-startup": [
+    108,
+    135
+   ],
+   "naju-farmhouse": [
+    117,
+    120
+   ],
+   "nonsan-foodtruck": [
+    56,
+    70
+   ],
+   "seosan-friend": [
+    70,
+    105
+   ]
+  },
+  "command": "jq '[.runs[] | select(.version==\"v0\")] | group_by(.form) | map({(.[0].form): [(map(.right)|add), (map(.required)|add)]}) | add' results/held-out-c-haiku.json",
+  "file_made_by": "node bench/heldout.mjs --runs runs/hhc --sentry sentry/exports/hhc.json --out results/held-out-c-haiku"
+ },
+ {
+  "name": "Set C, Haiku, v0: median seconds of a run",
+  "value": 33,
+  "command": "jq '[.runs[] | select(.version==\"v0\") | .seconds] | sort | (length/2|floor) as $m | if length%2==1 then .[$m] else (.[$m-1]+.[$m])/2 end | round' results/held-out-c-haiku.json",
+  "file_made_by": "node bench/heldout.mjs --runs runs/hhc --sentry sentry/exports/hhc.json --out results/held-out-c-haiku"
+ },
+ {
+  "name": "Set C, Haiku, v0: median input tokens",
+  "value": 184015,
+  "command": "jq '[.runs[] | select(.version==\"v0\") | .tokens_in] | sort | (length/2|floor) as $m | if length%2==1 then .[$m] else (.[$m-1]+.[$m])/2 end | round' results/held-out-c-haiku.json",
+  "file_made_by": "node bench/heldout.mjs --runs runs/hhc --sentry sentry/exports/hhc.json --out results/held-out-c-haiku"
+ },
+ {
+  "name": "Set C, Haiku, v0: cost shown by Sentry, US$",
+  "value": 0.1905,
+  "command": "jq '[.runs[] | select(.version==\"v0\") | .cost_shown // 0] | add | .*10000 | round | ./10000' results/held-out-c-haiku.json",
+  "file_made_by": "node bench/heldout.mjs --runs runs/hhc --sentry sentry/exports/hhc.json --out results/held-out-c-haiku"
+ },
+ {
+  "name": "Set C, Haiku, v0: agent spans with status ok",
+  "value": 20,
+  "command": "jq '[.runs[] | select(.version==\"v0\") | select(.green)] | length' results/held-out-c-haiku.json",
+  "file_made_by": "node bench/heldout.mjs --runs runs/hhc --sentry sentry/exports/hhc.json --out results/held-out-c-haiku"
+ },
+ {
+  "name": "Set C, Haiku, v0: agent spans with status ok on runs that are not fully right",
+  "value": 15,
+  "command": "jq '[.runs[] | select(.version==\"v0\") | select(.green and (.full|not))] | length' results/held-out-c-haiku.json",
+  "file_made_by": "node bench/heldout.mjs --runs runs/hhc --sentry sentry/exports/hhc.json --out results/held-out-c-haiku"
+ },
+ {
+  "name": "Set C, Haiku, v0: accepted writes judged",
+  "value": 485,
+  "command": "jq '[.calls[] | select(.verdict | IN(\"partial\",\"no_cell_changed\",\"not_scored\") | not)] | length' results/held-out-c-haiku-checks-v0.json",
+  "file_made_by": "node bench/checks.mjs --runs runs/hhc --version v0 --out results/held-out-c-haiku-checks-v0"
+ },
+ {
+  "name": "Set C, Haiku, v0: accepted wrong writes",
+  "value": 76,
+  "command": "jq '[.calls[] | select(.verdict | IN(\"right\",\"partial\",\"no_cell_changed\",\"not_scored\") | not)] | length' results/held-out-c-haiku-checks-v0.json",
+  "file_made_by": "node bench/checks.mjs --runs runs/hhc --version v0 --out results/held-out-c-haiku-checks-v0"
+ },
+ {
+  "name": "Set C, Haiku, v0: accepted wrong writes whose span has status error",
+  "value": 0,
+  "command": "jq '[.calls[] | select(.error and (.verdict | IN(\"right\",\"refused\",\"partial\",\"no_cell_changed\",\"not_scored\") | not))] | length' results/held-out-c-haiku-signals-v0.json",
+  "file_made_by": "node bench/signals.mjs --runs runs/hhc --version v0 --sentry sentry/exports/hhc.json --out results/held-out-c-haiku-signals-v0"
+ },
+ {
+  "name": "Set C, Haiku, v0: runs the alert rule marks",
+  "value": 6,
+  "command": "jq '[.runs[] | select(.no_file or .same_as_blank or .output_limit or .time_limit or .printed_write)] | length' results/held-out-c-haiku-checks-v0.json",
+  "file_made_by": "node bench/checks.mjs --runs runs/hhc --version v0 --out results/held-out-c-haiku-checks-v0"
+ },
+ {
+  "name": "Set C, Haiku, v0: runs the alert rule marks that are not fully right",
+  "value": 5,
+  "command": "jq '[.runs[] | select((.right|not) and (.no_file or .same_as_blank or .output_limit or .time_limit or .printed_write))] | length' results/held-out-c-haiku-checks-v0.json",
+  "file_made_by": "node bench/checks.mjs --runs runs/hhc --version v0 --out results/held-out-c-haiku-checks-v0"
+ },
+ {
+  "name": "Set C, Haiku, v0: cells outside the required answers written wrongly",
+  "value": 15,
+  "command": "jq '[.runs[] | select(.version==\"v0\") | .outside] | add' results/held-out-c-haiku.json",
+  "file_made_by": "node bench/heldout.mjs --runs runs/hhc --sentry sentry/exports/hhc.json --out results/held-out-c-haiku"
+ },
+ {
+  "name": "Set C, Haiku, v0: errors from rhwp's own tools",
+  "value": 80,
+  "command": "jq '[.runs[] | select(.version==\"v0\") | .refused_rhwp] | add' results/held-out-c-haiku.json",
+  "file_made_by": "node bench/heldout.mjs --runs runs/hhc --sentry sentry/exports/hhc.json --out results/held-out-c-haiku"
+ },
+ {
+  "name": "Set C, Haiku, v0: errors from the agent's tick tool",
+  "value": 0,
+  "command": "jq '[.runs[] | select(.version==\"v0\") | .refused_tick] | add' results/held-out-c-haiku.json",
+  "file_made_by": "node bench/heldout.mjs --runs runs/hhc --sentry sentry/exports/hhc.json --out results/held-out-c-haiku"
+ },
+ {
+  "name": "Set C, Haiku, v0: refusals by the agent's checks",
+  "value": 0,
+  "command": "jq '[.runs[] | select(.version==\"v0\") | .refused_own] | add' results/held-out-c-haiku.json",
+  "file_made_by": "node bench/heldout.mjs --runs runs/hhc --sentry sentry/exports/hhc.json --out results/held-out-c-haiku"
+ },
+ {
+  "name": "Set C, Haiku, all3: runs",
+  "value": 20,
+  "command": "jq '[.runs[] | select(.version==\"all3\")] | length' results/held-out-c-haiku.json",
+  "file_made_by": "node bench/heldout.mjs --runs runs/hhc --sentry sentry/exports/hhc.json --out results/held-out-c-haiku"
+ },
+ {
+  "name": "Set C, Haiku, all3: required cells right",
+  "value": 376,
+  "command": "jq '[.runs[] | select(.version==\"all3\") | .right] | add' results/held-out-c-haiku.json",
+  "file_made_by": "node bench/heldout.mjs --runs runs/hhc --sentry sentry/exports/hhc.json --out results/held-out-c-haiku"
+ },
+ {
+  "name": "Set C, Haiku, all3: required cells",
+  "value": 430,
+  "command": "jq '[.runs[] | select(.version==\"all3\") | .required] | add' results/held-out-c-haiku.json",
+  "file_made_by": "node bench/heldout.mjs --runs runs/hhc --sentry sentry/exports/hhc.json --out results/held-out-c-haiku"
+ },
+ {
+  "name": "Set C, Haiku, all3: fully right runs",
+  "value": 6,
+  "command": "jq '[.runs[] | select(.version==\"all3\") | select(.full)] | length' results/held-out-c-haiku.json",
+  "file_made_by": "node bench/heldout.mjs --runs runs/hhc --sentry sentry/exports/hhc.json --out results/held-out-c-haiku"
+ },
+ {
+  "name": "Set C, Haiku, all3: printed labels and instructions changed in the files",
+  "value": 12,
+  "command": "jq '[.runs[] | select(.version==\"all3\") | .printed] | add' results/held-out-c-haiku.json",
+  "file_made_by": "node bench/heldout.mjs --runs runs/hhc --sentry sentry/exports/hhc.json --out results/held-out-c-haiku"
+ },
+ {
+  "name": "Set C, Haiku, all3: wrong cells written",
+  "value": 55,
+  "command": "jq '[.runs[] | select(.version==\"all3\") | .wrong_written] | add' results/held-out-c-haiku.json",
+  "file_made_by": "node bench/heldout.mjs --runs runs/hhc --sentry sentry/exports/hhc.json --out results/held-out-c-haiku"
+ },
+ {
+  "name": "Set C, Haiku, all3: runs without a file",
+  "value": 0,
+  "command": "jq '[.runs[] | select(.version==\"all3\") | select(.saved|not)] | length' results/held-out-c-haiku.json",
+  "file_made_by": "node bench/heldout.mjs --runs runs/hhc --sentry sentry/exports/hhc.json --out results/held-out-c-haiku"
+ },
+ {
+  "name": "Set C, Haiku, all3: right and required cells by form",
+  "value": {
+   "gangjin-startup": [
+    117,
+    135
+   ],
+   "naju-farmhouse": [
+    115,
+    120
+   ],
+   "nonsan-foodtruck": [
+    65,
+    70
+   ],
+   "seosan-friend": [
+    79,
+    105
+   ]
+  },
+  "command": "jq '[.runs[] | select(.version==\"all3\")] | group_by(.form) | map({(.[0].form): [(map(.right)|add), (map(.required)|add)]}) | add' results/held-out-c-haiku.json",
+  "file_made_by": "node bench/heldout.mjs --runs runs/hhc --sentry sentry/exports/hhc.json --out results/held-out-c-haiku"
+ },
+ {
+  "name": "Set C, Haiku, all3: median seconds of a run",
+  "value": 36,
+  "command": "jq '[.runs[] | select(.version==\"all3\") | .seconds] | sort | (length/2|floor) as $m | if length%2==1 then .[$m] else (.[$m-1]+.[$m])/2 end | round' results/held-out-c-haiku.json",
+  "file_made_by": "node bench/heldout.mjs --runs runs/hhc --sentry sentry/exports/hhc.json --out results/held-out-c-haiku"
+ },
+ {
+  "name": "Set C, Haiku, all3: median input tokens",
+  "value": 174247,
+  "command": "jq '[.runs[] | select(.version==\"all3\") | .tokens_in] | sort | (length/2|floor) as $m | if length%2==1 then .[$m] else (.[$m-1]+.[$m])/2 end | round' results/held-out-c-haiku.json",
+  "file_made_by": "node bench/heldout.mjs --runs runs/hhc --sentry sentry/exports/hhc.json --out results/held-out-c-haiku"
+ },
+ {
+  "name": "Set C, Haiku, all3: cost shown by Sentry, US$",
+  "value": 0.2066,
+  "command": "jq '[.runs[] | select(.version==\"all3\") | .cost_shown // 0] | add | .*10000 | round | ./10000' results/held-out-c-haiku.json",
+  "file_made_by": "node bench/heldout.mjs --runs runs/hhc --sentry sentry/exports/hhc.json --out results/held-out-c-haiku"
+ },
+ {
+  "name": "Set C, Haiku, all3: agent spans with status ok",
+  "value": 20,
+  "command": "jq '[.runs[] | select(.version==\"all3\") | select(.green)] | length' results/held-out-c-haiku.json",
+  "file_made_by": "node bench/heldout.mjs --runs runs/hhc --sentry sentry/exports/hhc.json --out results/held-out-c-haiku"
+ },
+ {
+  "name": "Set C, Haiku, all3: agent spans with status ok on runs that are not fully right",
+  "value": 14,
+  "command": "jq '[.runs[] | select(.version==\"all3\") | select(.green and (.full|not))] | length' results/held-out-c-haiku.json",
+  "file_made_by": "node bench/heldout.mjs --runs runs/hhc --sentry sentry/exports/hhc.json --out results/held-out-c-haiku"
+ },
+ {
+  "name": "Set C, Haiku, all3: accepted writes judged",
+  "value": 513,
+  "command": "jq '[.calls[] | select(.verdict | IN(\"partial\",\"no_cell_changed\",\"not_scored\") | not)] | length' results/held-out-c-haiku-checks-all3.json",
+  "file_made_by": "node bench/checks.mjs --runs runs/hhc --version all3 --out results/held-out-c-haiku-checks-all3"
+ },
+ {
+  "name": "Set C, Haiku, all3: accepted wrong writes",
+  "value": 73,
+  "command": "jq '[.calls[] | select(.verdict | IN(\"right\",\"partial\",\"no_cell_changed\",\"not_scored\") | not)] | length' results/held-out-c-haiku-checks-all3.json",
+  "file_made_by": "node bench/checks.mjs --runs runs/hhc --version all3 --out results/held-out-c-haiku-checks-all3"
+ },
+ {
+  "name": "Set C, Haiku, all3: accepted wrong writes whose span has status error",
+  "value": 0,
+  "command": "jq '[.calls[] | select(.error and (.verdict | IN(\"right\",\"refused\",\"partial\",\"no_cell_changed\",\"not_scored\") | not))] | length' results/held-out-c-haiku-signals-all3.json",
+  "file_made_by": "node bench/signals.mjs --runs runs/hhc --version all3 --sentry sentry/exports/hhc.json --out results/held-out-c-haiku-signals-all3"
+ },
+ {
+  "name": "Set C, Haiku, all3: runs the alert rule marks",
+  "value": 0,
+  "command": "jq '[.runs[] | select(.no_file or .same_as_blank or .output_limit or .time_limit or .printed_write)] | length' results/held-out-c-haiku-checks-all3.json",
+  "file_made_by": "node bench/checks.mjs --runs runs/hhc --version all3 --out results/held-out-c-haiku-checks-all3"
+ },
+ {
+  "name": "Set C, Haiku, all3: runs the alert rule marks that are not fully right",
+  "value": 0,
+  "command": "jq '[.runs[] | select((.right|not) and (.no_file or .same_as_blank or .output_limit or .time_limit or .printed_write))] | length' results/held-out-c-haiku-checks-all3.json",
+  "file_made_by": "node bench/checks.mjs --runs runs/hhc --version all3 --out results/held-out-c-haiku-checks-all3"
+ },
+ {
+  "name": "Set C, Haiku, all3: writes refused as a printed cell",
+  "value": 4,
+  "command": "jq 'length' results/held-out-c-haiku-refusals-all3.json",
+  "file_made_by": "node bench/refusals.mjs --runs runs/hhc --version all3 --sentry sentry/exports/hhc.json --out results/held-out-c-haiku-refusals-all3"
+ },
+ {
+  "name": "Set C, Haiku, all3: refused writes to a cell the key calls an answer",
+  "value": 4,
+  "command": "jq '[.[] | select(.key_role==\"answer\")] | length' results/held-out-c-haiku-refusals-all3.json",
+  "file_made_by": "node bench/refusals.mjs --runs runs/hhc --version all3 --sentry sentry/exports/hhc.json --out results/held-out-c-haiku-refusals-all3"
+ },
+ {
+  "name": "Set C, Haiku, all3: refused writes whose text the key calls right",
+  "value": 2,
+  "command": "jq '[.[] | select(.key_role==\"answer\" and .text_right)] | length' results/held-out-c-haiku-refusals-all3.json",
+  "file_made_by": "node bench/refusals.mjs --runs runs/hhc --version all3 --sentry sentry/exports/hhc.json --out results/held-out-c-haiku-refusals-all3"
+ },
+ {
+  "name": "Set C, Haiku, all3: different answer cells refused",
+  "value": [
+   "seosan-friend 1,5,1"
+  ],
+  "command": "jq '[.[] | select(.key_role==\"answer\") | .form+\" \"+.cell] | unique' results/held-out-c-haiku-refusals-all3.json",
+  "file_made_by": "node bench/refusals.mjs --runs runs/hhc --version all3 --sentry sentry/exports/hhc.json --out results/held-out-c-haiku-refusals-all3"
+ },
+ {
+  "name": "Set C, Haiku, all3: extra cells written wrongly",
+  "value": 19,
+  "command": "jq 'length' results/held-out-c-haiku-extra-cells-all3.json",
+  "file_made_by": "node bench/afterask.mjs --runs runs/hhc --version all3 --out results/held-out-c-haiku-extra-cells-all3"
+ },
+ {
+  "name": "Set C, Haiku, all3: cells outside the required answers written wrongly",
+  "value": 19,
+  "command": "jq '[.runs[] | select(.version==\"all3\") | .outside] | add' results/held-out-c-haiku.json",
+  "file_made_by": "node bench/heldout.mjs --runs runs/hhc --sentry sentry/exports/hhc.json --out results/held-out-c-haiku"
+ },
+ {
+  "name": "Set C, Haiku, all3: errors from rhwp's own tools",
+  "value": 67,
+  "command": "jq '[.runs[] | select(.version==\"all3\") | .refused_rhwp] | add' results/held-out-c-haiku.json",
+  "file_made_by": "node bench/heldout.mjs --runs runs/hhc --sentry sentry/exports/hhc.json --out results/held-out-c-haiku"
+ },
+ {
+  "name": "Set C, Haiku, all3: errors from the agent's tick tool",
+  "value": 39,
+  "command": "jq '[.runs[] | select(.version==\"all3\") | .refused_tick] | add' results/held-out-c-haiku.json",
+  "file_made_by": "node bench/heldout.mjs --runs runs/hhc --sentry sentry/exports/hhc.json --out results/held-out-c-haiku"
+ },
+ {
+  "name": "Set C, Haiku, all3: refusals by the agent's checks",
+  "value": 18,
+  "command": "jq '[.runs[] | select(.version==\"all3\") | .refused_own] | add' results/held-out-c-haiku.json",
+  "file_made_by": "node bench/heldout.mjs --runs runs/hhc --sentry sentry/exports/hhc.json --out results/held-out-c-haiku"
+ },
+ {
+  "name": "Set C, Haiku, fix2: runs",
+  "value": 20,
+  "command": "jq '[.runs[] | select(.version==\"fix2\")] | length' results/held-out-c-haiku.json",
+  "file_made_by": "node bench/heldout.mjs --runs runs/hhc --sentry sentry/exports/hhc.json --out results/held-out-c-haiku"
+ },
+ {
+  "name": "Set C, Haiku, fix2: required cells right",
+  "value": 383,
+  "command": "jq '[.runs[] | select(.version==\"fix2\") | .right] | add' results/held-out-c-haiku.json",
+  "file_made_by": "node bench/heldout.mjs --runs runs/hhc --sentry sentry/exports/hhc.json --out results/held-out-c-haiku"
+ },
+ {
+  "name": "Set C, Haiku, fix2: required cells",
+  "value": 430,
+  "command": "jq '[.runs[] | select(.version==\"fix2\") | .required] | add' results/held-out-c-haiku.json",
+  "file_made_by": "node bench/heldout.mjs --runs runs/hhc --sentry sentry/exports/hhc.json --out results/held-out-c-haiku"
+ },
+ {
+  "name": "Set C, Haiku, fix2: fully right runs",
+  "value": 7,
+  "command": "jq '[.runs[] | select(.version==\"fix2\") | select(.full)] | length' results/held-out-c-haiku.json",
+  "file_made_by": "node bench/heldout.mjs --runs runs/hhc --sentry sentry/exports/hhc.json --out results/held-out-c-haiku"
+ },
+ {
+  "name": "Set C, Haiku, fix2: printed labels and instructions changed in the files",
+  "value": 10,
+  "command": "jq '[.runs[] | select(.version==\"fix2\") | .printed] | add' results/held-out-c-haiku.json",
+  "file_made_by": "node bench/heldout.mjs --runs runs/hhc --sentry sentry/exports/hhc.json --out results/held-out-c-haiku"
+ },
+ {
+  "name": "Set C, Haiku, fix2: wrong cells written",
+  "value": 50,
+  "command": "jq '[.runs[] | select(.version==\"fix2\") | .wrong_written] | add' results/held-out-c-haiku.json",
+  "file_made_by": "node bench/heldout.mjs --runs runs/hhc --sentry sentry/exports/hhc.json --out results/held-out-c-haiku"
+ },
+ {
+  "name": "Set C, Haiku, fix2: runs without a file",
+  "value": 0,
+  "command": "jq '[.runs[] | select(.version==\"fix2\") | select(.saved|not)] | length' results/held-out-c-haiku.json",
+  "file_made_by": "node bench/heldout.mjs --runs runs/hhc --sentry sentry/exports/hhc.json --out results/held-out-c-haiku"
+ },
+ {
+  "name": "Set C, Haiku, fix2: right and required cells by form",
+  "value": {
+   "gangjin-startup": [
+    114,
+    135
+   ],
+   "naju-farmhouse": [
+    114,
+    120
+   ],
+   "nonsan-foodtruck": [
+    69,
+    70
+   ],
+   "seosan-friend": [
+    86,
+    105
+   ]
+  },
+  "command": "jq '[.runs[] | select(.version==\"fix2\")] | group_by(.form) | map({(.[0].form): [(map(.right)|add), (map(.required)|add)]}) | add' results/held-out-c-haiku.json",
+  "file_made_by": "node bench/heldout.mjs --runs runs/hhc --sentry sentry/exports/hhc.json --out results/held-out-c-haiku"
+ },
+ {
+  "name": "Set C, Haiku, fix2: median seconds of a run",
+  "value": 37,
+  "command": "jq '[.runs[] | select(.version==\"fix2\") | .seconds] | sort | (length/2|floor) as $m | if length%2==1 then .[$m] else (.[$m-1]+.[$m])/2 end | round' results/held-out-c-haiku.json",
+  "file_made_by": "node bench/heldout.mjs --runs runs/hhc --sentry sentry/exports/hhc.json --out results/held-out-c-haiku"
+ },
+ {
+  "name": "Set C, Haiku, fix2: median input tokens",
+  "value": 212722,
+  "command": "jq '[.runs[] | select(.version==\"fix2\") | .tokens_in] | sort | (length/2|floor) as $m | if length%2==1 then .[$m] else (.[$m-1]+.[$m])/2 end | round' results/held-out-c-haiku.json",
+  "file_made_by": "node bench/heldout.mjs --runs runs/hhc --sentry sentry/exports/hhc.json --out results/held-out-c-haiku"
+ },
+ {
+  "name": "Set C, Haiku, fix2: cost shown by Sentry, US$",
+  "value": 0.2095,
+  "command": "jq '[.runs[] | select(.version==\"fix2\") | .cost_shown // 0] | add | .*10000 | round | ./10000' results/held-out-c-haiku.json",
+  "file_made_by": "node bench/heldout.mjs --runs runs/hhc --sentry sentry/exports/hhc.json --out results/held-out-c-haiku"
+ },
+ {
+  "name": "Set C, Haiku, fix2: agent spans with status ok",
+  "value": 20,
+  "command": "jq '[.runs[] | select(.version==\"fix2\") | select(.green)] | length' results/held-out-c-haiku.json",
+  "file_made_by": "node bench/heldout.mjs --runs runs/hhc --sentry sentry/exports/hhc.json --out results/held-out-c-haiku"
+ },
+ {
+  "name": "Set C, Haiku, fix2: agent spans with status ok on runs that are not fully right",
+  "value": 13,
+  "command": "jq '[.runs[] | select(.version==\"fix2\") | select(.green and (.full|not))] | length' results/held-out-c-haiku.json",
+  "file_made_by": "node bench/heldout.mjs --runs runs/hhc --sentry sentry/exports/hhc.json --out results/held-out-c-haiku"
+ },
+ {
+  "name": "Set C, Haiku, fix2: accepted writes judged",
+  "value": 539,
+  "command": "jq '[.calls[] | select(.verdict | IN(\"partial\",\"no_cell_changed\",\"not_scored\") | not)] | length' results/held-out-c-haiku-checks-fix2.json",
+  "file_made_by": "node bench/checks.mjs --runs runs/hhc --version fix2 --out results/held-out-c-haiku-checks-fix2"
+ },
+ {
+  "name": "Set C, Haiku, fix2: accepted wrong writes",
+  "value": 66,
+  "command": "jq '[.calls[] | select(.verdict | IN(\"right\",\"partial\",\"no_cell_changed\",\"not_scored\") | not)] | length' results/held-out-c-haiku-checks-fix2.json",
+  "file_made_by": "node bench/checks.mjs --runs runs/hhc --version fix2 --out results/held-out-c-haiku-checks-fix2"
+ },
+ {
+  "name": "Set C, Haiku, fix2: accepted wrong writes whose span has status error",
+  "value": 0,
+  "command": "jq '[.calls[] | select(.error and (.verdict | IN(\"right\",\"refused\",\"partial\",\"no_cell_changed\",\"not_scored\") | not))] | length' results/held-out-c-haiku-signals-fix2.json",
+  "file_made_by": "node bench/signals.mjs --runs runs/hhc --version fix2 --sentry sentry/exports/hhc.json --out results/held-out-c-haiku-signals-fix2"
+ },
+ {
+  "name": "Set C, Haiku, fix2: runs the alert rule marks",
+  "value": 0,
+  "command": "jq '[.runs[] | select(.no_file or .same_as_blank or .output_limit or .time_limit or .printed_write)] | length' results/held-out-c-haiku-checks-fix2.json",
+  "file_made_by": "node bench/checks.mjs --runs runs/hhc --version fix2 --out results/held-out-c-haiku-checks-fix2"
+ },
+ {
+  "name": "Set C, Haiku, fix2: runs the alert rule marks that are not fully right",
+  "value": 0,
+  "command": "jq '[.runs[] | select((.right|not) and (.no_file or .same_as_blank or .output_limit or .time_limit or .printed_write))] | length' results/held-out-c-haiku-checks-fix2.json",
+  "file_made_by": "node bench/checks.mjs --runs runs/hhc --version fix2 --out results/held-out-c-haiku-checks-fix2"
+ },
+ {
+  "name": "Set C, Haiku, fix2: writes refused as a printed cell",
+  "value": 1,
+  "command": "jq 'length' results/held-out-c-haiku-refusals-fix2.json",
+  "file_made_by": "node bench/refusals.mjs --runs runs/hhc --version fix2 --sentry sentry/exports/hhc.json --out results/held-out-c-haiku-refusals-fix2"
+ },
+ {
+  "name": "Set C, Haiku, fix2: refused writes to a cell the key calls an answer",
+  "value": 0,
+  "command": "jq '[.[] | select(.key_role==\"answer\")] | length' results/held-out-c-haiku-refusals-fix2.json",
+  "file_made_by": "node bench/refusals.mjs --runs runs/hhc --version fix2 --sentry sentry/exports/hhc.json --out results/held-out-c-haiku-refusals-fix2"
+ },
+ {
+  "name": "Set C, Haiku, fix2: refused writes whose text the key calls right",
+  "value": 0,
+  "command": "jq '[.[] | select(.key_role==\"answer\" and .text_right)] | length' results/held-out-c-haiku-refusals-fix2.json",
+  "file_made_by": "node bench/refusals.mjs --runs runs/hhc --version fix2 --sentry sentry/exports/hhc.json --out results/held-out-c-haiku-refusals-fix2"
+ },
+ {
+  "name": "Set C, Haiku, fix2: different answer cells refused",
+  "value": [],
+  "command": "jq '[.[] | select(.key_role==\"answer\") | .form+\" \"+.cell] | unique' results/held-out-c-haiku-refusals-fix2.json",
+  "file_made_by": "node bench/refusals.mjs --runs runs/hhc --version fix2 --sentry sentry/exports/hhc.json --out results/held-out-c-haiku-refusals-fix2"
+ },
+ {
+  "name": "Set C, Haiku, fix2: extra cells written wrongly",
+  "value": 13,
+  "command": "jq 'length' results/held-out-c-haiku-extra-cells-fix2.json",
+  "file_made_by": "node bench/afterask.mjs --runs runs/hhc --version fix2 --out results/held-out-c-haiku-extra-cells-fix2"
+ },
+ {
+  "name": "Set C, Haiku, fix2: cells outside the required answers written wrongly",
+  "value": 13,
+  "command": "jq '[.runs[] | select(.version==\"fix2\") | .outside] | add' results/held-out-c-haiku.json",
+  "file_made_by": "node bench/heldout.mjs --runs runs/hhc --sentry sentry/exports/hhc.json --out results/held-out-c-haiku"
+ },
+ {
+  "name": "Set C, Haiku, fix2: errors from rhwp's own tools",
+  "value": 58,
+  "command": "jq '[.runs[] | select(.version==\"fix2\") | .refused_rhwp] | add' results/held-out-c-haiku.json",
+  "file_made_by": "node bench/heldout.mjs --runs runs/hhc --sentry sentry/exports/hhc.json --out results/held-out-c-haiku"
+ },
+ {
+  "name": "Set C, Haiku, fix2: errors from the agent's tick tool",
+  "value": 39,
+  "command": "jq '[.runs[] | select(.version==\"fix2\") | .refused_tick] | add' results/held-out-c-haiku.json",
+  "file_made_by": "node bench/heldout.mjs --runs runs/hhc --sentry sentry/exports/hhc.json --out results/held-out-c-haiku"
+ },
+ {
+  "name": "Set C, Haiku, fix2: refusals by the agent's checks",
+  "value": 20,
+  "command": "jq '[.runs[] | select(.version==\"fix2\") | .refused_own] | add' results/held-out-c-haiku.json",
+  "file_made_by": "node bench/heldout.mjs --runs runs/hhc --sentry sentry/exports/hhc.json --out results/held-out-c-haiku"
+ },
+ {
+  "name": "Set C, Haiku, all3 against v0, required cells right: chance of a gap this large (two-sided)",
+  "value": 0.2291,
+  "command": "jq '.chance[\"v0, all3\"].right' results/held-out-c-haiku.json",
+  "file_made_by": "node bench/heldout.mjs --runs runs/hhc --sentry sentry/exports/hhc.json --out results/held-out-c-haiku"
+ },
+ {
+  "name": "Set C, Haiku, all3 against v0, fully right runs: chance of a gap this large (two-sided)",
+  "value": 1,
+  "command": "jq '.chance[\"v0, all3\"].full' results/held-out-c-haiku.json",
+  "file_made_by": "node bench/heldout.mjs --runs runs/hhc --sentry sentry/exports/hhc.json --out results/held-out-c-haiku"
+ },
+ {
+  "name": "Set C, Haiku, all3 against v0, printed labels and instructions changed: chance of a gap this large (two-sided)",
+  "value": 0.2774,
+  "command": "jq '.chance[\"v0, all3\"].printed' results/held-out-c-haiku.json",
+  "file_made_by": "node bench/heldout.mjs --runs runs/hhc --sentry sentry/exports/hhc.json --out results/held-out-c-haiku"
+ },
+ {
+  "name": "Set C, Haiku, all3 against v0, wrong cells written: chance of a gap this large (two-sided)",
+  "value": 0.8586,
+  "command": "jq '.chance[\"v0, all3\"].wrong_written' results/held-out-c-haiku.json",
+  "file_made_by": "node bench/heldout.mjs --runs runs/hhc --sentry sentry/exports/hhc.json --out results/held-out-c-haiku"
+ },
+ {
+  "name": "Set C, Haiku, all3 against v0, runs without a file: chance of a gap this large (two-sided)",
+  "value": 1,
+  "command": "jq '.chance[\"v0, all3\"].no_file' results/held-out-c-haiku.json",
+  "file_made_by": "node bench/heldout.mjs --runs runs/hhc --sentry sentry/exports/hhc.json --out results/held-out-c-haiku"
+ },
+ {
+  "name": "Set C, Haiku, fix2 against v0, required cells right: chance of a gap this large (two-sided)",
+  "value": 0.1492,
+  "command": "jq '.chance[\"v0, fix2\"].right' results/held-out-c-haiku.json",
+  "file_made_by": "node bench/heldout.mjs --runs runs/hhc --sentry sentry/exports/hhc.json --out results/held-out-c-haiku"
+ },
+ {
+  "name": "Set C, Haiku, fix2 against v0, fully right runs: chance of a gap this large (two-sided)",
+  "value": 0.6913,
+  "command": "jq '.chance[\"v0, fix2\"].full' results/held-out-c-haiku.json",
+  "file_made_by": "node bench/heldout.mjs --runs runs/hhc --sentry sentry/exports/hhc.json --out results/held-out-c-haiku"
+ },
+ {
+  "name": "Set C, Haiku, fix2 against v0, printed labels and instructions changed: chance of a gap this large (two-sided)",
+  "value": 0.3988,
+  "command": "jq '.chance[\"v0, fix2\"].printed' results/held-out-c-haiku.json",
+  "file_made_by": "node bench/heldout.mjs --runs runs/hhc --sentry sentry/exports/hhc.json --out results/held-out-c-haiku"
+ },
+ {
+  "name": "Set C, Haiku, fix2 against v0, wrong cells written: chance of a gap this large (two-sided)",
+  "value": 0.5936,
+  "command": "jq '.chance[\"v0, fix2\"].wrong_written' results/held-out-c-haiku.json",
+  "file_made_by": "node bench/heldout.mjs --runs runs/hhc --sentry sentry/exports/hhc.json --out results/held-out-c-haiku"
+ },
+ {
+  "name": "Set C, Haiku, fix2 against v0, runs without a file: chance of a gap this large (two-sided)",
+  "value": 1,
+  "command": "jq '.chance[\"v0, fix2\"].no_file' results/held-out-c-haiku.json",
+  "file_made_by": "node bench/heldout.mjs --runs runs/hhc --sentry sentry/exports/hhc.json --out results/held-out-c-haiku"
+ },
+ {
+  "name": "Set C, Haiku, fix2 against all3, required cells right: chance of a gap this large (two-sided)",
+  "value": 0.6811,
+  "command": "jq '.chance[\"all3, fix2\"].right' results/held-out-c-haiku.json",
+  "file_made_by": "node bench/heldout.mjs --runs runs/hhc --sentry sentry/exports/hhc.json --out results/held-out-c-haiku"
+ },
+ {
+  "name": "Set C, Haiku, fix2 against all3, fully right runs: chance of a gap this large (two-sided)",
+  "value": 1,
+  "command": "jq '.chance[\"all3, fix2\"].full' results/held-out-c-haiku.json",
+  "file_made_by": "node bench/heldout.mjs --runs runs/hhc --sentry sentry/exports/hhc.json --out results/held-out-c-haiku"
+ },
+ {
+  "name": "Set C, Haiku, fix2 against all3, printed labels and instructions changed: chance of a gap this large (two-sided)",
+  "value": 0.775,
+  "command": "jq '.chance[\"all3, fix2\"].printed' results/held-out-c-haiku.json",
+  "file_made_by": "node bench/heldout.mjs --runs runs/hhc --sentry sentry/exports/hhc.json --out results/held-out-c-haiku"
+ },
+ {
+  "name": "Set C, Haiku, fix2 against all3, wrong cells written: chance of a gap this large (two-sided)",
+  "value": 0.8053,
+  "command": "jq '.chance[\"all3, fix2\"].wrong_written' results/held-out-c-haiku.json",
+  "file_made_by": "node bench/heldout.mjs --runs runs/hhc --sentry sentry/exports/hhc.json --out results/held-out-c-haiku"
+ },
+ {
+  "name": "Set C, Haiku, fix2 against all3, runs without a file: chance of a gap this large (two-sided)",
+  "value": 1,
+  "command": "jq '.chance[\"all3, fix2\"].no_file' results/held-out-c-haiku.json",
+  "file_made_by": "node bench/heldout.mjs --runs runs/hhc --sentry sentry/exports/hhc.json --out results/held-out-c-haiku"
+ },
+ {
+  "name": "Set C, Haiku, v0: runs not fully right",
+  "value": 15,
+  "command": "jq '[.[] | select(.version==\"v0\" and (.wrong))] | length' results/held-out-c-haiku-look.json",
+  "file_made_by": "node bench/look.mjs --runs runs/hhc --out results/held-out-c-haiku-look"
+ },
+ {
+  "name": "Set C, Haiku, v0: second alert, wrong runs marked",
+  "value": 14,
+  "command": "jq '[.[] | select(.version==\"v0\" and (.wrong and (.look|length>0)))] | length' results/held-out-c-haiku-look.json",
+  "file_made_by": "node bench/look.mjs --runs runs/hhc --out results/held-out-c-haiku-look"
+ },
+ {
+  "name": "Set C, Haiku, v0: fully right runs of the look table",
+  "value": 5,
+  "command": "jq '[.[] | select(.version==\"v0\" and (.wrong|not))] | length' results/held-out-c-haiku-look.json",
+  "file_made_by": "node bench/look.mjs --runs runs/hhc --out results/held-out-c-haiku-look"
+ },
+ {
+  "name": "Set C, Haiku, v0: second alert, right runs marked",
+  "value": 2,
+  "command": "jq '[.[] | select(.version==\"v0\" and ((.wrong|not) and (.look|length>0)))] | length' results/held-out-c-haiku-look.json",
+  "file_made_by": "node bench/look.mjs --runs runs/hhc --out results/held-out-c-haiku-look"
+ },
+ {
+  "name": "Set C, Haiku, v0: first alert, wrong runs marked",
+  "value": 5,
+  "command": "jq '[.[] | select(.version==\"v0\" and (.wrong and .first))] | length' results/held-out-c-haiku-look.json",
+  "file_made_by": "node bench/look.mjs --runs runs/hhc --out results/held-out-c-haiku-look"
+ },
+ {
+  "name": "Set C, Haiku, v0: first alert, right runs marked",
+  "value": 1,
+  "command": "jq '[.[] | select(.version==\"v0\" and ((.wrong|not) and .first))] | length' results/held-out-c-haiku-look.json",
+  "file_made_by": "node bench/look.mjs --runs runs/hhc --out results/held-out-c-haiku-look"
+ },
+ {
+  "name": "Set C, Haiku, all3: runs not fully right",
+  "value": 14,
+  "command": "jq '[.[] | select(.version==\"all3\" and (.wrong))] | length' results/held-out-c-haiku-look.json",
+  "file_made_by": "node bench/look.mjs --runs runs/hhc --out results/held-out-c-haiku-look"
+ },
+ {
+  "name": "Set C, Haiku, all3: second alert, wrong runs marked",
+  "value": 13,
+  "command": "jq '[.[] | select(.version==\"all3\" and (.wrong and (.look|length>0)))] | length' results/held-out-c-haiku-look.json",
+  "file_made_by": "node bench/look.mjs --runs runs/hhc --out results/held-out-c-haiku-look"
+ },
+ {
+  "name": "Set C, Haiku, all3: fully right runs of the look table",
+  "value": 6,
+  "command": "jq '[.[] | select(.version==\"all3\" and (.wrong|not))] | length' results/held-out-c-haiku-look.json",
+  "file_made_by": "node bench/look.mjs --runs runs/hhc --out results/held-out-c-haiku-look"
+ },
+ {
+  "name": "Set C, Haiku, all3: second alert, right runs marked",
+  "value": 2,
+  "command": "jq '[.[] | select(.version==\"all3\" and ((.wrong|not) and (.look|length>0)))] | length' results/held-out-c-haiku-look.json",
+  "file_made_by": "node bench/look.mjs --runs runs/hhc --out results/held-out-c-haiku-look"
+ },
+ {
+  "name": "Set C, Haiku, all3: first alert, wrong runs marked",
+  "value": 0,
+  "command": "jq '[.[] | select(.version==\"all3\" and (.wrong and .first))] | length' results/held-out-c-haiku-look.json",
+  "file_made_by": "node bench/look.mjs --runs runs/hhc --out results/held-out-c-haiku-look"
+ },
+ {
+  "name": "Set C, Haiku, all3: first alert, right runs marked",
+  "value": 0,
+  "command": "jq '[.[] | select(.version==\"all3\" and ((.wrong|not) and .first))] | length' results/held-out-c-haiku-look.json",
+  "file_made_by": "node bench/look.mjs --runs runs/hhc --out results/held-out-c-haiku-look"
+ },
+ {
+  "name": "Set C, Haiku, fix2: runs not fully right",
+  "value": 13,
+  "command": "jq '[.[] | select(.version==\"fix2\" and (.wrong))] | length' results/held-out-c-haiku-look.json",
+  "file_made_by": "node bench/look.mjs --runs runs/hhc --out results/held-out-c-haiku-look"
+ },
+ {
+  "name": "Set C, Haiku, fix2: second alert, wrong runs marked",
+  "value": 12,
+  "command": "jq '[.[] | select(.version==\"fix2\" and (.wrong and (.look|length>0)))] | length' results/held-out-c-haiku-look.json",
+  "file_made_by": "node bench/look.mjs --runs runs/hhc --out results/held-out-c-haiku-look"
+ },
+ {
+  "name": "Set C, Haiku, fix2: fully right runs of the look table",
+  "value": 7,
+  "command": "jq '[.[] | select(.version==\"fix2\" and (.wrong|not))] | length' results/held-out-c-haiku-look.json",
+  "file_made_by": "node bench/look.mjs --runs runs/hhc --out results/held-out-c-haiku-look"
+ },
+ {
+  "name": "Set C, Haiku, fix2: second alert, right runs marked",
+  "value": 3,
+  "command": "jq '[.[] | select(.version==\"fix2\" and ((.wrong|not) and (.look|length>0)))] | length' results/held-out-c-haiku-look.json",
+  "file_made_by": "node bench/look.mjs --runs runs/hhc --out results/held-out-c-haiku-look"
+ },
+ {
+  "name": "Set C, Haiku, fix2: first alert, wrong runs marked",
+  "value": 0,
+  "command": "jq '[.[] | select(.version==\"fix2\" and (.wrong and .first))] | length' results/held-out-c-haiku-look.json",
+  "file_made_by": "node bench/look.mjs --runs runs/hhc --out results/held-out-c-haiku-look"
+ },
+ {
+  "name": "Set C, Haiku, fix2: first alert, right runs marked",
+  "value": 0,
+  "command": "jq '[.[] | select(.version==\"fix2\" and ((.wrong|not) and .first))] | length' results/held-out-c-haiku-look.json",
+  "file_made_by": "node bench/look.mjs --runs runs/hhc --out results/held-out-c-haiku-look"
+ },
+ {
+  "name": "Set C, Haiku, all three versions: runs not fully right",
+  "value": 42,
+  "command": "jq '[.[] | select(.wrong)] | length' results/held-out-c-haiku-look.json",
+  "file_made_by": "node bench/look.mjs --runs runs/hhc --out results/held-out-c-haiku-look"
+ },
+ {
+  "name": "Set C, Haiku, all three versions: second alert, wrong runs marked",
+  "value": 39,
+  "command": "jq '[.[] | select(.wrong and (.look|length>0))] | length' results/held-out-c-haiku-look.json",
+  "file_made_by": "node bench/look.mjs --runs runs/hhc --out results/held-out-c-haiku-look"
+ },
+ {
+  "name": "Set C, Haiku, all three versions: fully right runs",
+  "value": 18,
+  "command": "jq '[.[] | select(.wrong|not)] | length' results/held-out-c-haiku-look.json",
+  "file_made_by": "node bench/look.mjs --runs runs/hhc --out results/held-out-c-haiku-look"
+ },
+ {
+  "name": "Set C, Haiku, all three versions: second alert, right runs marked",
+  "value": 7,
+  "command": "jq '[.[] | select((.wrong|not) and (.look|length>0))] | length' results/held-out-c-haiku-look.json",
+  "file_made_by": "node bench/look.mjs --runs runs/hhc --out results/held-out-c-haiku-look"
+ },
+ {
+  "name": "Set C, Haiku, all three versions: first alert, wrong runs marked",
+  "value": 5,
+  "command": "jq '[.[] | select(.wrong and .first)] | length' results/held-out-c-haiku-look.json",
+  "file_made_by": "node bench/look.mjs --runs runs/hhc --out results/held-out-c-haiku-look"
+ },
+ {
+  "name": "Set C, Haiku, all three versions: first alert, right runs marked",
+  "value": 1,
+  "command": "jq '[.[] | select((.wrong|not) and .first)] | length' results/held-out-c-haiku-look.json",
+  "file_made_by": "node bench/look.mjs --runs runs/hhc --out results/held-out-c-haiku-look"
+ },
+ {
+  "name": "Set C, Haiku, all three versions: accepted wrong writes",
+  "value": 215,
+  "command": "jq -s '[.[].calls[] | select(.verdict | IN(\"right\",\"partial\",\"no_cell_changed\",\"not_scored\") | not)] | length' results/held-out-c-haiku-checks-v0.json results/held-out-c-haiku-checks-all3.json results/held-out-c-haiku-checks-fix2.json",
+  "file_made_by": "node bench/checks.mjs --runs runs/hhc --version v0 --out results/held-out-c-haiku-checks-v0 ; node bench/checks.mjs --runs runs/hhc --version all3 --out results/held-out-c-haiku-checks-all3 ; node bench/checks.mjs --runs runs/hhc --version fix2 --out results/held-out-c-haiku-checks-fix2"
+ },
+ {
+  "name": "Set C, Haiku, all three versions: accepted wrong writes whose span has status error",
+  "value": 0,
+  "command": "jq -s '[.[].calls[] | select(.error and (.verdict | IN(\"right\",\"refused\",\"partial\",\"no_cell_changed\",\"not_scored\") | not))] | length' results/held-out-c-haiku-signals-v0.json results/held-out-c-haiku-signals-all3.json results/held-out-c-haiku-signals-fix2.json",
+  "file_made_by": "node bench/signals.mjs --runs runs/hhc --version v0 --sentry sentry/exports/hhc.json --out results/held-out-c-haiku-signals-v0 ; node bench/signals.mjs --runs runs/hhc --version all3 --sentry sentry/exports/hhc.json --out results/held-out-c-haiku-signals-all3 ; node bench/signals.mjs --runs runs/hhc --version fix2 --sentry sentry/exports/hhc.json --out results/held-out-c-haiku-signals-fix2"
+ },
+ {
+  "name": "Set C, Haiku, v0: seosan-friend, runs with the licence cell 1,5,1 right",
+  "value": 5,
+  "command": "jq '[.runs[] | select(.version==\"v0\" and .form==\"seosan-friend\" and .saved) | select([.cells[] | select(.cell==\"1,5,1\" and .verdict!=\"right\")] | length==0)] | length' results/held-out-c-haiku.json",
+  "file_made_by": "node bench/heldout.mjs --runs runs/hhc --sentry sentry/exports/hhc.json --out results/held-out-c-haiku"
+ },
+ {
+  "name": "Set C, Haiku, v0: seosan-friend, right cells lost to the order of the career rows",
+  "value": 32,
+  "command": "jq '[.runs[] | select(.version==\"v0\" and .form==\"seosan-friend\" and .saved) | .cells[] | select((.cell|test(\"^1,[13],[1-4]$\")) and .verdict!=\"right\")] | length' results/held-out-c-haiku.json",
+  "file_made_by": "node bench/heldout.mjs --runs runs/hhc --sentry sentry/exports/hhc.json --out results/held-out-c-haiku"
+ },
+ {
+  "name": "Set C, Haiku, v0: gangjin-startup, printed labels and instructions changed",
+  "value": 6,
+  "command": "jq '[.runs[] | select(.version==\"v0\" and .form==\"gangjin-startup\") | .printed] | add' results/held-out-c-haiku.json",
+  "file_made_by": "node bench/heldout.mjs --runs runs/hhc --sentry sentry/exports/hhc.json --out results/held-out-c-haiku"
+ },
+ {
+  "name": "Set C, Haiku, all3: seosan-friend, runs with the licence cell 1,5,1 right",
+  "value": 0,
+  "command": "jq '[.runs[] | select(.version==\"all3\" and .form==\"seosan-friend\" and .saved) | select([.cells[] | select(.cell==\"1,5,1\" and .verdict!=\"right\")] | length==0)] | length' results/held-out-c-haiku.json",
+  "file_made_by": "node bench/heldout.mjs --runs runs/hhc --sentry sentry/exports/hhc.json --out results/held-out-c-haiku"
+ },
+ {
+  "name": "Set C, Haiku, all3: seosan-friend, right cells lost to the order of the career rows",
+  "value": 16,
+  "command": "jq '[.runs[] | select(.version==\"all3\" and .form==\"seosan-friend\" and .saved) | .cells[] | select((.cell|test(\"^1,[13],[1-4]$\")) and .verdict!=\"right\")] | length' results/held-out-c-haiku.json",
+  "file_made_by": "node bench/heldout.mjs --runs runs/hhc --sentry sentry/exports/hhc.json --out results/held-out-c-haiku"
+ },
+ {
+  "name": "Set C, Haiku, all3: gangjin-startup, printed labels and instructions changed",
+  "value": 12,
+  "command": "jq '[.runs[] | select(.version==\"all3\" and .form==\"gangjin-startup\") | .printed] | add' results/held-out-c-haiku.json",
+  "file_made_by": "node bench/heldout.mjs --runs runs/hhc --sentry sentry/exports/hhc.json --out results/held-out-c-haiku"
+ },
+ {
+  "name": "Set C, Haiku, fix2: seosan-friend, runs with the licence cell 1,5,1 right",
+  "value": 4,
+  "command": "jq '[.runs[] | select(.version==\"fix2\" and .form==\"seosan-friend\" and .saved) | select([.cells[] | select(.cell==\"1,5,1\" and .verdict!=\"right\")] | length==0)] | length' results/held-out-c-haiku.json",
+  "file_made_by": "node bench/heldout.mjs --runs runs/hhc --sentry sentry/exports/hhc.json --out results/held-out-c-haiku"
+ },
+ {
+  "name": "Set C, Haiku, fix2: seosan-friend, right cells lost to the order of the career rows",
+  "value": 16,
+  "command": "jq '[.runs[] | select(.version==\"fix2\" and .form==\"seosan-friend\" and .saved) | .cells[] | select((.cell|test(\"^1,[13],[1-4]$\")) and .verdict!=\"right\")] | length' results/held-out-c-haiku.json",
+  "file_made_by": "node bench/heldout.mjs --runs runs/hhc --sentry sentry/exports/hhc.json --out results/held-out-c-haiku"
+ },
+ {
+  "name": "Set C, Haiku, fix2: gangjin-startup, printed labels and instructions changed",
+  "value": 9,
+  "command": "jq '[.runs[] | select(.version==\"fix2\" and .form==\"gangjin-startup\") | .printed] | add' results/held-out-c-haiku.json",
+  "file_made_by": "node bench/heldout.mjs --runs runs/hhc --sentry sentry/exports/hhc.json --out results/held-out-c-haiku"
+ },
+ {
+  "name": "Set C, Haiku, v0: required cells right when the answers a person would accept count",
+  "value": 351,
+  "command": "jq '[.runs[] | select(.version==\"v0\") | .right] | add' results/held-out-c-haiku-readings.json",
+  "file_made_by": "node bench/readings.mjs --results results/held-out-c-haiku"
+ },
+ {
+  "name": "Set C, Haiku, v0: fully right runs when the answers a person would accept count",
+  "value": 5,
+  "command": "jq '[.runs[] | select(.version==\"v0\" and .full)] | length' results/held-out-c-haiku-readings.json",
+  "file_made_by": "node bench/readings.mjs --results results/held-out-c-haiku"
+ },
+ {
+  "name": "Set C, Haiku, all3: required cells right when the answers a person would accept count",
+  "value": 380,
+  "command": "jq '[.runs[] | select(.version==\"all3\") | .right] | add' results/held-out-c-haiku-readings.json",
+  "file_made_by": "node bench/readings.mjs --results results/held-out-c-haiku"
+ },
+ {
+  "name": "Set C, Haiku, all3: fully right runs when the answers a person would accept count",
+  "value": 7,
+  "command": "jq '[.runs[] | select(.version==\"all3\" and .full)] | length' results/held-out-c-haiku-readings.json",
+  "file_made_by": "node bench/readings.mjs --results results/held-out-c-haiku"
+ },
+ {
+  "name": "Set C, Haiku, fix2: required cells right when the answers a person would accept count",
+  "value": 388,
+  "command": "jq '[.runs[] | select(.version==\"fix2\") | .right] | add' results/held-out-c-haiku-readings.json",
+  "file_made_by": "node bench/readings.mjs --results results/held-out-c-haiku"
+ },
+ {
+  "name": "Set C, Haiku, fix2: fully right runs when the answers a person would accept count",
+  "value": 10,
+  "command": "jq '[.runs[] | select(.version==\"fix2\" and .full)] | length' results/held-out-c-haiku-readings.json",
+  "file_made_by": "node bench/readings.mjs --results results/held-out-c-haiku"
+ },
+ {
+  "name": "Set C, Haiku, all3 against v0, required cells right with those answers: chance (two-sided)",
+  "value": 0.144,
+  "command": "jq '.chance[\"v0, all3\"].right' results/held-out-c-haiku-readings.json",
+  "file_made_by": "node bench/readings.mjs --results results/held-out-c-haiku"
+ },
+ {
+  "name": "Set C, Haiku, all3 against v0, fully right runs with those answers: chance (two-sided)",
+  "value": 0.6835,
+  "command": "jq '.chance[\"v0, all3\"].full' results/held-out-c-haiku-readings.json",
+  "file_made_by": "node bench/readings.mjs --results results/held-out-c-haiku"
+ },
+ {
+  "name": "Set C, Haiku, fix2 against v0, required cells right with those answers: chance (two-sided)",
+  "value": 0.0677,
+  "command": "jq '.chance[\"v0, fix2\"].right' results/held-out-c-haiku-readings.json",
+  "file_made_by": "node bench/readings.mjs --results results/held-out-c-haiku"
+ },
+ {
+  "name": "Set C, Haiku, fix2 against v0, fully right runs with those answers: chance (two-sided)",
+  "value": 0.1382,
+  "command": "jq '.chance[\"v0, fix2\"].full' results/held-out-c-haiku-readings.json",
+  "file_made_by": "node bench/readings.mjs --results results/held-out-c-haiku"
+ },
+ {
+  "name": "Set C, Haiku, fix2 against all3, required cells right with those answers: chance (two-sided)",
+  "value": 0.6269,
+  "command": "jq '.chance[\"all3, fix2\"].right' results/held-out-c-haiku-readings.json",
+  "file_made_by": "node bench/readings.mjs --results results/held-out-c-haiku"
+ },
+ {
+  "name": "Set C, Haiku, fix2 against all3, fully right runs with those answers: chance (two-sided)",
+  "value": 0.3987,
+  "command": "jq '.chance[\"all3, fix2\"].full' results/held-out-c-haiku-readings.json",
+  "file_made_by": "node bench/readings.mjs --results results/held-out-c-haiku"
+ },
+ {
+  "name": "uiwang-sns, Qwen4, v0: required cells right",
+  "value": 84,
+  "command": "jq '[.runs[] | select(.version==\"v0\")] | map(.right)|add' results/uiwang-sns-qwen4.json",
+  "file_made_by": "node bench/heldout.mjs --runs runs/hqb,runs/gq --sentry sentry/exports/hqb.json,sentry/exports/gq.json --form uiwang-sns --title 'Qwen4 on the form the fault was found on, not held out for fix2' --out results/uiwang-sns-qwen4"
+ },
+ {
+  "name": "uiwang-sns, Qwen4, v0: required cells",
+  "value": 110,
+  "command": "jq '[.runs[] | select(.version==\"v0\")] | map(.required)|add' results/uiwang-sns-qwen4.json",
+  "file_made_by": "node bench/heldout.mjs --runs runs/hqb,runs/gq --sentry sentry/exports/hqb.json,sentry/exports/gq.json --form uiwang-sns --title 'Qwen4 on the form the fault was found on, not held out for fix2' --out results/uiwang-sns-qwen4"
+ },
+ {
+  "name": "uiwang-sns, Qwen4, v0: fully right runs",
+  "value": 1,
+  "command": "jq '[.runs[] | select(.version==\"v0\")] | map(select(.full))|length' results/uiwang-sns-qwen4.json",
+  "file_made_by": "node bench/heldout.mjs --runs runs/hqb,runs/gq --sentry sentry/exports/hqb.json,sentry/exports/gq.json --form uiwang-sns --title 'Qwen4 on the form the fault was found on, not held out for fix2' --out results/uiwang-sns-qwen4"
+ },
+ {
+  "name": "uiwang-sns, Qwen4, v0: runs without a file",
+  "value": 1,
+  "command": "jq '[.runs[] | select(.version==\"v0\")] | map(select(.saved|not))|length' results/uiwang-sns-qwen4.json",
+  "file_made_by": "node bench/heldout.mjs --runs runs/hqb,runs/gq --sentry sentry/exports/hqb.json,sentry/exports/gq.json --form uiwang-sns --title 'Qwen4 on the form the fault was found on, not held out for fix2' --out results/uiwang-sns-qwen4"
+ },
+ {
+  "name": "uiwang-sns, Qwen4, v0: the three cells F1 refused, right of 15",
+  "value": 10,
+  "command": "jq '[.runs[] | select(.version==\"v0\")] | [.[] | select(.saved) | 3-([.cells[] | select((.cell|IN(\"0,3,1\",\"1,7,1\",\"3,1,0\")) and .verdict!=\"right\")]|length)] | add // 0' results/uiwang-sns-qwen4.json",
+  "file_made_by": "node bench/heldout.mjs --runs runs/hqb,runs/gq --sentry sentry/exports/hqb.json,sentry/exports/gq.json --form uiwang-sns --title 'Qwen4 on the form the fault was found on, not held out for fix2' --out results/uiwang-sns-qwen4"
+ },
+ {
+  "name": "uiwang-sns, Qwen4, all3: required cells right",
+  "value": 72,
+  "command": "jq '[.runs[] | select(.version==\"all3\")] | map(.right)|add' results/uiwang-sns-qwen4.json",
+  "file_made_by": "node bench/heldout.mjs --runs runs/hqb,runs/gq --sentry sentry/exports/hqb.json,sentry/exports/gq.json --form uiwang-sns --title 'Qwen4 on the form the fault was found on, not held out for fix2' --out results/uiwang-sns-qwen4"
+ },
+ {
+  "name": "uiwang-sns, Qwen4, all3: required cells",
+  "value": 110,
+  "command": "jq '[.runs[] | select(.version==\"all3\")] | map(.required)|add' results/uiwang-sns-qwen4.json",
+  "file_made_by": "node bench/heldout.mjs --runs runs/hqb,runs/gq --sentry sentry/exports/hqb.json,sentry/exports/gq.json --form uiwang-sns --title 'Qwen4 on the form the fault was found on, not held out for fix2' --out results/uiwang-sns-qwen4"
+ },
+ {
+  "name": "uiwang-sns, Qwen4, all3: fully right runs",
+  "value": 0,
+  "command": "jq '[.runs[] | select(.version==\"all3\")] | map(select(.full))|length' results/uiwang-sns-qwen4.json",
+  "file_made_by": "node bench/heldout.mjs --runs runs/hqb,runs/gq --sentry sentry/exports/hqb.json,sentry/exports/gq.json --form uiwang-sns --title 'Qwen4 on the form the fault was found on, not held out for fix2' --out results/uiwang-sns-qwen4"
+ },
+ {
+  "name": "uiwang-sns, Qwen4, all3: runs without a file",
+  "value": 1,
+  "command": "jq '[.runs[] | select(.version==\"all3\")] | map(select(.saved|not))|length' results/uiwang-sns-qwen4.json",
+  "file_made_by": "node bench/heldout.mjs --runs runs/hqb,runs/gq --sentry sentry/exports/hqb.json,sentry/exports/gq.json --form uiwang-sns --title 'Qwen4 on the form the fault was found on, not held out for fix2' --out results/uiwang-sns-qwen4"
+ },
+ {
+  "name": "uiwang-sns, Qwen4, all3: the three cells F1 refused, right of 15",
+  "value": 0,
+  "command": "jq '[.runs[] | select(.version==\"all3\")] | [.[] | select(.saved) | 3-([.cells[] | select((.cell|IN(\"0,3,1\",\"1,7,1\",\"3,1,0\")) and .verdict!=\"right\")]|length)] | add // 0' results/uiwang-sns-qwen4.json",
+  "file_made_by": "node bench/heldout.mjs --runs runs/hqb,runs/gq --sentry sentry/exports/hqb.json,sentry/exports/gq.json --form uiwang-sns --title 'Qwen4 on the form the fault was found on, not held out for fix2' --out results/uiwang-sns-qwen4"
+ },
+ {
+  "name": "uiwang-sns, Qwen4, fix2: required cells right",
+  "value": 106,
+  "command": "jq '[.runs[] | select(.version==\"fix2\")] | map(.right)|add' results/uiwang-sns-qwen4.json",
+  "file_made_by": "node bench/heldout.mjs --runs runs/hqb,runs/gq --sentry sentry/exports/hqb.json,sentry/exports/gq.json --form uiwang-sns --title 'Qwen4 on the form the fault was found on, not held out for fix2' --out results/uiwang-sns-qwen4"
+ },
+ {
+  "name": "uiwang-sns, Qwen4, fix2: required cells",
+  "value": 110,
+  "command": "jq '[.runs[] | select(.version==\"fix2\")] | map(.required)|add' results/uiwang-sns-qwen4.json",
+  "file_made_by": "node bench/heldout.mjs --runs runs/hqb,runs/gq --sentry sentry/exports/hqb.json,sentry/exports/gq.json --form uiwang-sns --title 'Qwen4 on the form the fault was found on, not held out for fix2' --out results/uiwang-sns-qwen4"
+ },
+ {
+  "name": "uiwang-sns, Qwen4, fix2: fully right runs",
+  "value": 2,
+  "command": "jq '[.runs[] | select(.version==\"fix2\")] | map(select(.full))|length' results/uiwang-sns-qwen4.json",
+  "file_made_by": "node bench/heldout.mjs --runs runs/hqb,runs/gq --sentry sentry/exports/hqb.json,sentry/exports/gq.json --form uiwang-sns --title 'Qwen4 on the form the fault was found on, not held out for fix2' --out results/uiwang-sns-qwen4"
+ },
+ {
+  "name": "uiwang-sns, Qwen4, fix2: runs without a file",
+  "value": 0,
+  "command": "jq '[.runs[] | select(.version==\"fix2\")] | map(select(.saved|not))|length' results/uiwang-sns-qwen4.json",
+  "file_made_by": "node bench/heldout.mjs --runs runs/hqb,runs/gq --sentry sentry/exports/hqb.json,sentry/exports/gq.json --form uiwang-sns --title 'Qwen4 on the form the fault was found on, not held out for fix2' --out results/uiwang-sns-qwen4"
+ },
+ {
+  "name": "uiwang-sns, Qwen4, fix2: the three cells F1 refused, right of 15",
+  "value": 13,
+  "command": "jq '[.runs[] | select(.version==\"fix2\")] | [.[] | select(.saved) | 3-([.cells[] | select((.cell|IN(\"0,3,1\",\"1,7,1\",\"3,1,0\")) and .verdict!=\"right\")]|length)] | add // 0' results/uiwang-sns-qwen4.json",
+  "file_made_by": "node bench/heldout.mjs --runs runs/hqb,runs/gq --sentry sentry/exports/hqb.json,sentry/exports/gq.json --form uiwang-sns --title 'Qwen4 on the form the fault was found on, not held out for fix2' --out results/uiwang-sns-qwen4"
+ },
+ {
+  "name": "uiwang-sns, Qwen4, fix2: the misses among those cells",
+  "value": [
+   "r2 1,7,1 hint_left",
+   "r2 3,1,0 hint_left"
+  ],
+  "command": "jq '[.runs[] | select(.version==\"fix2\") | . as $r | .cells[] | select((.cell|IN(\"0,3,1\",\"1,7,1\",\"3,1,0\")) and .verdict!=\"right\") | \"r\\($r.repeat) \\(.cell) \\(.verdict)\"]' results/uiwang-sns-qwen4.json",
+  "file_made_by": "node bench/heldout.mjs --runs runs/hqb,runs/gq --sentry sentry/exports/hqb.json,sentry/exports/gq.json --form uiwang-sns --title 'Qwen4 on the form the fault was found on, not held out for fix2' --out results/uiwang-sns-qwen4"
+ },
+ {
+  "name": "uiwang-sns, Qwen4, fix2 against all3, required cells right: chance of a gap this large (two-sided)",
+  "value": 0.009,
+  "command": "jq '.chance[\"all3, fix2\"].right' results/uiwang-sns-qwen4.json",
+  "file_made_by": "node bench/heldout.mjs --runs runs/hqb,runs/gq --sentry sentry/exports/hqb.json,sentry/exports/gq.json --form uiwang-sns --title 'Qwen4 on the form the fault was found on, not held out for fix2' --out results/uiwang-sns-qwen4"
+ },
+ {
+  "name": "uiwang-sns, Qwen4, fix2: runs not fully right",
+  "value": 3,
+  "command": "jq '[.[] | select(.wrong)] | length' results/uiwang-sns-qwen4-look.json",
+  "file_made_by": "node bench/look.mjs --runs runs/gq --out results/uiwang-sns-qwen4-look"
+ },
+ {
+  "name": "uiwang-sns, Qwen4, fix2: second alert, wrong runs marked",
+  "value": 3,
+  "command": "jq '[.[] | select(.wrong and (.look|length>0))] | length' results/uiwang-sns-qwen4-look.json",
+  "file_made_by": "node bench/look.mjs --runs runs/gq --out results/uiwang-sns-qwen4-look"
+ },
+ {
+  "name": "uiwang-sns, Qwen4, fix2: second alert, right runs marked",
+  "value": 0,
+  "command": "jq '[.[] | select((.wrong|not) and (.look|length>0))] | length' results/uiwang-sns-qwen4-look.json",
+  "file_made_by": "node bench/look.mjs --runs runs/gq --out results/uiwang-sns-qwen4-look"
+ },
+ {
+  "name": "uiwang-sns, Qwen4, fix2: first alert, wrong runs marked",
+  "value": 0,
+  "command": "jq '[.[] | select(.wrong and .first)] | length' results/uiwang-sns-qwen4-look.json",
+  "file_made_by": "node bench/look.mjs --runs runs/gq --out results/uiwang-sns-qwen4-look"
  }
 ]

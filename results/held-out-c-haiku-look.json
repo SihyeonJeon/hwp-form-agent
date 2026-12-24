@@ -1,0 +1,710 @@
+[
+ {
+  "run": "hhc-all3-claude-haiku-5-5-gangjin-startup-r1",
+  "set": "held-out-c",
+  "model": "claude-haiku-5-5",
+  "version": "all3",
+  "form": "gangjin-startup",
+  "wrong": true,
+  "look": [
+   "hint_left"
+  ],
+  "first": false
+ },
+ {
+  "run": "hhc-all3-claude-haiku-5-5-gangjin-startup-r2",
+  "set": "held-out-c",
+  "model": "claude-haiku-5-5",
+  "version": "all3",
+  "form": "gangjin-startup",
+  "wrong": true,
+  "look": [
+   "hint_left",
+   "text_missing"
+  ],
+  "first": false
+ },
+ {
+  "run": "hhc-all3-claude-haiku-5-5-gangjin-startup-r3",
+  "set": "held-out-c",
+  "model": "claude-haiku-5-5",
+  "version": "all3",
+  "form": "gangjin-startup",
+  "wrong": true,
+  "look": [
+   "hint_left"
+  ],
+  "first": false
+ },
+ {
+  "run": "hhc-all3-claude-haiku-5-5-gangjin-startup-r4",
+  "set": "held-out-c",
+  "model": "claude-haiku-5-5",
+  "version": "all3",
+  "form": "gangjin-startup",
+  "wrong": true,
+  "look": [
+   "hint_left"
+  ],
+  "first": false
+ },
+ {
+  "run": "hhc-all3-claude-haiku-5-5-gangjin-startup-r5",
+  "set": "held-out-c",
+  "model": "claude-haiku-5-5",
+  "version": "all3",
+  "form": "gangjin-startup",
+  "wrong": true,
+  "look": [
+   "hint_left"
+  ],
+  "first": false
+ },
+ {
+  "run": "hhc-all3-claude-haiku-5-5-naju-farmhouse-r1",
+  "set": "held-out-c",
+  "model": "claude-haiku-5-5",
+  "version": "all3",
+  "form": "naju-farmhouse",
+  "wrong": false,
+  "look": [
+   "hint_left"
+  ],
+  "first": false
+ },
+ {
+  "run": "hhc-all3-claude-haiku-5-5-naju-farmhouse-r2",
+  "set": "held-out-c",
+  "model": "claude-haiku-5-5",
+  "version": "all3",
+  "form": "naju-farmhouse",
+  "wrong": false,
+  "look": [
+   "hint_left"
+  ],
+  "first": false
+ },
+ {
+  "run": "hhc-all3-claude-haiku-5-5-naju-farmhouse-r3",
+  "set": "held-out-c",
+  "model": "claude-haiku-5-5",
+  "version": "all3",
+  "form": "naju-farmhouse",
+  "wrong": true,
+  "look": [
+   "hint_left"
+  ],
+  "first": false
+ },
+ {
+  "run": "hhc-all3-claude-haiku-5-5-naju-farmhouse-r4",
+  "set": "held-out-c",
+  "model": "claude-haiku-5-5",
+  "version": "all3",
+  "form": "naju-farmhouse",
+  "wrong": true,
+  "look": [
+   "hint_left"
+  ],
+  "first": false
+ },
+ {
+  "run": "hhc-all3-claude-haiku-5-5-naju-farmhouse-r5",
+  "set": "held-out-c",
+  "model": "claude-haiku-5-5",
+  "version": "all3",
+  "form": "naju-farmhouse",
+  "wrong": true,
+  "look": [
+   "hint_left",
+   "sign_empty"
+  ],
+  "first": false
+ },
+ {
+  "run": "hhc-all3-claude-haiku-5-5-nonsan-foodtruck-r1",
+  "set": "held-out-c",
+  "model": "claude-haiku-5-5",
+  "version": "all3",
+  "form": "nonsan-foodtruck",
+  "wrong": false,
+  "look": [],
+  "first": false
+ },
+ {
+  "run": "hhc-all3-claude-haiku-5-5-nonsan-foodtruck-r2",
+  "set": "held-out-c",
+  "model": "claude-haiku-5-5",
+  "version": "all3",
+  "form": "nonsan-foodtruck",
+  "wrong": false,
+  "look": [],
+  "first": false
+ },
+ {
+  "run": "hhc-all3-claude-haiku-5-5-nonsan-foodtruck-r3",
+  "set": "held-out-c",
+  "model": "claude-haiku-5-5",
+  "version": "all3",
+  "form": "nonsan-foodtruck",
+  "wrong": true,
+  "look": [],
+  "first": false
+ },
+ {
+  "run": "hhc-all3-claude-haiku-5-5-nonsan-foodtruck-r4",
+  "set": "held-out-c",
+  "model": "claude-haiku-5-5",
+  "version": "all3",
+  "form": "nonsan-foodtruck",
+  "wrong": false,
+  "look": [],
+  "first": false
+ },
+ {
+  "run": "hhc-all3-claude-haiku-5-5-nonsan-foodtruck-r5",
+  "set": "held-out-c",
+  "model": "claude-haiku-5-5",
+  "version": "all3",
+  "form": "nonsan-foodtruck",
+  "wrong": false,
+  "look": [],
+  "first": false
+ },
+ {
+  "run": "hhc-all3-claude-haiku-5-5-seosan-friend-r1",
+  "set": "held-out-c",
+  "model": "claude-haiku-5-5",
+  "version": "all3",
+  "form": "seosan-friend",
+  "wrong": true,
+  "look": [
+   "hint_left",
+   "text_missing"
+  ],
+  "first": false
+ },
+ {
+  "run": "hhc-all3-claude-haiku-5-5-seosan-friend-r2",
+  "set": "held-out-c",
+  "model": "claude-haiku-5-5",
+  "version": "all3",
+  "form": "seosan-friend",
+  "wrong": true,
+  "look": [
+   "hint_left",
+   "text_missing"
+  ],
+  "first": false
+ },
+ {
+  "run": "hhc-all3-claude-haiku-5-5-seosan-friend-r3",
+  "set": "held-out-c",
+  "model": "claude-haiku-5-5",
+  "version": "all3",
+  "form": "seosan-friend",
+  "wrong": true,
+  "look": [
+   "hint_left"
+  ],
+  "first": false
+ },
+ {
+  "run": "hhc-all3-claude-haiku-5-5-seosan-friend-r4",
+  "set": "held-out-c",
+  "model": "claude-haiku-5-5",
+  "version": "all3",
+  "form": "seosan-friend",
+  "wrong": true,
+  "look": [
+   "hint_left"
+  ],
+  "first": false
+ },
+ {
+  "run": "hhc-all3-claude-haiku-5-5-seosan-friend-r5",
+  "set": "held-out-c",
+  "model": "claude-haiku-5-5",
+  "version": "all3",
+  "form": "seosan-friend",
+  "wrong": true,
+  "look": [
+   "hint_left"
+  ],
+  "first": false
+ },
+ {
+  "run": "hhc-fix2-claude-haiku-5-5-gangjin-startup-r1",
+  "set": "held-out-c",
+  "model": "claude-haiku-5-5",
+  "version": "fix2",
+  "form": "gangjin-startup",
+  "wrong": true,
+  "look": [
+   "hint_left"
+  ],
+  "first": false
+ },
+ {
+  "run": "hhc-fix2-claude-haiku-5-5-gangjin-startup-r2",
+  "set": "held-out-c",
+  "model": "claude-haiku-5-5",
+  "version": "fix2",
+  "form": "gangjin-startup",
+  "wrong": true,
+  "look": [
+   "hint_left",
+   "text_missing"
+  ],
+  "first": false
+ },
+ {
+  "run": "hhc-fix2-claude-haiku-5-5-gangjin-startup-r3",
+  "set": "held-out-c",
+  "model": "claude-haiku-5-5",
+  "version": "fix2",
+  "form": "gangjin-startup",
+  "wrong": true,
+  "look": [
+   "hint_left"
+  ],
+  "first": false
+ },
+ {
+  "run": "hhc-fix2-claude-haiku-5-5-gangjin-startup-r4",
+  "set": "held-out-c",
+  "model": "claude-haiku-5-5",
+  "version": "fix2",
+  "form": "gangjin-startup",
+  "wrong": true,
+  "look": [
+   "hint_left"
+  ],
+  "first": false
+ },
+ {
+  "run": "hhc-fix2-claude-haiku-5-5-gangjin-startup-r5",
+  "set": "held-out-c",
+  "model": "claude-haiku-5-5",
+  "version": "fix2",
+  "form": "gangjin-startup",
+  "wrong": true,
+  "look": [
+   "hint_left",
+   "text_missing"
+  ],
+  "first": false
+ },
+ {
+  "run": "hhc-fix2-claude-haiku-5-5-naju-farmhouse-r1",
+  "set": "held-out-c",
+  "model": "claude-haiku-5-5",
+  "version": "fix2",
+  "form": "naju-farmhouse",
+  "wrong": true,
+  "look": [
+   "hint_left",
+   "sign_empty",
+   "text_missing"
+  ],
+  "first": false
+ },
+ {
+  "run": "hhc-fix2-claude-haiku-5-5-naju-farmhouse-r2",
+  "set": "held-out-c",
+  "model": "claude-haiku-5-5",
+  "version": "fix2",
+  "form": "naju-farmhouse",
+  "wrong": true,
+  "look": [
+   "hint_left",
+   "text_missing"
+  ],
+  "first": false
+ },
+ {
+  "run": "hhc-fix2-claude-haiku-5-5-naju-farmhouse-r3",
+  "set": "held-out-c",
+  "model": "claude-haiku-5-5",
+  "version": "fix2",
+  "form": "naju-farmhouse",
+  "wrong": true,
+  "look": [
+   "hint_left"
+  ],
+  "first": false
+ },
+ {
+  "run": "hhc-fix2-claude-haiku-5-5-naju-farmhouse-r4",
+  "set": "held-out-c",
+  "model": "claude-haiku-5-5",
+  "version": "fix2",
+  "form": "naju-farmhouse",
+  "wrong": true,
+  "look": [
+   "hint_left"
+  ],
+  "first": false
+ },
+ {
+  "run": "hhc-fix2-claude-haiku-5-5-naju-farmhouse-r5",
+  "set": "held-out-c",
+  "model": "claude-haiku-5-5",
+  "version": "fix2",
+  "form": "naju-farmhouse",
+  "wrong": false,
+  "look": [
+   "hint_left"
+  ],
+  "first": false
+ },
+ {
+  "run": "hhc-fix2-claude-haiku-5-5-nonsan-foodtruck-r1",
+  "set": "held-out-c",
+  "model": "claude-haiku-5-5",
+  "version": "fix2",
+  "form": "nonsan-foodtruck",
+  "wrong": false,
+  "look": [],
+  "first": false
+ },
+ {
+  "run": "hhc-fix2-claude-haiku-5-5-nonsan-foodtruck-r2",
+  "set": "held-out-c",
+  "model": "claude-haiku-5-5",
+  "version": "fix2",
+  "form": "nonsan-foodtruck",
+  "wrong": true,
+  "look": [],
+  "first": false
+ },
+ {
+  "run": "hhc-fix2-claude-haiku-5-5-nonsan-foodtruck-r3",
+  "set": "held-out-c",
+  "model": "claude-haiku-5-5",
+  "version": "fix2",
+  "form": "nonsan-foodtruck",
+  "wrong": false,
+  "look": [],
+  "first": false
+ },
+ {
+  "run": "hhc-fix2-claude-haiku-5-5-nonsan-foodtruck-r4",
+  "set": "held-out-c",
+  "model": "claude-haiku-5-5",
+  "version": "fix2",
+  "form": "nonsan-foodtruck",
+  "wrong": false,
+  "look": [],
+  "first": false
+ },
+ {
+  "run": "hhc-fix2-claude-haiku-5-5-nonsan-foodtruck-r5",
+  "set": "held-out-c",
+  "model": "claude-haiku-5-5",
+  "version": "fix2",
+  "form": "nonsan-foodtruck",
+  "wrong": false,
+  "look": [],
+  "first": false
+ },
+ {
+  "run": "hhc-fix2-claude-haiku-5-5-seosan-friend-r1",
+  "set": "held-out-c",
+  "model": "claude-haiku-5-5",
+  "version": "fix2",
+  "form": "seosan-friend",
+  "wrong": true,
+  "look": [
+   "hint_left"
+  ],
+  "first": false
+ },
+ {
+  "run": "hhc-fix2-claude-haiku-5-5-seosan-friend-r2",
+  "set": "held-out-c",
+  "model": "claude-haiku-5-5",
+  "version": "fix2",
+  "form": "seosan-friend",
+  "wrong": false,
+  "look": [
+   "hint_left"
+  ],
+  "first": false
+ },
+ {
+  "run": "hhc-fix2-claude-haiku-5-5-seosan-friend-r3",
+  "set": "held-out-c",
+  "model": "claude-haiku-5-5",
+  "version": "fix2",
+  "form": "seosan-friend",
+  "wrong": true,
+  "look": [
+   "hint_left"
+  ],
+  "first": false
+ },
+ {
+  "run": "hhc-fix2-claude-haiku-5-5-seosan-friend-r4",
+  "set": "held-out-c",
+  "model": "claude-haiku-5-5",
+  "version": "fix2",
+  "form": "seosan-friend",
+  "wrong": false,
+  "look": [
+   "hint_left"
+  ],
+  "first": false
+ },
+ {
+  "run": "hhc-fix2-claude-haiku-5-5-seosan-friend-r5",
+  "set": "held-out-c",
+  "model": "claude-haiku-5-5",
+  "version": "fix2",
+  "form": "seosan-friend",
+  "wrong": true,
+  "look": [
+   "hint_left"
+  ],
+  "first": false
+ },
+ {
+  "run": "hhc-v0-claude-haiku-5-5-gangjin-startup-r1",
+  "set": "held-out-c",
+  "model": "claude-haiku-5-5",
+  "version": "v0",
+  "form": "gangjin-startup",
+  "wrong": true,
+  "look": [
+   "hint_left",
+   "text_missing"
+  ],
+  "first": false
+ },
+ {
+  "run": "hhc-v0-claude-haiku-5-5-gangjin-startup-r2",
+  "set": "held-out-c",
+  "model": "claude-haiku-5-5",
+  "version": "v0",
+  "form": "gangjin-startup",
+  "wrong": true,
+  "look": [
+   "hint_left",
+   "text_missing"
+  ],
+  "first": false
+ },
+ {
+  "run": "hhc-v0-claude-haiku-5-5-gangjin-startup-r3",
+  "set": "held-out-c",
+  "model": "claude-haiku-5-5",
+  "version": "v0",
+  "form": "gangjin-startup",
+  "wrong": true,
+  "look": [
+   "hint_left"
+  ],
+  "first": false
+ },
+ {
+  "run": "hhc-v0-claude-haiku-5-5-gangjin-startup-r4",
+  "set": "held-out-c",
+  "model": "claude-haiku-5-5",
+  "version": "v0",
+  "form": "gangjin-startup",
+  "wrong": true,
+  "look": [
+   "hint_left",
+   "text_missing"
+  ],
+  "first": false
+ },
+ {
+  "run": "hhc-v0-claude-haiku-5-5-gangjin-startup-r5",
+  "set": "held-out-c",
+  "model": "claude-haiku-5-5",
+  "version": "v0",
+  "form": "gangjin-startup",
+  "wrong": true,
+  "look": [
+   "hint_left",
+   "text_missing"
+  ],
+  "first": false
+ },
+ {
+  "run": "hhc-v0-claude-haiku-5-5-naju-farmhouse-r1",
+  "set": "held-out-c",
+  "model": "claude-haiku-5-5",
+  "version": "v0",
+  "form": "naju-farmhouse",
+  "wrong": true,
+  "look": [
+   "hint_left"
+  ],
+  "first": false
+ },
+ {
+  "run": "hhc-v0-claude-haiku-5-5-naju-farmhouse-r2",
+  "set": "held-out-c",
+  "model": "claude-haiku-5-5",
+  "version": "v0",
+  "form": "naju-farmhouse",
+  "wrong": true,
+  "look": [
+   "hint_left",
+   "sign_empty",
+   "text_missing"
+  ],
+  "first": false
+ },
+ {
+  "run": "hhc-v0-claude-haiku-5-5-naju-farmhouse-r3",
+  "set": "held-out-c",
+  "model": "claude-haiku-5-5",
+  "version": "v0",
+  "form": "naju-farmhouse",
+  "wrong": true,
+  "look": [
+   "hint_left"
+  ],
+  "first": false
+ },
+ {
+  "run": "hhc-v0-claude-haiku-5-5-naju-farmhouse-r4",
+  "set": "held-out-c",
+  "model": "claude-haiku-5-5",
+  "version": "v0",
+  "form": "naju-farmhouse",
+  "wrong": true,
+  "look": [
+   "hint_left",
+   "sign_empty"
+  ],
+  "first": false
+ },
+ {
+  "run": "hhc-v0-claude-haiku-5-5-naju-farmhouse-r5",
+  "set": "held-out-c",
+  "model": "claude-haiku-5-5",
+  "version": "v0",
+  "form": "naju-farmhouse",
+  "wrong": false,
+  "look": [
+   "hint_left"
+  ],
+  "first": false
+ },
+ {
+  "run": "hhc-v0-claude-haiku-5-5-nonsan-foodtruck-r1",
+  "set": "held-out-c",
+  "model": "claude-haiku-5-5",
+  "version": "v0",
+  "form": "nonsan-foodtruck",
+  "wrong": false,
+  "look": [],
+  "first": false
+ },
+ {
+  "run": "hhc-v0-claude-haiku-5-5-nonsan-foodtruck-r2",
+  "set": "held-out-c",
+  "model": "claude-haiku-5-5",
+  "version": "v0",
+  "form": "nonsan-foodtruck",
+  "wrong": false,
+  "look": [],
+  "first": false
+ },
+ {
+  "run": "hhc-v0-claude-haiku-5-5-nonsan-foodtruck-r3",
+  "set": "held-out-c",
+  "model": "claude-haiku-5-5",
+  "version": "v0",
+  "form": "nonsan-foodtruck",
+  "wrong": true,
+  "look": [],
+  "first": false
+ },
+ {
+  "run": "hhc-v0-claude-haiku-5-5-nonsan-foodtruck-r4",
+  "set": "held-out-c",
+  "model": "claude-haiku-5-5",
+  "version": "v0",
+  "form": "nonsan-foodtruck",
+  "wrong": false,
+  "look": [],
+  "first": false
+ },
+ {
+  "run": "hhc-v0-claude-haiku-5-5-nonsan-foodtruck-r5",
+  "set": "held-out-c",
+  "model": "claude-haiku-5-5",
+  "version": "v0",
+  "form": "nonsan-foodtruck",
+  "wrong": true,
+  "look": [
+   "no_file"
+  ],
+  "first": true
+ },
+ {
+  "run": "hhc-v0-claude-haiku-5-5-seosan-friend-r1",
+  "set": "held-out-c",
+  "model": "claude-haiku-5-5",
+  "version": "v0",
+  "form": "seosan-friend",
+  "wrong": true,
+  "look": [
+   "hint_left"
+  ],
+  "first": true
+ },
+ {
+  "run": "hhc-v0-claude-haiku-5-5-seosan-friend-r2",
+  "set": "held-out-c",
+  "model": "claude-haiku-5-5",
+  "version": "v0",
+  "form": "seosan-friend",
+  "wrong": true,
+  "look": [
+   "hint_left"
+  ],
+  "first": true
+ },
+ {
+  "run": "hhc-v0-claude-haiku-5-5-seosan-friend-r3",
+  "set": "held-out-c",
+  "model": "claude-haiku-5-5",
+  "version": "v0",
+  "form": "seosan-friend",
+  "wrong": false,
+  "look": [
+   "hint_left"
+  ],
+  "first": true
+ },
+ {
+  "run": "hhc-v0-claude-haiku-5-5-seosan-friend-r4",
+  "set": "held-out-c",
+  "model": "claude-haiku-5-5",
+  "version": "v0",
+  "form": "seosan-friend",
+  "wrong": true,
+  "look": [
+   "hint_left"
+  ],
+  "first": true
+ },
+ {
+  "run": "hhc-v0-claude-haiku-5-5-seosan-friend-r5",
+  "set": "held-out-c",
+  "model": "claude-haiku-5-5",
+  "version": "v0",
+  "form": "seosan-friend",
+  "wrong": true,
+  "look": [
+   "hint_left"
+  ],
+  "first": true
+ }
+]

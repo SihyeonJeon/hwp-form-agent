@@ -1,0 +1,33 @@
+{
+ "id": "hhc-fix2-claude-haiku-5-5-nonsan-foodtruck-r3",
+ "batch": "hhc",
+ "version": "fix2",
+ "fixes": [
+  "F1",
+  "F2",
+  "F3",
+  "F4B",
+  "F5",
+  "F7",
+  "W",
+  "R",
+  "N",
+  "A"
+ ],
+ "model": "claude-haiku-5-5",
+ "form": "nonsan-foodtruck",
+ "split": "held-out-c",
+ "repeat": 3,
+ "ext": "hwp",
+ "serving": "anthropic-api",
+ "model_settings": null,
+ "key_sha256": "b90a7bb1632ae42334768efb2c5733aae3fe6c1ccf9f2123fa42086e99945ee7",
+ "brief_sha256": "0e022334fd295c6cc22302d01a6829798dae8b7631ecd1a87469b9d2396df8c4",
+ "commit": "542ca7300999bf4717bc6d97ed49ae3a1635f9eb",
+ "started": "2026-12-24T02:47:06.777Z",
+ "task": "form.hwp는 신청 양식입니다. 첨부한 brief.md의 내용으로 이 양식을 빠짐없이 작성해서 filled.hwp로 저장해 주세요.",
+ "conversation": "hhc-fix2-claude-haiku-5-5-nonsan-foodtruck-r3",
+ "seconds": 25.592,
+ "exit": 0,
+ "time_limit": 900
+}

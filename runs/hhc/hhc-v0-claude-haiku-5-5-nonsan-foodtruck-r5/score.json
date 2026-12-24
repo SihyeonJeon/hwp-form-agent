@@ -1,0 +1,20 @@
+{
+ "run": "hhc-v0-claude-haiku-5-5-nonsan-foodtruck-r5",
+ "model_calls": 10,
+ "tool_calls": 41,
+ "refused": 1,
+ "longest_repeat": 1,
+ "tokens_in": 192389,
+ "tokens_in_uncached": 22,
+ "tokens_out": 7196,
+ "last_stop": "stop",
+ "closing": "The consent cells contain form-internal text that the text replacement can't reach cleanly (`replacedCount` was 0), so I can't safely strip the \"동의하지 않음\" choices from inside those cells with the tools I have. I'll stop here rather than save a form where the consent choices are ambiguous.\n\nSummary of the state:\n\n**Filled correctly:**\n- 신청서: 대표자 성명, 예비 상호, 주소, 생년월일, 연락처, 비상 연락처, 카드 결제기, 유료 여부, 문화누리카드, 음식물배상보험, 위생교육, 날짜(2026. 11. 5.), 신청인 주소·성명\n- 서약서: 날짜, 업체명(예시곶감호떡), 대표자(김예시)\n- 동의서: 세 명의 이름과 개인정보·초상 동의 칸\n\n**Left blank on purpose:** 접수번호(※ 미기재), 모든 서명·도장 칸 (brief: 자필로 직접 서명).\n\n**Not resolved — ne",
+ "saved": false,
+ "required": 14,
+ "right": 0,
+ "wrong": {},
+ "wrong_written": 0,
+ "cells": [],
+ "right_in_session": 14,
+ "wrong_written_in_session": 0
+}

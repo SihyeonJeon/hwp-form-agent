@@ -1,0 +1,59 @@
+[
+ {
+  "run": "gq-fix2-q4-uiwang-sns-r1",
+  "set": "held-out-b",
+  "model": "qwen4-35b-a3b",
+  "version": "fix2",
+  "form": "uiwang-sns",
+  "wrong": false,
+  "look": [],
+  "first": false
+ },
+ {
+  "run": "gq-fix2-q4-uiwang-sns-r2",
+  "set": "held-out-b",
+  "model": "qwen4-35b-a3b",
+  "version": "fix2",
+  "form": "uiwang-sns",
+  "wrong": true,
+  "look": [
+   "hint_left",
+   "text_missing"
+  ],
+  "first": false
+ },
+ {
+  "run": "gq-fix2-q4-uiwang-sns-r3",
+  "set": "held-out-b",
+  "model": "qwen4-35b-a3b",
+  "version": "fix2",
+  "form": "uiwang-sns",
+  "wrong": false,
+  "look": [],
+  "first": false
+ },
+ {
+  "run": "gq-fix2-q4-uiwang-sns-r4",
+  "set": "held-out-b",
+  "model": "qwen4-35b-a3b",
+  "version": "fix2",
+  "form": "uiwang-sns",
+  "wrong": true,
+  "look": [
+   "hint_left"
+  ],
+  "first": false
+ },
+ {
+  "run": "gq-fix2-q4-uiwang-sns-r5",
+  "set": "held-out-b",
+  "model": "qwen4-35b-a3b",
+  "version": "fix2",
+  "form": "uiwang-sns",
+  "wrong": true,
+  "look": [
+   "hint_left"
+  ],
+  "first": false
+ }
+]

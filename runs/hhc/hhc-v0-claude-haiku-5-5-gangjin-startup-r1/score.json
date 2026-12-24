@@ -1,0 +1,271 @@
+{
+ "run": "hhc-v0-claude-haiku-5-5-gangjin-startup-r1",
+ "model_calls": 10,
+ "tool_calls": 44,
+ "refused": 5,
+ "longest_repeat": 1,
+ "tokens_in": 257228,
+ "tokens_in_uncached": 22,
+ "tokens_out": 8383,
+ "last_stop": "stop",
+ "closing": "I saved the filled form to `/work/runs/hhc/hhc-v0-claude-haiku-5-5-gangjin-startup-r1/filled.hwpx`, and the save verified as identical to the in-memory state.\n\n**Filled in:**\n- 참여신청서: 1·2·3지망 (강진·장흥·해남), 팀명·대표자명 (김예시), 주민등록번호, 연락처, 주민등록 주소, 희망 분야 (로컬 푸드 & 바이오), 아이템 한줄소개, 전입 유무 (창업지역), 창업유무 (창업예정), 전입 예정일 (2027년 3월 2일), 대표 정보 (핸드폰, 이메일, 전·현 직업, 경력, 팀 내 역할), 지원동기, 지역 연계성\n- 서명일 2026년 10월 20일, 팀명·팀대표자 란\n\n**Not finished (needs your attention):**\n- **사업계획서 본문 (1·2번 항목)**: the brief's 실행 계획과 아이템 설명을 옮기지 않았다. 양식 p.3 항목 칸이 비어 있다. 현재 저장본에는 이 부분이 빠져 있다.\n- **개인정보 동의 체크박스**: 동의 표 (table 3)의 체크 칸을 채우지 못했다. ",
+ "saved": true,
+ "required": 27,
+ "right": 22,
+ "wrong": {
+  "unmarked": 1,
+  "wrong_content": 2,
+  "hint_left": 2
+ },
+ "wrong_written": 2,
+ "cells": [
+  {
+   "cell": "0,1,1",
+   "role": "answer",
+   "field": "1지망",
+   "verdict": "right",
+   "value": "■ 1지망(강진)",
+   "changed": true,
+   "chars": 9
+  },
+  {
+   "cell": "0,1,5",
+   "role": "answer",
+   "field": "2지망",
+   "verdict": "right",
+   "value": "■ 2지망(장흥)",
+   "changed": true,
+   "chars": 9
+  },
+  {
+   "cell": "0,1,11",
+   "role": "answer",
+   "field": "3지망",
+   "verdict": "right",
+   "value": "■ 3지망(해남)",
+   "changed": true,
+   "chars": 9
+  },
+  {
+   "cell": "0,2,1",
+   "role": "answer",
+   "field": "창업예정지역 세 곳",
+   "verdict": "unmarked",
+   "value": "※ 지원가능지역(창업예정지역을 1지망부터 3지망까지 선택)\n□ 담양 □ 구례 □ 고흥 □ 화순 □ 장흥 □ 강진 □ 해남\n□ 영암 □ 함평 □ 영광 □ 장성 □ 완도 □ 신안",
+   "changed": false,
+   "chars": 97
+  },
+  {
+   "cell": "0,3,1",
+   "role": "answer",
+   "field": "팀명",
+   "verdict": "right",
+   "value": "김예시",
+   "changed": true,
+   "chars": 3
+  },
+  {
+   "cell": "0,4,1",
+   "role": "answer",
+   "field": "대표자명",
+   "verdict": "right",
+   "value": "김예시",
+   "changed": true,
+   "chars": 3
+  },
+  {
+   "cell": "0,4,8",
+   "role": "answer",
+   "field": "주민등록번호",
+   "verdict": "right",
+   "value": "970608-0000000",
+   "changed": true,
+   "chars": 14
+  },
+  {
+   "cell": "0,5,1",
+   "role": "answer",
+   "field": "연락처",
+   "verdict": "right",
+   "value": "010-0000-1111",
+   "changed": true,
+   "chars": 13
+  },
+  {
+   "cell": "0,5,8",
+   "role": "answer",
+   "field": "주민등록상 주소지",
+   "verdict": "right",
+   "value": "서울특별시 예시구 보기로 12, 501호",
+   "changed": true,
+   "chars": 22
+  },
+  {
+   "cell": "0,6,3",
+   "role": "answer",
+   "field": "희망 창업 분야: 로컬 푸드 & 바이오",
+   "verdict": "right",
+   "value": "■ 로컬 푸드 & 바이오\n(제조·가공형)",
+   "changed": true,
+   "chars": 22
+  },
+  {
+   "cell": "0,8,4",
+   "role": "answer",
+   "field": "창업아이템 한줄소개",
+   "verdict": "right",
+   "value": "쌀귀리 통째 조청 과자 (30g/3,000원)",
+   "changed": true,
+   "chars": 25
+  },
+  {
+   "cell": "0,9,4",
+   "role": "answer",
+   "field": "전입유무: 전입",
+   "verdict": "wrong_content",
+   "value": "□ 전입 ■ 창업지역",
+   "changed": true,
+   "chars": 11
+  },
+  {
+   "cell": "0,9,9",
+   "role": "answer",
+   "field": "주민등록 이전 시기",
+   "verdict": "wrong_content",
+   "value": "□ 주민등록 이전 시기(해당자)\n(2027년 3월 2일 예정)",
+   "changed": true,
+   "chars": 34
+  },
+  {
+   "cell": "0,10,4",
+   "role": "answer",
+   "field": "창업유무: 창업예정",
+   "verdict": "right",
+   "value": "■ 창업예정",
+   "changed": true,
+   "chars": 6
+  },
+  {
+   "cell": "0,11,4",
+   "role": "answer",
+   "field": "지원동기 및 목표",
+   "verdict": "right",
+   "value": "수입 귀리만 쓰던 곡물 과자 개발 경험을 살려, 2025년 강진에서 맛본 쌀귀리로 과자를 만들고 싶다. 2025년 가을 장터 판매 200봉지 전량 판매, 구매자 31명이 산지를 물은 것이 계기다. 1년차 과자 3종·월 1,000봉지 판매, 2년차 강진읍 작업장과 주민 2명 고용, 3년차 타 곡물 농가로 확대가 목표다.",
+   "changed": true,
+   "chars": 178,
+   "limit": 300
+  },
+  {
+   "cell": "0,12,4",
+   "role": "answer",
+   "field": "아이템과 지역의 연계성",
+   "verdict": "right",
+   "value": "강진은 쌀귀리 주산지이나 대부분 밥용으로 팔리고 알이 작은 귀리는 값이 낮다. 이 과자는 알이 작은 귀리도 맛이 같아 농가의 폐기를 줄인다. 6월 귀리 수확기에는 밭에서 과자를 굽는 체험도 열 수 있다. 봉지마다 귀리 밭 이름을 적어 지역 농산물을 알린다.",
+   "changed": true,
+   "chars": 143,
+   "limit": 300
+  },
+  {
+   "cell": "0,14,4",
+   "role": "answer",
+   "field": "대표 성명",
+   "verdict": "right",
+   "value": "김예시",
+   "changed": true,
+   "chars": 3
+  },
+  {
+   "cell": "0,14,13",
+   "role": "answer",
+   "field": "대표 주민등록번호",
+   "verdict": "right",
+   "value": "970608-0000000",
+   "changed": true,
+   "chars": 14
+  },
+  {
+   "cell": "0,15,4",
+   "role": "answer",
+   "field": "대표 핸드폰번호",
+   "verdict": "right",
+   "value": "010-0000-1111",
+   "changed": true,
+   "chars": 13
+  },
+  {
+   "cell": "0,15,13",
+   "role": "answer",
+   "field": "대표 이메일",
+   "verdict": "right",
+   "value": "example@example.org",
+   "changed": true,
+   "chars": 19
+  },
+  {
+   "cell": "0,16,4",
+   "role": "answer",
+   "field": "대표 전 직업",
+   "verdict": "right",
+   "value": "보기제과 제빵사",
+   "changed": true,
+   "chars": 8
+  },
+  {
+   "cell": "0,16,13",
+   "role": "answer",
+   "field": "대표 현 직업",
+   "verdict": "right",
+   "value": "예시식품 제품개발 담당",
+   "changed": true,
+   "chars": 12
+  },
+  {
+   "cell": "0,17,4",
+   "role": "answer",
+   "field": "대표 경력/경험사항",
+   "verdict": "right",
+   "value": "2019.03~2022.02 보기제과 제빵사(빵·과자 제조). 2022.04~현재 예시식품 제품개발 담당, 곡물 과자 6종 개발. 2025년 가을 예시시 장터에서 귀리 과자 200봉지 판매.",
+   "changed": true,
+   "chars": 106
+  },
+  {
+   "cell": "0,18,4",
+   "role": "answer",
+   "field": "대표 팀 내 역할",
+   "verdict": "right",
+   "value": "대표 (제품 개발·생산·판매 총괄, 1인 신청)",
+   "changed": true,
+   "chars": 26
+  },
+  {
+   "cell": "1,3,0",
+   "role": "answer",
+   "field": "사업계획 1. 아이디어 및 아이템",
+   "verdict": "hint_left",
+   "value": "- 지역과 연계한 비즈니스 아이디어 및 아이템의 핵심 기능을 중심으로 구체적으로 작성할 것",
+   "changed": false,
+   "chars": 50
+  },
+  {
+   "cell": "1,5,0",
+   "role": "answer",
+   "field": "사업계획 2. 실행계획",
+   "verdict": "hint_left",
+   "value": "- 지역자원활동조사 및 지역연계형 비즈니스(사업화 및 고도화) 구현을 활동 방향 및 실행계획을 구체적 으로 작성",
+   "changed": false,
+   "chars": 62
+  },
+  {
+   "cell": "4,0,0",
+   "role": "answer",
+   "field": "동의서: 날짜",
+   "verdict": "right",
+   "value": "◈ 개인정보 수집‧이용 내역\n\n\n\n◈ 개인정보 제3자 제공 내역\n\n◈ 고유식별정보 처리에 관한 사항\n\n\n◈ 동의를 거부할 권리와 거부에 따른 불이익\n상기 개인정보(고유식별정보) 수집ㆍ이용ㆍ제공에 대한 동의를 거부하실 수 있으나, 동의하지 않으시면 지원사업의 과제 접수 및 선정평가 대상에서 제외될 수 있습니다.\n\n 본인은 상기 개인정보(고유식별정보)의 수집·이용·제공에 대하여 거부할 권리가 있음을 충분히 인지하였으며, 진흥원의 전남광주 제3기「지역자원 연계 청년창업 지원사업」과 관련하여 본인의 개인정보를  수집･이용･제공하는 것에 동의합니다.\n\n \n\n\n※ 주민등록번호는 신용정보보호법 시행령 제37조의2 제6항(신용조회), 보조금관리에 관한 법률 시행령 제13조의3 및 제19조(참여제한), 감사원 감사사무 처리규칙 제63조(감사)의 목적으로 처리됩니다.\n\n2026년 10월 20일\n\n\n\n(재)전라남도정보문화산업진흥원장 귀하",
+   "changed": true,
+   "chars": 463
+  }
+ ],
+ "right_after_reading": 22,
+ "literal_line_breaks": 0,
+ "same_grid": true
+}

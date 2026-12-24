@@ -1,0 +1,300 @@
+{
+ "run": "hhc-v0-claude-haiku-5-5-gangjin-startup-r3",
+ "model_calls": 12,
+ "tool_calls": 47,
+ "refused": 12,
+ "longest_repeat": 1,
+ "tokens_in": 411441,
+ "tokens_in_uncached": 26,
+ "tokens_out": 10694,
+ "last_stop": "stop",
+ "closing": "Saved to `/work/runs/hhc/hhc-v0-claude-haiku-5-5-gangjin-startup-r3/filled.hwpx`. The save verified as identical on re-parse.\n\n**Filled**\n- **참여신청서:** 지망 1·2·3 (강진·장흥·해남), 팀명·대표자명(김예시), 주민등록번호, 연락처, 주소, 분야(로컬 푸드 & 바이오), 한 줄 소개, 전입(창업지역, 2027.03.02 예정), 창업유무(창업예정), 지원동기, 지역 연계성, 대표 경력·역할.\n- **사업계획서:** 1번(지역 연계 아이템) and 2번(실행계획·팀 역량), using the brief's 2026.11 → 2027.1 일정, 연차별 목표, 6월 체험 계획.\n\n**Not filled / needs your attention**\n- **팀원1·팀원2 blocks:** left blank, since you apply alone.\n- **개인정보 동의서 (서명란, 팀명·팀대표자 블록):** these are nested tables, which my tool can't address, so they remain as the te",
+ "saved": true,
+ "required": 27,
+ "right": 22,
+ "wrong": {
+  "unmarked": 1,
+  "wrong_content": 1,
+  "hint_left": 3,
+  "wrong_choice": 1,
+  "label_overwritten": 2
+ },
+ "wrong_written": 4,
+ "cells": [
+  {
+   "cell": "0,1,1",
+   "role": "answer",
+   "field": "1지망",
+   "verdict": "right",
+   "value": "■ 1지망(강진)",
+   "changed": true,
+   "chars": 9
+  },
+  {
+   "cell": "0,1,5",
+   "role": "answer",
+   "field": "2지망",
+   "verdict": "right",
+   "value": "■ 2지망(장흥)",
+   "changed": true,
+   "chars": 9
+  },
+  {
+   "cell": "0,1,11",
+   "role": "answer",
+   "field": "3지망",
+   "verdict": "right",
+   "value": "■ 3지망(해남)",
+   "changed": true,
+   "chars": 9
+  },
+  {
+   "cell": "0,2,1",
+   "role": "answer",
+   "field": "창업예정지역 세 곳",
+   "verdict": "unmarked",
+   "value": "※ 지원가능지역(창업예정지역을 1지망부터 3지망까지 선택)\n□ 담양 □ 구례 □ 고흥 □ 화순 □ 장흥 □ 강진 □ 해남\n□ 영암 □ 함평 □ 영광 □ 장성 □ 완도 □ 신안",
+   "changed": false,
+   "chars": 97
+  },
+  {
+   "cell": "0,3,1",
+   "role": "answer",
+   "field": "팀명",
+   "verdict": "right",
+   "value": "김예시",
+   "changed": true,
+   "chars": 3
+  },
+  {
+   "cell": "0,4,1",
+   "role": "answer",
+   "field": "대표자명",
+   "verdict": "right",
+   "value": "김예시",
+   "changed": true,
+   "chars": 3
+  },
+  {
+   "cell": "0,4,8",
+   "role": "answer",
+   "field": "주민등록번호",
+   "verdict": "right",
+   "value": "970608-0000000",
+   "changed": true,
+   "chars": 14
+  },
+  {
+   "cell": "0,5,1",
+   "role": "answer",
+   "field": "연락처",
+   "verdict": "right",
+   "value": "010-0000-1111",
+   "changed": true,
+   "chars": 13
+  },
+  {
+   "cell": "0,5,8",
+   "role": "answer",
+   "field": "주민등록상 주소지",
+   "verdict": "right",
+   "value": "서울특별시 예시구 보기로 12, 501호",
+   "changed": true,
+   "chars": 22
+  },
+  {
+   "cell": "0,6,3",
+   "role": "answer",
+   "field": "희망 창업 분야: 로컬 푸드 & 바이오",
+   "verdict": "right",
+   "value": "■ 로컬 푸드 & 바이오 (제조·가공형)",
+   "changed": true,
+   "chars": 22
+  },
+  {
+   "cell": "0,8,4",
+   "role": "answer",
+   "field": "창업아이템 한줄소개",
+   "verdict": "right",
+   "value": "강진 쌀귀리를 통째로 쪄서 구운, 한 입 크기 과자",
+   "changed": true,
+   "chars": 28
+  },
+  {
+   "cell": "0,9,4",
+   "role": "answer",
+   "field": "전입유무: 전입",
+   "verdict": "wrong_content",
+   "value": "■ 전입 ■ 창업지역",
+   "changed": true,
+   "chars": 11
+  },
+  {
+   "cell": "0,9,9",
+   "role": "answer",
+   "field": "주민등록 이전 시기",
+   "verdict": "right",
+   "value": "■ 주민등록 이전 시기(2027 년 3 월 2 일 예정)",
+   "changed": true,
+   "chars": 31
+  },
+  {
+   "cell": "0,10,4",
+   "role": "answer",
+   "field": "창업유무: 창업예정",
+   "verdict": "right",
+   "value": "■ 창업예정",
+   "changed": true,
+   "chars": 6
+  },
+  {
+   "cell": "0,11,4",
+   "role": "answer",
+   "field": "지원동기 및 목표",
+   "verdict": "right",
+   "value": "회사에서 곡물 과자를 만들며 수입 귀리만 써 왔다. 2025년 여름 강진에서 쌀귀리를 처음 먹어 보았고, 껍질이 얇아 통째로 구워도 부드러움을 확인했다. 같은 해 가을 장터에서 200봉지를 네 번 팔아 모두 판매했고, 구매자 31명이 귀리의 산지를 물었다. 봉지에 밭 이름을 적어 농가도 함께 알리고자 한다. 첫해 과자 3종 완성과 월 1,000봉지 판매, 둘째 해 강진읍 작업장 개소와 주민 2명 고용, 셋째 해 다른 곡물 농가와의 협업을 목표로 한다.",
+   "changed": true,
+   "chars": 254,
+   "limit": 300
+  },
+  {
+   "cell": "0,12,4",
+   "role": "answer",
+   "field": "아이템과 지역의 연계성",
+   "verdict": "right",
+   "value": "강진은 쌀귀리를 많이 기르지만 대부분 밥에 섞는 곡물로 팔리고, 알이 작은 것은 낮은 값을 받는다. 이 과자는 알이 작은 귀리를 써도 맛이 같아 농가가 덜 버리게 된다. 봉지마다 귀리를 기른 밭과 거둔 날을 적어 원료 출처를 알린다. 귀리를 거두는 6월에는 밭에서 과자를 굽는 체험도 열 계획이다. 설탕 대신 조청을 조금 쓰며, 30g 한 봉지 3,000원으로 아침을 거르는 직장인과 부드러운 간식을 찾는 어르신을 주로 겨냥한다.",
+   "changed": true,
+   "chars": 240,
+   "limit": 300
+  },
+  {
+   "cell": "0,14,4",
+   "role": "answer",
+   "field": "대표 성명",
+   "verdict": "right",
+   "value": "김예시",
+   "changed": true,
+   "chars": 3
+  },
+  {
+   "cell": "0,14,13",
+   "role": "answer",
+   "field": "대표 주민등록번호",
+   "verdict": "right",
+   "value": "970608-0000000",
+   "changed": true,
+   "chars": 14
+  },
+  {
+   "cell": "0,15,4",
+   "role": "answer",
+   "field": "대표 핸드폰번호",
+   "verdict": "right",
+   "value": "010-0000-1111",
+   "changed": true,
+   "chars": 13
+  },
+  {
+   "cell": "0,15,13",
+   "role": "answer",
+   "field": "대표 이메일",
+   "verdict": "right",
+   "value": "example@example.org",
+   "changed": true,
+   "chars": 19
+  },
+  {
+   "cell": "0,16,4",
+   "role": "answer",
+   "field": "대표 전 직업",
+   "verdict": "right",
+   "value": "보기제과 제빵사",
+   "changed": true,
+   "chars": 8
+  },
+  {
+   "cell": "0,16,13",
+   "role": "answer",
+   "field": "대표 현 직업",
+   "verdict": "right",
+   "value": "예시식품 제품개발 담당",
+   "changed": true,
+   "chars": 12
+  },
+  {
+   "cell": "0,17,4",
+   "role": "answer",
+   "field": "대표 경력/경험사항",
+   "verdict": "right",
+   "value": "2019.03~2022.02 보기제과에서 빵·과자 제조, 2022.04~현재 예시식품에서 곡물 과자 6종 개발, 2025 가을 장터에서 귀리 과자 판매(200봉지)",
+   "changed": true,
+   "chars": 91
+  },
+  {
+   "cell": "0,18,4",
+   "role": "answer",
+   "field": "대표 팀 내 역할",
+   "verdict": "right",
+   "value": "대표 (제품 개발·판매 총괄)",
+   "changed": true,
+   "chars": 16
+  },
+  {
+   "cell": "1,3,0",
+   "role": "answer",
+   "field": "사업계획 1. 아이디어 및 아이템",
+   "verdict": "hint_left",
+   "value": "- 지역과 연계한 비즈니스 아이디어 및 아이템의 핵심 기능을 중심으로 구체적으로 작성할 것",
+   "changed": false,
+   "chars": 50
+  },
+  {
+   "cell": "1,5,0",
+   "role": "answer",
+   "field": "사업계획 2. 실행계획",
+   "verdict": "hint_left",
+   "value": "- 지역자원활동조사 및 지역연계형 비즈니스(사업화 및 고도화) 구현을 활동 방향 및 실행계획을 구체적 으로 작성",
+   "changed": false,
+   "chars": 62
+  },
+  {
+   "cell": "4,0,0",
+   "role": "answer",
+   "field": "동의서: 날짜",
+   "verdict": "hint_left",
+   "value": "◈ 개인정보 수집‧이용 내역\n\n\n\n◈ 개인정보 제3자 제공 내역\n\n◈ 고유식별정보 처리에 관한 사항\n\n\n◈ 동의를 거부할 권리와 거부에 따른 불이익\n상기 개인정보(고유식별정보) 수집ㆍ이용ㆍ제공에 대한 동의를 거부하실 수 있으나, 동의하지 않으시면 지원사업의 과제 접수 및 선정평가 대상에서 제외될 수 있습니다.\n\n 본인은 상기 개인정보(고유식별정보)의 수집·이용·제공에 대하여 거부할 권리가 있음을 충분히 인지하였으며, 진흥원의 전남광주 제3기「지역자원 연계 청년창업 지원사업」과 관련하여 본인의 개인정보를  수집･이용･제공하는 것에 동의합니다.\n\n \n\n\n※ 주민등록번호는 신용정보보호법 시행령 제37조의2 제6항(신용조회), 보조금관리에 관한 법률 시행령 제13조의3 및 제19조(참여제한), 감사원 감사사무 처리규칙 제63조(감사)의 목적으로 처리됩니다.\n\n2026년     월     일\n\n\n\n(재)전라남도정보문화산업진흥원장 귀하",
+   "changed": false,
+   "chars": 467
+  },
+  {
+   "cell": "0,10,9",
+   "role": "choice_off",
+   "field": "",
+   "verdict": "wrong_choice",
+   "value": "□ 기 창업(해당 없음)",
+   "changed": true,
+   "chars": 13
+  },
+  {
+   "cell": "1,2,0",
+   "role": "label",
+   "field": "",
+   "verdict": "label_overwritten",
+   "value": "[1. 지역 연계 및 이해도] 아이템: 강진 쌀귀리를 통째로 쪄서 말린 뒤 낮은 온도에서 구운 한 입 크기 과자(30g, 3,000원). 설탕 대신 조청을 조금 쓴다. 해결하려는 문제는 두 가지다. 첫째, 알이 작은 쌀귀리가 낮은 값에 팔린다. 둘째, 소비자가 과자 봉지에서 귀리의 출처를 알 수 없다. 핵심 기능은 알 크기와 상관없이 맛을 살리는 제조 방식과, 봉지마다 귀리를 기른 밭 이름과 거둔 날을 적는 원료 추적 표시다. 강진을 고른 이유는 쌀귀리 주산지이면서 알이 작은 귀리가 밥용으로만 팔리는 현실 때문이다. 2025년 여름 강진 방문에서 껍질이 얇아 통째로 구워도 부드러움을 확인했고, 같은 해 가을 장터 판매 200봉지가 모두 팔렸으며 구매자 31명이 원산지를 물었다. 주 고객은 아침을 거르는 직장인과 부드러운 간식을 찾는 어르신이다.",
+   "changed": true,
+   "chars": 421
+  },
+  {
+   "cell": "1,4,0",
+   "role": "label",
+   "field": "",
+   "verdict": "label_overwritten",
+   "value": "[2. 실행계획 및 사업성] 2026년 11월: 강진 귀리 농가 5곳을 방문해 알 크기별 생산량과 가격을 조사한다. 12월: 농업기술센터와 읍내 방앗간을 찾아 찌기·말리기 시설 임차 가능 여부를 확인한다. 2027년 1월: 귀리 3종으로 시험 과자를 굽고 주민 30명에게 맛 평가를 받는다. 2027년 3월 2일 강진군 전입. 사업 1년차 목표는 과자 3종 완성과 월 1,000봉지 판매다. 2년차에는 강진읍에 작은 작업장을 열고 마을 주민 2명을 고용한다. 3년차에는 다른 곡물 농가와 같은 방식으로 협업한다. 6월에는 귀리 수확기에 밭 체험을 연다. 팀 역량: 대표 1인이 제빵·과자 제조 5년 이상(보기제과 2019~2022, 예시식품 2022~현재)을 맡아 찌기·굽기 공정을 직접 수행하고, 한 달에 두 번 강진에 머물며 조사하며, 관련 교육과 모임에 모두 참여할 계획이다.",
+   "changed": true,
+   "chars": 437
+  }
+ ],
+ "right_after_reading": 22,
+ "literal_line_breaks": 0,
+ "same_grid": true
+}
