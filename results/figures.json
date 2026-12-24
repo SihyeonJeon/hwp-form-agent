@@ -3268,5 +3268,58 @@
   },
   "command": "jq '.runs | group_by(.form) | map({(.[0].form): ((map(select(.version==\"v0\" and .full))|length)-(map(select(.version==\"all3\" and .full))|length))}) | add' results/held-out-b-haiku.json",
   "file_made_by": "node bench/heldout.mjs --runs runs/hhb --sentry sentry/exports/hhb.json --out results/held-out-b-haiku"
+ },
+ {
+  "name": "Set C, Haiku, where the second alert points: v0: marked wrong runs, no file, at a wrong cell, only at right cells",
+  "value": [
+   14,
+   1,
+   8,
+   5
+  ],
+  "command": "jq '[.[] | select(.version==\"v0\") | select((.reasons|length>0) and (.right_run|not))] | [length, (map(select(.saved|not))|length), (map(select(.both|length>0))|length), (map(select(.saved and (.both|length==0)))|length)]' results/held-out-c-haiku-look-cells.json",
+  "file_made_by": "node bench/lookcells.mjs --runs runs/hhc --out results/held-out-c-haiku-look-cells"
+ },
+ {
+  "name": "Set C, Haiku, where the second alert points: all3: marked wrong runs, no file, at a wrong cell, only at right cells",
+  "value": [
+   13,
+   0,
+   8,
+   5
+  ],
+  "command": "jq '[.[] | select(.version==\"all3\") | select((.reasons|length>0) and (.right_run|not))] | [length, (map(select(.saved|not))|length), (map(select(.both|length>0))|length), (map(select(.saved and (.both|length==0)))|length)]' results/held-out-c-haiku-look-cells.json",
+  "file_made_by": "node bench/lookcells.mjs --runs runs/hhc --out results/held-out-c-haiku-look-cells"
+ },
+ {
+  "name": "Set C, Haiku, where the second alert points: fix2: marked wrong runs, no file, at a wrong cell, only at right cells",
+  "value": [
+   12,
+   0,
+   6,
+   6
+  ],
+  "command": "jq '[.[] | select(.version==\"fix2\") | select((.reasons|length>0) and (.right_run|not))] | [length, (map(select(.saved|not))|length), (map(select(.both|length>0))|length), (map(select(.saved and (.both|length==0)))|length)]' results/held-out-c-haiku-look-cells.json",
+  "file_made_by": "node bench/lookcells.mjs --runs runs/hhc --out results/held-out-c-haiku-look-cells"
+ },
+ {
+  "name": "Set C, Haiku, where the second alert points: all versions: marked wrong runs, no file, at a wrong cell, only at right cells",
+  "value": [
+   39,
+   1,
+   22,
+   16
+  ],
+  "command": "jq '[.[] | select((.reasons|length>0) and (.right_run|not))] | [length, (map(select(.saved|not))|length), (map(select(.both|length>0))|length), (map(select(.saved and (.both|length==0)))|length)]' results/held-out-c-haiku-look-cells.json",
+  "file_made_by": "node bench/lookcells.mjs --runs runs/hhc --out results/held-out-c-haiku-look-cells"
+ },
+ {
+  "name": "Set C, Haiku, where the second alert points: cells pointed at in all marked runs, and of these wrong",
+  "value": [
+   258,
+   52
+  ],
+  "command": "jq '[.[] | select(.reasons|length>0)] | [(map(.points|length)|add), (map(.both|length)|add)]' results/held-out-c-haiku-look-cells.json",
+  "file_made_by": "node bench/lookcells.mjs --runs runs/hhc --out results/held-out-c-haiku-look-cells"
  }
 ]

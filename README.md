@@ -230,7 +230,7 @@ With F1 on, that alert has little left to see: it marks 2 of 52 wrong runs of Al
 | All 3, set C, Haiku | 13 of 14 | 2 of 6 | 0 of 14 | 0 of 6 |
 | Fix 2, set C, Haiku | 12 of 13 | 3 of 7 | 0 of 13 | 0 of 7 |
 
-The rule was written from the runs in the first two rows, so those figures are fitted. The third row was run afterwards, on the same forms. The last three are on forms the rule had never seen: it marks 39 of 42 wrong runs and also 7 of 18 right ones. It marks a run, not the cell that is wrong. `sentry/monitor-look.json` is its monitor.
+The rule was written from the runs in the first two rows, so those figures are fitted. The third row was run afterwards, on the same forms. The last three are on forms the rule had never seen: it marks 39 of 42 wrong runs and also 7 of 18 right ones. It marks a run, not the cell that is wrong. In 22 of the 39, at least one of the cells behind its reason is wrong by the key. In 16, the key accepts every one of those cells and the fault is somewhere else. One saved no file. `results/held-out-c-haiku-look-cells.md` lists them. `sentry/monitor-look.json` is its monitor.
 
 `docs/attributes.md` lists every attribute and says which ones need a key. `docs/roles.md` states the rule that decides which cells are printed and which are to be filled in.
 

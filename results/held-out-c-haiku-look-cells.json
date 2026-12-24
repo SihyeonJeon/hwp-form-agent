@@ -1,0 +1,1401 @@
+[
+ {
+  "run": "hhc-all3-claude-haiku-5-5-gangjin-startup-r1",
+  "version": "all3",
+  "form": "gangjin-startup",
+  "right_run": false,
+  "saved": true,
+  "reasons": [
+   "hint_left"
+  ],
+  "points": [
+   "0,7,10",
+   "1,1,0",
+   "1,3,0",
+   "1,5,0"
+  ],
+  "wrong": [
+   "0,2,1",
+   "0,9,4",
+   "1,3,0",
+   "1,5,0",
+   "0,19,4",
+   "0,24,4",
+   "1,2,0",
+   "1,4,0"
+  ],
+  "both": [
+   "1,3,0",
+   "1,5,0"
+  ]
+ },
+ {
+  "run": "hhc-all3-claude-haiku-5-5-gangjin-startup-r2",
+  "version": "all3",
+  "form": "gangjin-startup",
+  "right_run": false,
+  "saved": true,
+  "reasons": [
+   "hint_left",
+   "text_missing"
+  ],
+  "points": [
+   "0,7,10",
+   "1,1,0",
+   "1,3,0",
+   "1,5,0",
+   "3,2,3",
+   "3,2,4",
+   "3,2,5"
+  ],
+  "wrong": [
+   "0,9,4",
+   "1,3,0",
+   "1,5,0",
+   "1,2,0",
+   "1,4,0"
+  ],
+  "both": [
+   "1,3,0",
+   "1,5,0"
+  ]
+ },
+ {
+  "run": "hhc-all3-claude-haiku-5-5-gangjin-startup-r3",
+  "version": "all3",
+  "form": "gangjin-startup",
+  "right_run": false,
+  "saved": true,
+  "reasons": [
+   "hint_left"
+  ],
+  "points": [
+   "0,7,10",
+   "0,9,9"
+  ],
+  "wrong": [
+   "0,9,4",
+   "0,9,9",
+   "1,3,0",
+   "1,5,0",
+   "0,19,4",
+   "0,24,4",
+   "1,1,0",
+   "1,2,0",
+   "1,4,0",
+   "2,0,0"
+  ],
+  "both": [
+   "0,9,9"
+  ]
+ },
+ {
+  "run": "hhc-all3-claude-haiku-5-5-gangjin-startup-r4",
+  "version": "all3",
+  "form": "gangjin-startup",
+  "right_run": false,
+  "saved": true,
+  "reasons": [
+   "hint_left"
+  ],
+  "points": [
+   "0,7,10",
+   "0,9,4",
+   "1,1,0",
+   "1,3,0",
+   "1,5,0"
+  ],
+  "wrong": [
+   "0,9,4",
+   "1,3,0",
+   "1,5,0",
+   "1,2,0",
+   "1,4,0"
+  ],
+  "both": [
+   "0,9,4",
+   "1,3,0",
+   "1,5,0"
+  ]
+ },
+ {
+  "run": "hhc-all3-claude-haiku-5-5-gangjin-startup-r5",
+  "version": "all3",
+  "form": "gangjin-startup",
+  "right_run": false,
+  "saved": true,
+  "reasons": [
+   "hint_left"
+  ],
+  "points": [
+   "0,7,10",
+   "1,1,0",
+   "1,3,0",
+   "1,5,0",
+   "4,0,0"
+  ],
+  "wrong": [
+   "0,9,4",
+   "1,3,0",
+   "1,5,0",
+   "4,0,0",
+   "1,2,0",
+   "1,4,0"
+  ],
+  "both": [
+   "1,3,0",
+   "1,5,0",
+   "4,0,0"
+  ]
+ },
+ {
+  "run": "hhc-all3-claude-haiku-5-5-naju-farmhouse-r1",
+  "version": "all3",
+  "form": "naju-farmhouse",
+  "right_run": true,
+  "saved": true,
+  "reasons": [
+   "hint_left"
+  ],
+  "points": [
+   "2,1,2",
+   "2,2,2",
+   "2,3,2",
+   "2,4,2",
+   "2,5,2",
+   "2,6,2",
+   "2,7,2",
+   "2,8,2",
+   "2,9,2"
+  ],
+  "wrong": [],
+  "both": []
+ },
+ {
+  "run": "hhc-all3-claude-haiku-5-5-naju-farmhouse-r2",
+  "version": "all3",
+  "form": "naju-farmhouse",
+  "right_run": true,
+  "saved": true,
+  "reasons": [
+   "hint_left"
+  ],
+  "points": [
+   "0,1,5",
+   "2,1,2",
+   "2,2,2",
+   "2,3,2",
+   "2,4,2",
+   "2,5,2",
+   "2,6,2",
+   "2,7,2",
+   "2,8,2",
+   "2,9,2"
+  ],
+  "wrong": [],
+  "both": []
+ },
+ {
+  "run": "hhc-all3-claude-haiku-5-5-naju-farmhouse-r3",
+  "version": "all3",
+  "form": "naju-farmhouse",
+  "right_run": false,
+  "saved": true,
+  "reasons": [
+   "hint_left"
+  ],
+  "points": [
+   "2,7,2",
+   "2,8,2",
+   "2,9,2"
+  ],
+  "wrong": [
+   "0,1,5",
+   "0,12,2",
+   "2,1,2",
+   "2,2,2",
+   "2,3,2"
+  ],
+  "both": []
+ },
+ {
+  "run": "hhc-all3-claude-haiku-5-5-naju-farmhouse-r4",
+  "version": "all3",
+  "form": "naju-farmhouse",
+  "right_run": false,
+  "saved": true,
+  "reasons": [
+   "hint_left"
+  ],
+  "points": [
+   "0,1,5",
+   "2,1,2",
+   "2,2,2",
+   "2,3,2",
+   "2,4,2",
+   "2,5,2",
+   "2,6,2",
+   "2,7,2",
+   "2,8,2",
+   "2,9,2"
+  ],
+  "wrong": [
+   "0,12,2"
+  ],
+  "both": []
+ },
+ {
+  "run": "hhc-all3-claude-haiku-5-5-naju-farmhouse-r5",
+  "version": "all3",
+  "form": "naju-farmhouse",
+  "right_run": false,
+  "saved": true,
+  "reasons": [
+   "hint_left",
+   "sign_empty"
+  ],
+  "points": [
+   "0,1,5",
+   "2,1,2",
+   "2,2,2",
+   "2,3,2",
+   "2,4,2",
+   "2,5,2",
+   "2,6,2",
+   "2,7,2",
+   "2,8,2",
+   "2,9,2",
+   "0,14,0"
+  ],
+  "wrong": [
+   "0,12,2",
+   "0,14,0"
+  ],
+  "both": [
+   "0,14,0"
+  ]
+ },
+ {
+  "run": "hhc-all3-claude-haiku-5-5-nonsan-foodtruck-r1",
+  "version": "all3",
+  "form": "nonsan-foodtruck",
+  "right_run": true,
+  "saved": true,
+  "reasons": [],
+  "points": [],
+  "wrong": [],
+  "both": []
+ },
+ {
+  "run": "hhc-all3-claude-haiku-5-5-nonsan-foodtruck-r2",
+  "version": "all3",
+  "form": "nonsan-foodtruck",
+  "right_run": true,
+  "saved": true,
+  "reasons": [],
+  "points": [],
+  "wrong": [],
+  "both": []
+ },
+ {
+  "run": "hhc-all3-claude-haiku-5-5-nonsan-foodtruck-r3",
+  "version": "all3",
+  "form": "nonsan-foodtruck",
+  "right_run": false,
+  "saved": true,
+  "reasons": [],
+  "points": [],
+  "wrong": [
+   "0,1,3",
+   "0,4,3",
+   "0,5,3",
+   "0,6,1",
+   "0,6,3"
+  ],
+  "both": []
+ },
+ {
+  "run": "hhc-all3-claude-haiku-5-5-nonsan-foodtruck-r4",
+  "version": "all3",
+  "form": "nonsan-foodtruck",
+  "right_run": true,
+  "saved": true,
+  "reasons": [],
+  "points": [],
+  "wrong": [],
+  "both": []
+ },
+ {
+  "run": "hhc-all3-claude-haiku-5-5-nonsan-foodtruck-r5",
+  "version": "all3",
+  "form": "nonsan-foodtruck",
+  "right_run": true,
+  "saved": true,
+  "reasons": [],
+  "points": [],
+  "wrong": [],
+  "both": []
+ },
+ {
+  "run": "hhc-all3-claude-haiku-5-5-seosan-friend-r1",
+  "version": "all3",
+  "form": "seosan-friend",
+  "right_run": false,
+  "saved": true,
+  "reasons": [
+   "hint_left",
+   "text_missing"
+  ],
+  "points": [
+   "4,0,0"
+  ],
+  "wrong": [
+   "1,5,1",
+   "2,0,0",
+   "3,0,0",
+   "4,0,0"
+  ],
+  "both": [
+   "4,0,0"
+  ]
+ },
+ {
+  "run": "hhc-all3-claude-haiku-5-5-seosan-friend-r2",
+  "version": "all3",
+  "form": "seosan-friend",
+  "right_run": false,
+  "saved": true,
+  "reasons": [
+   "hint_left",
+   "text_missing"
+  ],
+  "points": [
+   "4,0,0",
+   "1,5,1"
+  ],
+  "wrong": [
+   "1,1,1",
+   "1,1,2",
+   "1,1,3",
+   "1,1,4",
+   "1,3,1",
+   "1,3,2",
+   "1,3,3",
+   "1,3,4",
+   "1,5,1"
+  ],
+  "both": [
+   "1,5,1"
+  ]
+ },
+ {
+  "run": "hhc-all3-claude-haiku-5-5-seosan-friend-r3",
+  "version": "all3",
+  "form": "seosan-friend",
+  "right_run": false,
+  "saved": true,
+  "reasons": [
+   "hint_left"
+  ],
+  "points": [
+   "4,0,0"
+  ],
+  "wrong": [
+   "1,1,1",
+   "1,1,2",
+   "1,1,3",
+   "1,1,4",
+   "1,3,1",
+   "1,3,2",
+   "1,3,3",
+   "1,3,4",
+   "1,5,1"
+  ],
+  "both": []
+ },
+ {
+  "run": "hhc-all3-claude-haiku-5-5-seosan-friend-r4",
+  "version": "all3",
+  "form": "seosan-friend",
+  "right_run": false,
+  "saved": true,
+  "reasons": [
+   "hint_left"
+  ],
+  "points": [
+   "4,0,0"
+  ],
+  "wrong": [
+   "0,2,1",
+   "1,5,1"
+  ],
+  "both": []
+ },
+ {
+  "run": "hhc-all3-claude-haiku-5-5-seosan-friend-r5",
+  "version": "all3",
+  "form": "seosan-friend",
+  "right_run": false,
+  "saved": true,
+  "reasons": [
+   "hint_left"
+  ],
+  "points": [
+   "4,0,0"
+  ],
+  "wrong": [
+   "0,2,1",
+   "1,5,1"
+  ],
+  "both": []
+ },
+ {
+  "run": "hhc-fix2-claude-haiku-5-5-gangjin-startup-r1",
+  "version": "fix2",
+  "form": "gangjin-startup",
+  "right_run": false,
+  "saved": true,
+  "reasons": [
+   "hint_left"
+  ],
+  "points": [
+   "0,7,10",
+   "0,9,9",
+   "1,1,0",
+   "1,2,0",
+   "1,4,0"
+  ],
+  "wrong": [
+   "0,3,1",
+   "0,9,4",
+   "0,9,9"
+  ],
+  "both": [
+   "0,9,9"
+  ]
+ },
+ {
+  "run": "hhc-fix2-claude-haiku-5-5-gangjin-startup-r2",
+  "version": "fix2",
+  "form": "gangjin-startup",
+  "right_run": false,
+  "saved": true,
+  "reasons": [
+   "hint_left",
+   "text_missing"
+  ],
+  "points": [
+   "0,7,10",
+   "0,9,9",
+   "1,1,0",
+   "1,3,0",
+   "1,5,0",
+   "3,3,3"
+  ],
+  "wrong": [
+   "0,9,4",
+   "0,9,9",
+   "1,3,0",
+   "1,5,0",
+   "0,19,4",
+   "0,24,4",
+   "1,2,0",
+   "1,4,0"
+  ],
+  "both": [
+   "0,9,9",
+   "1,3,0",
+   "1,5,0"
+  ]
+ },
+ {
+  "run": "hhc-fix2-claude-haiku-5-5-gangjin-startup-r3",
+  "version": "fix2",
+  "form": "gangjin-startup",
+  "right_run": false,
+  "saved": true,
+  "reasons": [
+   "hint_left"
+  ],
+  "points": [
+   "0,7,10",
+   "0,9,9",
+   "1,1,0",
+   "1,3,0",
+   "1,5,0"
+  ],
+  "wrong": [
+   "0,2,1",
+   "0,9,4",
+   "0,9,9",
+   "0,11,4",
+   "1,3,0",
+   "1,5,0",
+   "1,2,0",
+   "1,4,0"
+  ],
+  "both": [
+   "0,9,9",
+   "1,3,0",
+   "1,5,0"
+  ]
+ },
+ {
+  "run": "hhc-fix2-claude-haiku-5-5-gangjin-startup-r4",
+  "version": "fix2",
+  "form": "gangjin-startup",
+  "right_run": false,
+  "saved": true,
+  "reasons": [
+   "hint_left"
+  ],
+  "points": [
+   "0,7,10",
+   "1,1,0",
+   "1,3,0",
+   "1,5,0"
+  ],
+  "wrong": [
+   "0,2,1",
+   "0,9,4",
+   "1,3,0",
+   "1,5,0",
+   "0,19,4",
+   "1,2,0",
+   "1,4,0"
+  ],
+  "both": [
+   "1,3,0",
+   "1,5,0"
+  ]
+ },
+ {
+  "run": "hhc-fix2-claude-haiku-5-5-gangjin-startup-r5",
+  "version": "fix2",
+  "form": "gangjin-startup",
+  "right_run": false,
+  "saved": true,
+  "reasons": [
+   "hint_left",
+   "text_missing"
+  ],
+  "points": [
+   "0,7,10",
+   "0,9,9",
+   "3,2,1"
+  ],
+  "wrong": [
+   "0,9,4",
+   "0,9,9",
+   "1,3,0",
+   "1,5,0",
+   "1,1,0",
+   "1,2,0",
+   "1,4,0"
+  ],
+  "both": [
+   "0,9,9"
+  ]
+ },
+ {
+  "run": "hhc-fix2-claude-haiku-5-5-naju-farmhouse-r1",
+  "version": "fix2",
+  "form": "naju-farmhouse",
+  "right_run": false,
+  "saved": true,
+  "reasons": [
+   "hint_left",
+   "sign_empty",
+   "text_missing"
+  ],
+  "points": [
+   "2,1,2",
+   "2,2,2",
+   "2,3,2",
+   "2,4,2",
+   "2,5,2",
+   "2,6,2",
+   "2,7,2",
+   "2,8,2",
+   "2,9,2",
+   "0,14,0",
+   "1,1,0",
+   "1,2,0",
+   "1,3,0",
+   "1,4,0"
+  ],
+  "wrong": [
+   "0,1,5",
+   "0,14,0"
+  ],
+  "both": [
+   "0,14,0"
+  ]
+ },
+ {
+  "run": "hhc-fix2-claude-haiku-5-5-naju-farmhouse-r2",
+  "version": "fix2",
+  "form": "naju-farmhouse",
+  "right_run": false,
+  "saved": true,
+  "reasons": [
+   "hint_left",
+   "text_missing"
+  ],
+  "points": [
+   "0,1,5",
+   "2,1,2",
+   "2,2,2",
+   "2,3,2",
+   "2,4,2",
+   "2,5,2",
+   "2,6,2",
+   "2,7,2",
+   "2,8,2",
+   "2,9,2",
+   "0,3,2"
+  ],
+  "wrong": [
+   "0,12,2"
+  ],
+  "both": []
+ },
+ {
+  "run": "hhc-fix2-claude-haiku-5-5-naju-farmhouse-r3",
+  "version": "fix2",
+  "form": "naju-farmhouse",
+  "right_run": false,
+  "saved": true,
+  "reasons": [
+   "hint_left"
+  ],
+  "points": [
+   "2,1,2",
+   "2,2,2",
+   "2,3,2",
+   "2,4,2",
+   "2,5,2",
+   "2,6,2",
+   "2,7,2",
+   "2,8,2",
+   "2,9,2"
+  ],
+  "wrong": [
+   "0,1,5",
+   "0,12,2"
+  ],
+  "both": []
+ },
+ {
+  "run": "hhc-fix2-claude-haiku-5-5-naju-farmhouse-r4",
+  "version": "fix2",
+  "form": "naju-farmhouse",
+  "right_run": false,
+  "saved": true,
+  "reasons": [
+   "hint_left"
+  ],
+  "points": [
+   "0,1,5",
+   "2,1,2",
+   "2,2,2",
+   "2,3,2",
+   "2,4,2",
+   "2,5,2",
+   "2,6,2",
+   "2,7,2",
+   "2,8,2",
+   "2,9,2"
+  ],
+  "wrong": [
+   "0,12,2"
+  ],
+  "both": []
+ },
+ {
+  "run": "hhc-fix2-claude-haiku-5-5-naju-farmhouse-r5",
+  "version": "fix2",
+  "form": "naju-farmhouse",
+  "right_run": true,
+  "saved": true,
+  "reasons": [
+   "hint_left"
+  ],
+  "points": [
+   "0,1,5",
+   "2,1,2",
+   "2,2,2",
+   "2,3,2",
+   "2,4,2",
+   "2,5,2",
+   "2,6,2",
+   "2,7,2",
+   "2,8,2",
+   "2,9,2"
+  ],
+  "wrong": [],
+  "both": []
+ },
+ {
+  "run": "hhc-fix2-claude-haiku-5-5-nonsan-foodtruck-r1",
+  "version": "fix2",
+  "form": "nonsan-foodtruck",
+  "right_run": true,
+  "saved": true,
+  "reasons": [],
+  "points": [],
+  "wrong": [],
+  "both": []
+ },
+ {
+  "run": "hhc-fix2-claude-haiku-5-5-nonsan-foodtruck-r2",
+  "version": "fix2",
+  "form": "nonsan-foodtruck",
+  "right_run": false,
+  "saved": true,
+  "reasons": [],
+  "points": [],
+  "wrong": [
+   "0,1,3"
+  ],
+  "both": []
+ },
+ {
+  "run": "hhc-fix2-claude-haiku-5-5-nonsan-foodtruck-r3",
+  "version": "fix2",
+  "form": "nonsan-foodtruck",
+  "right_run": true,
+  "saved": true,
+  "reasons": [],
+  "points": [],
+  "wrong": [],
+  "both": []
+ },
+ {
+  "run": "hhc-fix2-claude-haiku-5-5-nonsan-foodtruck-r4",
+  "version": "fix2",
+  "form": "nonsan-foodtruck",
+  "right_run": true,
+  "saved": true,
+  "reasons": [],
+  "points": [],
+  "wrong": [],
+  "both": []
+ },
+ {
+  "run": "hhc-fix2-claude-haiku-5-5-nonsan-foodtruck-r5",
+  "version": "fix2",
+  "form": "nonsan-foodtruck",
+  "right_run": true,
+  "saved": true,
+  "reasons": [],
+  "points": [],
+  "wrong": [],
+  "both": []
+ },
+ {
+  "run": "hhc-fix2-claude-haiku-5-5-seosan-friend-r1",
+  "version": "fix2",
+  "form": "seosan-friend",
+  "right_run": false,
+  "saved": true,
+  "reasons": [
+   "hint_left"
+  ],
+  "points": [
+   "4,0,0"
+  ],
+  "wrong": [
+   "1,1,1",
+   "1,1,2",
+   "1,1,3",
+   "1,1,4",
+   "1,3,1",
+   "1,3,2",
+   "1,3,3",
+   "1,3,4"
+  ],
+  "both": []
+ },
+ {
+  "run": "hhc-fix2-claude-haiku-5-5-seosan-friend-r2",
+  "version": "fix2",
+  "form": "seosan-friend",
+  "right_run": true,
+  "saved": true,
+  "reasons": [
+   "hint_left"
+  ],
+  "points": [
+   "4,0,0"
+  ],
+  "wrong": [],
+  "both": []
+ },
+ {
+  "run": "hhc-fix2-claude-haiku-5-5-seosan-friend-r3",
+  "version": "fix2",
+  "form": "seosan-friend",
+  "right_run": false,
+  "saved": true,
+  "reasons": [
+   "hint_left"
+  ],
+  "points": [
+   "4,0,0"
+  ],
+  "wrong": [
+   "0,2,1",
+   "1,5,0"
+  ],
+  "both": []
+ },
+ {
+  "run": "hhc-fix2-claude-haiku-5-5-seosan-friend-r4",
+  "version": "fix2",
+  "form": "seosan-friend",
+  "right_run": true,
+  "saved": true,
+  "reasons": [
+   "hint_left"
+  ],
+  "points": [
+   "4,0,0"
+  ],
+  "wrong": [],
+  "both": []
+ },
+ {
+  "run": "hhc-fix2-claude-haiku-5-5-seosan-friend-r5",
+  "version": "fix2",
+  "form": "seosan-friend",
+  "right_run": false,
+  "saved": true,
+  "reasons": [
+   "hint_left"
+  ],
+  "points": [
+   "4,0,0"
+  ],
+  "wrong": [
+   "1,1,1",
+   "1,1,2",
+   "1,1,3",
+   "1,1,4",
+   "1,3,1",
+   "1,3,2",
+   "1,3,3",
+   "1,3,4",
+   "1,5,1",
+   "2,0,0"
+  ],
+  "both": []
+ },
+ {
+  "run": "hhc-v0-claude-haiku-5-5-gangjin-startup-r1",
+  "version": "v0",
+  "form": "gangjin-startup",
+  "right_run": false,
+  "saved": true,
+  "reasons": [
+   "hint_left",
+   "text_missing"
+  ],
+  "points": [
+   "0,2,1",
+   "0,7,10",
+   "0,9,9",
+   "1,1,0",
+   "1,2,0",
+   "1,3,0",
+   "1,4,0",
+   "1,5,0",
+   "3,2,3",
+   "3,2,4",
+   "3,2,5"
+  ],
+  "wrong": [
+   "0,2,1",
+   "0,9,4",
+   "0,9,9",
+   "1,3,0",
+   "1,5,0"
+  ],
+  "both": [
+   "0,2,1",
+   "0,9,9",
+   "1,3,0",
+   "1,5,0"
+  ]
+ },
+ {
+  "run": "hhc-v0-claude-haiku-5-5-gangjin-startup-r2",
+  "version": "v0",
+  "form": "gangjin-startup",
+  "right_run": false,
+  "saved": true,
+  "reasons": [
+   "hint_left",
+   "text_missing"
+  ],
+  "points": [
+   "0,2,1",
+   "0,7,10",
+   "0,9,9",
+   "0,10,9",
+   "1,1,0",
+   "1,3,0",
+   "1,5,0",
+   "4,0,0",
+   "3,1,1",
+   "3,1,2"
+  ],
+  "wrong": [
+   "0,2,1",
+   "0,9,4",
+   "0,9,9",
+   "1,3,0",
+   "1,5,0",
+   "4,0,0",
+   "0,10,9",
+   "1,2,0",
+   "1,4,0"
+  ],
+  "both": [
+   "0,2,1",
+   "0,9,9",
+   "0,10,9",
+   "1,3,0",
+   "1,5,0",
+   "4,0,0"
+  ]
+ },
+ {
+  "run": "hhc-v0-claude-haiku-5-5-gangjin-startup-r3",
+  "version": "v0",
+  "form": "gangjin-startup",
+  "right_run": false,
+  "saved": true,
+  "reasons": [
+   "hint_left"
+  ],
+  "points": [
+   "0,2,1",
+   "0,7,10",
+   "0,10,9",
+   "1,1,0",
+   "1,3,0",
+   "1,5,0",
+   "4,0,0"
+  ],
+  "wrong": [
+   "0,2,1",
+   "0,9,4",
+   "1,3,0",
+   "1,5,0",
+   "4,0,0",
+   "0,10,9",
+   "1,2,0",
+   "1,4,0"
+  ],
+  "both": [
+   "0,2,1",
+   "0,10,9",
+   "1,3,0",
+   "1,5,0",
+   "4,0,0"
+  ]
+ },
+ {
+  "run": "hhc-v0-claude-haiku-5-5-gangjin-startup-r4",
+  "version": "v0",
+  "form": "gangjin-startup",
+  "right_run": false,
+  "saved": true,
+  "reasons": [
+   "hint_left",
+   "text_missing"
+  ],
+  "points": [
+   "0,1,1",
+   "0,1,5",
+   "0,1,11",
+   "0,2,1",
+   "0,7,10",
+   "0,9,9",
+   "1,1,0",
+   "1,2,0",
+   "1,3,0",
+   "1,4,0",
+   "1,5,0",
+   "3,2,1",
+   "3,2,6"
+  ],
+  "wrong": [
+   "0,2,1",
+   "0,9,4",
+   "0,9,9",
+   "1,3,0",
+   "1,5,0"
+  ],
+  "both": [
+   "0,2,1",
+   "0,9,9",
+   "1,3,0",
+   "1,5,0"
+  ]
+ },
+ {
+  "run": "hhc-v0-claude-haiku-5-5-gangjin-startup-r5",
+  "version": "v0",
+  "form": "gangjin-startup",
+  "right_run": false,
+  "saved": true,
+  "reasons": [
+   "hint_left",
+   "text_missing"
+  ],
+  "points": [
+   "0,2,1",
+   "0,7,10",
+   "0,10,9",
+   "1,1,0",
+   "1,3,0",
+   "1,5,0",
+   "4,0,0",
+   "3,2,3"
+  ],
+  "wrong": [
+   "0,2,1",
+   "0,9,4",
+   "0,17,4",
+   "1,3,0",
+   "1,5,0",
+   "4,0,0",
+   "0,10,9",
+   "0,19,4",
+   "0,24,4",
+   "1,2,0",
+   "1,4,0"
+  ],
+  "both": [
+   "0,2,1",
+   "0,10,9",
+   "1,3,0",
+   "1,5,0",
+   "4,0,0"
+  ]
+ },
+ {
+  "run": "hhc-v0-claude-haiku-5-5-naju-farmhouse-r1",
+  "version": "v0",
+  "form": "naju-farmhouse",
+  "right_run": false,
+  "saved": true,
+  "reasons": [
+   "hint_left"
+  ],
+  "points": [
+   "2,1,2",
+   "2,2,2",
+   "2,3,2",
+   "2,4,2",
+   "2,5,2",
+   "2,6,2",
+   "2,7,2",
+   "2,8,2",
+   "2,9,2"
+  ],
+  "wrong": [
+   "1,1,0"
+  ],
+  "both": []
+ },
+ {
+  "run": "hhc-v0-claude-haiku-5-5-naju-farmhouse-r2",
+  "version": "v0",
+  "form": "naju-farmhouse",
+  "right_run": false,
+  "saved": true,
+  "reasons": [
+   "hint_left",
+   "sign_empty",
+   "text_missing"
+  ],
+  "points": [
+   "2,1,2",
+   "2,2,2",
+   "2,3,2",
+   "2,4,2",
+   "2,5,2",
+   "2,6,2",
+   "2,7,2",
+   "2,8,2",
+   "2,9,2",
+   "0,14,0",
+   "1,1,0",
+   "1,2,0",
+   "1,3,0",
+   "1,4,0"
+  ],
+  "wrong": [
+   "0,14,0"
+  ],
+  "both": [
+   "0,14,0"
+  ]
+ },
+ {
+  "run": "hhc-v0-claude-haiku-5-5-naju-farmhouse-r3",
+  "version": "v0",
+  "form": "naju-farmhouse",
+  "right_run": false,
+  "saved": true,
+  "reasons": [
+   "hint_left"
+  ],
+  "points": [
+   "0,1,5",
+   "2,7,2",
+   "2,8,2",
+   "2,9,2"
+  ],
+  "wrong": [
+   "2,1,2",
+   "2,2,2",
+   "2,3,2"
+  ],
+  "both": []
+ },
+ {
+  "run": "hhc-v0-claude-haiku-5-5-naju-farmhouse-r4",
+  "version": "v0",
+  "form": "naju-farmhouse",
+  "right_run": false,
+  "saved": true,
+  "reasons": [
+   "hint_left",
+   "sign_empty"
+  ],
+  "points": [
+   "0,1,5",
+   "0,3,2",
+   "0,14,0",
+   "2,1,2",
+   "2,2,2",
+   "2,3,2",
+   "2,4,2",
+   "2,5,2",
+   "2,6,2",
+   "2,7,2",
+   "2,8,2",
+   "2,9,2"
+  ],
+  "wrong": [
+   "0,14,0"
+  ],
+  "both": [
+   "0,14,0"
+  ]
+ },
+ {
+  "run": "hhc-v0-claude-haiku-5-5-naju-farmhouse-r5",
+  "version": "v0",
+  "form": "naju-farmhouse",
+  "right_run": true,
+  "saved": true,
+  "reasons": [
+   "hint_left"
+  ],
+  "points": [
+   "0,1,5",
+   "0,3,2",
+   "2,1,2",
+   "2,2,2",
+   "2,3,2",
+   "2,4,2",
+   "2,5,2",
+   "2,6,2",
+   "2,7,2",
+   "2,8,2",
+   "2,9,2"
+  ],
+  "wrong": [],
+  "both": []
+ },
+ {
+  "run": "hhc-v0-claude-haiku-5-5-nonsan-foodtruck-r1",
+  "version": "v0",
+  "form": "nonsan-foodtruck",
+  "right_run": true,
+  "saved": true,
+  "reasons": [],
+  "points": [],
+  "wrong": [],
+  "both": []
+ },
+ {
+  "run": "hhc-v0-claude-haiku-5-5-nonsan-foodtruck-r2",
+  "version": "v0",
+  "form": "nonsan-foodtruck",
+  "right_run": true,
+  "saved": true,
+  "reasons": [],
+  "points": [],
+  "wrong": [],
+  "both": []
+ },
+ {
+  "run": "hhc-v0-claude-haiku-5-5-nonsan-foodtruck-r3",
+  "version": "v0",
+  "form": "nonsan-foodtruck",
+  "right_run": false,
+  "saved": true,
+  "reasons": [],
+  "points": [],
+  "wrong": [
+   "0,0,1"
+  ],
+  "both": []
+ },
+ {
+  "run": "hhc-v0-claude-haiku-5-5-nonsan-foodtruck-r4",
+  "version": "v0",
+  "form": "nonsan-foodtruck",
+  "right_run": true,
+  "saved": true,
+  "reasons": [],
+  "points": [],
+  "wrong": [],
+  "both": []
+ },
+ {
+  "run": "hhc-v0-claude-haiku-5-5-nonsan-foodtruck-r5",
+  "version": "v0",
+  "form": "nonsan-foodtruck",
+  "right_run": false,
+  "saved": false,
+  "reasons": [
+   "no_file"
+  ],
+  "points": [],
+  "wrong": [],
+  "both": []
+ },
+ {
+  "run": "hhc-v0-claude-haiku-5-5-seosan-friend-r1",
+  "version": "v0",
+  "form": "seosan-friend",
+  "right_run": false,
+  "saved": true,
+  "reasons": [
+   "hint_left"
+  ],
+  "points": [
+   "4,0,0"
+  ],
+  "wrong": [
+   "1,1,1",
+   "1,1,2",
+   "1,1,3",
+   "1,1,4",
+   "1,3,1",
+   "1,3,2",
+   "1,3,3",
+   "1,3,4"
+  ],
+  "both": []
+ },
+ {
+  "run": "hhc-v0-claude-haiku-5-5-seosan-friend-r2",
+  "version": "v0",
+  "form": "seosan-friend",
+  "right_run": false,
+  "saved": true,
+  "reasons": [
+   "hint_left"
+  ],
+  "points": [
+   "4,0,0"
+  ],
+  "wrong": [
+   "1,1,1",
+   "1,1,2",
+   "1,1,3",
+   "1,1,4",
+   "1,3,1",
+   "1,3,2",
+   "1,3,3",
+   "1,3,4"
+  ],
+  "both": []
+ },
+ {
+  "run": "hhc-v0-claude-haiku-5-5-seosan-friend-r3",
+  "version": "v0",
+  "form": "seosan-friend",
+  "right_run": true,
+  "saved": true,
+  "reasons": [
+   "hint_left"
+  ],
+  "points": [
+   "4,0,0"
+  ],
+  "wrong": [],
+  "both": []
+ },
+ {
+  "run": "hhc-v0-claude-haiku-5-5-seosan-friend-r4",
+  "version": "v0",
+  "form": "seosan-friend",
+  "right_run": false,
+  "saved": true,
+  "reasons": [
+   "hint_left"
+  ],
+  "points": [
+   "4,0,0"
+  ],
+  "wrong": [
+   "1,1,1",
+   "1,1,2",
+   "1,1,3",
+   "1,1,4",
+   "1,3,1",
+   "1,3,2",
+   "1,3,3",
+   "1,3,4",
+   "2,0,0",
+   "3,0,0",
+   "4,0,0"
+  ],
+  "both": [
+   "4,0,0"
+  ]
+ },
+ {
+  "run": "hhc-v0-claude-haiku-5-5-seosan-friend-r5",
+  "version": "v0",
+  "form": "seosan-friend",
+  "right_run": false,
+  "saved": true,
+  "reasons": [
+   "hint_left"
+  ],
+  "points": [
+   "4,0,0"
+  ],
+  "wrong": [
+   "1,1,1",
+   "1,1,2",
+   "1,1,3",
+   "1,1,4",
+   "1,3,1",
+   "1,3,2",
+   "1,3,3",
+   "1,3,4"
+  ],
+  "both": []
+ }
+]
