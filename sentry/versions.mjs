@@ -35,6 +35,8 @@ const widgets = [
   widget('Held-out forms: key-free checks', 'Read from the blank form, the calls and the saved file', `${ANY} ${RUN}`, [V, ['form.split', 'set'], ...free.slice(1)], 'release', [0, 6, 6, 3]),
   wrongOk('Held-out forms, sets A and B', ANY, 0),
   widget('Held-out forms: runs that need a look', 'What the monitor watches', `${ANY} ${RUN} form.check.alert:yes`, [V, ['form.split', 'set'], ['form.model', 'model'], ['form.check.alert_reason', 'reason'], N], '-count()', [3, 9, 3, 4]),
+  // Without the all3 run that was killed: it sent no agent span. The logs have 52 wrong runs of all3, 2 of them marked. Set A is `held-out`, set B `held-out-b`.
+  widget("Sets A and B: runs the first alert marks, by version and the key's result", 'The first alert is form.check.alert. The result needs the key', `${ANY} ${RUN}`, [V, ['form.split', 'set'], ['form.outcome', 'result by the key'], N, ['count_if(form.check.alert,equals,yes)', 'marked by the alert']], '-release', [0, 9, 6, 4]),
   wrongOk('Held-out forms, set C', 'form.batch:hhc', 0),
   widget('Held-out forms, sets A and B: every write with span status ok', 'Key-free flags beside what the key says', `${ANY} has:form.check.flags span.status:ok`, [['form.check.flags', 'key-free checks'], ['form.write.verdict', 'key says'], ['count()', 'writes']], '-count()', [3, 9, 3, 4]),
   widget('Development forms: Qwen4 35B A3B, right cells by version', 'Needs the key. Runs without a file count as zero', `${QWEN} ${RUN}`, score, 'release', [0, 13, 3, 3]),
@@ -46,6 +48,6 @@ const widgets = [
   widget('Development forms: refused calls by version', 'By rhwp, or by one of the agent\'s own checks', `${FIRST} form.call.outcome:refused`, [V, ['form.call.refused_by', 'refused by'], ['form.call.refusal', 'reason'], ['count()', 'calls']], '-count()', [3, 22, 3, 4]),
 ];
 // Height of each line of the page, fitted to its rows: a table shows about 3 rows at 2, 6 at 3, 9 at 4, 12 at 5 and 15 at 6.
-const HEIGHTS = [2, 5, 4, 2, 2, 2, 4, 4, 4, 5, 6, 4, 4]; let line = -1, top = 0;
+const HEIGHTS = [2, 5, 4, 2, 2, 2, 4, 4, 4, 4, 5, 6, 4, 4]; let line = -1, top = 0;
 for (const w of widgets) { if (w.layout.x === 0) { top += HEIGHTS[line] ?? 0; line += 1; } w.layout.y = top; w.layout.h = HEIGHTS[line]; }
 console.log(JSON.stringify({ title, widgets, projects: [], environment: [], period: '14d', filters: {} }));
