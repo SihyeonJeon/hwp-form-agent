@@ -16,6 +16,8 @@ bash bench/box.sh run gemma-4-E4B-it moleg-law
 
 It builds the image, downloads the four forms that aren't in this repository, downloads the model, starts the model server, runs the agent once and prints the score. The run is saved under `runs/`. Models are listed in `agent/models.json`, forms in `forms/forms.json`.
 
+`node bench/live.mjs` with the same options as `bench/run.mjs` makes the same run and prints each model call and tool call as it happens, then the score.
+
 Score the saved runs again, without a model:
 
 ```bash
@@ -231,7 +233,7 @@ With F1 on, that alert has little left to see: it marks 2 of 52 wrong runs of Al
 | All 3, set C, Haiku | 13 of 14 | 2 of 6 | 0 of 14 | 0 of 6 |
 | Fix 2, set C, Haiku | 12 of 13 | 3 of 7 | 0 of 13 | 0 of 7 |
 
-The rule was written from the runs in the first two rows, so those figures are fitted. The third row was run afterwards, on the same forms. The last three are on forms the rule had never seen: it marks 39 of 42 wrong runs and also 7 of 18 right ones. It marks a run, not the cell that is wrong. In 22 of the 39, at least one of the cells behind its reason is wrong by the key. In 16, the key accepts every one of those cells and the fault is somewhere else. One saved no file. `results/held-out-c-haiku-look-cells.md` lists them. `sentry/monitor-look.json` is its monitor.
+The rule was written from the runs in the first two rows, so those figures are fitted. The third row was run afterwards, on the same forms. The last three are on forms the rule had never seen: it marks 39 of 42 wrong runs and also 7 of 18 right ones. The 39 come from which forms were in the set. On three of the four it marks every run, right or wrong, and on `nonsan-foodtruck` it marks only the run that saved no file, 1 wrong run of 4. It also marks a correct fill of each of those three forms, for text that is still there when the form is right: an option nobody ticks, the empty score brackets for the office, the "no" beside a ticked "yes". `results/held-out-c-look-by-cell.md` lists the cells, and `results/held-out-c-haiku-look.md` has both alerts by form. It marks a run, not the cell that is wrong. In 22 of the 39, at least one of the cells behind its reason is wrong by the key. In 16, the key accepts every one of those cells and the fault is somewhere else. One saved no file. `results/held-out-c-haiku-look-cells.md` lists them. `sentry/monitor-look.json` is its monitor.
 
 `docs/attributes.md` lists every attribute and says which ones need a key. `docs/roles.md` states the rule that decides which cells are printed and which are to be filled in.
 

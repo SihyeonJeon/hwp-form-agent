@@ -17,3 +17,16 @@ A wrong run is one that isn't fully right by the key. The last two columns are t
 | All, v0 | 44 of 48 | 4 | 10 of 32 | 13 of 48 | 4 of 32 |
 
 Reasons, one run can have several. On wrong runs: hint left 60, text missing 21, sign empty 27, no file 3, time limit 2, output limit 2. On right runs: hint left 13, text missing 4.
+
+## By form, all versions together
+
+| Form | Runs | Wrong runs marked | Right runs marked | First rule: wrong runs marked | First rule: right runs marked |
+|---|---|---|---|---|---|
+| `guri-policy` | 20 | 15 of 16 | 4 of 4 | 0 of 16 | 0 of 4 |
+| `heritage` | 20 | 10 of 10 | 0 of 10 | 0 of 10 | 0 of 10 |
+| `incheon-budget` | 20 | 6 of 13 | 7 of 7 | 0 of 13 | 0 of 7 |
+| `mafra-rules` | 20 | 18 of 19 | 1 of 1 | 2 of 19 | 0 of 1 |
+| `mois-safety` | 20 | 20 of 20 | no such run | 5 of 20 | no such run |
+| `procurement` | 20 | no such run | 0 of 20 | no such run | 0 of 20 |
+| `seoul-paperwork` | 20 | 3 of 6 | 1 of 14 | 0 of 6 | 0 of 14 |
+| `uiwang-sns` | 20 | 14 of 16 | 1 of 4 | 8 of 16 | 4 of 4 |

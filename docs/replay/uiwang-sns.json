@@ -29,5 +29,18 @@
  "2,2,4": "Past activity 2: work",
  "3,1,0": "About me and content plan",
  "4,1,0": "Printed notes",
- "6,0,0": "Consent to data use"
+ "6,0,0": "Consent to data use",
+ "focus": {
+  "cell": "0,3,1",
+  "page": 1,
+  "top": 326,
+  "middle": 457,
+  "title": "One cell, three runs: Occupation",
+  "text": "The form prints a note inside the answer cell: \"* student (school, year, major) / employee (company, department, duties) / homemaker, etc.\" The model wrote an answer there in every run.",
+  "runs": {
+   "v0": "Written: \"employee (Example Design, editorial department, making book covers)\".",
+   "all3": "The same answer. The agent's check took the note for a printed instruction and refused the write, so the note is still in the cell.",
+   "fix2": "Written: \"employee (Example Design, editorial department, book cover design)\"."
+  }
+ }
 }

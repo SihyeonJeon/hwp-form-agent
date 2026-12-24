@@ -3370,5 +3370,120 @@
   ],
   "command": "jq '(.runs) as $r | def lost($v): ([$r[] | select(.version==$v and .form==\"seosan-friend\") | .cells[] | select(.verdict!=\"right\" and (.cell|test(\"^1,[13],[1-4]$\")))] | length) + ([$r[] | select(.version==$v and (.saved|not)) | .required] | add // 0); [([$r[]|select(.version==\"fix2\")|.right]|add)-([$r[]|select(.version==\"v0\")|.right]|add), lost(\"v0\")-lost(\"fix2\")]' results/held-out-c-haiku.json",
   "file_made_by": "node bench/heldout.mjs --runs runs/hhc --sentry sentry/exports/hhc.json --out results/held-out-c-haiku"
+ },
+ {
+  "name": "Set C, Haiku, by form, second alert: wrong runs marked, wrong runs, right runs marked, right runs",
+  "value": {
+   "gangjin-startup": [
+    15,
+    15,
+    0,
+    0
+   ],
+   "naju-farmhouse": [
+    11,
+    11,
+    4,
+    4
+   ],
+   "nonsan-foodtruck": [
+    1,
+    4,
+    0,
+    11
+   ],
+   "seosan-friend": [
+    12,
+    12,
+    3,
+    3
+   ]
+  },
+  "command": "jq 'group_by(.form) | map({(.[0].form): [(map(select(.wrong and (.look|length>0)))|length), (map(select(.wrong))|length), (map(select((.wrong|not) and (.look|length>0)))|length), (map(select(.wrong|not))|length)]}) | add' results/held-out-c-haiku-look.json",
+  "file_made_by": "node bench/look.mjs --runs runs/hhc --out results/held-out-c-haiku-look"
+ },
+ {
+  "name": "Set C, Haiku, by form, first alert: wrong runs marked, wrong runs, right runs marked, right runs",
+  "value": {
+   "gangjin-startup": [
+    0,
+    15,
+    0,
+    0
+   ],
+   "naju-farmhouse": [
+    0,
+    11,
+    0,
+    4
+   ],
+   "nonsan-foodtruck": [
+    1,
+    4,
+    0,
+    11
+   ],
+   "seosan-friend": [
+    4,
+    12,
+    1,
+    3
+   ]
+  },
+  "command": "jq 'group_by(.form) | map({(.[0].form): [(map(select(.wrong and (.first)))|length), (map(select(.wrong))|length), (map(select((.wrong|not) and (.first)))|length), (map(select(.wrong|not))|length)]}) | add' results/held-out-c-haiku-look.json",
+  "file_made_by": "node bench/look.mjs --runs runs/hhc --out results/held-out-c-haiku-look"
+ },
+ {
+  "name": "Set C, one correct fill per form: does the second alert mark it",
+  "value": {
+   "gangjin-startup": true,
+   "naju-farmhouse": true,
+   "nonsan-foodtruck": false,
+   "seosan-friend": true
+  },
+  "command": "jq 'map({(.form): .correct_fill.marked}) | add' results/held-out-c-look-by-cell.json",
+  "file_made_by": "node bench/lookforms.mjs --runs runs/hhc --fills bench/correct-fills --out results/held-out-c-look-by-cell"
+ },
+ {
+  "name": "Set C, one correct fill per form: cells right by the key, of the required",
+  "value": {
+   "gangjin-startup": [
+    27,
+    27
+   ],
+   "naju-farmhouse": [
+    24,
+    24
+   ],
+   "nonsan-foodtruck": [
+    14,
+    14
+   ],
+   "seosan-friend": [
+    21,
+    21
+   ]
+  },
+  "command": "jq 'map({(.form): [.correct_fill.right, .correct_fill.required]}) | add' results/held-out-c-look-by-cell.json",
+  "file_made_by": "node bench/lookforms.mjs --runs runs/hhc --fills bench/correct-fills --out results/held-out-c-look-by-cell"
+ },
+ {
+  "name": "Set C, Haiku, by form: cells that set hint_left or sign_empty in every run that saved a file",
+  "value": {
+   "gangjin-startup": [
+    "0,7,10"
+   ],
+   "naju-farmhouse": [
+    "2,7,2",
+    "2,8,2",
+    "2,9,2"
+   ],
+   "nonsan-foodtruck": [],
+   "seosan-friend": [
+    "4,0,0"
+   ]
+  },
+  "command": "jq 'map(. as $f | {(.form): [.cells[] | select(.runs == $f.runs_with_file) | .cell]}) | add' results/held-out-c-look-by-cell.json",
+  "file_made_by": "node bench/lookforms.mjs --runs runs/hhc --fills bench/correct-fills --out results/held-out-c-look-by-cell"
  }
 ]
