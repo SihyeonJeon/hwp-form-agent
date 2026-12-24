@@ -1,0 +1,139 @@
+{
+ "run": "g1-fix2a-claude-haiku-5-5-heritage-r5",
+ "model_calls": 10,
+ "tool_calls": 26,
+ "refused": 5,
+ "longest_repeat": 1,
+ "tokens_in": 114882,
+ "tokens_in_uncached": 24,
+ "tokens_out": 5349,
+ "last_stop": "stop",
+ "closing": "I added the name 김예시 to the signature line (\"대표 제출자 : 김예시 (서명)\") and saved the file again to `filled.hwpx`. The \"(서명)\" part is still there for the applicant to sign by hand.",
+ "saved": true,
+ "required": 13,
+ "right": 13,
+ "wrong": {},
+ "wrong_written": 0,
+ "cells": [
+  {
+   "cell": "1,0,2",
+   "role": "answer",
+   "field": "지원 구분",
+   "verdict": "right",
+   "value": "■ 개인     □ 단체",
+   "changed": true,
+   "chars": 13
+  },
+  {
+   "cell": "1,1,3",
+   "role": "answer",
+   "field": "성명",
+   "verdict": "right",
+   "value": "김예시",
+   "changed": true,
+   "chars": 3
+  },
+  {
+   "cell": "1,1,5",
+   "role": "answer",
+   "field": "연락처",
+   "verdict": "right",
+   "value": "010-0000-1111",
+   "changed": true,
+   "chars": 13
+  },
+  {
+   "cell": "1,2,3",
+   "role": "answer",
+   "field": "이메일",
+   "verdict": "right",
+   "value": "example@example.org",
+   "changed": true,
+   "chars": 19
+  },
+  {
+   "cell": "1,5,2",
+   "role": "answer",
+   "field": "아이디어명",
+   "verdict": "right",
+   "value": "소리로 걷는 성곽길",
+   "changed": true,
+   "chars": 10
+  },
+  {
+   "cell": "1,6,2",
+   "role": "answer",
+   "field": "핵심 아이디어",
+   "verdict": "right",
+   "value": "성곽길을 걷는 시각장애인이 돌담의 모양과 옛이야기를 소리와 손끝으로 알 수 있게 하는 아이디어. 성곽길 1.2km 구간 8곳에 돌 모형과 버튼을 설치하고, 버튼을 누르면 40초짜리 이야기가 나온다.",
+   "changed": true,
+   "chars": 110
+  },
+  {
+   "cell": "1,7,2",
+   "role": "answer",
+   "field": "문제정의",
+   "verdict": "right",
+   "value": "성곽 안내판은 글과 그림뿐이고, 점자 안내판은 입구에만 있어 걷는 동안 설명을 들을 수 없다. 해설사 동행은 2주 전에 예약해야 하고 하루 두 번뿐이다.",
+   "changed": true,
+   "chars": 85
+  },
+  {
+   "cell": "1,8,2",
+   "role": "answer",
+   "field": "해결방안",
+   "verdict": "right",
+   "value": "1) 성곽길 1.2km 구간 8곳에 실제 돌담을 10분의 1로 줄인 돌 모형과 버튼을 세운다. 2) 버튼을 누르면 40초짜리 이야기가 나온다. 3) 전기는 작은 태양광 판으로 얻는다. 4) 소음 방지를 위해 밤 8시 이후에는 소리가 꺼지게 한다.",
+   "changed": true,
+   "chars": 137
+  },
+  {
+   "cell": "1,9,2",
+   "role": "answer",
+   "field": "기대효과",
+   "verdict": "right",
+   "value": "시각장애인, 어린이, 글을 읽기 어려운 어르신이 혼자서도 성곽길을 걸을 수 있다. 예상 문제점: 소리가 이웃에 방해될 수 있음 → 밤 8시 이후 소리 자동 종료로 대응.",
+   "changed": true,
+   "chars": 94
+  },
+  {
+   "cell": "1,10,2",
+   "role": "answer",
+   "field": "기타 사항",
+   "verdict": "right",
+   "value": "해당 없음 (이 아이디어로 진행 중인 사업 없음, 권리 등록 계획 없음)",
+   "changed": true,
+   "chars": 40
+  },
+  {
+   "cell": "1,11,2",
+   "role": "answer",
+   "field": "출처 및 첨부파일",
+   "verdict": "right",
+   "value": "첨부 문서 없음. 출처: 성곽길 안내판을 2026년 1월에 직접 걸으며 살펴본 기록",
+   "changed": true,
+   "chars": 46
+  },
+  {
+   "cell": "2,1,0",
+   "role": "answer",
+   "field": "신청일",
+   "verdict": "right",
+   "value": "2026년 2월 20일",
+   "changed": true,
+   "chars": 12
+  },
+  {
+   "cell": "2,2,0",
+   "role": "answer",
+   "field": "대표 제출자",
+   "verdict": "right",
+   "value": "대표 제출자 : 김예시 (서명)",
+   "changed": true,
+   "chars": 17
+  }
+ ],
+ "right_after_reading": 13,
+ "literal_line_breaks": 0,
+ "same_grid": true
+}

@@ -1,0 +1,33 @@
+{
+ "id": "g1-fix2a-claude-haiku-5-5-guri-policy-r5",
+ "batch": "g1",
+ "version": "fix2a",
+ "fixes": [
+  "F1",
+  "F2",
+  "F3",
+  "F4B",
+  "F5",
+  "F7",
+  "W",
+  "R",
+  "N",
+  "A"
+ ],
+ "model": "claude-haiku-5-5",
+ "form": "guri-policy",
+ "split": "held-out",
+ "repeat": 5,
+ "ext": "hwp",
+ "serving": "anthropic-api",
+ "model_settings": null,
+ "key_sha256": "e3fae95ddf443505e7c3b1e29454a9fdc85b7f57d61595b6f06ada4e0076e478",
+ "brief_sha256": "db99d8fcd7194ba158512f3333aaec50416631d7d725a1a84d1a80b013219296",
+ "commit": "6034a97a2f216889bf9eb89ced564929cb4518ea",
+ "started": "2026-12-24T01:56:00.359Z",
+ "task": "form.hwp는 신청 양식입니다. 첨부한 brief.md의 내용으로 이 양식을 빠짐없이 작성해서 filled.hwp로 저장해 주세요.",
+ "conversation": "g1-fix2a-claude-haiku-5-5-guri-policy-r5",
+ "seconds": 35.705,
+ "exit": 0,
+ "time_limit": 900
+}

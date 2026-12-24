@@ -1886,5 +1886,227 @@
   ],
   "command": "jq '[.runs[] | select(.version==\"all3\" and .compactions_started>0) | .id]' results/held-out-b-qwen4.json",
   "file_made_by": "node bench/heldout.mjs --runs runs/hqb --sentry sentry/exports/hqb.json --out results/held-out-b-qwen4"
+ },
+ {
+  "name": "Second alert rule, fix2a, 13 forms, Haiku: wrong runs marked",
+  "value": 22,
+  "command": "jq '[.[] | select(.version==\"fix2a\" and (.wrong and (.look|length>0)))] | length' results/look-fix2.json",
+  "file_made_by": "node bench/look.mjs --runs runs/g1 --out results/look-fix2"
+ },
+ {
+  "name": "Second alert rule, fix2a, 13 forms, Haiku: wrong runs",
+  "value": 34,
+  "command": "jq '[.[] | select(.version==\"fix2a\" and (.wrong))] | length' results/look-fix2.json",
+  "file_made_by": "node bench/look.mjs --runs runs/g1 --out results/look-fix2"
+ },
+ {
+  "name": "Second alert rule, fix2a, 13 forms, Haiku: right runs marked",
+  "value": 6,
+  "command": "jq '[.[] | select(.version==\"fix2a\" and ((.wrong|not) and (.look|length>0)))] | length' results/look-fix2.json",
+  "file_made_by": "node bench/look.mjs --runs runs/g1 --out results/look-fix2"
+ },
+ {
+  "name": "Second alert rule, fix2a, 13 forms, Haiku: right runs",
+  "value": 31,
+  "command": "jq '[.[] | select(.version==\"fix2a\" and (.wrong|not))] | length' results/look-fix2.json",
+  "file_made_by": "node bench/look.mjs --runs runs/g1 --out results/look-fix2"
+ },
+ {
+  "name": "Second alert rule, fix2a, 13 forms, Haiku: first alert, wrong runs marked",
+  "value": 0,
+  "command": "jq '[.[] | select(.version==\"fix2a\" and (.wrong and .first))] | length' results/look-fix2.json",
+  "file_made_by": "node bench/look.mjs --runs runs/g1 --out results/look-fix2"
+ },
+ {
+  "name": "Second alert rule, fix2b, 13 forms, Haiku: wrong runs marked",
+  "value": 26,
+  "command": "jq '[.[] | select(.version==\"fix2b\" and (.wrong and (.look|length>0)))] | length' results/look-fix2.json",
+  "file_made_by": "node bench/look.mjs --runs runs/g1 --out results/look-fix2"
+ },
+ {
+  "name": "Second alert rule, fix2b, 13 forms, Haiku: wrong runs",
+  "value": 38,
+  "command": "jq '[.[] | select(.version==\"fix2b\" and (.wrong))] | length' results/look-fix2.json",
+  "file_made_by": "node bench/look.mjs --runs runs/g1 --out results/look-fix2"
+ },
+ {
+  "name": "Second alert rule, fix2b, 13 forms, Haiku: right runs marked",
+  "value": 4,
+  "command": "jq '[.[] | select(.version==\"fix2b\" and ((.wrong|not) and (.look|length>0)))] | length' results/look-fix2.json",
+  "file_made_by": "node bench/look.mjs --runs runs/g1 --out results/look-fix2"
+ },
+ {
+  "name": "Second alert rule, fix2b, 13 forms, Haiku: right runs",
+  "value": 27,
+  "command": "jq '[.[] | select(.version==\"fix2b\" and (.wrong|not))] | length' results/look-fix2.json",
+  "file_made_by": "node bench/look.mjs --runs runs/g1 --out results/look-fix2"
+ },
+ {
+  "name": "Second alert rule, fix2b, 13 forms, Haiku: first alert, wrong runs marked",
+  "value": 4,
+  "command": "jq '[.[] | select(.version==\"fix2b\" and (.wrong and .first))] | length' results/look-fix2.json",
+  "file_made_by": "node bench/look.mjs --runs runs/g1 --out results/look-fix2"
+ },
+ {
+  "name": "Choice of the repair, 13 forms, Haiku, all3: required cells right",
+  "value": 1025,
+  "command": "jq '.all3 | [.[]|.right]|add' results/fix2-choice.json",
+  "file_made_by": "node bench/choose.mjs --a runs/g1:fix2a --b runs/g1:fix2b --base runs/d6:all3,runs/hhb:all3,runs/hha:all3 --cells 'uiwang-sns:0,3,1;1,7,1;3,1,0' --out results/fix2-choice"
+ },
+ {
+  "name": "Choice of the repair, 13 forms, Haiku, all3: fully right runs",
+  "value": 29,
+  "command": "jq '.all3 | [.[]|select(.full)]|length' results/fix2-choice.json",
+  "file_made_by": "node bench/choose.mjs --a runs/g1:fix2a --b runs/g1:fix2b --base runs/d6:all3,runs/hhb:all3,runs/hha:all3 --cells 'uiwang-sns:0,3,1;1,7,1;3,1,0' --out results/fix2-choice"
+ },
+ {
+  "name": "Choice of the repair, 13 forms, Haiku, all3: labels and instructions changed",
+  "value": 21,
+  "command": "jq '.all3 | [.[]|.printed]|add' results/fix2-choice.json",
+  "file_made_by": "node bench/choose.mjs --a runs/g1:fix2a --b runs/g1:fix2b --base runs/d6:all3,runs/hhb:all3,runs/hha:all3 --cells 'uiwang-sns:0,3,1;1,7,1;3,1,0' --out results/fix2-choice"
+ },
+ {
+  "name": "Choice of the repair, 13 forms, Haiku, all3: wrong cells written",
+  "value": 61,
+  "command": "jq '.all3 | [.[]|.wrong_written]|add' results/fix2-choice.json",
+  "file_made_by": "node bench/choose.mjs --a runs/g1:fix2a --b runs/g1:fix2b --base runs/d6:all3,runs/hhb:all3,runs/hha:all3 --cells 'uiwang-sns:0,3,1;1,7,1;3,1,0' --out results/fix2-choice"
+ },
+ {
+  "name": "Choice of the repair, 13 forms, Haiku, all3: runs without a file",
+  "value": 0,
+  "command": "jq '.all3 | [.[]|select(.saved|not)]|length' results/fix2-choice.json",
+  "file_made_by": "node bench/choose.mjs --a runs/g1:fix2a --b runs/g1:fix2b --base runs/d6:all3,runs/hhb:all3,runs/hha:all3 --cells 'uiwang-sns:0,3,1;1,7,1;3,1,0' --out results/fix2-choice"
+ },
+ {
+  "name": "Choice of the repair, 13 forms, Haiku, all3: writes the guard refused",
+  "value": 80,
+  "command": "jq '.all3 | [.[]|.refused]|add' results/fix2-choice.json",
+  "file_made_by": "node bench/choose.mjs --a runs/g1:fix2a --b runs/g1:fix2b --base runs/d6:all3,runs/hhb:all3,runs/hha:all3 --cells 'uiwang-sns:0,3,1;1,7,1;3,1,0' --out results/fix2-choice"
+ },
+ {
+  "name": "Choice of the repair, 13 forms, Haiku, all3: writes let through after a refusal",
+  "value": 0,
+  "command": "jq '.all3 | [.[]|.overruled]|add' results/fix2-choice.json",
+  "file_made_by": "node bench/choose.mjs --a runs/g1:fix2a --b runs/g1:fix2b --base runs/d6:all3,runs/hhb:all3,runs/hha:all3 --cells 'uiwang-sns:0,3,1;1,7,1;3,1,0' --out results/fix2-choice"
+ },
+ {
+  "name": "Choice of the repair, 13 forms, Haiku, all3: of those, right by the key",
+  "value": 0,
+  "command": "jq '.all3 | [.[]|.overruled_right]|add' results/fix2-choice.json",
+  "file_made_by": "node bench/choose.mjs --a runs/g1:fix2a --b runs/g1:fix2b --base runs/d6:all3,runs/hhb:all3,runs/hha:all3 --cells 'uiwang-sns:0,3,1;1,7,1;3,1,0' --out results/fix2-choice"
+ },
+ {
+  "name": "Choice of the repair, 13 forms, Haiku, all3: right on uiwang-sns",
+  "value": 91,
+  "command": "jq '.all3 | [.[]|select(.form==\"uiwang-sns\")|.right]|add' results/fix2-choice.json",
+  "file_made_by": "node bench/choose.mjs --a runs/g1:fix2a --b runs/g1:fix2b --base runs/d6:all3,runs/hhb:all3,runs/hha:all3 --cells 'uiwang-sns:0,3,1;1,7,1;3,1,0' --out results/fix2-choice"
+ },
+ {
+  "name": "Choice of the repair, 13 forms, Haiku, fix2a: required cells right",
+  "value": 1036,
+  "command": "jq '.fix2a | [.[]|.right]|add' results/fix2-choice.json",
+  "file_made_by": "node bench/choose.mjs --a runs/g1:fix2a --b runs/g1:fix2b --base runs/d6:all3,runs/hhb:all3,runs/hha:all3 --cells 'uiwang-sns:0,3,1;1,7,1;3,1,0' --out results/fix2-choice"
+ },
+ {
+  "name": "Choice of the repair, 13 forms, Haiku, fix2a: fully right runs",
+  "value": 31,
+  "command": "jq '.fix2a | [.[]|select(.full)]|length' results/fix2-choice.json",
+  "file_made_by": "node bench/choose.mjs --a runs/g1:fix2a --b runs/g1:fix2b --base runs/d6:all3,runs/hhb:all3,runs/hha:all3 --cells 'uiwang-sns:0,3,1;1,7,1;3,1,0' --out results/fix2-choice"
+ },
+ {
+  "name": "Choice of the repair, 13 forms, Haiku, fix2a: labels and instructions changed",
+  "value": 18,
+  "command": "jq '.fix2a | [.[]|.printed]|add' results/fix2-choice.json",
+  "file_made_by": "node bench/choose.mjs --a runs/g1:fix2a --b runs/g1:fix2b --base runs/d6:all3,runs/hhb:all3,runs/hha:all3 --cells 'uiwang-sns:0,3,1;1,7,1;3,1,0' --out results/fix2-choice"
+ },
+ {
+  "name": "Choice of the repair, 13 forms, Haiku, fix2a: wrong cells written",
+  "value": 67,
+  "command": "jq '.fix2a | [.[]|.wrong_written]|add' results/fix2-choice.json",
+  "file_made_by": "node bench/choose.mjs --a runs/g1:fix2a --b runs/g1:fix2b --base runs/d6:all3,runs/hhb:all3,runs/hha:all3 --cells 'uiwang-sns:0,3,1;1,7,1;3,1,0' --out results/fix2-choice"
+ },
+ {
+  "name": "Choice of the repair, 13 forms, Haiku, fix2a: runs without a file",
+  "value": 0,
+  "command": "jq '.fix2a | [.[]|select(.saved|not)]|length' results/fix2-choice.json",
+  "file_made_by": "node bench/choose.mjs --a runs/g1:fix2a --b runs/g1:fix2b --base runs/d6:all3,runs/hhb:all3,runs/hha:all3 --cells 'uiwang-sns:0,3,1;1,7,1;3,1,0' --out results/fix2-choice"
+ },
+ {
+  "name": "Choice of the repair, 13 forms, Haiku, fix2a: writes the guard refused",
+  "value": 44,
+  "command": "jq '.fix2a | [.[]|.refused]|add' results/fix2-choice.json",
+  "file_made_by": "node bench/choose.mjs --a runs/g1:fix2a --b runs/g1:fix2b --base runs/d6:all3,runs/hhb:all3,runs/hha:all3 --cells 'uiwang-sns:0,3,1;1,7,1;3,1,0' --out results/fix2-choice"
+ },
+ {
+  "name": "Choice of the repair, 13 forms, Haiku, fix2a: writes let through after a refusal",
+  "value": 0,
+  "command": "jq '.fix2a | [.[]|.overruled]|add' results/fix2-choice.json",
+  "file_made_by": "node bench/choose.mjs --a runs/g1:fix2a --b runs/g1:fix2b --base runs/d6:all3,runs/hhb:all3,runs/hha:all3 --cells 'uiwang-sns:0,3,1;1,7,1;3,1,0' --out results/fix2-choice"
+ },
+ {
+  "name": "Choice of the repair, 13 forms, Haiku, fix2a: of those, right by the key",
+  "value": 0,
+  "command": "jq '.fix2a | [.[]|.overruled_right]|add' results/fix2-choice.json",
+  "file_made_by": "node bench/choose.mjs --a runs/g1:fix2a --b runs/g1:fix2b --base runs/d6:all3,runs/hhb:all3,runs/hha:all3 --cells 'uiwang-sns:0,3,1;1,7,1;3,1,0' --out results/fix2-choice"
+ },
+ {
+  "name": "Choice of the repair, 13 forms, Haiku, fix2a: right on uiwang-sns",
+  "value": 105,
+  "command": "jq '.fix2a | [.[]|select(.form==\"uiwang-sns\")|.right]|add' results/fix2-choice.json",
+  "file_made_by": "node bench/choose.mjs --a runs/g1:fix2a --b runs/g1:fix2b --base runs/d6:all3,runs/hhb:all3,runs/hha:all3 --cells 'uiwang-sns:0,3,1;1,7,1;3,1,0' --out results/fix2-choice"
+ },
+ {
+  "name": "Choice of the repair, 13 forms, Haiku, fix2b: required cells right",
+  "value": 1009,
+  "command": "jq '.fix2b | [.[]|.right]|add' results/fix2-choice.json",
+  "file_made_by": "node bench/choose.mjs --a runs/g1:fix2a --b runs/g1:fix2b --base runs/d6:all3,runs/hhb:all3,runs/hha:all3 --cells 'uiwang-sns:0,3,1;1,7,1;3,1,0' --out results/fix2-choice"
+ },
+ {
+  "name": "Choice of the repair, 13 forms, Haiku, fix2b: fully right runs",
+  "value": 27,
+  "command": "jq '.fix2b | [.[]|select(.full)]|length' results/fix2-choice.json",
+  "file_made_by": "node bench/choose.mjs --a runs/g1:fix2a --b runs/g1:fix2b --base runs/d6:all3,runs/hhb:all3,runs/hha:all3 --cells 'uiwang-sns:0,3,1;1,7,1;3,1,0' --out results/fix2-choice"
+ },
+ {
+  "name": "Choice of the repair, 13 forms, Haiku, fix2b: labels and instructions changed",
+  "value": 26,
+  "command": "jq '.fix2b | [.[]|.printed]|add' results/fix2-choice.json",
+  "file_made_by": "node bench/choose.mjs --a runs/g1:fix2a --b runs/g1:fix2b --base runs/d6:all3,runs/hhb:all3,runs/hha:all3 --cells 'uiwang-sns:0,3,1;1,7,1;3,1,0' --out results/fix2-choice"
+ },
+ {
+  "name": "Choice of the repair, 13 forms, Haiku, fix2b: wrong cells written",
+  "value": 70,
+  "command": "jq '.fix2b | [.[]|.wrong_written]|add' results/fix2-choice.json",
+  "file_made_by": "node bench/choose.mjs --a runs/g1:fix2a --b runs/g1:fix2b --base runs/d6:all3,runs/hhb:all3,runs/hha:all3 --cells 'uiwang-sns:0,3,1;1,7,1;3,1,0' --out results/fix2-choice"
+ },
+ {
+  "name": "Choice of the repair, 13 forms, Haiku, fix2b: runs without a file",
+  "value": 1,
+  "command": "jq '.fix2b | [.[]|select(.saved|not)]|length' results/fix2-choice.json",
+  "file_made_by": "node bench/choose.mjs --a runs/g1:fix2a --b runs/g1:fix2b --base runs/d6:all3,runs/hhb:all3,runs/hha:all3 --cells 'uiwang-sns:0,3,1;1,7,1;3,1,0' --out results/fix2-choice"
+ },
+ {
+  "name": "Choice of the repair, 13 forms, Haiku, fix2b: writes the guard refused",
+  "value": 49,
+  "command": "jq '.fix2b | [.[]|.refused]|add' results/fix2-choice.json",
+  "file_made_by": "node bench/choose.mjs --a runs/g1:fix2a --b runs/g1:fix2b --base runs/d6:all3,runs/hhb:all3,runs/hha:all3 --cells 'uiwang-sns:0,3,1;1,7,1;3,1,0' --out results/fix2-choice"
+ },
+ {
+  "name": "Choice of the repair, 13 forms, Haiku, fix2b: writes let through after a refusal",
+  "value": 22,
+  "command": "jq '.fix2b | [.[]|.overruled]|add' results/fix2-choice.json",
+  "file_made_by": "node bench/choose.mjs --a runs/g1:fix2a --b runs/g1:fix2b --base runs/d6:all3,runs/hhb:all3,runs/hha:all3 --cells 'uiwang-sns:0,3,1;1,7,1;3,1,0' --out results/fix2-choice"
+ },
+ {
+  "name": "Choice of the repair, 13 forms, Haiku, fix2b: of those, right by the key",
+  "value": 15,
+  "command": "jq '.fix2b | [.[]|.overruled_right]|add' results/fix2-choice.json",
+  "file_made_by": "node bench/choose.mjs --a runs/g1:fix2a --b runs/g1:fix2b --base runs/d6:all3,runs/hhb:all3,runs/hha:all3 --cells 'uiwang-sns:0,3,1;1,7,1;3,1,0' --out results/fix2-choice"
+ },
+ {
+  "name": "Choice of the repair, 13 forms, Haiku, fix2b: right on uiwang-sns",
+  "value": 109,
+  "command": "jq '.fix2b | [.[]|select(.form==\"uiwang-sns\")|.right]|add' results/fix2-choice.json",
+  "file_made_by": "node bench/choose.mjs --a runs/g1:fix2a --b runs/g1:fix2b --base runs/d6:all3,runs/hhb:all3,runs/hha:all3 --cells 'uiwang-sns:0,3,1;1,7,1;3,1,0' --out results/fix2-choice"
  }
 ]

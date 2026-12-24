@@ -1,0 +1,33 @@
+{
+ "id": "g1-fix2a-claude-haiku-5-5-uiwang-sns-r2",
+ "batch": "g1",
+ "version": "fix2a",
+ "fixes": [
+  "F1",
+  "F2",
+  "F3",
+  "F4B",
+  "F5",
+  "F7",
+  "W",
+  "R",
+  "N",
+  "A"
+ ],
+ "model": "claude-haiku-5-5",
+ "form": "uiwang-sns",
+ "split": "held-out-b",
+ "repeat": 2,
+ "ext": "hwp",
+ "serving": "anthropic-api",
+ "model_settings": null,
+ "key_sha256": "4bda54c7346ef01ba62168e45ecf946762142cfaaf7de11733b6c9f6cc0f1fab",
+ "brief_sha256": "3b08596d1f959c74cde3bf37bf9828ea55554b17703387a380b4a9927cbcdd3c",
+ "commit": "6034a97a2f216889bf9eb89ced564929cb4518ea",
+ "started": "2026-12-24T01:46:05.950Z",
+ "task": "form.hwp는 신청 양식입니다. 첨부한 brief.md의 내용으로 이 양식을 빠짐없이 작성해서 filled.hwp로 저장해 주세요.",
+ "conversation": "g1-fix2a-claude-haiku-5-5-uiwang-sns-r2",
+ "seconds": 36.57,
+ "exit": 0,
+ "time_limit": 900
+}

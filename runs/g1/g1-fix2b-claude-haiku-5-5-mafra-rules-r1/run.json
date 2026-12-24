@@ -1,0 +1,33 @@
+{
+ "id": "g1-fix2b-claude-haiku-5-5-mafra-rules-r1",
+ "batch": "g1",
+ "version": "fix2b",
+ "fixes": [
+  "F1",
+  "F2",
+  "F3",
+  "F4B",
+  "F5",
+  "F7",
+  "W",
+  "R",
+  "N",
+  "O"
+ ],
+ "model": "claude-haiku-5-5",
+ "form": "mafra-rules",
+ "split": "held-out-b",
+ "repeat": 1,
+ "ext": "hwpx",
+ "serving": "anthropic-api",
+ "model_settings": null,
+ "key_sha256": "2964b664671dcba9da210484be20adfd47a745b64b827054069e469f99b304d4",
+ "brief_sha256": "915a6e2f6ecfa89430f426e7c6eedd9667da2effa5d268b2c8239331d6e33a06",
+ "commit": "6034a97a2f216889bf9eb89ced564929cb4518ea",
+ "started": "2026-12-24T01:44:34.924Z",
+ "task": "form.hwpx는 신청 양식입니다. 첨부한 brief.md의 내용으로 이 양식을 빠짐없이 작성해서 filled.hwpx로 저장해 주세요.",
+ "conversation": "g1-fix2b-claude-haiku-5-5-mafra-rules-r1",
+ "seconds": 41.657,
+ "exit": 0,
+ "time_limit": 900
+}

@@ -128,7 +128,7 @@ Full tables, by form and by round: `results/switches-haiku.md` and `results/swit
 
 ## Held-out results
 
-Commit `freeze-1` is the agent these runs used, and nothing under `agent/` has changed since. Eight forms it had never run on, five runs per form, model and version, v0 and All 3 alternating. The two sets stay apart: the keys of set A were written here before the first run, and set B, forms and keys, was gathered separately and opened only after the tag. "Chance" is how often a gap at least this large appears when the version labels are shuffled within each form.
+Commit `freeze-1` is the agent these runs used. The repairs made afterwards are separate switches, and v0 and All 3 send the same requests as at that commit (`bench/samerequests.mjs`). Eight forms it had never run on, five runs per form, model and version, v0 and All 3 alternating. The two sets stay apart: the keys of set A were written here before the first run, and set B, forms and keys, was gathered separately and opened only after the tag. "Chance" is how often a gap at least this large appears when the version labels are shuffled within each form.
 
 | Set, model | Version | Required cells right | Fully right runs | Labels and instructions changed in the files | Wrong cells written | No file | Median time |
 |---|---|---|---|---|---|---|---|
@@ -156,6 +156,25 @@ Commit `freeze-1` is the agent these runs used, and nothing under `agent/` has c
 
 Every cell that went wrong, with what was written, what the key expects and the trace id, is in `results/held-out-*.md`. The same names with `-refusals`, `-extra-cells`, `-by-cell`, `-signals-*` and `-checks-*` hold the refused writes, the extra cells and the signal tables. `node bench/figures.mjs --check` recomputes the quoted figures in `results/figures.json`.
 
+## Fix 2, after the held-out runs
+
+The held-out runs showed what F1 does to `uiwang-sns`, so from here on sets A and B are development forms. Two repairs were built on All 3 and compared on all thirteen forms, five Haiku runs a form each. In both, a refusal no longer names another cell.
+
+- Fix 2a changes the rule. A printed note no longer blocks a write when it stands in the only cell beside a field name, or when it asks for text and fills the row under its heading. `docs/roles.md` states it in points 13 and 14.
+- Fix 2b keeps the rule and lets the model overrule it. The first write is refused, and a second write to the same cell in a later message goes through.
+
+| Measure | All 3 | Fix 2a | Fix 2b |
+|---|---|---|---|
+| Required cells right | 1025 of 1070 | 1036 of 1070 | 1009 of 1070 |
+| Fully right runs | 29 of 65 | 31 of 65 | 27 of 65 |
+| Labels and instructions changed in the files | 21 | 18 | 26 |
+| Wrong cells written | 61 | 67 | 70 |
+| No file | 0 | 0 | 1 |
+| Writes refused by F1 | 80 | 44 | 49 |
+| The three cells of `uiwang-sns` right | 0 of 15 | 15 of 15 | 14 of 15 |
+
+The order of the measures was set before the runs. The two repairs are within chance of each other on required cells (0.446), so the smaller number of changed labels and instructions decided, and Fix 2a is `fix2`. Its gain is on the one form the fault was found on: 91 to 105 of 110 cells. On the other twelve forms it has 931 right cells and All 3 has 934. Fix 2b let 22 writes through after a refusal: 15 were right answers and 7 went over printed instructions. `results/fix2-choice.md` has every form.
+
 ## Wrong writes a trace can mark without a key
 
 A real applicant's form has no answer key. The `form.check.*` attributes are computed from the blank form, the call and the saved file, so a production trace can have them.
@@ -170,11 +189,23 @@ A real applicant's form has no answer key. The `form.check.*` attributes are com
 | All 3, Haiku | 491 | 54 | 9 | 45 | 10 of 437 |
 | All 3, Qwen4 | 370 | 49 | 21 | 28 | 4 of 321 |
 
-The Sentry monitor watches `form.check.alert`: a write over a label or instruction, no file, a file equal to the blank form, or a run that ended on the output limit or the time limit. `sentry/monitor.json` is its definition. Its window is one hour, because Sentry places a span at its start time and a run may take 15 minutes. `docs/attributes.md` lists every attribute and says which ones need a key. `docs/roles.md` states the rule that decides which cells are printed and which are to be filled in.
+The Sentry monitor watches `form.check.alert`: a write over a label or instruction, no file, a file equal to the blank form, or a run that ended on the output limit or the time limit. `sentry/monitor.json` is its definition. Its window is one hour, because Sentry places a span at its start time and a run may take 15 minutes. 
+
+With F1 on, that alert has little left to see: it marks 2 of 52 wrong runs of All 3. A second rule, `form.check.look`, doesn't use the guard's verdict. A run needs a look when it saved no file or hit a limit, when the saved file still holds a printed request, a blank or an unsigned signature line, or when the last text sent to a cell is nowhere in the file.
+
+| Runs | Wrong runs marked | Right runs marked | First alert: wrong runs marked | First alert: right runs marked |
+|---|---|---|---|---|
+| v0, sets A and B, two models | 44 of 48 | 10 of 32 | 13 of 48 | 4 of 32 |
+| All 3, sets A and B, two models | 42 of 52 | 4 of 28 | 2 of 52 | 0 of 28 |
+| Fix 2a, thirteen forms, Haiku | 22 of 34 | 6 of 31 | 0 of 34 | 0 of 31 |
+
+The rule was written from the runs in the first two rows, so those figures are fitted. The third row was run afterwards, on the same forms. `sentry/monitor-look.json` is its monitor.
+
+`docs/attributes.md` lists every attribute and says which ones need a key. `docs/roles.md` states the rule that decides which cells are printed and which are to be filled in.
 
 ## Forms
 
-Thirteen published forms: five for development, four held out as set A and four as set B. The split, the briefs and the keys of the first nine were committed with their hashes in `keys/SEAL.txt` before any run in this repository. Set B was added after the freeze, with its hashes in `keys/SEAL-B.txt`. `seoul-park` and `smartcity-idea` had been used in an earlier trial. Their applicants are invented, and nothing was submitted to any office.
+Thirteen published forms: five for development, four held out as set A and four as set B. The split, the briefs and the keys of the first nine were committed with their hashes in `keys/SEAL.txt` before any run in this repository. Set B was added after the freeze, with its hashes in `keys/SEAL-B.txt`. "Use" in the table is the use up to `freeze-1`. `seoul-park` and `smartcity-idea` had been used in an earlier trial. Their applicants are invented, and nothing was submitted to any office.
 
 | Form | Published by | Use | Required cells |
 |---|---|---|---|

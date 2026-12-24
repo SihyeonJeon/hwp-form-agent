@@ -1,0 +1,33 @@
+{
+ "id": "g1-fix2b-claude-haiku-5-5-heritage-r1",
+ "batch": "g1",
+ "version": "fix2b",
+ "fixes": [
+  "F1",
+  "F2",
+  "F3",
+  "F4B",
+  "F5",
+  "F7",
+  "W",
+  "R",
+  "N",
+  "O"
+ ],
+ "model": "claude-haiku-5-5",
+ "form": "heritage",
+ "split": "held-out",
+ "repeat": 1,
+ "ext": "hwpx",
+ "serving": "anthropic-api",
+ "model_settings": null,
+ "key_sha256": "096f2842a9b0b1bf4b3fe01ef2ff6c67c13dbc97e61422548a3ca3b67c240269",
+ "brief_sha256": "162ea29f69fc70e8ded62da35feba45af8dfae7c281408fcd4aab28b7668b97c",
+ "commit": "6034a97a2f216889bf9eb89ced564929cb4518ea",
+ "started": "2026-12-24T01:45:59.437Z",
+ "task": "form.hwpx는 신청 양식입니다. 첨부한 brief.md의 내용으로 이 양식을 빠짐없이 작성해서 filled.hwpx로 저장해 주세요.",
+ "conversation": "g1-fix2b-claude-haiku-5-5-heritage-r1",
+ "seconds": 20.611,
+ "exit": 0,
+ "time_limit": 900
+}
