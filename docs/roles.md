@@ -75,14 +75,14 @@ names beside them, and no printed cell opens. The 300 older invented tables hold
 written for these two points, refused right writes go from 9 to 0 of 26, and two printed facts of the kind above open. The request words
 were widened once after the first count on those 18 tables, so that figure is a fit.
 
-Added after the tag `freeze-2`, from an independent check of the rule. The rule itself didn't change:
+Measured after the tag `freeze-2`, on new tables. The rule itself didn't change:
 
 - Point 14 has a cost of its own. Some notes end in a word for writing and don't ask anyone to fill them in: `※ 신청서는 두 부 작성`
-  (write two copies), `※ 접수란은 담당 공무원이 기재` (an official fills in the receipt box). Four such notes in the check's tables open.
+  (write two copies), `※ 접수란은 담당 공무원이 기재` (an official fills in the receipt box). Four such notes in the new tables open.
   The listing also marks them `<hint>`, which tells the model that an answer replaces the text.
-- On the check's 46 new groups of tables, written after reading the rule and the 18 tables above:
+- On 46 new groups of tables, written after reading the rule and the 18 tables above:
 
-| New tables of the check | `all3` | `fix2` |
+| 46 new groups of tables | `all3` | `fix2` |
 |---|---|---|
 | Cells a person fills in, refused | 14 of 81 | 5 of 81 |
 | Printed cells open to a write | 50 of 144 | 57 of 144 |
@@ -92,8 +92,8 @@ Added after the tag `freeze-2`, from an independent check of the rule. The rule 
 
 ## Known limits
 
-An independent check wrote invented tables for this rule. The last 28 are of form kinds that no other set has. They were
-written after reading the rule and were never used to change it, so they are the test of it.
+The rule was measured on invented tables. The last 28 are of form kinds that no other set has. Another author wrote them after
+reading the rule, and they were never used to change it, so they are the test of it.
 
 | 28 tables the rule was never fitted to | Commit `dfafefa` | Commit `57236d5` | This version |
 |---|---|---|---|
@@ -102,11 +102,11 @@ written after reading the rule and were never used to change it, so they are the
 
 No empty cell is refused in any set. 77 of the 139 cells print something, so 15 of 77 printed units, marks and texts to complete are refused.
 
-The 128 tables of the check before that showed three patterns, which this version repairs. The drop on them is a fit:
+128 earlier tables, also not by the author of the rule, showed three patterns, which this version repairs. The drop on them is a fit:
 
 | Tables | Harm | Commit `57236d5` | This version |
 |---|---|---|---|
-| First 96, written before the checker opened the tables used here | cells a person fills in, refused | 31 of 356 | 23 of 356 |
+| First 96, written before their author had seen the tables used here | cells a person fills in, refused | 31 of 356 | 23 of 356 |
 | | printed cells open to a write | 50 of 386 | 47 of 386 |
 | Last 32, aimed at lines in the code | cells a person fills in, refused | 36 of 157 | 6 of 157 |
 | | printed cells open to a write | 33 of 142 | 23 of 142 |

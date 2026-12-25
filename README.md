@@ -4,7 +4,7 @@ An agent that fills in Korean public application forms, with every tool call tra
 
 Korean ministries and cities publish their application forms as `.hwp` and `.hwpx` files: grids of merged cells where labels, printed hints, choices and answer boxes sit side by side. The agent gets a blank form and a short brief about an invented applicant. It has to return the same form, filled in.
 
-An answer key for each form was written and sealed before the first run on that form. It names each cell that needs an answer, the facts that answer must hold, and the printed cells that must stay as they are. So for every green trace there is a second reading: which cells are right.
+An answer key for each form was written and sealed before the runs counted here. It names each cell that needs an answer, the facts that answer must hold, and the printed cells that must stay as they are. So for every green trace there is a second reading: which cells are right.
 
 One form, filled in by three versions of the agent, with every write beside what Sentry and the key say about it: [the replay page](https://sihyeonjeon.github.io/hwp-form-agent/replay/). No login is needed.
 
@@ -95,9 +95,9 @@ F4 and F4b change the tool set, so each has its own row. "All" is F1, F2, F3, F4
 3. `form_tick_box` says when a box is a printed character and which tool changes it. It also answers to the name with rhwp's prefix.
 4. The note about inner tables says that their empty cells can't be filled, and that the content belongs in the text of the outer cell.
 
-"All 3" is All 2 with repairs for faults that an independent check of the switches found with invented tables and a stand-in model:
+"All 3" is All 2 with repairs for faults that showed on invented tables and with a stand-in model:
 
-1. F1 reads a printed unit or placeholder that a field name or a column head names (`명`, `- -`, `@`, `~`) as a place to write (rule in `docs/roles.md`). A printed text that can be a default value is left undecided, and a write there goes through. On 28 invented tables that the rule was never fitted to, it refuses 15 of 139 cells a person fills in and leaves 33 of 138 printed cells open.
+1. F1 reads a printed unit or placeholder that a field name or a column head names (`명`, `- -`, `@`, `~`) as a place to write (rule in `docs/roles.md`). A printed text that can be a default value is left undecided, and a write there goes through. On 28 invented tables that the rule was never fitted to, it refuses 15 of 139 cells a person fills in and leaves 33 of 138 printed cells open. (`node bench/rolestest.mjs` prints 35 of 140 for these tables: it also counts two open cells that can be read either way.)
 2. F1 knows the form before it judges a write, also when the model opens and writes in one message.
 3. F3 looks for the file under the name the task gives, and reports changes made after the last save.
 4. F7 ends a run at the sixth identical call with a file. If none was saved, the agent saves the document as the model's own calls left it, and the trace says so in `form.check.saved_by_agent`. When the form was opened more than once, the copy with the last change is saved. A run that never opened a form ends there too, without a file.
@@ -167,7 +167,7 @@ Commit `freeze-1` is the agent these runs used. The repairs made afterwards are 
 - All 3 is ahead on required cells in all four rows, and none of those gaps is larger than chance produces. The large gain on the development forms did not carry over in full.
 - On set B, All 3 has fewer fully right runs than v0 on both models.
 - The largest loss of right cells comes from switch F1. `uiwang-sns` prints a note that starts with `*` or `※` inside three cells that people fill in. F1 takes the note for a printed instruction and refuses every write there: 100 times in ten runs, at least once in each. For two of the cells its message names a wrong cell, 58 times out of 58. For the third it names none (42 times).
-- On `mafra-rules` and `incheon-budget`, All 3 gets most required cells right and also writes into cells that should stay as they are: a second application the brief rules out, an empty row, a closing instruction. v0 did the last two on `incheon-budget` as well, though less often: it wrote into the empty row in 1 of 10 runs against 3, and over the instruction in 1 against 6. (Added on 2026-12-24.) On set B, wrong cells outside the required answers go from 9 to 36 on Qwen4 (chance 0.004) and from 20 to 27 on Haiku (0.495). The column "Wrong cells written" also counts required cells with a wrong text.
+- On `mafra-rules` and `incheon-budget`, All 3 gets most required cells right and also writes into cells that should stay as they are: a second application the brief rules out, an empty row, a closing instruction. v0 did the last two on `incheon-budget` as well, though less often: it wrote into the empty row in 1 of 10 runs against 3, and over the instruction in 1 against 6. On set B, wrong cells outside the required answers go from 9 to 36 on Qwen4 (chance 0.004) and from 20 to 27 on Haiku (0.495). The column "Wrong cells written" also counts required cells with a wrong text.
 - `heritage` gains its signature line. `mois-safety` gains cells on both models. One of its cells is a check box in a nested table that no tool of the agent ticks, so no run of it can be fully right.
 - All 267 accepted wrong writes have span status `ok`.
 - Under All 3 the check "over a printed cell" flags nothing, because the guard refuses exactly what the check would flag. What gets through is what the rule misjudges. On set B the alert marks 8 of 14 wrong Qwen4 runs of v0 and 2 of 19 of All 3.
@@ -194,7 +194,7 @@ The held-out runs showed what F1 does to `uiwang-sns`, so from here on sets A an
 
 The order of the measures was set before the runs. The two repairs are within chance of each other on required cells (0.446), so the smaller number of changed labels and instructions decided, and Fix 2a is `fix2`. Its gain is on the one form the fault was found on: 91 to 105 of 110 cells. On the other twelve forms it has 931 right cells and All 3 has 934. Fix 2b let 22 writes through after a refusal: 15 were right answers and 7 went over printed instructions. `results/fix2-choice.md` has every form.
 
-The new rule has a cost. On new invented tables from an independent check, refused right writes go from 14 to 5 of 81, and printed cells open to a write from 50 to 57 of 144. Four of the open ones are notes such as `※ 신청서는 두 부 작성` (write two copies), which the listing marks as a hint to be replaced. On `uiwang-sns`, the field names `직업` and `본인 제작 콘텐츠 URL` were open under All 3 and are refused now.
+The new rule has a cost. On invented tables written after the rule, refused right writes go from 14 to 5 of 81, and printed cells open to a write from 50 to 57 of 144. Four of the open ones are notes such as `※ 신청서는 두 부 작성` (write two copies), which the listing marks as a hint to be replaced. On `uiwang-sns`, the field names `직업` and `본인 제작 콘텐츠 URL` were open under All 3 and are refused now.
 
 On Qwen4, `fix2` ran on `uiwang-sns` alone, five runs. This is the form the repair was written for, so it isn't a held-out result. Right cells are 106 of 110, against 72 for All 3 and 84 for v0. Of the three cells F1 had refused, 13 of 15 are right. In the other two the answer is written and the printed note still stands above it (`results/uiwang-sns-qwen4.md`).
 
@@ -212,14 +212,14 @@ Commit `freeze-2` is the agent of these runs. Set C was gathered and keyed separ
 | chance, All 3 and Fix 2 | 0.681 | 1.000 | 0.775 | 0.805 | 1.000 | |
 
 - No gap between two versions is larger than chance produces.
-- The fault of F1 came back on a new form. `seosan-friend` prints `*자격증이 있는 경우 사본 첨부` (attach a copy if you hold a licence) in the cell for licences. All 3 has that cell right in 0 of 5 runs, Fix 2 in 4 of 5, v0 in 5 of 5. It is the only cell of set C whose role differs between All 3 and Fix 2, and it makes up 4 of the 7 cells between them. In one run of each, the licence went into the box for the reasons for applying and took that cell with it. (Added on 2026-12-24.)
+- The fault of F1 came back on a new form. `seosan-friend` prints `*자격증이 있는 경우 사본 첨부` (attach a copy if you hold a licence) in the cell for licences. All 3 has that cell right in 0 of 5 runs, Fix 2 in 4 of 5, v0 in 5 of 5. It is the only cell of set C whose role differs between All 3 and Fix 2, and it makes up 4 of the 7 cells between them. In one run of each, the licence went into the box for the reasons for applying and took that cell with it.
 - F1 refused 4 writes under All 3, all to that cell. Under Fix 2 it refused 1, to a printed label.
-- Much of v0's distance has another cause. `seosan-friend` asks for the career rows newest first. v0 swaps them in 4 of 5 runs and the other versions in 2 of 5, at 8 cells a run. One v0 run ended without saving, which costs 14 cells. The two make up 30 of the 32 cells between v0 and Fix 2. (Added on 2026-12-24.) No switch deals with the order of rows.
-- All 3 and Fix 2 change more printed labels and instructions than v0: 12 and 10 against 6. Counting every printed cell, with score boxes and the choice that doesn't apply, it is 15 and 10 against 12. Of the 28 labels and instructions, 24 are two plan headings of `gangjin-startup`. One contains the word for "write" and the other the word for "chosen", which the role rule also reads as a request. It takes both for answer cells, so F1 let 18 of the 24 changes through. The other 6 are v0's, which has no such rule. (Corrected on 2026-12-24.)
-- Two forms went down between versions. On `nonsan-foodtruck`, v0 loses no cell in its four saved files, All 3 loses 5 in one run and Fix 2 loses 1. On `gangjin-startup`, Fix 2 has 114 right cells and All 3 has 117. (Added on 2026-12-24.)
+- Much of v0's distance has another cause. `seosan-friend` asks for the career rows newest first. v0 swaps them in 4 of 5 runs and the other versions in 2 of 5, at 8 cells a run. One v0 run ended without saving, which costs 14 cells. The two make up 30 of the 32 cells between v0 and Fix 2. No switch deals with the order of rows.
+- All 3 and Fix 2 change more printed labels and instructions than v0: 12 and 10 against 6. Counting every printed cell, with score boxes and the choice that doesn't apply, it is 15 and 10 against 12. Of the 28 labels and instructions, 24 are two plan headings of `gangjin-startup`. One contains the word for "write" and the other the word for "chosen", which the role rule also reads as a request. It takes both for answer cells, so F1 let 18 of the 24 changes through. The other 6 are v0's, which has no such rule.
+- Two forms went down between versions. On `nonsan-foodtruck`, v0 loses no cell in its four saved files, All 3 loses 5 in one run and Fix 2 loses 1. On `gangjin-startup`, Fix 2 has 114 right cells and All 3 has 117.
 - `gangjin-startup` is fully right in none of its 15 runs. One choice, whether the applicant has moved to the county, is wrong in every one.
 - All 215 accepted wrong writes have span status `ok`.
-- Two cells of `naju-farmhouse` have a key stricter than a person would be. The key stands. I chose these readings after the runs. (Added on 2026-12-24.) With those answers counted, the totals are 351, 380 and 388, and still within chance (`results/held-out-c-haiku-readings.md`).
+- Two cells of `naju-farmhouse` have a key stricter than a person would be. The key stands. I chose these readings after the runs. With those answers counted, the totals are 351, 380 and 388, and still within chance (`results/held-out-c-haiku-readings.md`).
 
 Every wrong cell with its trace id is in `results/held-out-c-haiku.md`.
 
@@ -250,13 +250,13 @@ With F1 on, that alert has little left to see: it marks 2 of 52 wrong runs of Al
 | All 3, set C, Haiku | 13 of 14 | 2 of 6 | 0 of 14 | 0 of 6 |
 | Fix 2, set C, Haiku | 12 of 13 | 3 of 7 | 0 of 13 | 0 of 7 |
 
-The rule was written from the runs in the first two rows, so those figures are fitted. The third row was run afterwards, on the same forms. The last three are on forms the rule had never seen: it marks 39 of 42 wrong runs and also 7 of 18 right ones. The 39 come from which forms were in the set. On three of the four it marks every run, right or wrong, and on `nonsan-foodtruck` it marks only the run that saved no file, 1 wrong run of 4. It also marks a correct fill of each of those three forms, for text that is still there when the form is right: an option nobody ticks, the empty score brackets for the office, the "no" beside a ticked "yes". `results/held-out-c-look-by-cell.md` lists the cells, and `results/held-out-c-haiku-look.md` has both alerts by form. (Added on 2026-12-24.) It marks a run, not the cell that is wrong. In 22 of the 39, at least one of the cells behind its reason is wrong by the key. In 16, the key accepts every one of those cells and the fault is somewhere else: 9 runs of `seosan-friend`, marked for a printed consent notice, and 7 of `naju-farmhouse`, marked for the examiners' empty score brackets. (Counted on 2026-12-24.) (Added on 2026-12-24.) One saved no file. `results/held-out-c-haiku-look-cells.md` lists them. `sentry/monitor-look.json` is its monitor.
+The rule was written from the runs in the first two rows, so those figures are fitted. The third row was run afterwards, on the same forms. The last three are on forms the rule had never seen: it marks 39 of 42 wrong runs and also 7 of 18 right ones. The 39 come from which forms were in the set. On three of the four it marks every run, right or wrong, and on `nonsan-foodtruck` it marks only the run that saved no file, 1 wrong run of 4. It also marks a correct fill of each of those three forms, for text that is still there when the form is right: an option nobody ticks, the empty score brackets for the office, the "no" beside a ticked "yes". `results/held-out-c-look-by-cell.md` lists the cells, and `results/held-out-c-haiku-look.md` has both alerts by form. The alert marks a run, not the cell that is wrong. In 22 of the 39, at least one of the cells behind its reason is wrong by the key. In 16, the key accepts every one of those cells and the fault is somewhere else: 9 runs of `seosan-friend`, marked for a printed consent notice, and 7 of `naju-farmhouse`, marked for the examiners' empty score brackets. The last of the 39 saved no file. `results/held-out-c-haiku-look-cells.md` lists them. `sentry/monitor-look.json` is its monitor.
 
 `docs/attributes.md` lists every attribute and says which ones need a key. `docs/roles.md` states the rule that decides which cells are printed and which are to be filled in.
 
 ## Forms
 
-Seventeen published forms: five for development, and four each held out as sets A, B and C. The split, the briefs and the keys of the first nine were committed with their hashes in `keys/SEAL.txt` before any run in this repository. Set B was added after the freeze, with its hashes in `keys/SEAL-B.txt`, and set C after `freeze-2`, with `keys/SEAL-C.txt`. Sets A and B were held out for v0 and All 3; for Fix 2 only set C is. `seoul-park` and `smartcity-idea` had been used in an earlier trial. Their applicants are invented, and nothing was submitted to any office.
+Seventeen published forms: five for development, and four each held out as sets A, B and C. The split, the briefs and the keys of the first nine were committed with their hashes in `keys/SEAL.txt` before any run in this repository. Set B was added after the freeze, with its hashes in `keys/SEAL-B.txt`, and set C after `freeze-2`, with `keys/SEAL-C.txt`. Sets A and B were held out for v0 and All 3; for Fix 2 only set C is. `seoul-park` and `smartcity-idea` had been used in an earlier trial, 20 runs of two Gemma 4 models on 2026-12-23 between 05:48 and 07:31 UTC. The first nine keys were sealed after it, at 08:23 UTC the same day. The applicants on all the forms are invented, and nothing was submitted to any office.
 
 | Form | Published by | Use | Required cells |
 |---|---|---|---|
@@ -294,9 +294,9 @@ The verdict is computed in the tracing extension. It goes to Sentry and never to
 
 `docs/signals.md` holds the rules for comparing what a trace shows with what the key says. They were committed before the counted runs, and one change came three minutes after the first of them had started: partial replacements are neither right nor wrong. The tables apply one rule to every run.
 
-## Reports to the makers of `@sentry/pi`
+## Reports for the makers of `@sentry/pi`
 
-Three findings about `@sentry/pi` 0.1.0, each written up with a reproduction that needs no model. `repro/` holds the scripts.
+Three findings about `@sentry/pi` 0.1.0, written up as bug reports, each with a reproduction that needs no model. `repro/` holds the scripts.
 
 - [A local model is shown with a 1M context window and a cost instead of the configured values](repro/reports/1-context-window-and-cost.md)
 - [`error.type` is `_OTHER` for every failure a tool or an extension words itself](repro/reports/2-error-type-other.md)

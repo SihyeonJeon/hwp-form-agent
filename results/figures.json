@@ -3323,7 +3323,7 @@
   "file_made_by": "node bench/lookcells.mjs --runs runs/hhc --out results/held-out-c-haiku-look-cells"
  },
  {
-  "name": "Set C, Haiku, after the check of 47b5033: printed cells changed of every kind, v0 all3 fix2",
+  "name": "Set C, Haiku, counted per version: printed cells changed of every kind, v0 all3 fix2",
   "value": [
    12,
    15,
@@ -3333,7 +3333,7 @@
   "file_made_by": "node bench/heldout.mjs --runs runs/hhc --sentry sentry/exports/hhc.json --out results/held-out-c-haiku"
  },
  {
-  "name": "Set C, Haiku, after the check of 47b5033: plan headings 1,2,0 and 1,4,0 of gangjin-startup changed, v0 all3 fix2",
+  "name": "Set C, Haiku, counted per version: plan headings 1,2,0 and 1,4,0 of gangjin-startup changed, v0 all3 fix2",
   "value": [
    6,
    10,
@@ -3343,7 +3343,7 @@
   "file_made_by": "node bench/heldout.mjs --runs runs/hhc --sentry sentry/exports/hhc.json --out results/held-out-c-haiku"
  },
  {
-  "name": "Set C, Haiku, after the check of 47b5033: nonsan-foodtruck, required cells lost in saved files, v0 all3 fix2",
+  "name": "Set C, Haiku, counted per version: nonsan-foodtruck, required cells lost in saved files, v0 all3 fix2",
   "value": [
    0,
    5,
@@ -3353,7 +3353,7 @@
   "file_made_by": "node bench/heldout.mjs --runs runs/hhc --sentry sentry/exports/hhc.json --out results/held-out-c-haiku"
  },
  {
-  "name": "Set C, Haiku, after the check of 47b5033: gangjin-startup, right cells, v0 all3 fix2",
+  "name": "Set C, Haiku, counted per version: gangjin-startup, right cells, v0 all3 fix2",
   "value": [
    108,
    117,
@@ -3363,7 +3363,7 @@
   "file_made_by": "node bench/heldout.mjs --runs runs/hhc --sentry sentry/exports/hhc.json --out results/held-out-c-haiku"
  },
  {
-  "name": "Set C, Haiku, after the check of 47b5033: cells between v0 and fix2, and of these from career rows and the run without a file",
+  "name": "Set C, Haiku, counted per version: cells between v0 and fix2, and of these from career rows and the run without a file",
   "value": [
    32,
    30

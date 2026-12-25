@@ -1,5 +1,5 @@
 {
-  "check of dfafefa": [
+  "another author, for commit dfafefa": [
     ["unit after a number","LALALA",[["지원 금액","      원"],["참가 인원","명"],["비고",""]]],
     ["unit cells in one row","LALALA",[["수량","개","단가","원","합계",""]]],
     ["phone dashes","LALA",[["전화","    -      -     "],["팩스",""]]],
@@ -25,7 +25,7 @@
     ["name beside an empty cell","SASASA",[["성명","","생년월일",""],["주소",["",3]]]],
     ["name over a full-width answer","SA",[[["사업 내용",2]],[["",2]]]]
   ],
-  "check of f8057e0": [
+  "another author, for commit f8057e0": [
     ["unit with leading room, last row","SA",[["모집 정원","        명"]]],
     ["kilometres and minutes","SASASASA",[["이동 거리","      km","소요 시간","     분"],["출발지","","도착지",""]]],
     ["age and height","SASASASA",[["나이","만      세"],["신장","cm"],["체중","kg"],["특기",""]]],
@@ -153,7 +153,7 @@
     ["units around value","SLASSAAS",[["참가비","1인당","","원"],["총액","","","원"]]],
     ["office stamp box","SSSSAAA",[[["결재",1,2],"담당","팀장","과장"],["","",""]]]
   ],
-  "check of 57236d5, first": [
+  "another author, for commit 57236d5, first 96": [
     ["history block","SSSSAAAAAA",[[["학력",1,3],"기간","학교명","전공"],["","",""],["","",""]]],
     ["history block, dates printed","SSSSAAAAAA",[[["경력",1,3],"근무 기간","기관명","담당 업무"],["  .  .  ~  .  .  ","",""],["  .  .  ~  .  .  ","",""]]],
     ["person, then a history block","SASASASSSSAAAAAA",[["성명","","생년월일",""],["주소",["",3]],[["학력",1,3],"학교","전공","졸업 연도"],["","","      년"],["","","      년"]]],
@@ -251,7 +251,7 @@
     ["company figures","SASASASASA",[["설립일","    .    .    .","상시 근로자","       명"],["자본금","       백만원","매출액","       백만원"],["주생산품",["",3]]]],
     ["note at the foot","SASAS",[["성명",""],["연락처",""],[["※ 기재한 내용이 사실과 다르면 선정을 취소할 수 있습니다.",2]]]]
   ],
-  "check of 57236d5, second": [
+  "another author, for commit 57236d5, last 32": [
     ["career rows, range mark under a head","SSSSAAAAAAAA",[["근무처","근무 기간","직위","담당 업무"],["","       ~       ","",""],["","       ~       ","",""]]],
     ["career rows, range mark last","SSSAAAAAA",[["근무처","직위","근무 기간"],["","","       ~       "],["","","       ~       "]]],
     ["schedule, date, time range, content","SSSSAAAAAAAA",[["일자","시간","내용","장소"],["   월   일","     ~     ","",""],["   월   일","     ~     ","",""]]],
@@ -285,7 +285,7 @@
     ["merged head over amount and share","LLLLAAAALAAAA",[["구분",["지원금",2],["자부담",2]],["1차","   천원","   %","   천원","   %"],["2차","   천원","   %","   천원","   %"]]],
     ["merged head over amount and blank","LLSRASRA",[["구분",["지원금",2]],["1차","   천원",""],["2차","   천원",""]]]
   ],
-  "check of 655ce9f, never fitted": [
+  "another author, for commit 655ce9f, never fitted": [
     ["vehicle pass","SASASASASA",[["차량 번호","","차종",""],["운전자","","연락처","    -      -      "],["출입 기간",["20  .   .   . ~ 20  .   .   .",3]]]],
     ["book loan","SSSSAAAAAAAA",[["도서명","저자","대출일","반납일"],["","","   월   일","   월   일"],["","","   월   일","   월   일"]]],
     ["volunteer log","SSSSAAAAAAAA",[["일자","활동 시간","활동 내용","확인자"],["   .   .","   :   ~   :   ","","        (인)"],["   .   .","   :   ~   :   ","","        (인)"]]],

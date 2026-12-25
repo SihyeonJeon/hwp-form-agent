@@ -384,7 +384,7 @@
         "all2 smartcity-idea r1",
         "all2 moleg-law r1"
       ],
-      "reason": "Qwen4 on version all2, stopped after three runs: a check of the switches had found faults that all2 did not repair, and version all3 took its place. Saved in runs/e2"
+      "reason": "Qwen4 on version all2, stopped after three runs: faults had shown that all2 did not repair, and version all3 took its place. Saved in runs/e2"
     },
     {
       "batch": "e2",
@@ -400,7 +400,7 @@
       "runs": [
         "all3 moleg-law r5 (first attempt)"
       ],
-      "reason": "the run ended and all its spans arrived (trace 97ea486a335f48b7bdb036349c763062), but the provider stopped the sandbox before its files were copied, so there is nothing to score again. The counted run of the same name was made on a new sandbox (trace 181d305d799247e49167e18c58af8d29). Reason corrected on 2026-12-24"
+      "reason": "the run ended and all its spans arrived (trace 97ea486a335f48b7bdb036349c763062), but the provider stopped the sandbox before its files were copied, so there is nothing to score again. The counted run of the same name was made on a new sandbox (trace 181d305d799247e49167e18c58af8d29)"
     },
     {
       "batch": "e3",

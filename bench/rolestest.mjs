@@ -1,5 +1,6 @@
 // node bench/rolestest.mjs [--open] : the rule of docs/roles.md on small invented tables (rolestables.json), none of them from
-// a form in this repository. Needs no key, no rhwp and no model. A = a person writes here, so a write must not be refused.
+// a form in this repository. Needs no key, no rhwp and no model. "own" sets are by the author of the rule, the others by another
+// author, for the commit they name. A = a person writes here, so a write must not be refused.
 // S = printed, and a write has to be refused. L = printed too, but the rule leaves it open. R = a person writes here and the
 // rule refuses it, a known limit of docs/roles.md. L and R are counted and not failed; --open lists them.
 import { readFileSync } from 'node:fs';

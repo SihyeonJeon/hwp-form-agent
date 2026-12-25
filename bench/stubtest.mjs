@@ -1,5 +1,5 @@
 // node bench/stubtest.mjs [VERSION] : ways a run can go wrong, played through pi itself with a stand-in model server.
-// No model runs. The scripts are those of the independent checks of commits dfafefa and f8057e0; the form is a development form.
+// No model runs, and the form is a development form. Each script plays one way:
 //   together   opens the form and writes over a printed label in one message
 //   wrongname  saves the form under another name than the task gives
 //   stale      writes again after the last save
