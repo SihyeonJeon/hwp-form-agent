@@ -328,4 +328,4 @@ Added here: the forms set with its briefs and sealed keys, the scorer, the traci
 
 ## License
 
-MIT for the code in this repository. The forms belong to their publishers. `forms/forms.json` lists the source and terms of each.
+MIT for the code in this repository. The forms belong to their publishers. `forms/forms.json` lists the source and terms of each. The replay page uses the font [Pretendard](https://github.com/orioncactus/pretendard) 1.3.9 by Kil Hyung-jin under the SIL Open Font License 1.1, with the licence text in `docs/replay/fonts/`.
