@@ -84,7 +84,19 @@ Something in Sentry that says the second run started and did not finish.
 | `chat` | 2 | 1 |
 | `execute_tool` | 1 | 1 |
 
-The killed run is missing from every count of agent runs, and from any monitor that counts agent spans. Nothing in its trace says it was cut off. Up to 2026-12-23, fifteen of our runs have model and tool spans and no agent span.
+The killed run is missing from every count of agent runs, and from any monitor that counts agent spans. Nothing in its trace says it was cut off.
+
+In our batches `hqa` and `hqb`, 6 of 85 traces have model and tool spans and no agent span (`sentry/exports/`). None of these runs ended by itself: one was stopped by our 900-second limit, and five were cut off when their sandbox stopped.
+
+<details><summary>Recount from the saved spans</summary>
+
+```bash
+zcat sentry/exports/hqa.json.gz sentry/exports/hqb.json.gz | jq '.spans | [.[][] | .trace] - [.invoke_agent[].trace] | unique | length'
+```
+
+It prints 1 for `hqa` and 5 for `hqb`. `runs/excluded.json` lists the five that were cut off, and `runs/hqb/hqb-all3-q4-uiwang-sns-r1/run.json` is the one stopped at the limit.
+
+</details>
 
 ### Where it comes from
 

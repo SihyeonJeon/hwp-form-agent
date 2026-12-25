@@ -90,7 +90,16 @@ Blocked calls are matched by the text `Tool execution was blocked`. An extension
 ### Possible change
 
 - **Let a tool name its own type.** pi keeps `details` on a result returned with `isError: true`, so a documented field such as `details.errorType` could become `error.type`.
-- **Recognise a call that never ran.** In pi 1.11.0 `tool_execution_end` has `durationMs`, documented as "absent when the tool did not run". In 60 of our runs it was there for all 221 failures of a tool that ran and missing for all 90 calls our extension blocked. A failed call with no `durationMs` and no match in `ERROR_TYPES` could be `blocked`.
+- **Recognise a call that never ran.** In pi 1.11.0 `tool_execution_end` has `durationMs`, documented as "absent when the tool did not run". In 60 of our runs (the 40 of batch `hqb` and the 20 `v0` runs of `hqa`, saved in `runs/`) it was there for all 221 failures of a tool that ran and missing for all 90 calls our extension blocked. A failed call with no `durationMs` and no match in `ERROR_TYPES` could be `blocked`.
+  <details><summary>Recount from the saved logs</summary>
+
+  The extension starts every refusal with `거부` ("refused"). One more failed call is neither: pi did not run it, because the response was cut off.
+
+  ```bash
+  zcat runs/hqb/*/events.jsonl.gz runs/hqa/hqa-v0-*/events.jsonl.gz | jq -r 'select(.type=="tool_execution_end" and .isError) | "durationMs \(has("durationMs")), blocked \(.result.content[0].text | startswith("거부"))"' | sort | uniq -c
+  ```
+
+  </details>
 - **Or document it:** `error.type` covers pi's own failures, and the message is in the span status.
 
 Would either of the first two fit?
