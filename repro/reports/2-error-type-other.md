@@ -1,5 +1,7 @@
 # pi: error.type is _OTHER for every failure a tool or an extension words itself
 
+Filed as [getsentry/sentry-harness-tracing#7](https://github.com/getsentry/sentry-harness-tracing/issues/7)
+
 ### Environment
 
 - `@sentry/pi` 0.1.0 (the latest on npm on 2026-12-25)

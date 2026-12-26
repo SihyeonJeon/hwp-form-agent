@@ -1,5 +1,7 @@
 # pi: a run that is killed has chat and tool spans but no invoke_agent span
 
+Filed as [getsentry/sentry-harness-tracing#8](https://github.com/getsentry/sentry-harness-tracing/issues/8)
+
 ### Environment
 
 - `@sentry/pi` 0.1.0 (the latest on npm on 2026-12-25)

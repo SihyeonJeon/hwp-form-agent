@@ -1,5 +1,7 @@
 # pi: a local model is shown with a 1M context window and a cost instead of the configured values
 
+Filed as [getsentry/sentry-harness-tracing#6](https://github.com/getsentry/sentry-harness-tracing/issues/6)
+
 ### Environment
 
 - `@sentry/pi` 0.1.0 (the latest on npm on 2026-12-25)

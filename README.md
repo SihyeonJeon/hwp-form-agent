@@ -294,13 +294,13 @@ The verdict is computed in the tracing extension. It goes to Sentry and never to
 
 `docs/signals.md` holds the rules for comparing what a trace shows with what the key says. They were committed before the counted runs, and one change came three minutes after the first of them had started: partial replacements are neither right nor wrong. The tables apply one rule to every run.
 
-## Reports for the makers of `@sentry/pi`
+## Reported upstream
 
-Three findings about `@sentry/pi` 0.1.0, written up as bug reports, each with a reproduction that needs no model. `repro/` holds the scripts.
+Three findings about `@sentry/pi` 0.1.0 are filed as issues at `getsentry/sentry-harness-tracing`, each with a reproduction that needs no model. `repro/` holds the scripts.
 
-- [A local model is shown with a 1M context window and a cost instead of the configured values](repro/reports/1-context-window-and-cost.md)
-- [`error.type` is `_OTHER` for every failure a tool or an extension words itself](repro/reports/2-error-type-other.md)
-- [A run that is killed has chat and tool spans but no `invoke_agent` span](repro/reports/3-killed-run-no-agent-span.md)
+- [#6](https://github.com/getsentry/sentry-harness-tracing/issues/6): A local model is shown with a 1M context window and a cost instead of the configured values ([full report](repro/reports/1-context-window-and-cost.md))
+- [#7](https://github.com/getsentry/sentry-harness-tracing/issues/7): `error.type` is `_OTHER` for every failure a tool or an extension words itself ([full report](repro/reports/2-error-type-other.md))
+- [#8](https://github.com/getsentry/sentry-harness-tracing/issues/8): A run that is killed has chat and tool spans but no `invoke_agent` span ([full report](repro/reports/3-killed-run-no-agent-span.md))
 
 ## Layout
 
